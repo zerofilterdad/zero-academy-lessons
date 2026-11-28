@@ -76,7 +76,7 @@
   "steps": [
     {
       "title": "Copy the self-contained lab",
-      "action": "Use academy/labs/review-quality/mutation_lab.py as read-only input in a fresh disposable workspace. Do not edit a running app or production branch.",
+      "action": "In the Academy, open Downloads and get Zero_Academy_Practice_Files.zip. Extract it. Use academy/labs/review-quality/mutation_lab.py as read-only input in a fresh disposable workspace. Do not edit a running app or production branch.",
       "expected": "An isolated lab location.",
       "checkpoint": "No customer, publishing or paid-service connection is involved.",
       "recovery": "Stop if the selected directory is a live project.",
@@ -96,7 +96,7 @@
       "expected": "A passing suite and exit code zero.",
       "checkpoint": "Record the actual test names and process result.",
       "recovery": "An environment error is not a rule check; resolve it before interpreting the result.",
-      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\mutation_lab.py --mode good",
+      "command": "python PATH_TO_PRACTICE_FILES\\academy\\labs\\review-quality\\mutation_lab.py --mode good",
       "id": "s03"
     },
     {
@@ -105,7 +105,7 @@
       "expected": "The same-length/different-content test fails.",
       "checkpoint": "The failure corresponds to the intended rule, not a missing import or syntax error.",
       "recovery": "If it passes, inspect the test inputs and implementation rather than claiming the rule is protected.",
-      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\mutation_lab.py --mode mutant",
+      "command": "python PATH_TO_PRACTICE_FILES\\academy\\labs\\review-quality\\mutation_lab.py --mode mutant",
       "id": "s04"
     },
     {
@@ -114,7 +114,7 @@
       "expected": "Passing tests return.",
       "checkpoint": "No original file or production data was changed.",
       "recovery": "Retain the prior failure evidence instead of deleting it.",
-      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\mutation_lab.py --mode good",
+      "command": "python PATH_TO_PRACTICE_FILES\\academy\\labs\\review-quality\\mutation_lab.py --mode good",
       "id": "s05"
     },
     {

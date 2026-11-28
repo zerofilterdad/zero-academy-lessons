@@ -8,7 +8,7 @@ A mutation is a controlled change intended to violate a rule. A failing test kil
 
 ## 1. Copy the self-contained lab
 
-Use academy/labs/review-quality/mutation_lab.py as read-only input in a fresh disposable workspace. Do not edit a running app or production branch.
+In the Academy, open Downloads and get Zero_Academy_Practice_Files.zip. Extract it. Use academy/labs/review-quality/mutation_lab.py as read-only input in a fresh disposable workspace. Do not edit a running app or production branch.
 
 Expected: An isolated lab location.
 
@@ -37,7 +37,7 @@ Checkpoint: Record the actual test names and process result.
 Recovery: An environment error is not a rule check; resolve it before interpreting the result.
 
 ```
-python PATH_TO_ACADEMY\academy\labs\review-quality\mutation_lab.py --mode good
+python PATH_TO_PRACTICE_FILES\academy\labs\review-quality\mutation_lab.py --mode good
 ```
 
 ## 4. Run the deliberately defective implementation
@@ -51,7 +51,7 @@ Checkpoint: The failure corresponds to the intended rule, not a missing import o
 Recovery: If it passes, inspect the test inputs and implementation rather than claiming the rule is protected.
 
 ```
-python PATH_TO_ACADEMY\academy\labs\review-quality\mutation_lab.py --mode mutant
+python PATH_TO_PRACTICE_FILES\academy\labs\review-quality\mutation_lab.py --mode mutant
 ```
 
 ## 5. Return to the correct implementation
@@ -65,7 +65,7 @@ Checkpoint: No original file or production data was changed.
 Recovery: Retain the prior failure evidence instead of deleting it.
 
 ```
-python PATH_TO_ACADEMY\academy\labs\review-quality\mutation_lab.py --mode good
+python PATH_TO_PRACTICE_FILES\academy\labs\review-quality\mutation_lab.py --mode good
 ```
 
 ## 6. Investigate a surviving mutation conceptually

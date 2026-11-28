@@ -18,10 +18,10 @@ Open **Update Lessons** in the app and choose **Check for updates**. If a newer 
 program exists, the same screen shows a download link. Run the new installer over the old one;
 your progress is kept.
 
-## Known limitation
+## Practice files
 
-The practice files for ZA-002, ZA-013 and ZA-014 are not included yet. You can read those lessons, but
-their hands-on steps cannot be completed.
+ZA-002, ZA-013 and ZA-014 use small Python files. In the app, open **Downloads** and get
+`Zero_Academy_Practice_Files.zip` (version 0.5.1 or newer). Running them needs Python, which ZA-002 explains.
 
 ## About this repository
 

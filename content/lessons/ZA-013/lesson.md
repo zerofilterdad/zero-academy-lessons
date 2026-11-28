@@ -8,7 +8,7 @@ Serve only an isolated synthetic static folder on loopback. The bundled helper u
 
 ## 1. Prepare an isolated static folder
 
-Copy an owned page and synthetic assets into a fresh lab without credentials, repositories, private records or symlinks. Locate the bundled static_linkcheck.py under academy/labs/review-quality.
+Copy an owned page and synthetic assets into a fresh lab without credentials, repositories, private records or symlinks. In the Academy, open Downloads and get Zero_Academy_Practice_Files.zip. Extract it. Locate static_linkcheck.py under academy/labs/review-quality.
 
 Expected: A disposable static fixture.
 
@@ -65,7 +65,7 @@ Checkpoint: Nested and page-relative paths are interpreted correctly.
 Recovery: A flagged application route may be outside a static-file checker; do not invent a file to silence it.
 
 ```
-python PATH_TO_ACADEMY\academy\labs\review-quality\static_linkcheck.py PATH_TO_DISPOSABLE_SITE
+python PATH_TO_PRACTICE_FILES\academy\labs\review-quality\static_linkcheck.py PATH_TO_DISPOSABLE_SITE
 ```
 
 ## 6. Check content and cache assumptions

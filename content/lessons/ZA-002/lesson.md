@@ -24,7 +24,7 @@ JSON stores arrays, objects and primitive values. The checker parses a single wo
 
 Prerequisites: ZA-001.
 
-Software: Windows File Explorer; PowerShell or Windows Terminal; Python 3.10+; Academy lab_tools folder.
+Software: Windows File Explorer; PowerShell or Windows Terminal; Python 3.10+; the lab_tools folder from Zero_Academy_Practice_Files.zip.
 
 Supported systems: Windows 10/11, supported 64-bit Python.
 
@@ -51,15 +51,15 @@ This original schematic shows the flow. It is not a screenshot of a tested insta
 
 ## Guided implementation
 
-### 1. Extract and locate the Academy files
+### 1. Extract and locate the practice files
 
-Download the Academy source ZIP. In File Explorer right-click it, choose Extract All, then Extract. Open the extracted folder containing lab_tools. Enable View > Show > File name extensions so candidate.json.txt is not mistaken for JSON. Do not run a downloaded template author’s scripts, installer or Docker file.
+In the Academy, open Downloads and get Zero_Academy_Practice_Files.zip. If you do not see Downloads, install the newest version of the program first. In File Explorer right-click it, choose Extract All, then Extract. Open the extracted folder containing lab_tools. Enable View > Show > File name extensions so candidate.json.txt is not mistaken for JSON. Do not run a downloaded template author’s scripts, installer or Docker file.
 
 Expected result: The original checker, tests and two fixture JSON files are visible under lab_tools.
 
 Checkpoint: You can see check_workflow.py, test_check_workflow.py and fixtures.
 
-Recovery: If the folder is nested, open the inner Academy folder before continuing.
+Recovery: If the folder is nested, open the inner folder before continuing.
 
 ### 2. Open a terminal in that folder
 
@@ -77,7 +77,7 @@ Recovery: If >>> appears, type exit() then press Enter. If no interpreter exists
 
 ### 3. Install Python only if needed
 
-Open https://www.python.org/downloads/. Select the Windows Python install manager offered there, or the Microsoft Store route linked by Python’s Windows documentation. Open its downloaded MSIX and choose Install. Close and reopen PowerShell in the Academy folder and repeat the version command. Do not uninstall working project runtimes or change global PATH to force this lesson.
+Open https://www.python.org/downloads/. Select the Windows Python install manager offered there, or the Microsoft Store route linked by Python’s Windows documentation. Open its downloaded MSIX and choose Install. Close and reopen PowerShell in the extracted folder and repeat the version command. Do not uninstall working project runtimes or change global PATH to force this lesson.
 
 Expected result: A supported Python interpreter can print its version.
 
@@ -95,7 +95,7 @@ Get-Item ".\lab_tools\check_workflow.py"
 
 Expected result: A file listing for check_workflow.py.
 
-Checkpoint: The listed file is inside your extracted Academy folder.
+Checkpoint: The listed file is inside your extracted practice folder.
 
 Recovery: If the path is missing, return to File Explorer, locate lab_tools, and reopen PowerShell from its parent.
 

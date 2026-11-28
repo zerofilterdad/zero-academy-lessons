@@ -76,7 +76,7 @@
   "steps": [
     {
       "title": "Prepare an isolated static folder",
-      "action": "Copy an owned page and synthetic assets into a fresh lab without credentials, repositories, private records or symlinks. Locate the bundled static_linkcheck.py under academy/labs/review-quality.",
+      "action": "Copy an owned page and synthetic assets into a fresh lab without credentials, repositories, private records or symlinks. In the Academy, open Downloads and get Zero_Academy_Practice_Files.zip. Extract it. Locate static_linkcheck.py under academy/labs/review-quality.",
       "expected": "A disposable static fixture.",
       "checkpoint": "Only intended public-safe files are in the served tree.",
       "recovery": "Do not preview a home directory or a production data folder.",
@@ -114,7 +114,7 @@
       "expected": "A report of missing or escaping local targets, or no findings within its limited scope.",
       "checkpoint": "Nested and page-relative paths are interpreted correctly.",
       "recovery": "A flagged application route may be outside a static-file checker; do not invent a file to silence it.",
-      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\static_linkcheck.py PATH_TO_DISPOSABLE_SITE",
+      "command": "python PATH_TO_PRACTICE_FILES\\academy\\labs\\review-quality\\static_linkcheck.py PATH_TO_DISPOSABLE_SITE",
       "id": "s05"
     },
     {
