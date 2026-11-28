@@ -1,0 +1,210 @@
+{
+  "id": "ZA-013",
+  "version": "1.0.0",
+  "course_id": "ZA-REVIEW-QUALITY",
+  "title": "Check a static website change without false confidence",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor and browser",
+    "Python 3 for the local static checker or mutation lab; no external Python packages"
+  ],
+  "os": [
+    "Windows; phone for paper-based reference work"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Use synthetic/local data and free documentation. No paid information retrieval or live platform calls."
+  },
+  "refs": [
+    {
+      "title": "docs.python.org reference",
+      "url": "https://docs.python.org/3/library/http.server.html"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Review a disposable static page at two viewport sizes, inspect actual requests and check local links. A small link checker is useful only when its coverage limits are clear.",
+    "Distinguish source claims, documentation and actual runtime observations.",
+    "Save a scoped, repeatable check and its limitations."
+  ],
+  "plain_explanation": "Review a disposable static page at two viewport sizes, inspect actual requests and check local links. A small link checker is useful only when its coverage limits are clear.",
+  "technical_explanation": "Serve only an isolated synthetic static folder on loopback. The bundled helper uses HTMLParser over nested HTML files and resolves page-relative and root-relative href/src paths. It excludes query/fragment components and rejects resolved paths outside the root. It does not validate JavaScript routes, CSS dependencies, remote targets, anchor existence, layout or srcset.",
+  "glossary": [
+    {
+      "term": "Viewport",
+      "meaning": "The browser layout area used for a particular check."
+    },
+    {
+      "term": "Loopback bind",
+      "meaning": "Listening on the current machine rather than every network interface."
+    },
+    {
+      "term": "Document root",
+      "meaning": "The disposable directory served by the static preview."
+    },
+    {
+      "term": "Relative URL",
+      "meaning": "A reference resolved against the containing page."
+    },
+    {
+      "term": "Root-relative URL",
+      "meaning": "A path beginning at the served document root."
+    },
+    {
+      "term": "Static link check",
+      "meaning": "File/reference validation without executing application routing."
+    },
+    {
+      "term": "Console",
+      "meaning": "Browser reporting of script messages and errors."
+    },
+    {
+      "term": "Test scope",
+      "meaning": "The exact pages, environments and behavior actually checked."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare an isolated static folder",
+      "action": "Copy an owned page and synthetic assets into a fresh lab without credentials, repositories, private records or symlinks. Locate the bundled static_linkcheck.py under academy/labs/review-quality.",
+      "expected": "A disposable static fixture.",
+      "checkpoint": "Only intended public-safe files are in the served tree.",
+      "recovery": "Do not preview a home directory or a production data folder.",
+      "id": "s01"
+    },
+    {
+      "title": "Serve on loopback explicitly",
+      "action": "In that lab folder start the command below. This standard-library server is for local static inspection only, not authentication, protected POST endpoints or production use.",
+      "expected": "A local preview at http://127.0.0.1:8123/.",
+      "checkpoint": "The bind is explicitly 127.0.0.1 and the selected directory is correct.",
+      "recovery": "If the port is occupied choose another and record it; do not stop an unrelated service.",
+      "command": "python -m http.server 8123 --bind 127.0.0.1",
+      "id": "s02"
+    },
+    {
+      "title": "Inspect a narrow viewport",
+      "action": "Open the owned lab page, Developer Tools and device emulation. Use width 390 as one sample, then inspect overflow and actual content.",
+      "expected": "A saved observation for one narrow width.",
+      "checkpoint": "A desktop-emulated width is not claimed to be a real phone.",
+      "recovery": "Record overflow and the affected element instead of hiding it without investigation.",
+      "command": "document.documentElement.scrollWidth > window.innerWidth",
+      "id": "s03"
+    },
+    {
+      "title": "Inspect a wider viewport and errors",
+      "action": "Use width 1280 as a second sample. Check Console and Network on each changed page; distinguish relevant new errors from unrelated environment noise.",
+      "expected": "A viewport/environment record and request/error list.",
+      "checkpoint": "The same interaction works in both sampled layouts.",
+      "recovery": "Retain the failing request, status and reproduction steps before changing code.",
+      "id": "s04"
+    },
+    {
+      "title": "Run the bounded static checker",
+      "action": "Run the helper against the disposable root using its actual path. It reads files locally and does not fetch URLs. Inspect every finding.",
+      "expected": "A report of missing or escaping local targets, or no findings within its limited scope.",
+      "checkpoint": "Nested and page-relative paths are interpreted correctly.",
+      "recovery": "A flagged application route may be outside a static-file checker; do not invent a file to silence it.",
+      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\static_linkcheck.py PATH_TO_DISPOSABLE_SITE",
+      "id": "s05"
+    },
+    {
+      "title": "Check content and cache assumptions",
+      "action": "Compare prices, buy links and claims against approved records. For assets intentionally cached immutably, use the project documented versioned/content-hashed URL process.",
+      "expected": "An attributed content check and scoped cache decision.",
+      "checkpoint": "No universal cache rule or guessed product price is introduced.",
+      "recovery": "Mark unapproved content pending rather than publishing placeholders as facts.",
+      "id": "s06"
+    },
+    {
+      "title": "Prove one failure and repair",
+      "action": "Change a copied href to a deliberately missing local file. Confirm the helper reports it, then repair it and rerun. Preserve both results.",
+      "expected": "Before/after evidence for the checker and the page.",
+      "checkpoint": "The broken fixture fails and the repaired fixture clears that finding.",
+      "recovery": "If the checker misses it, inspect the parser scope before accepting a clean report.",
+      "id": "s07"
+    },
+    {
+      "title": "Save the exact tested scope",
+      "action": "Record served root, browser, widths, pages, interaction, request results, helper output and remaining gaps. Stop the server when done.",
+      "expected": "A reviewer-ready QA receipt.",
+      "checkpoint": "No hosted site, real phone or external link validation is claimed unless actually performed.",
+      "recovery": "Keep release pending when required acceptance remains untested.",
+      "id": "s08"
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-013.svg",
+    "alt": "Scope evidence, perform an isolated check, retain observations and limits."
+  },
+  "mistakes": [
+    {
+      "problem": "Treating a source claim as an observed test",
+      "remedy": "Keep provenance and record the actual environment and output."
+    },
+    {
+      "problem": "Using a live project for a destructive exercise",
+      "remedy": "Use the required synthetic disposable lab."
+    },
+    {
+      "problem": "Accepting a clean check beyond its scope",
+      "remedy": "List exclusions and run the additional acceptance checks separately."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Prerequisite or access unavailable",
+      "check": "Compare the actual environment with the first-step requirements.",
+      "recovery": "Stop the dependent exercise, keep completed evidence and name the missing requirement."
+    },
+    {
+      "symptom": "Observed output differs from the expected condition",
+      "check": "Retain the exact result and input, not just a pass label.",
+      "recovery": "Investigate the failing checkpoint and retry only after a specific correction."
+    }
+  ],
+  "practice": "Review a disposable static page at two viewport sizes, inspect actual requests and check local links. A small link checker is useful only when its coverage limits are clear. Produce the step-by-step evidence described above.",
+  "challenge": "Use a fresh synthetic input. Explain one result the check cannot establish and one next check that would address it.",
+  "applications": [
+    "Zero Academy: checked original teaching.",
+    "Your projects: source-linked development and review handoffs."
+  ],
+  "completion": [
+    "Disposable scope and prerequisites confirmed.",
+    "Synthetic inputs retained.",
+    "All eight actions have observed outcomes or explicit blockers.",
+    "Source dates and limits recorded.",
+    "No private records or paid retrieval used.",
+    "Outputs reopened and compared with expectations.",
+    "Five quiz explanations reviewed.",
+    "Completion describes actual scope and untested environments."
+  ],
+  "next_lesson": null,
+  "test_status": "Documentation checked and author-provided local helper tests recorded separately. Windows learner execution, browser persistence and real-device acceptance remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Review a disposable static page at two viewport sizes, inspect actual requests and check local links. A small link checker is useful only when its coverage limits are clear. Produce the step-by-step evidence described above.",
+      "checklist": [
+        "Disposable scope and prerequisites confirmed.",
+        "Synthetic inputs retained.",
+        "All eight actions have observed outcomes or explicit blockers.",
+        "Source dates and limits recorded.",
+        "No private records or paid retrieval used.",
+        "Outputs reopened and compared with expectations.",
+        "Five quiz explanations reviewed.",
+        "Completion describes actual scope and untested environments."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-006",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What does the reviewer need besides a polished draft?",
+      "options": [
+        "The underlying evidence and the acceptance criteria.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "The underlying evidence and the acceptance criteria. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "Does a saved Markdown instruction enforce tool permissions?",
+      "options": [
+        "Mark the task complete without checking its evidence.",
+        "Enforcement depends on the actual runtime and available tools.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 1,
+      "explanation": "Enforcement depends on the actual runtime and available tools. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "What is a stop condition?",
+      "options": [
+        "Replace missing observations with a confident guess.",
+        "Mark the task complete without checking its evidence.",
+        "An observable success or failure boundary that ends the attempt or returns it to an owner.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 2,
+      "explanation": "An observable success or failure boundary that ends the attempt or returns it to an owner. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What should a receipt record after failure?",
+      "options": [
+        "Discard the previous revision and its review history.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "The actual failure, evidence, revision and next action."
+      ],
+      "correct_index": 3,
+      "explanation": "The actual failure, evidence, revision and next action. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "Why separate the initial builder from independent production review?",
+      "options": [
+        "A different reviewer can check assumptions and reproduce behavior that the builder may have missed. This manual exercise does not satisfy an independent engineering review by itself.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "A different reviewer can check assumptions and reproduce behavior that the builder may have missed. This manual exercise does not satisfy an independent engineering review by itself. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “An identified version of an artifact.”",
+      "answers": [
+        "Revision"
+      ],
+      "explanation": "Revision: An identified version of an artifact."
+    }
+  ]
+}

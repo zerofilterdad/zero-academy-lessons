@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-011",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Does a granted persistence request replace backup?",
+      "options": [
+        "No; it does not protect against every deletion or failure",
+        "Yes, because it guarantees permanent storage",
+        "Yes, but only on phones",
+        "Only if the quota is large"
+      ],
+      "correct_index": 0,
+      "explanation": "Persistence and an independently verified restore address different risks.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "Where should the clearing exercise run?",
+      "options": [
+        "On the only copy of a real app",
+        "Only in a disposable synthetic-data origin/profile",
+        "In all browser origins at once",
+        "In a financial account session"
+      ],
+      "correct_index": 1,
+      "explanation": "The recovery exercise deliberately removes data, so isolation and a verified external copy are prerequisites.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "What is missing from a count-only restore check?",
+      "options": [
+        "Nothing if counts match",
+        "The browser color theme",
+        "Field values, IDs and relationships may still be wrong",
+        "A public deployment"
+      ],
+      "correct_index": 2,
+      "explanation": "Equal counts do not establish that the original information was reconstructed.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What does the dated Home Screen article establish?",
+      "options": [
+        "An unlimited guarantee against data loss",
+        "That all browser storage is identical",
+        "That exports are unnecessary",
+        "A documented historical mechanism that still needs current-device validation"
+      ],
+      "correct_index": 3,
+      "explanation": "The WebKit explanation must retain its date and scope; it is not a substitute for a tested backup plan.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "An export lacks required fields. What next?",
+      "options": [
+        "Preserve data and fix the export before clearing anything",
+        "Clear storage to see what happens",
+        "Replace unknown fields with guesses",
+        "Mark backup as successful"
+      ],
+      "correct_index": 0,
+      "explanation": "A known incomplete backup is not an acceptable prerequisite for a destructive restore trial.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “The scheme, host and port defining a web storage boundary.”",
+      "answers": [
+        "Origin"
+      ],
+      "explanation": "Origin: The scheme, host and port defining a web storage boundary."
+    }
+  ]
+}

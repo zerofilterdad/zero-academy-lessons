@@ -1,0 +1,202 @@
+{
+  "id": "ZA-012",
+  "version": "1.0.0",
+  "course_id": "ZA-REVIEW-QUALITY",
+  "title": "Check tool permissions, terms and zero-cost fit",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Phone or Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor and browser",
+    "Python 3 for the local static checker or mutation lab; no external Python packages"
+  ],
+  "os": [
+    "Windows; phone for paper-based reference work"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Use synthetic/local data and free documentation. No paid information retrieval or live platform calls."
+  },
+  "refs": [],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Before relying on a tool, check where it runs, the access it actually grants, its provider and terms, and whether the required information retrieval adds a charge. Keep unsupported claims unknown.",
+    "Distinguish source claims, documentation and actual runtime observations.",
+    "Save a scoped, repeatable check and its limitations."
+  ],
+  "plain_explanation": "Before relying on a tool, check where it runs, the access it actually grants, its provider and terms, and whether the required information retrieval adds a charge. Keep unsupported claims unknown.",
+  "technical_explanation": "Effective connector access is constrained by account rights, granted scopes, installation restrictions and the runtime operations exposed. Repository attachment is not itself proof of read-only or write capability. Tool credit figures, vendor prices and plan terms are not asserted by this lesson.",
+  "glossary": [
+    {
+      "term": "Runtime",
+      "meaning": "The environment where an operation actually executes."
+    },
+    {
+      "term": "Scope",
+      "meaning": "The specific access granted to an integration."
+    },
+    {
+      "term": "Account right",
+      "meaning": "An existing permission held by the connected user."
+    },
+    {
+      "term": "Publisher",
+      "meaning": "The organization or maintainer distributing the tool."
+    },
+    {
+      "term": "Usage term",
+      "meaning": "A condition governing the permitted use of a service or plan."
+    },
+    {
+      "term": "Allowance",
+      "meaning": "Included use whose billing boundary must be established."
+    },
+    {
+      "term": "Overage",
+      "meaning": "Additional billable use beyond the permitted allowance."
+    },
+    {
+      "term": "Rollback evidence",
+      "meaning": "An observed check that a specific change was reversed."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Write the smallest question",
+      "action": "Choose a synthetic tool evaluation and state the information or operation actually needed.",
+      "expected": "A narrow objective.",
+      "checkpoint": "The objective does not require installing a tool merely because it is popular.",
+      "recovery": "Use an existing manual/free route if it answers the question.",
+      "id": "s01"
+    },
+    {
+      "title": "Identify runtime and publisher",
+      "action": "Record whether the integration runs in a chat, coding CLI, local app or remote service. Trace its publisher from an authoritative distribution page.",
+      "expected": "An attributed installation/runtime description.",
+      "checkpoint": "Similar names and attachments are not taken as proof.",
+      "recovery": "Mark publisher or runtime unknown when evidence is unavailable.",
+      "id": "s02"
+    },
+    {
+      "title": "Map effective access",
+      "action": "List required reads/writes and the intersection of account rights, scopes, installation restrictions and exposed tool operations.",
+      "expected": "A least-required-access matrix.",
+      "checkpoint": "A visible channel or repository is not assumed accessible to every integration.",
+      "recovery": "Use a non-mutating access check before proposing any writes.",
+      "id": "s03"
+    },
+    {
+      "title": "Read the use conditions",
+      "action": "Inspect current official terms and pricing/allowance pages without purchasing access. Record date, exact scope and unresolved terms.",
+      "expected": "A source-linked terms record.",
+      "checkpoint": "A free price is not treated as universal permission for business use.",
+      "recovery": "Keep a terms conflict unresolved and use an alternative; no legal conclusion is inferred here.",
+      "id": "s04"
+    },
+    {
+      "title": "Apply the no-payment gate",
+      "action": "Record whether the required retrieval incurs any new charge, paid trial or overage. Unknown is a stop for that operation.",
+      "expected": "A documented zero-added-charge route or a blocker.",
+      "checkpoint": "No paid retrieval is approved by this evaluation.",
+      "recovery": "Use retained evidence or another free source; do not buy access to finish the checklist.",
+      "id": "s05"
+    },
+    {
+      "title": "Choose the cheapest sufficient evidence",
+      "action": "Use existing inspected notes first. If words suffice, a free transcript may answer the question; if visuals matter, state that limitation instead of claiming the demonstration was watched.",
+      "expected": "An explicit evidence-depth choice.",
+      "checkpoint": "No assumption that every transcript is cheaper, free or available.",
+      "recovery": "Record missing visuals/audio as a gap or use a permitted free alternative.",
+      "id": "s06"
+    },
+    {
+      "title": "Draft a reversible validation",
+      "action": "Describe an isolated read-only or synthetic test and its expected result. Request any project-specific authorization before actual permission/account changes.",
+      "expected": "A scoped validation plan.",
+      "checkpoint": "It does not disconnect services, rotate keys or publish content automatically.",
+      "recovery": "Leave the plan pending when required access or authorization is missing.",
+      "id": "s07"
+    },
+    {
+      "title": "Save adopt, defer or reject",
+      "action": "Record sources, unknowns, decision and next owner. Do not attach changing vendor prices or connector claims without current evidence.",
+      "expected": "A short decision receipt.",
+      "checkpoint": "Another reader can see what the decision does and does not establish.",
+      "recovery": "Reopen the source and revise the decision if current facts differ.",
+      "id": "s08"
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-012.svg",
+    "alt": "Scope evidence, perform an isolated check, retain observations and limits."
+  },
+  "mistakes": [
+    {
+      "problem": "Treating a source claim as an observed test",
+      "remedy": "Keep provenance and record the actual environment and output."
+    },
+    {
+      "problem": "Using a live project for a destructive exercise",
+      "remedy": "Use the required synthetic disposable lab."
+    },
+    {
+      "problem": "Accepting a clean check beyond its scope",
+      "remedy": "List exclusions and run the additional acceptance checks separately."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Prerequisite or access unavailable",
+      "check": "Compare the actual environment with the first-step requirements.",
+      "recovery": "Stop the dependent exercise, keep completed evidence and name the missing requirement."
+    },
+    {
+      "symptom": "Observed output differs from the expected condition",
+      "check": "Retain the exact result and input, not just a pass label.",
+      "recovery": "Investigate the failing checkpoint and retry only after a specific correction."
+    }
+  ],
+  "practice": "Before relying on a tool, check where it runs, the access it actually grants, its provider and terms, and whether the required information retrieval adds a charge. Keep unsupported claims unknown. Produce the step-by-step evidence described above.",
+  "challenge": "Use a fresh synthetic input. Explain one result the check cannot establish and one next check that would address it.",
+  "applications": [
+    "Zero Academy: checked original teaching.",
+    "Your projects: source-linked development and review handoffs."
+  ],
+  "completion": [
+    "Disposable scope and prerequisites confirmed.",
+    "Synthetic inputs retained.",
+    "All eight actions have observed outcomes or explicit blockers.",
+    "Source dates and limits recorded.",
+    "No private records or paid retrieval used.",
+    "Outputs reopened and compared with expectations.",
+    "Five quiz explanations reviewed.",
+    "Completion describes actual scope and untested environments."
+  ],
+  "next_lesson": null,
+  "test_status": "Documentation checked and author-provided local helper tests recorded separately. Windows learner execution, browser persistence and real-device acceptance remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Before relying on a tool, check where it runs, the access it actually grants, its provider and terms, and whether the required information retrieval adds a charge. Keep unsupported claims unknown. Produce the step-by-step evidence described above.",
+      "checklist": [
+        "Disposable scope and prerequisites confirmed.",
+        "Synthetic inputs retained.",
+        "All eight actions have observed outcomes or explicit blockers.",
+        "Source dates and limits recorded.",
+        "No private records or paid retrieval used.",
+        "Outputs reopened and compared with expectations.",
+        "Five quiz explanations reviewed.",
+        "Completion describes actual scope and untested environments."
+      ]
+    }
+  ]
+}

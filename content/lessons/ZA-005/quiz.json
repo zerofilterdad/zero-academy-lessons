@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-005",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the difference between voice and point of view?",
+      "options": [
+        "Voice concerns expression, while point of view concerns the belief being expressed.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "Voice concerns expression, while point of view concerns the belief being expressed. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "May a synthetic exercise become a personal testimonial?",
+      "options": [
+        "Mark the task complete without checking its evidence.",
+        "Its fictional nature must stay explicit.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 1,
+      "explanation": "Its fictional nature must stay explicit. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "What should the AI do with an absent price or result?",
+      "options": [
+        "Replace missing observations with a confident guess.",
+        "Mark the task complete without checking its evidence.",
+        "Mark it unknown and request the relevant approved fact.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 2,
+      "explanation": "Mark it unknown and request the relevant approved fact. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "Why retain approval dates?",
+      "options": [
+        "Discard the previous revision and its review history.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Beliefs and business facts can change, and readers need to know which record governs."
+      ],
+      "correct_index": 3,
+      "explanation": "Beliefs and business facts can change, and readers need to know which record governs. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "What makes a fresh-input check useful?",
+      "options": [
+        "It reveals whether the procedure handles missing information instead of repeating a memorized example.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "It reveals whether the procedure handles missing information instead of repeating a memorized example. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “An observable condition checked before continuing.”",
+      "answers": [
+        "Checkpoint"
+      ],
+      "explanation": "Checkpoint: An observable condition checked before continuing."
+    }
+  ]
+}

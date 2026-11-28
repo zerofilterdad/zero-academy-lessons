@@ -1,0 +1,227 @@
+{
+  "id": "ZA-001",
+  "course_id": "ZA-FOUNDATIONS",
+  "title": "Turn a website claim into a trustworthy research record",
+  "difficulty": "Beginner",
+  "minutes": 15,
+  "formats": [
+    "Interactive Tutorial",
+    "Written Guide",
+    "Quick Lesson"
+  ],
+  "device": "Phone or computer",
+  "prerequisites": [],
+  "software": [
+    "A web browser",
+    "A private notes app or the Academy lesson notes"
+  ],
+  "os": [
+    "iOS",
+    "Android",
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "No purchase, API key or installation. Existing internet/data charges may apply."
+  },
+  "refs": [
+    {
+      "title": "Python documentation: json module",
+      "url": "https://docs.python.org/3/library/json.html"
+    },
+    {
+      "title": "Original AI Money Lab source inventory",
+      "url": "https://www.skool.com/ai-seo-with-julian-goldie-1553/classroom"
+    },
+    {
+      "title": "n8n source license",
+      "url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+    }
+  ],
+  "last_verified": "2026-11-17",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Separate an advertised capability from a documented capability and a tested outcome.",
+    "Record one exact claim with its source, date and unresolved questions.",
+    "Recognize why free access does not establish free operation or resale rights."
+  ],
+  "plain_explanation": "A tool can look useful before anyone has proved it works for your job. Your first job is to write down what is being claimed, what evidence supports it, and what remains unknown. At the end you will have a small research record that another person can check without guessing. This prevents wasting an evening installing something that needs an unmentioned paid service.",
+  "technical_explanation": "A research record is structured provenance: a stable ID, source URL, observation date, bounded claim, evidence type, implementation scope and decision. The status describes a particular claim, not a blanket endorsement of a product. Existence evidence, official capability documentation and execution evidence must remain distinct. A successful synthetic test covers its fixture and environment; it does not validate a different downloaded workflow.",
+  "glossary": [
+    {
+      "term": "Source",
+      "meaning": "The original page or file supporting a statement."
+    },
+    {
+      "term": "Claim",
+      "meaning": "A statement somebody makes, such as a tool being free or automatic."
+    },
+    {
+      "term": "Authoritative documentation",
+      "meaning": "Instructions maintained by the service or software provider."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "Where an item came from, who created it and how it reached you."
+    },
+    {
+      "term": "Verification",
+      "meaning": "A documented check of a specific statement."
+    },
+    {
+      "term": "License",
+      "meaning": "The rules granting certain uses of software or content."
+    },
+    {
+      "term": "Recurring cost",
+      "meaning": "A charge that repeats, such as an API usage bill or monthly hosting."
+    },
+    {
+      "term": "API",
+      "meaning": "A defined way for software to request another system to do something."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Create a private research note",
+      "action": "On iPhone open Notes, tap the new-note button, and title the note ZA-001 Practice. On Android open your normal notes app and choose its new-note action. On computer use Notepad or the Academy notes field. Do not add passwords or private account information.",
+      "expected": "A blank private note with a title.",
+      "checkpoint": "You can type and reopen the note.",
+      "recovery": "If you cannot save, use a different private notes app. This task does not require a shared Google Doc."
+    },
+    {
+      "id": "s02",
+      "title": "Visit an official documentation page",
+      "action": "Open your browser. Tap or click its address bar, enter https://docs.python.org/3/library/json.html and open it. The exercise concerns the small claim “Python has a documented JSON module.” Do not install Python during this lesson.",
+      "expected": "A Python documentation page headed json with descriptions of JSON encoding and decoding.",
+      "checkpoint": "The address hostname is docs.python.org and the page describes the json module.",
+      "recovery": "If the page is blocked or unavailable, record BLOCKED with the URL and date. Do not mark the claim checked from a search snippet alone."
+    },
+    {
+      "id": "s03",
+      "title": "Record a bounded claim",
+      "action": "Copy the page URL using the browser address bar. In your note type the example below, then add the current date and your actual observation. An access date is when you checked, not the page publication date.",
+      "expected": "A record containing a narrow claim, original URL and actual check date.",
+      "checkpoint": "You can identify exactly which sentence is supported and by which source.",
+      "recovery": "If you accidentally copied a search results URL, return to the official page and copy its address.",
+      "command": "ID: PRACTICE-001\nClaim: Python documents a json module for JSON encoding and decoding.\nSource: https://docs.python.org/3/library/json.html\nChecked: [your actual date]\nStatus: DOCUMENTED\nMethod: Read the official module documentation.\nTested here: No\nUnknown: Whether a particular external workflow file is valid or safe."
+    },
+    {
+      "id": "s04",
+      "title": "Choose evidence status without stretching it",
+      "action": "Write DOCUMENTED because you read official documentation but did not run an implementation. Use VERIFIED only for the exact fact independently confirmed or the exact test observed, with method and evidence. Use CLAIMED for an unsupported advertisement; BLOCKED when the underlying material cannot be inspected; OUTDATED when evidence establishes an instruction is no longer current.",
+      "expected": "The claim has a status and a short explanation.",
+      "checkpoint": "Your record says “Tested here: No” rather than suggesting an installation occurred.",
+      "recovery": "If evidence conflicts, retain both URLs and their dates, label the unresolved claim, and do not choose the most attractive answer."
+    },
+    {
+      "id": "s05",
+      "title": "Add cost and rights questions",
+      "action": "Add “Operating cost: unknown for a proposed workflow” and “Redistribution rights: not established.” Python documentation about JSON does not settle the price or license of a third-party automation. A lesson being free to read does not mean every API it mentions is free.",
+      "expected": "Cost and rights have their own fields, even when the answer is unknown.",
+      "checkpoint": "No unknown is silently represented as $0 or permission to sell.",
+      "recovery": "If a price is advertised, record amount, currency, billing unit and source date. If its current pricing page is unavailable, leave it unconfirmed."
+    },
+    {
+      "id": "s06",
+      "title": "Apply the method to one Academy catalog item",
+      "action": "Open the Academy Resource Library. Select one catalog title and open its original source if your account allows it. Record only what you actually saw. If you only saw its title and URL, write “Title/link observed; lesson body, video and downloads not reviewed.” Keep private community content private.",
+      "expected": "A second record tied to a real resource, with honest inspection scope.",
+      "checkpoint": "You have not turned a catalog title into proof of a working integration.",
+      "recovery": "If the resource is locked, label the underlying content BLOCKED. Do not bypass it or create artificial engagement to unlock access."
+    },
+    {
+      "id": "s07",
+      "title": "Make the next action small",
+      "action": "Finish with “Next action: read the official requirements and license before any installation. Owner: me or assigned researcher.” Save the note, close it, then reopen it to verify that the text remains. Take the quiz after saving.",
+      "expected": "A reusable research record with a clear next action and resume point.",
+      "checkpoint": "Both records reopen and separate observation from unknowns.",
+      "recovery": "If notes failed to persist, export or copy the text to a private file before ending the session."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-001.svg",
+    "alt": "Separate a source claim from documentation and observed test evidence."
+  },
+  "mistakes": [
+    {
+      "problem": "Calling a search snippet verification",
+      "remedy": "Open the underlying authoritative page; snippets may be incomplete or stale."
+    },
+    {
+      "problem": "Writing VERIFIED for a whole product",
+      "remedy": "State the exact fact or tested scope. One correct statement does not validate the whole product."
+    },
+    {
+      "problem": "Treating a blank price as zero",
+      "remedy": "Use unknown until current requirements and billing units are checked."
+    },
+    {
+      "problem": "Copying a proprietary lesson into public training",
+      "remedy": "Write an original explanation and preserve only permitted citations; membership is not redistribution permission."
+    },
+    {
+      "problem": "Confusing saved research with approved publication",
+      "remedy": "Private intake remains private until rights and publication approval are recorded."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The page does not open",
+      "check": "Is the URL typed correctly and is the service available?",
+      "recovery": "Keep the URL, record BLOCKED, and continue with another official source."
+    },
+    {
+      "symptom": "Two sources disagree",
+      "check": "Compare dates, provider authority and exact scope.",
+      "recovery": "Record a contradiction with both URLs and a next verification action."
+    },
+    {
+      "symptom": "A source says “free”",
+      "check": "Check whether it means a trial, a free tier, or no software license charge.",
+      "recovery": "Keep operating cost unknown until quotas, API costs and hosting are documented."
+    },
+    {
+      "symptom": "You forgot where you stopped",
+      "check": "Check the last saved step and lesson notes.",
+      "recovery": "Resume from that checkpoint rather than repeating every page."
+    }
+  ],
+  "practice": "Create a two-record source note: one official documentation claim and one Academy catalog item. For each, include ID, URL, actual date, precise claim, method, status, tested scope, cost unknowns, rights unknowns and next action.",
+  "challenge": "You find a headline saying “Import 4,000 workflows and make passive income.” Write three separate research questions: can a selected file import, do you have commercial redistribution rights, and is there independently inspected revenue evidence? Explain why a repository license or a workflow count cannot answer all three.",
+  "applications": [
+    "Research notes: preserve source provenance and unresolved claims.",
+    "Publishing: prevent unsupported facts from entering public content.",
+    "Streaming tools: verify provider requirements before promising a publishing feature."
+  ],
+  "completion": [
+    "One official source opened or honestly labeled blocked.",
+    "Two bounded claims recorded.",
+    "Each record has an original URL and actual check date.",
+    "Statuses have reasons and tested scope is explicit.",
+    "Costs and commercial rights are separate from technical capability.",
+    "Notes were saved and reopened.",
+    "Five-question quiz completed and missed answers reviewed."
+  ],
+  "next_lesson": "ZA-002",
+  "test_status": "Original exercise; provider documentation supports the factual example. No software installation or private-course execution claimed.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Create a two-record source note: one official documentation claim and one Academy catalog item. For each, include ID, URL, actual date, precise claim, method, status, tested scope, cost unknowns, rights unknowns and next action.",
+      "checklist": [
+        "One official source opened or honestly labeled blocked.",
+        "Two bounded claims recorded.",
+        "Each record has an original URL and actual check date.",
+        "Statuses have reasons and tested scope is explicit.",
+        "Costs and commercial rights are separate from technical capability.",
+        "Notes were saved and reopened.",
+        "Five-question quiz completed and missed answers reviewed."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "paths": [
+    {
+      "id": "streaming",
+      "title": "Streaming",
+      "description": "Going live reliably.",
+      "lessons": []
+    },
+    {
+      "id": "editing",
+      "title": "Editing",
+      "description": "Transcripts, video approval and finishing.",
+      "lessons": [
+        "ZA-003",
+        "ZA-008"
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Growth",
+      "description": "Offers, intake and your website.",
+      "lessons": [
+        "ZA-004",
+        "ZA-009",
+        "ZA-007",
+        "ZA-013"
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI Tools",
+      "description": "Research, check and hand off AI work.",
+      "lessons": [
+        "ZA-001",
+        "ZA-002",
+        "ZA-005",
+        "ZA-006",
+        "ZA-010",
+        "ZA-011",
+        "ZA-012",
+        "ZA-014"
+      ]
+    }
+  ]
+}

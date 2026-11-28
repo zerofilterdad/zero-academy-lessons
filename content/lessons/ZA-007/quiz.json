@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-007",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why record the URL the browser requested?",
+      "options": [
+        "It reveals the path the page is trying to load, which may differ from the intended path.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "It reveals the path the page is trying to load, which may differ from the intended path. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "Does a file loading on Windows prove its case is correct for every server?",
+      "options": [
+        "Mark the task complete without checking its evidence.",
+        "Different filesystems and servers may resolve case differently.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 1,
+      "explanation": "Different filesystems and servers may resolve case differently. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "Why change a definitely missing filename for the initial test?",
+      "options": [
+        "Replace missing observations with a confident guess.",
+        "Mark the task complete without checking its evidence.",
+        "It produces a clear failure independent of local case handling.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 2,
+      "explanation": "It produces a clear failure independent of local case handling. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What evidence shows the correction?",
+      "options": [
+        "Discard the previous revision and its review history.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "The successful request and displayed asset after fixing the path."
+      ],
+      "correct_index": 3,
+      "explanation": "The successful request and displayed asset after fixing the path. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "What should remain in the completion note?",
+      "options": [
+        "The original failure, cause, exact correction, environment and observed result.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "The original failure, cause, exact correction, environment and observed result. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “Conditions written before deciding an output passes.”",
+      "answers": [
+        "Acceptance criteria"
+      ],
+      "explanation": "Acceptance criteria: Conditions written before deciding an output passes."
+    }
+  ]
+}

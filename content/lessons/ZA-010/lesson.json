@@ -1,0 +1,272 @@
+{
+  "id": "ZA-010",
+  "version": "1.0.0",
+  "course_id": "ZA-REVIEW-QUALITY",
+  "title": "Use build vocabulary without misleading shortcuts",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Phone or Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor and browser",
+    "Python 3 for the local static checker or mutation lab; no external Python packages"
+  ],
+  "os": [
+    "Windows; phone for paper-based reference work"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Use synthetic/local data and free documentation. No paid information retrieval or live platform calls."
+  },
+  "refs": [
+    {
+      "title": "git-scm.com reference",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell"
+    },
+    {
+      "title": "www.rfc-editor.org reference",
+      "url": "https://www.rfc-editor.org/rfc/rfc6749"
+    },
+    {
+      "title": "docs.python.org reference",
+      "url": "https://docs.python.org/3/library/hashlib.html"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Recognize common build terms, then explain what each means in a real task. A plain definition should help you ask a better question without promising more than the technology does.",
+    "Distinguish source claims, documentation and actual runtime observations.",
+    "Save a scoped, repeatable check and its limitations."
+  ],
+  "plain_explanation": "Recognize common build terms, then explain what each means in a real task. A plain definition should help you ask a better question without promising more than the technology does.",
+  "technical_explanation": "OAuth delegates authorization; authentication can be supplied by a related protocol. A Git branch is a movable reference to a commit, not a separate full copy or an automatic safety boundary. Dry-run behavior depends on what the implementation actually suppresses.",
+  "glossary": [
+    {
+      "term": "API",
+      "meaning": "An interface through which software requests data or actions."
+    },
+    {
+      "term": "Endpoint",
+      "meaning": "A particular API operation/address, commonly including method and path."
+    },
+    {
+      "term": "JSON",
+      "meaning": "A structured text format; it is one possible API representation."
+    },
+    {
+      "term": "MCP",
+      "meaning": "Model Context Protocol: a protocol for clients and servers exposing tools, resources or prompts."
+    },
+    {
+      "term": "Connector",
+      "meaning": "An integration whose reachable operations depend on scopes, account rights and runtime support."
+    },
+    {
+      "term": "SDK",
+      "meaning": "Libraries and tools for developing against a platform or interface."
+    },
+    {
+      "term": "Webhook",
+      "meaning": "An event notification delivered to a configured receiver."
+    },
+    {
+      "term": "API key / access token",
+      "meaning": "A credential granting a defined scope of access; protect it as a secret."
+    },
+    {
+      "term": "OAuth",
+      "meaning": "An authorization framework for delegated access; not by itself a complete sign-in protocol."
+    },
+    {
+      "term": "Frontend",
+      "meaning": "The interface and client behavior a user interacts with."
+    },
+    {
+      "term": "Backend",
+      "meaning": "Server-side application behavior; it may talk to storage or other services."
+    },
+    {
+      "term": "Database",
+      "meaning": "An organized persistent data store; SQLite commonly uses a database file."
+    },
+    {
+      "term": "HTML / CSS / JavaScript",
+      "meaning": "Web structure, presentation and programming behavior."
+    },
+    {
+      "term": "Repository",
+      "meaning": "Version-controlled project history; unsaved/untracked work is not necessarily recorded."
+    },
+    {
+      "term": "Branch",
+      "meaning": "A movable reference to a commit; isolation still depends on the actual checkout and workflow."
+    },
+    {
+      "term": "Commit",
+      "meaning": "A version-control snapshot with metadata and parent history."
+    },
+    {
+      "term": "Pull request",
+      "meaning": "A proposed change/merge and its review conversation; not deployment approval by itself."
+    },
+    {
+      "term": "Deploy",
+      "meaning": "Deliver an application to an execution environment, including private/local environments."
+    },
+    {
+      "term": "Localhost",
+      "meaning": "A host name usually resolving to the current machine; not an authentication boundary."
+    },
+    {
+      "term": "Dry run",
+      "meaning": "A mode intended to suppress specified effects; inspect its implementation and residual effects."
+    },
+    {
+      "term": "Rate limit",
+      "meaning": "A restriction on operations over a defined interval."
+    },
+    {
+      "term": "SHA-256 hash",
+      "meaning": "A content digest useful for comparing bytes; it is neither encryption nor proof of correctness."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare a non-sensitive vocabulary note",
+      "action": "Create a disposable note. Use a synthetic build conversation; do not copy a private chat into a shared folder.",
+      "expected": "A fresh note containing only synthetic work.",
+      "checkpoint": "The note has no credentials or personal identifiers.",
+      "recovery": "Replace sensitive input with invented examples.",
+      "id": "s01"
+    },
+    {
+      "title": "Sort connection terms",
+      "action": "Group API, endpoint, JSON, MCP, connector, SDK, webhook, credential and OAuth. Write one use for each.",
+      "expected": "Nine concise uses.",
+      "checkpoint": "OAuth describes approved access rather than a secret-password exchange.",
+      "recovery": "Read the definitions again and mark unknowns instead of inventing capabilities.",
+      "id": "s02"
+    },
+    {
+      "title": "Sort application terms",
+      "action": "Group frontend, backend, database and HTML/CSS/JavaScript. Describe how a synthetic form reaches storage.",
+      "expected": "A short component map.",
+      "checkpoint": "You distinguish user-visible confirmation from actual persistence.",
+      "recovery": "Draw the input, request, saved record and readback separately.",
+      "id": "s03"
+    },
+    {
+      "title": "Sort change terms",
+      "action": "Explain repository, branch, commit, pull request and deployment using one imaginary change.",
+      "expected": "A five-part change description.",
+      "checkpoint": "You do not assume a branch guarantees safety or a PR implies approval.",
+      "recovery": "Use the official Git reference and retain the scope of the example.",
+      "id": "s04"
+    },
+    {
+      "title": "Identify a dry-run claim",
+      "action": "Write a synthetic tool description claiming dry run. List the exact operations suppressed and possible logs/network reads that still occur.",
+      "expected": "An explicit effects checklist.",
+      "checkpoint": "Unknown effects remain unknown.",
+      "recovery": "Do not run an actual external tool simply to prove its dry-run promise.",
+      "id": "s05"
+    },
+    {
+      "title": "Create two synthetic local files",
+      "action": "On Windows create original.txt and changed.txt in a fresh lab. Write one different character in changed.txt. Save both before hashing.",
+      "expected": "Two saved files with known different content.",
+      "checkpoint": "The original is unchanged.",
+      "recovery": "Use fresh filenames and avoid production folders.",
+      "id": "s06"
+    },
+    {
+      "title": "Compare the final bytes",
+      "action": "Run the PowerShell commands below only after all edits. Record the returned hashes in a separate note.",
+      "expected": "Two 64-character hexadecimal digests, expected to differ.",
+      "checkpoint": "Compare the actual file paths and saved contents.",
+      "recovery": "If the hashes match, check whether both paths identify the same file or an edit was not saved.",
+      "command": "Get-FileHash -Algorithm SHA256 -LiteralPath .\\original.txt\nGet-FileHash -Algorithm SHA256 -LiteralPath .\\changed.txt",
+      "id": "s07"
+    },
+    {
+      "title": "Explain the limits",
+      "action": "Explain OAuth versus a token, a branch versus a copy and hash equality versus requested corrections.",
+      "expected": "Three accurate explanations and a saved note.",
+      "checkpoint": "A reader can identify what the examples do not prove.",
+      "recovery": "Revise only the misunderstood term and ask a fresh example.",
+      "id": "s08"
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-010.svg",
+    "alt": "Scope evidence, perform an isolated check, retain observations and limits."
+  },
+  "mistakes": [
+    {
+      "problem": "Treating a source claim as an observed test",
+      "remedy": "Keep provenance and record the actual environment and output."
+    },
+    {
+      "problem": "Using a live project for a destructive exercise",
+      "remedy": "Use the required synthetic disposable lab."
+    },
+    {
+      "problem": "Accepting a clean check beyond its scope",
+      "remedy": "List exclusions and run the additional acceptance checks separately."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Prerequisite or access unavailable",
+      "check": "Compare the actual environment with the first-step requirements.",
+      "recovery": "Stop the dependent exercise, keep completed evidence and name the missing requirement."
+    },
+    {
+      "symptom": "Observed output differs from the expected condition",
+      "check": "Retain the exact result and input, not just a pass label.",
+      "recovery": "Investigate the failing checkpoint and retry only after a specific correction."
+    }
+  ],
+  "practice": "Recognize common build terms, then explain what each means in a real task. A plain definition should help you ask a better question without promising more than the technology does. Produce the step-by-step evidence described above.",
+  "challenge": "Use a fresh synthetic input. Explain one result the check cannot establish and one next check that would address it.",
+  "applications": [
+    "Zero Academy: checked original teaching.",
+    "Your projects: source-linked development and review handoffs."
+  ],
+  "completion": [
+    "Disposable scope and prerequisites confirmed.",
+    "Synthetic inputs retained.",
+    "All eight actions have observed outcomes or explicit blockers.",
+    "Source dates and limits recorded.",
+    "No private records or paid retrieval used.",
+    "Outputs reopened and compared with expectations.",
+    "Five quiz explanations reviewed.",
+    "Completion describes actual scope and untested environments."
+  ],
+  "next_lesson": null,
+  "test_status": "Documentation checked and author-provided local helper tests recorded separately. Windows learner execution, browser persistence and real-device acceptance remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Recognize common build terms, then explain what each means in a real task. A plain definition should help you ask a better question without promising more than the technology does. Produce the step-by-step evidence described above.",
+      "checklist": [
+        "Disposable scope and prerequisites confirmed.",
+        "Synthetic inputs retained.",
+        "All eight actions have observed outcomes or explicit blockers.",
+        "Source dates and limits recorded.",
+        "No private records or paid retrieval used.",
+        "Outputs reopened and compared with expectations.",
+        "Five quiz explanations reviewed.",
+        "Completion describes actual scope and untested environments."
+      ]
+    }
+  ]
+}

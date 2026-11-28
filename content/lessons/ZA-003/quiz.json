@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-003",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why use a Python virtual environment?",
+      "options": [
+        "It makes model predictions always correct",
+        "It isolates this lab’s packages from other projects",
+        "It guarantees every download is safe",
+        "It removes all storage costs"
+      ],
+      "correct_index": 1,
+      "explanation": "Isolation limits dependency conflicts; it does not establish model accuracy or supply-chain safety.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "What does FFmpeg -n do in this lesson?",
+      "options": [
+        "Deletes the input after conversion",
+        "Refuses to overwrite an existing output",
+        "Uploads the sample",
+        "Selects a GPU"
+      ],
+      "correct_index": 1,
+      "explanation": "Preserving existing outputs helps avoid destroying earlier evidence or media.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "Whisper produces fluent text during silence. What is the right response?",
+      "options": [
+        "Accept it because the model is confident",
+        "Publish it to test engagement",
+        "Reject unsupported words and investigate against the audio",
+        "Treat the text as a source quotation"
+      ],
+      "correct_index": 2,
+      "explanation": "The recording is the reference for transcription; fluency is not proof that words were spoken.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "Which evidence establishes a successful practical result?",
+      "options": [
+        "A completed quiz only",
+        "The command being copied",
+        "Actual files, correspondence to audio, manual corrections and a test record",
+        "A course headline promising captions"
+      ],
+      "correct_index": 2,
+      "explanation": "Practical completion requires observed outputs and editorial verification in the actual environment.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "What must be checked before bundling the selected FFmpeg build into a paid app?",
+      "options": [
+        "Only that it is free to download",
+        "The exact build license, distribution/source obligations and codec considerations",
+        "Whether its filename contains essentials",
+        "Nothing if Whisper is MIT"
+      ],
+      "correct_index": 1,
+      "explanation": "Each component has its own applicable terms; one permissive license does not clear the whole bundle.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “Automatic speech recognition: software predicting text from speech.”",
+      "answers": [
+        "ASR"
+      ],
+      "explanation": "ASR: Automatic speech recognition: software predicting text from speech."
+    }
+  ]
+}

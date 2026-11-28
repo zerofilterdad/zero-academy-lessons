@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-002",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "The checker returns exit code 0. What does it mean?",
+      "options": [
+        "The workflow is safe",
+        "Its limited checks found no markers",
+        "n8n imported it successfully",
+        "Its license allows commercial resale"
+      ],
+      "correct_index": 1,
+      "explanation": "Zero is a scanner result. It does not prove behavior, credentials, licensing or successful import.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "Why run the review fixture?",
+      "options": [
+        "To execute its command node",
+        "To connect its example credentials",
+        "To confirm expected markers and redaction behavior",
+        "To test a live webhook"
+      ],
+      "correct_index": 2,
+      "explanation": "The fixture is harmless data consumed by a static checker, not an automation to activate.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "Which action belongs before a real workflow import?",
+      "options": [
+        "Connect production accounts",
+        "Inspect source, license, nodes, destinations and permissions",
+        "Activate all triggers",
+        "Publish a test post"
+      ],
+      "correct_index": 1,
+      "explanation": "Reading and scoping come first. A later sandbox import is a separate reviewed action.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "A credential reference appears. What does this prove?",
+      "options": [
+        "A password was definitely leaked",
+        "The workflow needs review of a connection reference and scope",
+        "The workflow is harmless",
+        "The scanner connected the account"
+      ],
+      "correct_index": 1,
+      "explanation": "A reference is usually a pointer. Parameters can still contain secrets, so inspect locally.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "What should you do when a checker regression test fails?",
+      "options": [
+        "Ignore it because the JSON looks normal",
+        "Edit the expected result until it passes",
+        "Stop real intake decisions and request review with the failure evidence",
+        "Upload all private files to a public forum"
+      ],
+      "correct_index": 2,
+      "explanation": "A failed test undermines the checker’s documented behavior. Preserve the actual failure without leaking private inputs.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “A plain-text format for structured data such as a list of nodes.”",
+      "answers": [
+        "JSON"
+      ],
+      "explanation": "JSON: A plain-text format for structured data such as a list of nodes."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-012",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which permissions can a connector use?",
+      "options": [
+        "Only those allowed by rights, scopes, installation and runtime support",
+        "Every permission the account could possibly have",
+        "All tools in every chat automatically",
+        "Only reads in every integration"
+      ],
+      "correct_index": 0,
+      "explanation": "The connected account is only one boundary in the effective-access chain.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "A retrieval price is unknown. What follows here?",
+      "options": [
+        "Buy the smallest plan",
+        "Use a free alternative or mark the operation blocked",
+        "Assume zero until billed",
+        "Enable automatic overages"
+      ],
+      "correct_index": 1,
+      "explanation": "The Academy policy prohibits paying to obtain information and does not treat unknown cost as free.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "Does a zero-dollar plan establish permission for all use cases?",
+      "options": [
+        "Yes, for every business",
+        "Only if the tool is popular",
+        "No; inspect applicable current terms and required use",
+        "Yes, if no card is entered"
+      ],
+      "correct_index": 2,
+      "explanation": "Price and use conditions are different questions and require separate evidence.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What does a transcript-only read establish?",
+      "options": [
+        "That the demonstrated software worked",
+        "That visuals and audio were inspected",
+        "That every linked workflow was tested",
+        "Only the inspected words and their stated scope"
+      ],
+      "correct_index": 3,
+      "explanation": "Evidence depth must be stated rather than inferred from the existence of a video URL.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "What proves attached repository write access?",
+      "options": [
+        "A permitted scoped capability check in the actual integration",
+        "The fact that its URL was pasted",
+        "A prior AI statement that all attachments are writable",
+        "The repository name"
+      ],
+      "correct_index": 0,
+      "explanation": "Attachment and actual permissions are separate; avoid both read-only and writable assumptions.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “The environment where an operation actually executes.”",
+      "answers": [
+        "Runtime"
+      ],
+      "explanation": "Runtime: The environment where an operation actually executes."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-010",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What does OAuth primarily specify?",
+      "options": [
+        "Delegated authorization",
+        "A mandatory password-sharing method",
+        "An encrypted database format",
+        "A complete identity protocol by itself"
+      ],
+      "correct_index": 0,
+      "explanation": "OAuth controls delegated access. A sign-in experience requires the appropriate additional identity mechanisms.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "What is a Git branch?",
+      "options": [
+        "A complete independent backup of every file",
+        "A movable reference to a commit",
+        "A guarantee that no production file can change",
+        "A deployment certificate"
+      ],
+      "correct_index": 1,
+      "explanation": "A branch names a line of history. Actual safety depends on how the repository and execution environment are used.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "What does an equal SHA-256 digest support in a file comparison?",
+      "options": [
+        "The requested fix is correct",
+        "The file is encrypted",
+        "The compared bytes match with extremely strong practical confidence",
+        "The author has approved deployment"
+      ],
+      "correct_index": 2,
+      "explanation": "A digest checks content identity in practice; a reviewer must still inspect whether the intended correction exists.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What should you ask about a dry-run mode?",
+      "options": [
+        "Whether its name contains safe",
+        "How to disable all logs without checking",
+        "Whether a passing test proves no network reads",
+        "Which effects it suppresses and which still occur"
+      ],
+      "correct_index": 3,
+      "explanation": "A label does not establish behavior. Inspect the documented and tested effect boundary.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "Which statement about a connector is sound?",
+      "options": [
+        "Its access depends on granted scopes, account rights and supported tools",
+        "It necessarily reaches every channel the user can see",
+        "It works in every chat and CLI automatically",
+        "It never performs writes"
+      ],
+      "correct_index": 0,
+      "explanation": "Permission and runtime boundaries matter independently of the connected account name.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “An interface through which software requests data or actions.”",
+      "answers": [
+        "API"
+      ],
+      "explanation": "API: An interface through which software requests data or actions."
+    }
+  ]
+}

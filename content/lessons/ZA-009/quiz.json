@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-009",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What proves a completed handoff?",
+      "options": [
+        "The visible saved record, its owner and the matching confirmation.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "The visible saved record, its owner and the matching confirmation. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "What should a retry of the same request do?",
+      "options": [
+        "Mark the task complete without checking its evidence.",
+        "Reuse the original outcome when the same submission was already accepted.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 1,
+      "explanation": "Reuse the original outcome when the same submission was already accepted. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "Can one contact make two legitimate requests?",
+      "options": [
+        "Replace missing observations with a confident guess.",
+        "Mark the task complete without checking its evidence.",
+        "Yes. Distinct submissions can belong to the same contact.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 2,
+      "explanation": "Yes. Distinct submissions can belong to the same contact. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What should happen to an incomplete submission?",
+      "options": [
+        "Discard the previous revision and its review history.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "A validation result should explain what is missing."
+      ],
+      "correct_index": 3,
+      "explanation": "A validation result should explain what is missing. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "Does a paper simulation prove a deployed service works?",
+      "options": [
+        "It specifies expected behavior. Runtime and device checks must establish actual behavior.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "It specifies expected behavior. Runtime and device checks must establish actual behavior. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “Invented explicitly for practice, not a real outcome.”",
+      "answers": [
+        "Synthetic"
+      ],
+      "explanation": "Synthetic: Invented explicitly for practice, not a real outcome."
+    }
+  ]
+}

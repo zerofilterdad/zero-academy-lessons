@@ -1,0 +1,210 @@
+{
+  "id": "ZA-014",
+  "version": "1.0.0",
+  "course_id": "ZA-REVIEW-QUALITY",
+  "title": "Check that a test detects a deliberate defect",
+  "difficulty": "Beginner",
+  "minutes": 40,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor and browser",
+    "Python 3 for the local static checker or mutation lab; no external Python packages"
+  ],
+  "os": [
+    "Windows; phone for paper-based reference work"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Use synthetic/local data and free documentation. No paid information retrieval or live platform calls."
+  },
+  "refs": [
+    {
+      "title": "docs.python.org reference",
+      "url": "https://docs.python.org/3/library/unittest.html"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "A passing suite is more useful when you know it catches a relevant failure. In a disposable lab, replace one rule with a known defective version, observe a failing test, then restore the correct version.",
+    "Distinguish source claims, documentation and actual runtime observations.",
+    "Save a scoped, repeatable check and its limitations."
+  ],
+  "plain_explanation": "A passing suite is more useful when you know it catches a relevant failure. In a disposable lab, replace one rule with a known defective version, observe a failing test, then restore the correct version.",
+  "technical_explanation": "A mutation is a controlled change intended to violate a rule. A failing test kills that mutation for the exercised case. A surviving mutation needs investigation: it may expose a gap, be equivalent for all relevant inputs, or lie outside exercised code. It is not a proof of universal correctness or independent production review.",
+  "glossary": [
+    {
+      "term": "Test",
+      "meaning": "An executable check with a specified expected observation."
+    },
+    {
+      "term": "Assertion",
+      "meaning": "A condition a test requires to hold."
+    },
+    {
+      "term": "Mutation",
+      "meaning": "A deliberate implementation change used to evaluate a test."
+    },
+    {
+      "term": "Killed mutation",
+      "meaning": "A mutant detected by a failing test under the stated setup."
+    },
+    {
+      "term": "Surviving mutation",
+      "meaning": "A changed implementation not detected by that run."
+    },
+    {
+      "term": "Equivalent mutation",
+      "meaning": "A syntactic change without a meaningful behavior change in scope."
+    },
+    {
+      "term": "Fixture",
+      "meaning": "A controlled setup/input for repeatable tests."
+    },
+    {
+      "term": "Rollback",
+      "meaning": "Restoring the known good lab state and confirming its behavior."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Copy the self-contained lab",
+      "action": "Use academy/labs/review-quality/mutation_lab.py as read-only input in a fresh disposable workspace. Do not edit a running app or production branch.",
+      "expected": "An isolated lab location.",
+      "checkpoint": "No customer, publishing or paid-service connection is involved.",
+      "recovery": "Stop if the selected directory is a live project.",
+      "id": "s01"
+    },
+    {
+      "title": "State the rule and counterexample",
+      "action": "The lab compares two strings by their full content. The mutant compares only length. Predict the outcome for ab versus cd before running it.",
+      "expected": "A written same-length/different-content counterexample.",
+      "checkpoint": "Your expected result distinguishes content from length.",
+      "recovery": "Choose a different same-length pair if the distinction is unclear.",
+      "id": "s02"
+    },
+    {
+      "title": "Run the correct implementation",
+      "action": "Run the helper with --mode good. It runs named standard-library unittest cases.",
+      "expected": "A passing suite and exit code zero.",
+      "checkpoint": "Record the actual test names and process result.",
+      "recovery": "An environment error is not a rule check; resolve it before interpreting the result.",
+      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\mutation_lab.py --mode good",
+      "id": "s03"
+    },
+    {
+      "title": "Run the deliberately defective implementation",
+      "action": "Run --mode mutant in the same isolated lab. A nonzero exit is the expected failure signal; preserve the assertion report.",
+      "expected": "The same-length/different-content test fails.",
+      "checkpoint": "The failure corresponds to the intended rule, not a missing import or syntax error.",
+      "recovery": "If it passes, inspect the test inputs and implementation rather than claiming the rule is protected.",
+      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\mutation_lab.py --mode mutant",
+      "id": "s04"
+    },
+    {
+      "title": "Return to the correct implementation",
+      "action": "Run --mode good again; the helper selects the correct behavior without modifying the source file.",
+      "expected": "Passing tests return.",
+      "checkpoint": "No original file or production data was changed.",
+      "recovery": "Retain the prior failure evidence instead of deleting it.",
+      "command": "python PATH_TO_ACADEMY\\academy\\labs\\review-quality\\mutation_lab.py --mode good",
+      "id": "s05"
+    },
+    {
+      "title": "Investigate a surviving mutation conceptually",
+      "action": "Write why a mutation that changes whitespace handling might survive tests using only plain strings. Identify a missing case or an equivalence argument.",
+      "expected": "A reasoned investigation plan.",
+      "checkpoint": "Do not automatically classify every survivor as a broken test.",
+      "recovery": "Define intended behavior before adding an assertion.",
+      "id": "s06"
+    },
+    {
+      "title": "Build a scoped evidence matrix",
+      "action": "Record each requirement as observed pass, simulated pass, partial, not tested or design claim. Link actual output for every observed pass.",
+      "expected": "A truthful evidence matrix.",
+      "checkpoint": "A design claim is not labeled PASS by construction or counted as runtime validation.",
+      "recovery": "Downgrade unsupported rows and name the missing check.",
+      "id": "s07"
+    },
+    {
+      "title": "Save the lab receipt",
+      "action": "Retain predictions, good/mutant/good results, environment, counterexample and next test idea.",
+      "expected": "A reproducible controlled-defect demonstration.",
+      "checkpoint": "No prior source claim of 130 tests, Windows behavior or live providers is imported as your result.",
+      "recovery": "Mark limitations and repeat only the missing scoped check.",
+      "id": "s08"
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-014.svg",
+    "alt": "Scope evidence, perform an isolated check, retain observations and limits."
+  },
+  "mistakes": [
+    {
+      "problem": "Treating a source claim as an observed test",
+      "remedy": "Keep provenance and record the actual environment and output."
+    },
+    {
+      "problem": "Using a live project for a destructive exercise",
+      "remedy": "Use the required synthetic disposable lab."
+    },
+    {
+      "problem": "Accepting a clean check beyond its scope",
+      "remedy": "List exclusions and run the additional acceptance checks separately."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Prerequisite or access unavailable",
+      "check": "Compare the actual environment with the first-step requirements.",
+      "recovery": "Stop the dependent exercise, keep completed evidence and name the missing requirement."
+    },
+    {
+      "symptom": "Observed output differs from the expected condition",
+      "check": "Retain the exact result and input, not just a pass label.",
+      "recovery": "Investigate the failing checkpoint and retry only after a specific correction."
+    }
+  ],
+  "practice": "A passing suite is more useful when you know it catches a relevant failure. In a disposable lab, replace one rule with a known defective version, observe a failing test, then restore the correct version. Produce the step-by-step evidence described above.",
+  "challenge": "Use a fresh synthetic input. Explain one result the check cannot establish and one next check that would address it.",
+  "applications": [
+    "Zero Academy: checked original teaching.",
+    "Your projects: source-linked development and review handoffs."
+  ],
+  "completion": [
+    "Disposable scope and prerequisites confirmed.",
+    "Synthetic inputs retained.",
+    "All eight actions have observed outcomes or explicit blockers.",
+    "Source dates and limits recorded.",
+    "No private records or paid retrieval used.",
+    "Outputs reopened and compared with expectations.",
+    "Five quiz explanations reviewed.",
+    "Completion describes actual scope and untested environments."
+  ],
+  "next_lesson": null,
+  "test_status": "Documentation checked and author-provided local helper tests recorded separately. Windows learner execution, browser persistence and real-device acceptance remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "A passing suite is more useful when you know it catches a relevant failure. In a disposable lab, replace one rule with a known defective version, observe a failing test, then restore the correct version. Produce the step-by-step evidence described above.",
+      "checklist": [
+        "Disposable scope and prerequisites confirmed.",
+        "Synthetic inputs retained.",
+        "All eight actions have observed outcomes or explicit blockers.",
+        "Source dates and limits recorded.",
+        "No private records or paid retrieval used.",
+        "Outputs reopened and compared with expectations.",
+        "Five quiz explanations reviewed.",
+        "Completion describes actual scope and untested environments."
+      ]
+    }
+  ]
+}

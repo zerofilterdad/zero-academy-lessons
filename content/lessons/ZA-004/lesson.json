@@ -1,0 +1,211 @@
+{
+  "id": "ZA-004",
+  "version": "1.0.0",
+  "course_id": "ZA-PRACTICAL-SYSTEMS",
+  "title": "Test one offer before adding features",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Phone or Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor or spreadsheet",
+    "Existing local preview only for the asset exercise"
+  ],
+  "os": [
+    "Windows; paper-based planning may use a phone"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "$0 additional services. Use saved source evidence and synthetic records. Hypothetical paid-service examples are calculations, not purchase instructions."
+  },
+  "refs": [
+    {
+      "title": "Episode on customer acquisition",
+      "url": "https://www.youtube.com/watch?v=YeoGehNsrLc&t=214s"
+    },
+    {
+      "title": "Episode on landing-page experiments",
+      "url": "https://www.youtube.com/watch?v=YiitvyQGbkc&t=1469s"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Prepare an offer and an experiment that could show whether a defined creator wants help with a recurring problem.",
+    "Keep synthetic examples separate from observed results.",
+    "Save enough evidence for another reader to reproduce the check."
+  ],
+  "plain_explanation": "A finished app proves that a builder can produce software. A buyer's observed response helps establish whether a particular offer solves a problem they care about. Those are different questions to investigate. This exercise creates the experiment before expanding the app.",
+  "technical_explanation": "Prepare an offer and an experiment that could show whether a defined creator wants help with a recurring problem. A one-page offer draft and an empty but fully defined experiment ledger. Anyone reading it can name the buyer, deliverable and next learning question. The source connection is conceptual. This lesson does not claim that the external creator workflow, a deployed service, or a Windows installation was executed by the author.",
+  "glossary": [
+    {
+      "term": "Evidence",
+      "meaning": "An observation or inspected source that supports a bounded claim."
+    },
+    {
+      "term": "Checkpoint",
+      "meaning": "An observable condition checked before continuing."
+    },
+    {
+      "term": "Revision",
+      "meaning": "An identified version of an artifact."
+    },
+    {
+      "term": "Acceptance criteria",
+      "meaning": "Conditions written before deciding an output passes."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "The source and history behind a claim or artifact."
+    },
+    {
+      "term": "Synthetic",
+      "meaning": "Invented explicitly for practice, not a real outcome."
+    },
+    {
+      "term": "Owner",
+      "meaning": "The person responsible for the next action."
+    },
+    {
+      "term": "Receipt",
+      "meaning": "A saved record of what actually happened."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Write one buyer description",
+      "action": "Write one buyer description. Example — a small gaming creator who already runs a Discord server and manually prepares daily community posts. Include what they do today and where a delayed handoff hurts.",
+      "expected": "A saved observation or artifact showing this step: Write one buyer description.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s02",
+      "title": "Practice check 2",
+      "action": "Write one concrete problem in that person's words, then label the sentence HYPOTHESIS until a real person confirms it. Example — “I have drafts, but I lose track of which ones are ready to copy.” Keep the example out of any testimonial field.",
+      "expected": "A saved observation or artifact showing this step: Write one concrete problem in that person's words, then label the sentence HYPOTHESIS until a real person confirms it.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s03",
+      "title": "Write the proposed result in one sentence",
+      "action": "Write the proposed result in one sentence. Example — “A reviewed week's content, organized by day, with each post's source and copy status visible.” List the deliverable, completion check and what the buyer supplies.",
+      "expected": "A saved observation or artifact showing this step: Write the proposed result in one sentence.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s04",
+      "title": "Make a plain local offer draft",
+      "action": "Make a plain local offer draft. Include the result, intended buyer, a synthetic screenshot or text example if available, and one next action. Use a price placeholder until you choose a test price and delivery scope.",
+      "expected": "A saved observation or artifact showing this step: Make a plain local offer draft.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s05",
+      "title": "Choose one measurement",
+      "action": "Choose one measurement. Example — qualified people who ask to see a sample divided by qualified people who actually saw the offer. Define qualified before collecting responses. Record the denominator and traffic source.",
+      "expected": "A saved observation or artifact showing this step: Choose one measurement.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s06",
+      "title": "Design two versions that differ in one meaningful point",
+      "action": "Design two versions that differ in one meaningful point. For example, one headline emphasizes preparation time and the other emphasizes handoff clarity. Keep the deliverable and requested action the same.",
+      "expected": "A saved observation or artifact showing this step: Design two versions that differ in one meaningful point.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s07",
+      "title": "Write a decision rule before any live test",
+      "action": "Write a decision rule before any live test. Example — the owner reviews the feedback after a small, explicitly described exploratory sample. Record exact counts and reasons. A small convenience sample provides directional feedback and requires careful interpretation.",
+      "expected": "A saved observation or artifact showing this step: Write a decision rule before any live test.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    },
+    {
+      "id": "s08",
+      "title": "Practice check 8",
+      "action": "Create the experiment ledger with version, audience criteria, dates, exposure count, response count, response reasons, cost and next decision. Put “Not launched” in the initial result cells.",
+      "expected": "A saved observation or artifact showing this step: Create the experiment ledger with version, audience criteria, dates, exposure count, response count, response reasons, cost and next decision.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-004.svg",
+    "alt": "Define, practice, check and retain the observed result."
+  },
+  "mistakes": [
+    {
+      "problem": "Inventing a successful result",
+      "remedy": "Use Not tested or Failed until an actual observation supports completion."
+    },
+    {
+      "problem": "Overwriting a reviewed revision",
+      "remedy": "Save a new revision and keep its source and review record."
+    },
+    {
+      "problem": "Using paid tools for this practice",
+      "remedy": "Use local files, a paper simulation or existing zero-added-cost tools."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The output cannot be found",
+      "check": "Reopen the saved location from a new session.",
+      "recovery": "Record the missing artifact and repeat only the blocked step."
+    },
+    {
+      "symptom": "The result disagrees with the expected condition",
+      "check": "Compare actual evidence with the written acceptance criteria.",
+      "recovery": "If you cannot name the buyer's current workaround, make that the first discovery question. If the proposed result requires five products to work together, reduce the initial deliverable. If the ledger has views but no qualified-audience definition, fix the measurement before interpreting it."
+    }
+  ],
+  "practice": "Prepare an offer and an experiment that could show whether a defined creator wants help with a recurring problem. A one-page offer draft and an empty but fully defined experiment ledger. Anyone reading it can name the buyer, deliverable and next learning question.",
+  "challenge": "Repeat using a fresh synthetic input. Explain which evidence would change the conclusion. A second reader restates the offer without relying on this chat. If they describe a different result, revise the draft before arranging a test.",
+  "applications": [
+    "Zero Academy: source-linked practical knowledge.",
+    "Your projects: reusable checks before production work."
+  ],
+  "completion": [
+    "Prerequisites and disposable workspace confirmed.",
+    "Synthetic inputs labeled.",
+    "All eight actions attempted and actual outcomes recorded.",
+    "Source links retained.",
+    "Failed checks and recovery retained.",
+    "Saved artifact reopened.",
+    "Five quiz explanations reviewed.",
+    "Save the offer, ledger and a short account of what evidence would change your mind. Record the owner of the future live test. No real results should be present in the synthetic exercise."
+  ],
+  "next_lesson": null,
+  "test_status": "Original saved draft adapted and structurally reviewed. Learner execution and external system behavior remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Prepare an offer and an experiment that could show whether a defined creator wants help with a recurring problem. A one-page offer draft and an empty but fully defined experiment ledger. Anyone reading it can name the buyer, deliverable and next learning question.",
+      "checklist": [
+        "Prerequisites and disposable workspace confirmed.",
+        "Synthetic inputs labeled.",
+        "All eight actions attempted and actual outcomes recorded.",
+        "Source links retained.",
+        "Failed checks and recovery retained.",
+        "Saved artifact reopened.",
+        "Five quiz explanations reviewed.",
+        "Save the offer, ledger and a short account of what evidence would change your mind. Record the owner of the future live test. No real results should be present in the synthetic exercise."
+      ]
+    }
+  ]
+}

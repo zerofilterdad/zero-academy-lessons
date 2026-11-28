@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-004",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What does a working prototype establish?",
+      "options": [
+        "It establishes observed behavior within the tested scope. Buyer demand requires its own evidence.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "It establishes observed behavior within the tested scope. Buyer demand requires its own evidence. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "Why label the example problem HYPOTHESIS?",
+      "options": [
+        "Mark the task complete without checking its evidence.",
+        "It was invented for practice and has no customer confirmation.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 1,
+      "explanation": "It was invented for practice and has no customer confirmation. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "What belongs in a conversion rate?",
+      "options": [
+        "Replace missing observations with a confident guess.",
+        "Mark the task complete without checking its evidence.",
+        "A defined successful action and a matching count of eligible exposures.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 2,
+      "explanation": "A defined successful action and a matching count of eligible exposures. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "Why change one main element between two versions?",
+      "options": [
+        "Discard the previous revision and its review history.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "It makes the comparison easier to interpret, subject to audience and measurement differences."
+      ],
+      "correct_index": 3,
+      "explanation": "It makes the comparison easier to interpret, subject to audience and measurement differences. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "What should happen when a viewer says the offer is unclear?",
+      "options": [
+        "Record the actual confusion and revise the message before assuming more features will solve it.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "Record the actual confusion and revise the message before assuming more features will solve it. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “An observation or inspected source that supports a bounded claim.”",
+      "answers": [
+        "Evidence"
+      ],
+      "explanation": "Evidence: An observation or inspected source that supports a bounded claim."
+    }
+  ]
+}

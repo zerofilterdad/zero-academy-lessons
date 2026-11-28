@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-013",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Why add --bind 127.0.0.1?",
+      "options": [
+        "The default static server binds all interfaces",
+        "It installs authentication",
+        "It encrypts every file",
+        "It makes all POST routes safe"
+      ],
+      "correct_index": 0,
+      "explanation": "Explicit loopback binding limits the listening interface; it does not provide a complete security design.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "What does a clean static href/src report prove?",
+      "options": [
+        "The whole application is correct",
+        "Only that its specified local-reference checks found no issue",
+        "All CSS and JavaScript routes work",
+        "Every external URL responds"
+      ],
+      "correct_index": 1,
+      "explanation": "The helper is deliberately bounded and cannot replace runtime, layout or external-service checks.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "How is ../assets/a.png resolved from pages/demo.html?",
+      "options": [
+        "Relative to whichever terminal directory is open",
+        "As a remote URL automatically",
+        "Relative to the containing pages directory",
+        "Always from the filesystem root"
+      ],
+      "correct_index": 2,
+      "explanation": "URL references in a nested document must use that document as the base, not the checker working directory.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What does a 390-pixel desktop preview establish?",
+      "options": [
+        "Real iPhone acceptance",
+        "All phone sizes and browsers",
+        "Live mobile publishing",
+        "One emulated viewport result"
+      ],
+      "correct_index": 3,
+      "explanation": "Viewport testing is useful but has a different scope from a real-device run.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "How do you check that the checker can detect a defect?",
+      "options": [
+        "Use a known missing fixture, observe failure, repair and rerun",
+        "Only run it on a known good page",
+        "Rename the report to passed",
+        "Remove every warning without inspection"
+      ],
+      "correct_index": 0,
+      "explanation": "A controlled failing input helps establish the behavior of the check itself.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “The browser layout area used for a particular check.”",
+      "answers": [
+        "Viewport"
+      ],
+      "explanation": "Viewport: The browser layout area used for a particular check."
+    }
+  ]
+}

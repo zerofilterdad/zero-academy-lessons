@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-014",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "The mutant exits nonzero on the intended assertion. What does that establish?",
+      "options": [
+        "That test detected this deliberate defect in this setup",
+        "Every safety rule is correct",
+        "Windows and phone acceptance passed",
+        "No production review is necessary"
+      ],
+      "correct_index": 0,
+      "explanation": "Controlled failure is scoped evidence about the check, not a general correctness certificate.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "What should happen after the mutant trial?",
+      "options": [
+        "Leave the faulty version running",
+        "Restore/select the correct implementation and rerun",
+        "Delete all failure logs",
+        "Deploy because a test failed"
+      ],
+      "correct_index": 1,
+      "explanation": "Recovery and a final passing baseline are part of a complete controlled-defect exercise.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "A mutation survives. What is the next step?",
+      "options": [
+        "Always delete the test",
+        "Assume every test is useless",
+        "Investigate gaps, equivalence and exercised scope",
+        "Count it as proof the code is secure"
+      ],
+      "correct_index": 2,
+      "explanation": "Different reasons can produce a survivor; the result requires analysis rather than an automatic verdict.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "Where should this experiment run?",
+      "options": [
+        "The production service during traffic",
+        "A live publishing job",
+        "A private financial database",
+        "A disposable isolated lab or appropriate throwaway checkout"
+      ],
+      "correct_index": 3,
+      "explanation": "Deliberate defects belong in controlled environments without live side effects.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "How should an unexecuted design invariant appear in the evidence matrix?",
+      "options": [
+        "Design claim, with its validation gap",
+        "Observed PASS",
+        "Real-phone PASS",
+        "130 tests passed"
+      ],
+      "correct_index": 0,
+      "explanation": "Design reasoning is useful, but must not be presented as an observation of runtime behavior.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “An executable check with a specified expected observation.”",
+      "answers": [
+        "Test"
+      ],
+      "explanation": "Test: An executable check with a specified expected observation."
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "ZA-002",
+  "course_id": "ZA-FOUNDATIONS",
+  "title": "Inspect a workflow JSON file without activating it",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Interactive Tutorial",
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Windows File Explorer",
+    "PowerShell or Windows Terminal",
+    "Python 3.10+",
+    "Academy lab_tools folder"
+  ],
+  "os": [
+    "Windows 10/11, supported 64-bit Python"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "No paid account, API key, n8n, Docker or third-party Python dependency. Existing hardware and setup internet are still resources."
+  },
+  "refs": [
+    {
+      "title": "Python Windows guide",
+      "url": "https://docs.python.org/3/using/windows.html"
+    },
+    {
+      "title": "Python downloads",
+      "url": "https://www.python.org/downloads/"
+    },
+    {
+      "title": "n8n security advisories",
+      "url": "https://github.com/n8n-io/n8n/security/advisories?state=published"
+    },
+    {
+      "title": "n8n license",
+      "url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+    }
+  ],
+  "last_verified": "2026-11-17",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Run a local static checker on two harmless synthetic fixtures.",
+    "Interpret exit codes 0, 1 and 2 without calling them security certificates.",
+    "Document what must be manually reviewed before a later sandbox import."
+  ],
+  "plain_explanation": "A workflow JSON file describes an automation. Importing or activating it can give software the ability to call websites, run commands or use account connections. Here you will read a file with an original local checker before any import. The finished result is a report of capabilities needing human review. This checker does not certify that a workflow is safe.",
+  "technical_explanation": "JSON stores arrays, objects and primitive values. The checker parses a single workflow-shaped object, validates limited structure and inspects node types and strings. It rejects malformed JSON, duplicate keys, unsupported input shape and files above 10 MiB. It neither evaluates expressions nor executes code, resolves the graph, validates n8n’s complete schema, imports a workflow or makes a network request. Its redacted output intentionally omits full destination paths and credential identifiers; manual inspection of the original remains necessary.",
+  "glossary": [
+    {
+      "term": "JSON",
+      "meaning": "A plain-text format for structured data such as a list of nodes."
+    },
+    {
+      "term": "Node",
+      "meaning": "One described operation in an automation."
+    },
+    {
+      "term": "Static analysis",
+      "meaning": "Reading a file without running its described operations."
+    },
+    {
+      "term": "Terminal",
+      "meaning": "A window that runs commands typed at its prompt."
+    },
+    {
+      "term": "PowerShell",
+      "meaning": "The Windows command shell used in this lesson."
+    },
+    {
+      "term": "Exit code",
+      "meaning": "A numeric result returned by a command: its meaning depends on the program."
+    },
+    {
+      "term": "Credential reference",
+      "meaning": "A pointer to a stored account connection; not necessarily the secret itself."
+    },
+    {
+      "term": "Webhook",
+      "meaning": "An address that another system can call to start or notify a workflow."
+    },
+    {
+      "term": "Fixture",
+      "meaning": "A deliberately constructed sample input used by a test."
+    },
+    {
+      "term": "Sandbox",
+      "meaning": "An isolated test environment, separately approved and configured."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Extract and locate the Academy files",
+      "action": "Download the Academy source ZIP. In File Explorer right-click it, choose Extract All, then Extract. Open the extracted folder containing lab_tools. Enable View > Show > File name extensions so candidate.json.txt is not mistaken for JSON. Do not run a downloaded template author’s scripts, installer or Docker file.",
+      "expected": "The original checker, tests and two fixture JSON files are visible under lab_tools.",
+      "checkpoint": "You can see check_workflow.py, test_check_workflow.py and fixtures.",
+      "recovery": "If the folder is nested, open the inner Academy folder before continuing."
+    },
+    {
+      "id": "s02",
+      "title": "Open a terminal in that folder",
+      "action": "Click the File Explorer address bar, type powershell and press Enter. A window opens with a prompt beginning PS and the folder path. Type the command below and press Enter. If python is unavailable, try py --version. If py works, use py in place of python for this lesson.",
+      "expected": "Python 3.x.y, version 3.10 or newer.",
+      "checkpoint": "The command runs in PowerShell, not at a Python >>> prompt.",
+      "recovery": "If >>> appears, type exit() then press Enter. If no interpreter exists, use the next step.",
+      "command": "python --version"
+    },
+    {
+      "id": "s03",
+      "title": "Install Python only if needed",
+      "action": "Open https://www.python.org/downloads/. Select the Windows Python install manager offered there, or the Microsoft Store route linked by Python’s Windows documentation. Open its downloaded MSIX and choose Install. Close and reopen PowerShell in the Academy folder and repeat the version command. Do not uninstall working project runtimes or change global PATH to force this lesson.",
+      "expected": "A supported Python interpreter can print its version.",
+      "checkpoint": "Record the actual version in lesson notes.",
+      "recovery": "If the manager or existing launcher conflicts, consult the official Windows guide. Do not download a random executable from a search ad."
+    },
+    {
+      "id": "s04",
+      "title": "Confirm the file path",
+      "action": "Run the command below. Keep quotation marks around the path. No administrator terminal, API key, environment variable or n8n account is required.",
+      "expected": "A file listing for check_workflow.py.",
+      "checkpoint": "The listed file is inside your extracted Academy folder.",
+      "recovery": "If the path is missing, return to File Explorer, locate lab_tools, and reopen PowerShell from its parent.",
+      "command": "Get-Item \".\\lab_tools\\check_workflow.py\""
+    },
+    {
+      "id": "s05",
+      "title": "Run the no-marker fixture",
+      "action": "Run the first line below, then run $LASTEXITCODE immediately. A later command can replace that code. This synthetic fixture is data for this checker only, not a certified importable n8n workflow.",
+      "expected": "Two node types, empty structural-error and flag arrays, RESULT: NO_FLAGS_DETECTED (not proof of safety), followed by 0.",
+      "checkpoint": "Record the actual output and code. Do not translate zero into safe.",
+      "recovery": "An input error requires checking the path and extracted fixture. Do not alter the checker to manufacture the expected result.",
+      "command": "python \".\\lab_tools\\check_workflow.py\" \".\\lab_tools\\fixtures\\benign_synthetic.json\"\n$LASTEXITCODE"
+    },
+    {
+      "id": "s06",
+      "title": "Run the review-marker fixture",
+      "action": "Run the next two lines. The fixture contains harmless example markers for HTTP, credentials, code, command, trigger, non-core node and dynamic expression capabilities. The checker does not visit its example.invalid URL.",
+      "expected": "RESULT: REVIEW_REQUIRED and exit code 1. Flags include HTTP_CAPABILITY, HTTP_URL, CREDENTIAL_REFERENCE, CODE_NODE, COMMAND_CAPABILITY, TRIGGER_ENDPOINT, NONCORE_NODE and DYNAMIC_EXPRESSION. The printed example URL has a redacted path and no query token.",
+      "checkpoint": "The query value, credential ID and embedded command text are not shown in the report.",
+      "recovery": "Exit code 1 is expected here. If private values appear or a test fails, stop and request a code review before using reports for real intake.",
+      "command": "python \".\\lab_tools\\check_workflow.py\" \".\\lab_tools\\fixtures\\review_synthetic.json\"\n$LASTEXITCODE"
+    },
+    {
+      "id": "s07",
+      "title": "Run the regression tests",
+      "action": "Enter the command below. These six tests check scanner behavior, invalid inputs, redaction and non-mutation. They do not establish Windows compatibility until you run them there, and do not validate real workflow behavior.",
+      "expected": "Six tests complete with OK.",
+      "checkpoint": "Save date, Python version and the actual test result in notes.",
+      "recovery": "If a test fails, keep the error text and ask the engineer to investigate. Do not send an actual private workflow, token or account data with the error.",
+      "command": "python -m unittest discover -s \".\\lab_tools\" -p \"test_check_workflow.py\" -v"
+    },
+    {
+      "id": "s08",
+      "title": "Inspect the original fixture as text",
+      "action": "Open Notepad from Start. Choose File > Open, change the file selector to All files, and open lab_tools/fixtures/review_synthetic.json. Locate the nodes array. Index zero means the first array item. Compare node order and type to the checker report. Do not click embedded destinations or run code.",
+      "expected": "You can locate the described markers in their original data context.",
+      "checkpoint": "You can explain why the checker report omits the full path and why the local original still needs review.",
+      "recovery": "If formatting is dense, use Notepad search for nodes and type. Avoid uploading an unreviewed private file to an online formatter."
+    },
+    {
+      "id": "s09",
+      "title": "Make a review decision",
+      "action": "In lesson notes record fixture source, actual results, scanner limitations and decision. For a future real candidate use reject, needs clarification, or eligible for separate sandbox review. A future candidate must have its author, original URL, date, license and data flows recorded first. Do not import or activate a real template in this exercise.",
+      "expected": "A short report showing what the scanner found and what humans must still inspect.",
+      "checkpoint": "You distinguish 0: no implemented markers, 1: review flags, 2: invalid input or structure.",
+      "recovery": "If a source or license is missing, choose needs clarification and leave execution blocked."
+    },
+    {
+      "id": "s10",
+      "title": "Connect the skill to a streaming tool safely",
+      "action": "Describe a draft-only caption preparation workflow on paper: approved clip metadata in, candidate captions out, human approval before publication. List every external destination and account permission it would need. This is a design exercise; do not connect a publishing account.",
+      "expected": "A small proposed automation with a source record and permission checklist.",
+      "checkpoint": "Nothing was activated, published, installed into n8n or connected to a real credential.",
+      "recovery": "If a tutorial uses its author’s webhook, replace it only in a later reviewed sandbox design; never call it merely to see what happens."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-002.svg",
+    "alt": "Read JSON locally, inspect flags, then request separate engineering review."
+  },
+  "mistakes": [
+    {
+      "problem": "Reading the checker’s zero exit code as approval",
+      "remedy": "Zero means only that implemented markers did not match. Unknown node behavior and expressions can be missed."
+    },
+    {
+      "problem": "Running fixture node code",
+      "remedy": "Fixtures are read as JSON. No node code or embedded command should execute."
+    },
+    {
+      "problem": "Pasting a private workflow into a formatter",
+      "remedy": "Use an approved local editor and keep private data inside the authorized environment."
+    },
+    {
+      "problem": "Treating a familiar service domain as authorization",
+      "remedy": "Identify exact operation, scope, recipient and data flow, not just the hostname."
+    },
+    {
+      "problem": "Assuming root repository license covers collected items",
+      "remedy": "Trace the selected file’s provenance and applicable restrictions separately."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "python is not recognized",
+      "check": "Does py --version work? Is installation complete?",
+      "recovery": "Use the official Python Windows guide and reopen the terminal."
+    },
+    {
+      "symptom": "can’t open file",
+      "check": "Does Get-Item find the checker and fixture?",
+      "recovery": "Open PowerShell in the extracted parent folder and quote paths."
+    },
+    {
+      "symptom": "INVALID_INPUT",
+      "check": "Is the file UTF-8 JSON, below 10 MiB, with no duplicate keys?",
+      "recovery": "Inspect locally or obtain a fresh single-workflow export. Do not import it."
+    },
+    {
+      "symptom": "INVALID_STRUCTURE",
+      "check": "Is the input a supported single-workflow object, rather than a bundle or array?",
+      "recovery": "Request an individual export; do not modify the source solely to silence the check."
+    },
+    {
+      "symptom": "Many flags",
+      "check": "Which capabilities require review?",
+      "recovery": "Review each flag. A marker is neither proof of malware nor permission to execute."
+    },
+    {
+      "symptom": "Tests fail",
+      "check": "Which actual test and environment failed?",
+      "recovery": "Stop use for real intake, retain the failure, and request independent engineering review."
+    }
+  ],
+  "practice": "Run both synthetic fixtures and all six tests. Write a three-column record: command, actual outcome, what the outcome does not prove. Add one example of a data destination or expression the scanner cannot fully validate.",
+  "challenge": "Without importing anything, draft an intake checklist for an automation that turns clip metadata into captions. Include source, license, node capabilities, data destinations, credential scope, triggers, test plan, rollback and a separate human approval before later publishing.",
+  "applications": [
+    "Streaming tools: inspect a potential caption-preparation workflow before any provider connection.",
+    "Publishing: keep evidence and approval separate from automation execution.",
+    "Research notes: preserve candidate source, review result and unresolved questions."
+  ],
+  "completion": [
+    "Python version recorded.",
+    "Both fixture files found.",
+    "Benign fixture exit 0 observed without a safety claim.",
+    "Review fixture exit 1 and markers observed.",
+    "Six tests actually ran and passed, or failure is recorded honestly.",
+    "Fixture outputs were reviewed for redaction.",
+    "Scanner limitations explained in your own words.",
+    "No workflow import, activation or external endpoint call occurred.",
+    "Five quiz answers reviewed."
+  ],
+  "next_lesson": "ZA-003",
+  "test_status": "The original scanner passed six synthetic tests in the research environment. This lesson’s Windows execution is not claimed observed. No real community workflow was imported or executed.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Run both synthetic fixtures and all six tests. Write a three-column record: command, actual outcome, what the outcome does not prove. Add one example of a data destination or expression the scanner cannot fully validate.",
+      "checklist": [
+        "Python version recorded.",
+        "Both fixture files found.",
+        "Benign fixture exit 0 observed without a safety claim.",
+        "Review fixture exit 1 and markers observed.",
+        "Six tests actually ran and passed, or failure is recorded honestly.",
+        "Fixture outputs were reviewed for redaction.",
+        "Scanner limitations explained in your own words.",
+        "No workflow import, activation or external endpoint call occurred.",
+        "Five quiz answers reviewed."
+      ]
+    }
+  ]
+}

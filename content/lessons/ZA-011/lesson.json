@@ -1,0 +1,216 @@
+{
+  "id": "ZA-011",
+  "version": "1.0.0",
+  "course_id": "ZA-REVIEW-QUALITY",
+  "title": "Prove a browser-data backup with synthetic records",
+  "difficulty": "Beginner",
+  "minutes": 40,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor and browser",
+    "Python 3 for the local static checker or mutation lab; no external Python packages"
+  ],
+  "os": [
+    "Windows; phone for paper-based reference work"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Use synthetic/local data and free documentation. No paid information retrieval or live platform calls."
+  },
+  "refs": [
+    {
+      "title": "developer.mozilla.org reference",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"
+    },
+    {
+      "title": "webkit.org reference",
+      "url": "https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/"
+    },
+    {
+      "title": "StorageManager.persist support and failure modes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/StorageManager/persist"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Browser-local records can disappear. A persistence request may reduce eviction risk, but an independent backup and a checked restore answer a different question: can you recover the actual data?",
+    "Distinguish source claims, documentation and actual runtime observations.",
+    "Save a scoped, repeatable check and its limitations."
+  ],
+  "plain_explanation": "Browser-local records can disappear. A persistence request may reduce eviction risk, but an independent backup and a checked restore answer a different question: can you recover the actual data?",
+  "technical_explanation": "Storage behavior depends on the browser, mode and origin. MDN documents storage-pressure eviction and persistence requests. WebKit described a separate usage counter for Home Screen apps in its 2020 ITP article; this is not a current-device guarantee or a substitute for backup.",
+  "glossary": [
+    {
+      "term": "Origin",
+      "meaning": "The scheme, host and port defining a web storage boundary."
+    },
+    {
+      "term": "Best-effort storage",
+      "meaning": "Browser-managed storage that can be evicted under applicable policies."
+    },
+    {
+      "term": "Persistence grant",
+      "meaning": "An accepted request reducing browser eviction, not protection from user deletion or every failure."
+    },
+    {
+      "term": "Export",
+      "meaning": "A separate serialized representation of the required app data."
+    },
+    {
+      "term": "Restore",
+      "meaning": "Reconstructing data from a retained backup."
+    },
+    {
+      "term": "Synthetic record",
+      "meaning": "An invented record that cannot expose private information."
+    },
+    {
+      "term": "Schema version",
+      "meaning": "The format revision used to interpret exported data."
+    },
+    {
+      "term": "Field comparison",
+      "meaning": "Checking values and relationships, not merely record totals."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose a disposable test app",
+      "action": "Use a lab copy/profile containing no personal records. Identify its exact origin and document the export/import controls. Do not clear a production site.",
+      "expected": "An isolated synthetic-data target.",
+      "checkpoint": "The site/profile is not your only copy of real work.",
+      "recovery": "If isolation or import capability is unavailable, stop and record the missing prerequisite.",
+      "id": "s01"
+    },
+    {
+      "title": "Create a known fixture",
+      "action": "Add three synthetic records with different Unicode text, an empty optional field and a relationship or tag. Record their exact expected values in an external note.",
+      "expected": "A small baseline with distinguishable fields.",
+      "checkpoint": "You can reconstruct all expected values independently of the app.",
+      "recovery": "Reduce to supported fields without using live customer data.",
+      "id": "s02"
+    },
+    {
+      "title": "Inspect storage support",
+      "action": "Record browser version, mode and origin. Inspect navigator.storage availability before calling its methods. Run the block in the owned lab page console.",
+      "expected": "A result or a clearly recorded unsupported/error case.",
+      "checkpoint": "Do not treat a denied or unavailable persistence request as a backup failure or success.",
+      "recovery": "Record the error and continue only with export/restore if the lab supports it.",
+      "command": "if (navigator.storage?.persisted && navigator.storage?.persist) {\n  console.log('persisted before', await navigator.storage.persisted());\n  console.log('request result', await navigator.storage.persist());\n} else { console.log('Storage persistence API unavailable here'); }",
+      "id": "s03"
+    },
+    {
+      "title": "Export before deleting anything",
+      "action": "Export the lab records, save the file outside browser storage and retain a second copy. Reopen its data representation and check required fields/schema.",
+      "expected": "Two readable backup copies independent of the origin.",
+      "checkpoint": "All fixture records and relationships are represented.",
+      "recovery": "If export is incomplete, do not clear any data; record the missing fields.",
+      "id": "s04"
+    },
+    {
+      "title": "Exercise the destructive step only in the lab",
+      "action": "Verify the independent backup and synthetic origin again. Clear only that lab origin using the browser control and reload.",
+      "expected": "The lab starts without its saved fixture records.",
+      "checkpoint": "No real app/profile data was selected.",
+      "recovery": "If there is any uncertainty about the selected origin, cancel before clearing.",
+      "id": "s05"
+    },
+    {
+      "title": "Restore and compare content",
+      "action": "Import the saved backup. Compare IDs, text, optional values, tags/relationships and schema, not just counts.",
+      "expected": "The known fixture is reconstructed exactly within the specified scope.",
+      "checkpoint": "A same-count but changed-value result is a failed restore.",
+      "recovery": "Keep both the original backup and mismatch notes; fix the importer before relying on it.",
+      "id": "s06"
+    },
+    {
+      "title": "Test a rejected bad import",
+      "action": "In a separate copy of the exported fixture, remove a required field or change its schema to an unsupported value. Import into a fresh disposable lab.",
+      "expected": "A clear rejection with existing good state preserved.",
+      "checkpoint": "No false-success message or silent partial replacement.",
+      "recovery": "Record partial writes as a defect and recover using the retained valid backup.",
+      "id": "s07"
+    },
+    {
+      "title": "Retain a scoped receipt",
+      "action": "Save environment, fixture, export location, field comparison, rejected-input outcome and untested devices.",
+      "expected": "A reproducible backup/restore receipt.",
+      "checkpoint": "No universal Safari or persistence guarantee appears in the conclusion.",
+      "recovery": "Mark the exercise blocked or failed when observations do not meet the written criteria.",
+      "id": "s08"
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-011.svg",
+    "alt": "Scope evidence, perform an isolated check, retain observations and limits."
+  },
+  "mistakes": [
+    {
+      "problem": "Treating a source claim as an observed test",
+      "remedy": "Keep provenance and record the actual environment and output."
+    },
+    {
+      "problem": "Using a live project for a destructive exercise",
+      "remedy": "Use the required synthetic disposable lab."
+    },
+    {
+      "problem": "Accepting a clean check beyond its scope",
+      "remedy": "List exclusions and run the additional acceptance checks separately."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Prerequisite or access unavailable",
+      "check": "Compare the actual environment with the first-step requirements.",
+      "recovery": "Stop the dependent exercise, keep completed evidence and name the missing requirement."
+    },
+    {
+      "symptom": "Observed output differs from the expected condition",
+      "check": "Retain the exact result and input, not just a pass label.",
+      "recovery": "Investigate the failing checkpoint and retry only after a specific correction."
+    }
+  ],
+  "practice": "Browser-local records can disappear. A persistence request may reduce eviction risk, but an independent backup and a checked restore answer a different question: can you recover the actual data? Produce the step-by-step evidence described above.",
+  "challenge": "Use a fresh synthetic input. Explain one result the check cannot establish and one next check that would address it.",
+  "applications": [
+    "Zero Academy: checked original teaching.",
+    "Your projects: source-linked development and review handoffs."
+  ],
+  "completion": [
+    "Disposable scope and prerequisites confirmed.",
+    "Synthetic inputs retained.",
+    "All eight actions have observed outcomes or explicit blockers.",
+    "Source dates and limits recorded.",
+    "No private records or paid retrieval used.",
+    "Outputs reopened and compared with expectations.",
+    "Five quiz explanations reviewed.",
+    "Completion describes actual scope and untested environments."
+  ],
+  "next_lesson": null,
+  "test_status": "Documentation checked and author-provided local helper tests recorded separately. Windows learner execution, browser persistence and real-device acceptance remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Browser-local records can disappear. A persistence request may reduce eviction risk, but an independent backup and a checked restore answer a different question: can you recover the actual data? Produce the step-by-step evidence described above.",
+      "checklist": [
+        "Disposable scope and prerequisites confirmed.",
+        "Synthetic inputs retained.",
+        "All eight actions have observed outcomes or explicit blockers.",
+        "Source dates and limits recorded.",
+        "No private records or paid retrieval used.",
+        "Outputs reopened and compared with expectations.",
+        "Five quiz explanations reviewed.",
+        "Completion describes actual scope and untested environments."
+      ]
+    }
+  ]
+}

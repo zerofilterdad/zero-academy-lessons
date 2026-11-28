@@ -1,0 +1,18 @@
+{
+  "id": "XX-000",
+  "title": "Replace with your lesson title",
+  "minutes": 15,
+  "device": "Windows computer",
+  "difficulty": "Beginner",
+  "tasks": [
+    {
+      "id": "try-it",
+      "title": "Replace with a hands-on task",
+      "checklist": [
+        "First thing to check off",
+        "Second thing to check off"
+      ]
+    }
+  ],
+  "media": []
+}

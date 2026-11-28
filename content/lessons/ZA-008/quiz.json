@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-008",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What changes when a script is edited after approval?",
+      "options": [
+        "The content revision and its review status.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "The content revision and its review status. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "Why count failed paid attempts?",
+      "options": [
+        "Mark the task complete without checking its evidence.",
+        "They contribute to the cost of producing accepted output.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 1,
+      "explanation": "They contribute to the cost of producing accepted output. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "How many original videos were created in the example?",
+      "options": [
+        "Replace missing observations with a confident guess.",
+        "Mark the task complete without checking its evidence.",
+        "Thirty accepted videos, with additional failed attempts recorded separately.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 2,
+      "explanation": "Thirty accepted videos, with additional failed attempts recorded separately. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What is the monthly hypothetical cost?",
+      "options": [
+        "Discard the previous revision and its review history.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "$230 from 36 attempts and $122 fixed services."
+      ],
+      "correct_index": 3,
+      "explanation": "$230 from 36 attempts and $122 fixed services. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "Why retain per-destination receipts?",
+      "options": [
+        "One asset can have different delivery outcomes, and retries need to target the actual failure.",
+        "Mark the task complete without checking its evidence.",
+        "Replace missing observations with a confident guess.",
+        "Discard the previous revision and its review history."
+      ],
+      "correct_index": 0,
+      "explanation": "One asset can have different delivery outcomes, and retries need to target the actual failure. The saved exercise requires traceable observations rather than an unsupported success claim.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “The source and history behind a claim or artifact.”",
+      "answers": [
+        "Provenance"
+      ],
+      "explanation": "Provenance: The source and history behind a claim or artifact."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "ZA-005",
+  "version": "1.0.0",
+  "course_id": "ZA-PRACTICAL-SYSTEMS",
+  "title": "Give AI an approved point of view",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Phone or Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor or spreadsheet",
+    "Existing local preview only for the asset exercise"
+  ],
+  "os": [
+    "Windows; paper-based planning may use a phone"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "$0 additional services. Use saved source evidence and synthetic records. Hypothetical paid-service examples are calculations, not purchase instructions."
+  },
+  "refs": [
+    {
+      "title": "Writing episode",
+      "url": "https://www.youtube.com/watch?v=YuOSyRj3sXg&t=1402s"
+    },
+    {
+      "title": "Vault context episode",
+      "url": "https://www.youtube.com/watch?v=6MBq1paspVU&t=764s"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Produce a draft that accurately uses an approved view and a real or explicitly hypothetical example.",
+    "Keep synthetic examples separate from observed results.",
+    "Save enough evidence for another reader to reproduce the check."
+  ],
+  "plain_explanation": "Style rules govern wording. A viewpoint record says what the author believes, what led to it and where it stops applying. Without that context, a draft can sound familiar while expressing a view its author never approved.",
+  "technical_explanation": "Produce a draft that accurately uses an approved view and a real or explicitly hypothetical example. One approved viewpoint entry and one checked draft, with a traceable connection between them. The source connection is conceptual. This lesson does not claim that the external creator workflow, a deployed service, or a Windows installation was executed by the author.",
+  "glossary": [
+    {
+      "term": "Evidence",
+      "meaning": "An observation or inspected source that supports a bounded claim."
+    },
+    {
+      "term": "Checkpoint",
+      "meaning": "An observable condition checked before continuing."
+    },
+    {
+      "term": "Revision",
+      "meaning": "An identified version of an artifact."
+    },
+    {
+      "term": "Acceptance criteria",
+      "meaning": "Conditions written before deciding an output passes."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "The source and history behind a claim or artifact."
+    },
+    {
+      "term": "Synthetic",
+      "meaning": "Invented explicitly for practice, not a real outcome."
+    },
+    {
+      "term": "Owner",
+      "meaning": "The person responsible for the next action."
+    },
+    {
+      "term": "Receipt",
+      "meaning": "A saved record of what actually happened."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Practice check 1",
+      "action": "Choose one topic relevant to the creator audience, such as preparing content around limited streaming time.",
+      "expected": "A saved observation or artifact showing this step: Choose one topic relevant to the creator audience, such as preparing content around limited streaming time.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s02",
+      "title": "Practice check 2",
+      "action": "Create an entry with a topic, approved view, reason, example, limitation, approval date and intended audience. Use “Pending author review” until the author confirms it.",
+      "expected": "A saved observation or artifact showing this step: Create an entry with a topic, approved view, reason, example, limitation, approval date and intended audience.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s03",
+      "title": "Add an explicit uncertainty when needed",
+      "action": "Add an explicit uncertainty when needed. For example, a workflow that saved time for one person provides one observation. It cannot establish a guaranteed result for everyone.",
+      "expected": "A saved observation or artifact showing this step: Add an explicit uncertainty when needed.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s04",
+      "title": "Ask the AI to draft a short community post from the approved record",
+      "action": "Ask the AI to draft a short community post from the approved record. Require it to mark missing details in brackets and keep the source record attached to the draft.",
+      "expected": "A saved observation or artifact showing this step: Ask the AI to draft a short community post from the approved record.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s05",
+      "title": "Check every first-person experience, number and opinion",
+      "action": "Check every first-person experience, number and opinion. Compare them with the approved entry. Remove invented experiences and mark unknowns.",
+      "expected": "A saved observation or artifact showing this step: Check every first-person experience, number and opinion.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s06",
+      "title": "Review wording separately",
+      "action": "Review wording separately. Read the post aloud and replace wording the author would not use. Preserve the approved meaning during the edit.",
+      "expected": "A saved observation or artifact showing this step: Review wording separately.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s07",
+      "title": "Save the accepted draft with its source entry ID and the revision",
+      "action": "Save the accepted draft with its source entry ID and the revision. Record one correction that would help the next run.",
+      "expected": "A saved observation or artifact showing this step: Save the accepted draft with its source entry ID and the revision.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    },
+    {
+      "id": "s08",
+      "title": "Test a fresh topic or angle",
+      "action": "Test a fresh topic or angle. The draft should ask for a missing opinion or use a neutral explanation when the record does not contain that view.",
+      "expected": "A saved observation or artifact showing this step: Test a fresh topic or angle.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-005.svg",
+    "alt": "Define, practice, check and retain the observed result."
+  },
+  "mistakes": [
+    {
+      "problem": "Inventing a successful result",
+      "remedy": "Use Not tested or Failed until an actual observation supports completion."
+    },
+    {
+      "problem": "Overwriting a reviewed revision",
+      "remedy": "Save a new revision and keep its source and review record."
+    },
+    {
+      "problem": "Using paid tools for this practice",
+      "remedy": "Use local files, a paper simulation or existing zero-added-cost tools."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The output cannot be found",
+      "check": "Reopen the saved location from a new session.",
+      "recovery": "Record the missing artifact and repeat only the blocked step."
+    },
+    {
+      "symptom": "The result disagrees with the expected condition",
+      "check": "Compare actual evidence with the written acceptance criteria.",
+      "recovery": "If a draft invents a story, remove it and add an explicit missing-example field. If two entries disagree, preserve dates and ask which view currently applies. If writing becomes repetitive, add a new approved observation before requesting more variations."
+    }
+  ],
+  "practice": "Produce a draft that accurately uses an approved view and a real or explicitly hypothetical example. One approved viewpoint entry and one checked draft, with a traceable connection between them.",
+  "challenge": "Repeat using a fresh synthetic input. Explain which evidence would change the conclusion. The author can point to the exact entry behind each personal claim. A reviewer can identify the limitations and approval date.",
+  "applications": [
+    "Zero Academy: source-linked practical knowledge.",
+    "Your projects: reusable checks before production work."
+  ],
+  "completion": [
+    "Prerequisites and disposable workspace confirmed.",
+    "Synthetic inputs labeled.",
+    "All eight actions attempted and actual outcomes recorded.",
+    "Source links retained.",
+    "Failed checks and recovery retained.",
+    "Saved artifact reopened.",
+    "Five quiz explanations reviewed.",
+    "The draft passes a factual and opinion review and a separate tone review. Save the corrections as feedback for the workflow."
+  ],
+  "next_lesson": null,
+  "test_status": "Original saved draft adapted and structurally reviewed. Learner execution and external system behavior remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Produce a draft that accurately uses an approved view and a real or explicitly hypothetical example. One approved viewpoint entry and one checked draft, with a traceable connection between them.",
+      "checklist": [
+        "Prerequisites and disposable workspace confirmed.",
+        "Synthetic inputs labeled.",
+        "All eight actions attempted and actual outcomes recorded.",
+        "Source links retained.",
+        "Failed checks and recovery retained.",
+        "Saved artifact reopened.",
+        "Five quiz explanations reviewed.",
+        "The draft passes a factual and opinion review and a separate tone review. Save the corrections as feedback for the workflow."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "lesson_id": "ZA-001",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "You read an official manual but never installed the tool. What is the clearest status for its documented capability?",
+      "options": [
+        "VERIFIED in production",
+        "DOCUMENTED, with no local test claimed",
+        "OUTDATED because it was not tested",
+        "BLOCKED despite reading the manual"
+      ],
+      "correct_index": 1,
+      "explanation": "The manual supports a documented capability. It does not prove that your machine or integration passed a test.",
+      "type": "choice"
+    },
+    {
+      "id": "q2",
+      "question": "A lesson is free to read. What does this establish?",
+      "options": [
+        "Its API is free forever",
+        "You may sell its downloads",
+        "The lesson is accessible under the observed access conditions",
+        "The automation works on every operating system"
+      ],
+      "correct_index": 2,
+      "explanation": "Reading access alone does not establish operating costs, runtime compatibility or commercial rights.",
+      "type": "choice"
+    },
+    {
+      "id": "q3",
+      "question": "You can see a course title but its content is level-locked. What should you record?",
+      "options": [
+        "Course fully reviewed",
+        "Content BLOCKED; title and URL observed",
+        "VERIFIED because other members use it",
+        "OUTDATED by default"
+      ],
+      "correct_index": 1,
+      "explanation": "Separate existence evidence from the blocked underlying content.",
+      "type": "choice"
+    },
+    {
+      "id": "q4",
+      "question": "What is a useful claim record?",
+      "options": [
+        "A copied headline with no URL",
+        "A whole product labeled safe",
+        "An exact claim, original URL, date, method, scope and unknowns",
+        "Only a star rating"
+      ],
+      "correct_index": 2,
+      "explanation": "A bounded record is traceable and can be corrected when sources change.",
+      "type": "choice"
+    },
+    {
+      "id": "q5",
+      "question": "A repository has a root license. What is the next commercial-use check?",
+      "options": [
+        "Assume all collected files may be resold",
+        "Delete the license",
+        "Trace the selected file’s origin and applicable rights",
+        "Treat every file as public domain"
+      ],
+      "correct_index": 2,
+      "explanation": "Third-party collections may contain items whose provenance and rights require separate review.",
+      "type": "choice"
+    },
+    {
+      "id": "f1",
+      "type": "fill",
+      "question": "Fill in the term: “The original page or file supporting a statement.”",
+      "answers": [
+        "Source"
+      ],
+      "explanation": "Source: The original page or file supporting a statement."
+    }
+  ]
+}

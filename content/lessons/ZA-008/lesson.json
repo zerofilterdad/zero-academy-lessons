@@ -1,0 +1,211 @@
+{
+  "id": "ZA-008",
+  "version": "1.0.0",
+  "course_id": "ZA-PRACTICAL-SYSTEMS",
+  "title": "Count accepted videos and protect their approvals",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Phone or Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor or spreadsheet",
+    "Existing local preview only for the asset exercise"
+  ],
+  "os": [
+    "Windows; paper-based planning may use a phone"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "$0 additional services. Use saved source evidence and synthetic records. Hypothetical paid-service examples are calculations, not purchase instructions."
+  },
+  "refs": [
+    {
+      "title": "Content-processing caption passage",
+      "url": "https://www.youtube.com/watch?v=QHFrRAKgulE&t=444s"
+    },
+    {
+      "title": "Approval passage",
+      "url": "https://www.youtube.com/watch?v=QHFrRAKgulE&t=750s"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Define content-job states and calculate cost using accepted output rather than platform-copy counts.",
+    "Keep synthetic examples separate from observed results.",
+    "Save enough evidence for another reader to reproduce the check."
+  ],
+  "plain_explanation": "Define content-job states and calculate cost using accepted output rather than platform-copy counts.",
+  "technical_explanation": "Define content-job states and calculate cost using accepted output rather than platform-copy counts. A traceable draft-to-review-to-schedule model and a cost ledger that includes failed paid attempts. The source connection is conceptual. This lesson does not claim that the external creator workflow, a deployed service, or a Windows installation was executed by the author.",
+  "glossary": [
+    {
+      "term": "Evidence",
+      "meaning": "An observation or inspected source that supports a bounded claim."
+    },
+    {
+      "term": "Checkpoint",
+      "meaning": "An observable condition checked before continuing."
+    },
+    {
+      "term": "Revision",
+      "meaning": "An identified version of an artifact."
+    },
+    {
+      "term": "Acceptance criteria",
+      "meaning": "Conditions written before deciding an output passes."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "The source and history behind a claim or artifact."
+    },
+    {
+      "term": "Synthetic",
+      "meaning": "Invented explicitly for practice, not a real outcome."
+    },
+    {
+      "term": "Owner",
+      "meaning": "The person responsible for the next action."
+    },
+    {
+      "term": "Receipt",
+      "meaning": "A saved record of what actually happened."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Practice check 1",
+      "action": "Create fields for job ID, source, script revision, render revision, state, reviewer, approval revision, actual cost, destination and publish receipt.",
+      "expected": "A saved observation or artifact showing this step: Create fields for job ID, source, script revision, render revision, state, reviewer, approval revision, actual cost, destination and publish receipt.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s02",
+      "title": "Give one fake job a source and a script",
+      "action": "Give one fake job a source and a script. Mark its state Draft. Create a hypothetical rendered revision and move it to Needs review.",
+      "expected": "A saved observation or artifact showing this step: Give one fake job a source and a script.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s03",
+      "title": "Record a review against that exact script and render revision",
+      "action": "Record a review against that exact script and render revision. If approved, store the reviewer, time and approved revision. A schedule entry must reference those same revisions.",
+      "expected": "A saved observation or artifact showing this step: Record a review against that exact script and render revision.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s04",
+      "title": "Change the script",
+      "action": "Change the script. Treat the changed content as a new revision and return it to Needs review. An old approval cannot establish that someone reviewed the changed words.",
+      "expected": "A saved observation or artifact showing this step: Change the script.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s05",
+      "title": "Simulate a renderer failure",
+      "action": "Simulate a renderer failure. Record the failed attempt and its hypothetical billable cost separately from the successful attempt. Do not change a failed state to successful because a retry was queued.",
+      "expected": "A saved observation or artifact showing this step: Simulate a renderer failure.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s06",
+      "title": "Calculate this fake month",
+      "action": "Calculate this fake month. There are 30 accepted videos, six extra paid failed attempts, a hypothetical $3 per attempt, and $122 in fixed monthly services. Cost is 36 × $3 + $122 = $230. Cost per accepted video is about $7.67.",
+      "expected": "A saved observation or artifact showing this step: Calculate this fake month.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s07",
+      "title": "If each accepted video is copied to six destinations, there are 180 platform copies",
+      "action": "If each accepted video is copied to six destinations, there are 180 platform copies. Record them separately. They do not turn 30 original videos into 180 independently generated videos.",
+      "expected": "A saved observation or artifact showing this step: If each accepted video is copied to six destinations, there are 180 platform copies.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    },
+    {
+      "id": "s08",
+      "title": "Add one publishing error on one destination",
+      "action": "Add one publishing error on one destination. The asset can be approved while a particular destination has Failed delivery. Keep a retry tied to the same destination job to prevent accidental duplicate publishing.",
+      "expected": "A saved observation or artifact showing this step: Add one publishing error on one destination.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-008.svg",
+    "alt": "Define, practice, check and retain the observed result."
+  },
+  "mistakes": [
+    {
+      "problem": "Inventing a successful result",
+      "remedy": "Use Not tested or Failed until an actual observation supports completion."
+    },
+    {
+      "problem": "Overwriting a reviewed revision",
+      "remedy": "Save a new revision and keep its source and review record."
+    },
+    {
+      "problem": "Using paid tools for this practice",
+      "remedy": "Use local files, a paper simulation or existing zero-added-cost tools."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The output cannot be found",
+      "check": "Reopen the saved location from a new session.",
+      "recovery": "Record the missing artifact and repeat only the blocked step."
+    },
+    {
+      "symptom": "The result disagrees with the expected condition",
+      "check": "Compare actual evidence with the written acceptance criteria.",
+      "recovery": "If you cannot tell what was approved, block scheduling and identify the revision. If costs are unknown, record Unknown instead of zero. If one destination fails, retain the successful receipts and investigate the failed destination."
+    }
+  ],
+  "practice": "Define content-job states and calculate cost using accepted output rather than platform-copy counts. A traceable draft-to-review-to-schedule model and a cost ledger that includes failed paid attempts.",
+  "challenge": "Repeat using a fresh synthetic input. Explain which evidence would change the conclusion. A reviewer can identify the approved revision, distinguish generation from distribution, and reproduce the cost calculation. This is a proposed exercise, with no real publishing or paid generation.",
+  "applications": [
+    "Zero Academy: source-linked practical knowledge.",
+    "Your projects: reusable checks before production work."
+  ],
+  "completion": [
+    "Prerequisites and disposable workspace confirmed.",
+    "Synthetic inputs labeled.",
+    "All eight actions attempted and actual outcomes recorded.",
+    "Source links retained.",
+    "Failed checks and recovery retained.",
+    "Saved artifact reopened.",
+    "Five quiz explanations reviewed.",
+    "A reviewer can identify the approved revision, distinguish generation from distribution, and reproduce the cost calculation. This is a proposed exercise, with no real publishing or paid generation."
+  ],
+  "next_lesson": null,
+  "test_status": "Original saved draft adapted and structurally reviewed. Learner execution and external system behavior remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Define content-job states and calculate cost using accepted output rather than platform-copy counts. A traceable draft-to-review-to-schedule model and a cost ledger that includes failed paid attempts.",
+      "checklist": [
+        "Prerequisites and disposable workspace confirmed.",
+        "Synthetic inputs labeled.",
+        "All eight actions attempted and actual outcomes recorded.",
+        "Source links retained.",
+        "Failed checks and recovery retained.",
+        "Saved artifact reopened.",
+        "Five quiz explanations reviewed.",
+        "A reviewer can identify the approved revision, distinguish generation from distribution, and reproduce the cost calculation. This is a proposed exercise, with no real publishing or paid generation."
+      ]
+    }
+  ]
+}

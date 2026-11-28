@@ -1,0 +1,219 @@
+{
+  "id": "ZA-006",
+  "version": "1.0.0",
+  "course_id": "ZA-PRACTICAL-SYSTEMS",
+  "title": "Make an agent handoff checkable",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor or spreadsheet",
+    "Existing local preview only for the asset exercise"
+  ],
+  "os": [
+    "Windows; paper-based planning may use a phone"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "$0 additional services. Use saved source evidence and synthetic records. Hypothetical paid-service examples are calculations, not purchase instructions."
+  },
+  "refs": [
+    {
+      "title": "Work graphs",
+      "url": "https://www.youtube.com/watch?v=JWhICz1QR8M&t=457s"
+    },
+    {
+      "title": "Proof of a change",
+      "url": "https://www.youtube.com/watch?v=_LCeJZFIsd4&t=888s"
+    },
+    {
+      "title": "Evaluation loops",
+      "url": "https://www.youtube.com/watch?v=5p_BBdfvzgQ&t=431s"
+    },
+    {
+      "title": "ChampMack workflow capture and iteration playbook",
+      "url": "https://champmack.ai/playbook"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Define and manually simulate a small workflow that catches an unsupported claim before producing a final learning artifact.",
+    "Keep synthetic examples separate from observed results.",
+    "Save enough evidence for another reader to reproduce the check."
+  ],
+  "plain_explanation": "A multi-step job needs explicit inputs, outputs, checks and failure handling. Adding agent names alone does not ensure that a result is checked or that a failed task can recover.",
+  "technical_explanation": "Define and manually simulate a small workflow that catches an unsupported claim before producing a final learning artifact. A workflow description, failed review record, corrected draft and final practice receipt. The procedure can be followed from files alone. The source connection is conceptual. This lesson does not claim that the external creator workflow, a deployed service, or a Windows installation was executed by the author.",
+  "glossary": [
+    {
+      "term": "Evidence",
+      "meaning": "An observation or inspected source that supports a bounded claim."
+    },
+    {
+      "term": "Checkpoint",
+      "meaning": "An observable condition checked before continuing."
+    },
+    {
+      "term": "Revision",
+      "meaning": "An identified version of an artifact."
+    },
+    {
+      "term": "Acceptance criteria",
+      "meaning": "Conditions written before deciding an output passes."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "The source and history behind a claim or artifact."
+    },
+    {
+      "term": "Synthetic",
+      "meaning": "Invented explicitly for practice, not a real outcome."
+    },
+    {
+      "term": "Owner",
+      "meaning": "The person responsible for the next action."
+    },
+    {
+      "term": "Receipt",
+      "meaning": "A saved record of what actually happened."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Practice check 1",
+      "action": "Define the desired output as a one-page lesson draft with at least one checked source and a visible uncertainty field.",
+      "expected": "A saved observation or artifact showing this step: Define the desired output as a one-page lesson draft with at least one checked source and a visible uncertainty field.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s02",
+      "title": "Assign four jobs",
+      "action": "Assign four jobs. The researcher supplies evidence. The drafter writes the explanation. The reviewer checks source support and usefulness. The authorized content owner accepts the draft for private use.",
+      "expected": "A saved observation or artifact showing this step: Assign four jobs.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s03",
+      "title": "Define the handoff record",
+      "action": "Define the handoff record. Include task ID, source URL, retrieval date, observation, claim status, output path, revision and next owner.",
+      "expected": "A saved observation or artifact showing this step: Define the handoff record.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s04",
+      "title": "Create a clearly marked synthetic unsupported claim in a disposable practice note",
+      "action": "Create a clearly marked synthetic unsupported claim in a disposable practice note. For example, “This workflow guarantees ten sales.” The exercise requires the reviewer to reject that sentence for lack of evidence.",
+      "expected": "A saved observation or artifact showing this step: Create a clearly marked synthetic unsupported claim in a disposable practice note.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s05",
+      "title": "Run the jobs manually",
+      "action": "Run the jobs manually. The reviewer records the exact rejected claim, reason and requested correction. The drafter replaces it with an accurately scoped statement or removes it.",
+      "expected": "A saved observation or artifact showing this step: Run the jobs manually.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s06",
+      "title": "Define the check and stopping rule",
+      "action": "Define the check and stopping rule. Example — the draft has source support, clearly marked uncertainties and one practical exercise. Limit the practice to two revision attempts, then mark unresolved and return to the owner.",
+      "expected": "A saved observation or artifact showing this step: Define the check and stopping rule.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s07",
+      "title": "Record a receipt for both the failed first check and the corrected version",
+      "action": "Record a receipt for both the failed first check and the corrected version. A failure can be a valid run outcome when accurately reported.",
+      "expected": "A saved observation or artifact showing this step: Record a receipt for both the failed first check and the corrected version.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    },
+    {
+      "id": "s08",
+      "title": "Simulate resuming from the rejected draft",
+      "action": "Simulate resuming from the rejected draft. Confirm which revision and reviewer decision apply. Reuse the saved task record instead of assuming the last chat response is authoritative.",
+      "expected": "A saved observation or artifact showing this step: Simulate resuming from the rejected draft.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-006.svg",
+    "alt": "Define, practice, check and retain the observed result."
+  },
+  "mistakes": [
+    {
+      "problem": "Inventing a successful result",
+      "remedy": "Use Not tested or Failed until an actual observation supports completion."
+    },
+    {
+      "problem": "Overwriting a reviewed revision",
+      "remedy": "Save a new revision and keep its source and review record."
+    },
+    {
+      "problem": "Using paid tools for this practice",
+      "remedy": "Use local files, a paper simulation or existing zero-added-cost tools."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The output cannot be found",
+      "check": "Reopen the saved location from a new session.",
+      "recovery": "Record the missing artifact and repeat only the blocked step."
+    },
+    {
+      "symptom": "The result disagrees with the expected condition",
+      "check": "Compare actual evidence with the written acceptance criteria.",
+      "recovery": "If a reviewer lacks the source, mark the check blocked and hand back the missing requirement. If two actors edit the same draft, identify a revision owner and preserve both versions before reconciling. If the stopping rule is missing, write it before another attempt."
+    }
+  ],
+  "practice": "Define and manually simulate a small workflow that catches an unsupported claim before producing a final learning artifact. A workflow description, failed review record, corrected draft and final practice receipt. The procedure can be followed from files alone.",
+  "challenge": "Repeat using a fresh synthetic input. Explain which evidence would change the conclusion. A second reviewer can locate the unsupported sentence and reproduce why it failed. The final receipt names what was actually checked.",
+  "applications": [
+    "Zero Academy: source-linked practical knowledge.",
+    "Your projects: reusable checks before production work."
+  ],
+  "completion": [
+    "Prerequisites and disposable workspace confirmed.",
+    "Synthetic inputs labeled.",
+    "All eight actions attempted and actual outcomes recorded.",
+    "Source links retained.",
+    "Failed checks and recovery retained.",
+    "Saved artifact reopened.",
+    "Five quiz explanations reviewed.",
+    "The unsupported claim is caught, the corrected draft meets the written criteria, and a fresh reader can follow the handoff history."
+  ],
+  "next_lesson": null,
+  "test_status": "Original saved draft adapted and structurally reviewed. Learner execution and external system behavior remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Define and manually simulate a small workflow that catches an unsupported claim before producing a final learning artifact. A workflow description, failed review record, corrected draft and final practice receipt. The procedure can be followed from files alone.",
+      "checklist": [
+        "Prerequisites and disposable workspace confirmed.",
+        "Synthetic inputs labeled.",
+        "All eight actions attempted and actual outcomes recorded.",
+        "Source links retained.",
+        "Failed checks and recovery retained.",
+        "Saved artifact reopened.",
+        "Five quiz explanations reviewed.",
+        "The unsupported claim is caught, the corrected draft meets the written criteria, and a fresh reader can follow the handoff history."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "ZA-007",
+  "version": "1.0.0",
+  "course_id": "ZA-PRACTICAL-SYSTEMS",
+  "title": "Find the reason an image disappears",
+  "difficulty": "Beginner",
+  "minutes": 45,
+  "formats": [
+    "Written Guide",
+    "Hands-On Workshop"
+  ],
+  "device": "Windows computer",
+  "prerequisites": [
+    "ZA-001"
+  ],
+  "software": [
+    "Existing text editor or spreadsheet",
+    "Existing local preview only for the asset exercise"
+  ],
+  "os": [
+    "Windows; paper-based planning may use a phone"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "$0 additional services. Use saved source evidence and synthetic records. Hypothetical paid-service examples are calculations, not purchase instructions."
+  },
+  "refs": [
+    {
+      "title": "Public deployment guide",
+      "url": "https://simpletechskills.com/build/deploy-an-app-with-claude-code/"
+    },
+    {
+      "title": "Official Windows development setup",
+      "url": "https://code.claude.com/docs/en/setup"
+    }
+  ],
+  "last_verified": "2026-11-18",
+  "evidence_status": "DOCUMENTED",
+  "objectives": [
+    "Diagnose an asset failure, fix the smallest cause and record a reproducible check.",
+    "Keep synthetic examples separate from observed results.",
+    "Save enough evidence for another reader to reproduce the check."
+  ],
+  "plain_explanation": "Diagnose an asset failure, fix the smallest cause and record a reproducible check.",
+  "technical_explanation": "Diagnose an asset failure, fix the smallest cause and record a reproducible check. One reproducible missing-file failure and its corrected version, with the actual request and filename recorded. The source connection is conceptual. This lesson does not claim that the external creator workflow, a deployed service, or a Windows installation was executed by the author.",
+  "glossary": [
+    {
+      "term": "Evidence",
+      "meaning": "An observation or inspected source that supports a bounded claim."
+    },
+    {
+      "term": "Checkpoint",
+      "meaning": "An observable condition checked before continuing."
+    },
+    {
+      "term": "Revision",
+      "meaning": "An identified version of an artifact."
+    },
+    {
+      "term": "Acceptance criteria",
+      "meaning": "Conditions written before deciding an output passes."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "The source and history behind a claim or artifact."
+    },
+    {
+      "term": "Synthetic",
+      "meaning": "Invented explicitly for practice, not a real outcome."
+    },
+    {
+      "term": "Owner",
+      "meaning": "The person responsible for the next action."
+    },
+    {
+      "term": "Receipt",
+      "meaning": "A saved record of what actually happened."
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Create an exercise folder with an assets subfolder",
+      "action": "Create an exercise folder with an assets subfolder. Copy the approved image into it and give it a simple lowercase filename, such as preview.png. Confirm the actual extension in File Explorer.",
+      "expected": "A saved observation or artifact showing this step: Create an exercise folder with an assets subfolder.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s02",
+      "title": "Practice check 2",
+      "action": "Ask Codex or Claude Code to create a single local HTML page with an image element referring to assets/preview.png. Use the existing preview method to open it. The image should display.",
+      "expected": "A saved observation or artifact showing this step: Ask Codex or Claude Code to create a single local HTML page with an image element referring to assets/preview.png.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s03",
+      "title": "Save the working path and a screenshot of the result in the exercise notes",
+      "action": "Save the working path and a screenshot of the result in the exercise notes. Record the preview environment.",
+      "expected": "A saved observation or artifact showing this step: Save the working path and a screenshot of the result in the exercise notes.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s04",
+      "title": "Change the reference in the HTML to assets/missing-preview.png",
+      "action": "Change the reference in the HTML to assets/missing-preview.png. Refresh the page. The image should fail to load.",
+      "expected": "A saved observation or artifact showing this step: Change the reference in the HTML to assets/missing-preview.png.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s05",
+      "title": "Open the browser's developer tools and inspect the image request in the Network panel",
+      "action": "Open the browser's developer tools and inspect the image request in the Network panel. Record the requested URL and the returned status. A normal local server will report a missing-file response. Record what your environment actually shows.",
+      "expected": "A saved observation or artifact showing this step: Open the browser's developer tools and inspect the image request in the Network panel.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s06",
+      "title": "Compare the exact URL with the file tree",
+      "action": "Compare the exact URL with the file tree. Check directory, basename, extension and case. Correct the reference to the file that exists, then refresh.",
+      "expected": "A saved observation or artifact showing this step: Compare the exact URL with the file tree.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s07",
+      "title": "Confirm the image loads and record the corrected request",
+      "action": "Confirm the image loads and record the corrected request. Check that the page's other behavior still works.",
+      "expected": "A saved observation or artifact showing this step: Confirm the image loads and record the corrected request.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    },
+    {
+      "id": "s08",
+      "title": "Practice check 8",
+      "action": "Write a short note explaining why checking capitalization matters before deploying to a case-sensitive host. Windows may resolve a capitalization difference successfully in some setups, so this exercise uses a definitely missing filename to produce the first failure.",
+      "expected": "A saved observation or artifact showing this step: Write a short note explaining why checking capitalization matters before deploying to a case-sensitive host.",
+      "checkpoint": "Read back the saved artifact and compare it with the action above. Record the actual result, including any failed condition.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    }
+  ],
+  "visual": {
+    "type": "svg",
+    "path": "/assets/diagrams/ZA-007.svg",
+    "alt": "Define, practice, check and retain the observed result."
+  },
+  "mistakes": [
+    {
+      "problem": "Inventing a successful result",
+      "remedy": "Use Not tested or Failed until an actual observation supports completion."
+    },
+    {
+      "problem": "Overwriting a reviewed revision",
+      "remedy": "Save a new revision and keep its source and review record."
+    },
+    {
+      "problem": "Using paid tools for this practice",
+      "remedy": "Use local files, a paper simulation or existing zero-added-cost tools."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The output cannot be found",
+      "check": "Reopen the saved location from a new session.",
+      "recovery": "Record the missing artifact and repeat only the blocked step."
+    },
+    {
+      "symptom": "The result disagrees with the expected condition",
+      "check": "Compare actual evidence with the written acceptance criteria.",
+      "recovery": "If the browser shows an old result, refresh with the developer tools open and inspect the network request. If the extension is hidden, enable File Explorer's filename-extension display. If no local preview is available, mark execution blocked and ask the implementer to use the project's documented preview entry point."
+    }
+  ],
+  "practice": "Diagnose an asset failure, fix the smallest cause and record a reproducible check. One reproducible missing-file failure and its corrected version, with the actual request and filename recorded.",
+  "challenge": "Repeat using a fresh synthetic input. Explain which evidence would change the conclusion. Another person can reproduce the failure and explain why the corrected path succeeds. Production release remains a separate project action.",
+  "applications": [
+    "Zero Academy: source-linked practical knowledge.",
+    "Your projects: reusable checks before production work."
+  ],
+  "completion": [
+    "Prerequisites and disposable workspace confirmed.",
+    "Synthetic inputs labeled.",
+    "All eight actions attempted and actual outcomes recorded.",
+    "Source links retained.",
+    "Failed checks and recovery retained.",
+    "Saved artifact reopened.",
+    "Five quiz explanations reviewed.",
+    "Another person can reproduce the failure and explain why the corrected path succeeds. Production release remains a separate project action."
+  ],
+  "next_lesson": null,
+  "test_status": "Original saved draft adapted and structurally reviewed. Learner execution and external system behavior remain UNTESTED.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Diagnose an asset failure, fix the smallest cause and record a reproducible check. One reproducible missing-file failure and its corrected version, with the actual request and filename recorded.",
+      "checklist": [
+        "Prerequisites and disposable workspace confirmed.",
+        "Synthetic inputs labeled.",
+        "All eight actions attempted and actual outcomes recorded.",
+        "Source links retained.",
+        "Failed checks and recovery retained.",
+        "Saved artifact reopened.",
+        "Five quiz explanations reviewed.",
+        "Another person can reproduce the failure and explain why the corrected path succeeds. Production release remains a separate project action."
+      ]
+    }
+  ]
+}
