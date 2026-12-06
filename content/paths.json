@@ -2,10 +2,57 @@
   "schema": 1,
   "paths": [
     {
+      "id": "coding",
+      "title": "Learn to Code",
+      "description": "JavaScript from your first line to a working chat bot. Levels 1-10 cover the basics and Levels 11-20 go further. Pass every test to unlock the next level.",
+      "lessons": [
+        "CODE-01",
+        "CODE-02",
+        "CODE-03",
+        "CODE-04",
+        "CODE-05",
+        "CODE-06",
+        "CODE-07",
+        "CODE-08",
+        "CODE-09",
+        "CODE-10",
+        "CODE-11",
+        "CODE-12",
+        "CODE-13",
+        "CODE-14",
+        "CODE-15",
+        "CODE-16",
+        "CODE-17",
+        "CODE-18",
+        "CODE-19",
+        "CODE-20"
+      ]
+    },
+    {
       "id": "streaming",
       "title": "Streaming",
-      "description": "Going live reliably.",
-      "lessons": []
+      "description": "Set up OBS, sound good, test safely and run a stream with a routine.",
+      "lessons": [
+        "ST-01",
+        "ST-02",
+        "ST-03",
+        "ST-04",
+        "ST-05"
+      ]
+    },
+    {
+      "id": "creator",
+      "title": "From Stream to Content",
+      "description": "Turn streams into clips, shorts, packaged videos and posts, then review what works.",
+      "lessons": [
+        "ST-06",
+        "ST-07",
+        "ST-08",
+        "ST-09",
+        "ST-10",
+        "ST-11",
+        "ST-12"
+      ]
     },
     {
       "id": "editing",

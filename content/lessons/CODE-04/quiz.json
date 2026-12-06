@@ -1,0 +1,40 @@
+{
+  "lesson_id": "CODE-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "Which keyword sends a value back out of a function?",
+      "answers": [
+        "return"
+      ],
+      "explanation": "return hands a value back to whoever called the function."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "In function greet(name) { ... }, what is name?",
+      "options": [
+        "The function",
+        "A parameter (an input)",
+        "A comment",
+        "The return value"
+      ],
+      "correct_index": 1,
+      "explanation": "name is a parameter: it receives the value you pass in when you call greet."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "A function prints its answer with console.log but has no return. What does calling it give back?",
+      "options": [
+        "The printed answer",
+        "undefined",
+        "0",
+        "An error"
+      ],
+      "correct_index": 1,
+      "explanation": "Without return, a function gives back undefined, even if it printed something."
+    }
+  ]
+}

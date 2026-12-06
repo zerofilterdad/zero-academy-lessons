@@ -1,0 +1,123 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "even",
+      "title": "Even or odd",
+      "prompt": "Write `isEven(n)` that returns `true` when `n` is even and `false` when it is odd.",
+      "starter": "function isEven(n) {\n  \n}\n",
+      "hint": "An even number has remainder 0 when divided by 2: n % 2 === 0.",
+      "tests": [
+        {
+          "args": [
+            4
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            7
+          ],
+          "expect": false
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            -2
+          ],
+          "expect": true
+        }
+      ],
+      "function": "isEven"
+    },
+    {
+      "id": "stream",
+      "title": "Ready to stream?",
+      "prompt": "Write `canStream(hasMic, hasInternet)` that returns `true` only when **both** are true.",
+      "starter": "function canStream(hasMic, hasInternet) {\n  \n}\n",
+      "hint": "Use &&: return hasMic && hasInternet;",
+      "tests": [
+        {
+          "args": [
+            true,
+            true
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            true,
+            false
+          ],
+          "expect": false
+        },
+        {
+          "args": [
+            false,
+            true
+          ],
+          "expect": false
+        },
+        {
+          "args": [
+            false,
+            false
+          ],
+          "expect": false
+        }
+      ],
+      "function": "canStream"
+    },
+    {
+      "id": "grade",
+      "title": "Grade it",
+      "prompt": "Write `grade(score)`. Return `\"A\"` for 90 or more, `\"B\"` for 80 or more, `\"C\"` for 70 or more, otherwise `\"Try again\"`.",
+      "starter": "function grade(score) {\n  \n}\n",
+      "hint": "Check the biggest number first: if (score >= 90) ... else if (score >= 80) ... and so on. 90 itself must be an A, so use >=.",
+      "tests": [
+        {
+          "args": [
+            95
+          ],
+          "expect": "A"
+        },
+        {
+          "args": [
+            90
+          ],
+          "expect": "A"
+        },
+        {
+          "args": [
+            85
+          ],
+          "expect": "B"
+        },
+        {
+          "args": [
+            70
+          ],
+          "expect": "C"
+        },
+        {
+          "args": [
+            69
+          ],
+          "expect": "Try again"
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": "Try again"
+        }
+      ],
+      "function": "grade"
+    }
+  ]
+}

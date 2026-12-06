@@ -1,0 +1,85 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "countdown",
+      "title": "Countdown",
+      "prompt": "Use a loop to print `5`, `4`, `3`, `2`, `1`, then `Go!`, each on its own line.",
+      "starter": "// Use a loop for the numbers, then print Go!\n",
+      "hint": "for (let i = 5; i >= 1; i--) counts down. Print \"Go!\" after the loop ends, not inside it.",
+      "tests": [
+        {
+          "output": "5\n4\n3\n2\n1\nGo!"
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "title": "Add them up",
+      "prompt": "Write `sumTo(n)` that returns 1 + 2 + ... + n. `sumTo(0)` should return 0.",
+      "starter": "function sumTo(n) {\n  let total = 0;\n  // loop here\n  return total;\n}\n",
+      "hint": "Loop i from 1 up to n (i <= n) and add i to total each round.",
+      "tests": [
+        {
+          "args": [
+            1
+          ],
+          "expect": 1
+        },
+        {
+          "args": [
+            5
+          ],
+          "expect": 15
+        },
+        {
+          "args": [
+            10
+          ],
+          "expect": 55
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "sumTo"
+    },
+    {
+      "id": "vowels",
+      "title": "Count the vowels",
+      "prompt": "Write `countVowels(text)` that returns how many of a, e, i, o, u are in the text. Capital letters count too.",
+      "starter": "function countVowels(text) {\n  \n}\n",
+      "hint": "Make the text lower case first, loop over each letter, and add 1 when \"aeiou\".includes(letter).",
+      "tests": [
+        {
+          "args": [
+            "hello"
+          ],
+          "expect": 2
+        },
+        {
+          "args": [
+            "ZERO FILTER"
+          ],
+          "expect": 4
+        },
+        {
+          "args": [
+            "rhythm"
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            ""
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "countVowels"
+    }
+  ]
+}

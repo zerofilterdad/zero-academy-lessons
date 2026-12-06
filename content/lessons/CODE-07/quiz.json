@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "const a = [\"x\", \"y\", \"z\"]. What is a[1]?",
+      "options": [
+        "\"x\"",
+        "\"y\"",
+        "\"z\"",
+        "undefined"
+      ],
+      "correct_index": 1,
+      "explanation": "Indexes start at 0, so a[1] is the second item, \"y\"."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Which method adds an item to the end of an array? (just the name)",
+      "answers": [
+        "push",
+        "push()",
+        ".push"
+      ],
+      "explanation": "list.push(item) adds item to the end."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How do you get the last item of any array called list?",
+      "options": [
+        "list[list.length]",
+        "list[list.length - 1]",
+        "list[last]",
+        "list[-1]"
+      ],
+      "correct_index": 1,
+      "explanation": "The last index is always length minus 1, because counting starts at 0."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-14",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does [10, 9, 1].sort() give?",
+      "options": [
+        "[1, 9, 10]",
+        "[1, 10, 9]",
+        "[10, 9, 1]",
+        "An error"
+      ],
+      "correct_index": 1,
+      "explanation": "Without a compare function, sort compares the items as text."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does find return when nothing matches?",
+      "options": [
+        "null",
+        "undefined",
+        "-1",
+        "false"
+      ],
+      "correct_index": 1,
+      "explanation": "find returns undefined. findIndex is the one that returns -1."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which array method checks whether every item passes a test?",
+      "answers": [
+        "every",
+        "every()",
+        ".every"
+      ],
+      "explanation": "every returns true only if the test is true for all items."
+    }
+  ]
+}

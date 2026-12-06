@@ -1,0 +1,62 @@
+{
+  "id": "ST-05",
+  "course_id": "ST",
+  "title": "Go live, mark moments and wrap up",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free, from obsproject.com)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-04"
+  ],
+  "objectives": [
+    "Use a before-stream checklist.",
+    "Mark highlights while streaming.",
+    "Wrap up so the next steps are easy."
+  ],
+  "glossary": [
+    {
+      "term": "VOD",
+      "meaning": "Video on demand: the saved copy of a stream."
+    },
+    {
+      "term": "Marker",
+      "meaning": "A saved point in time on a stream, to find a moment later."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "OBS Studio Knowledge Base",
+      "url": "https://obsproject.com/kb/"
+    },
+    {
+      "title": "Twitch: Broadcasting Guidelines",
+      "url": "https://help.twitch.tv/s/article/broadcasting-guidelines"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "golive",
+      "title": "Run one stream with the routine",
+      "checklist": [
+        "Did the before-stream checklist",
+        "Marked at least three moments during the stream",
+        "Checked the recording or VOD saved",
+        "Saved my moment notes next to the recording",
+        "Wrote one thing to improve next time"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

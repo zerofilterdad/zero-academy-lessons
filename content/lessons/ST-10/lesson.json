@@ -1,0 +1,58 @@
+{
+  "id": "ST-10",
+  "course_id": "ST",
+  "title": "Plan a week of posts",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer",
+  "software": [
+    "A spreadsheet or notes app"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-09"
+  ],
+  "objectives": [
+    "Build a weekly posting grid.",
+    "Track slots as scheduled, drafted or missing.",
+    "Check posts before scheduling."
+  ],
+  "glossary": [
+    {
+      "term": "Slot",
+      "meaning": "One planned post on one platform on one day."
+    },
+    {
+      "term": "Schedule",
+      "meaning": "Set a post to publish automatically at a set time."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "YouTube Help: Get started with YouTube Analytics",
+      "url": "https://support.google.com/youtube/answer/9002587"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "plan",
+      "title": "Build next week's grid",
+      "checklist": [
+        "Made a grid of days and platforms",
+        "Chose slots I can really keep",
+        "Placed my clips and drafts into slots",
+        "Marked every slot Scheduled, Drafted or Missing",
+        "Checked every post before scheduling it"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-11"
+}

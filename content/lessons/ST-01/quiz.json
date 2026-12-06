@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In OBS, what is a scene?",
+      "options": [
+        "One microphone",
+        "A layout made of sources",
+        "A recorded video file",
+        "Your stream key"
+      ],
+      "correct_index": 1,
+      "explanation": "A scene is a layout. Sources are the pieces inside it."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Your stream key appears on screen during a stream. What should you do?",
+      "options": [
+        "Nothing, it is public",
+        "Reset it on the platform straight away",
+        "Rename your scene",
+        "Restart OBS"
+      ],
+      "correct_index": 1,
+      "explanation": "Resetting the key makes the leaked one useless."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Before a big change, you export the scene collection and the ____.",
+      "answers": [
+        "profile",
+        "obs profile"
+      ],
+      "explanation": "The profile holds your stream and recording settings. Back up both."
+    }
+  ]
+}

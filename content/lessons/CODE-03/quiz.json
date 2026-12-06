@@ -1,0 +1,40 @@
+{
+  "lesson_id": "CODE-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does 17 % 5 give?",
+      "options": [
+        "3",
+        "2",
+        "3.4",
+        "85"
+      ],
+      "correct_index": 1,
+      "explanation": "% gives the remainder. 17 ÷ 5 is 3 with 2 left over."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does 2 + 3 * 4 print?",
+      "options": [
+        "20",
+        "14",
+        "24",
+        "9"
+      ],
+      "correct_index": 1,
+      "explanation": "Multiplication happens first: 3 * 4 = 12, then 2 + 12 = 14."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Math.____(8.9) always rounds down and gives 8.",
+      "answers": [
+        "floor"
+      ],
+      "explanation": "Math.floor always rounds down. Math.round goes to the nearest whole number."
+    }
+  ]
+}

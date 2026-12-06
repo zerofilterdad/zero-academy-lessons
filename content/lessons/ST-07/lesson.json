@@ -1,0 +1,63 @@
+{
+  "id": "ST-07",
+  "course_id": "ST",
+  "title": "Make vertical clips with captions",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "A free video editor",
+    "Optional: the Aitum Vertical plugin for OBS"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-06"
+  ],
+  "objectives": [
+    "Plan a 9:16 layout.",
+    "Write accurate, readable captions.",
+    "Respect footage and music rights."
+  ],
+  "glossary": [
+    {
+      "term": "Aspect ratio",
+      "meaning": "The shape of a video, written width:height, such as 16:9 or 9:16."
+    },
+    {
+      "term": "Safe zone",
+      "meaning": "The part of the screen not covered by app buttons and text."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "YouTube Help: Fair use and copyright",
+      "url": "https://support.google.com/youtube/answer/9783148"
+    },
+    {
+      "title": "OBS Studio Knowledge Base",
+      "url": "https://obsproject.com/kb/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "vertical",
+      "title": "Turn one clip into a vertical short",
+      "checklist": [
+        "Exported at 1080 × 1920 (9:16)",
+        "The important action is visible on a phone",
+        "Captions checked word by word",
+        "Nothing important is hidden under the app buttons",
+        "No music or footage I lack the rights to"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-08"
+}

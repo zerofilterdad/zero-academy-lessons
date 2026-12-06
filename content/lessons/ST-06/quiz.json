@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "How should a clip start?",
+      "options": [
+        "With a long intro",
+        "At the action, or one beat before it",
+        "With a logo animation",
+        "With a black screen"
+      ],
+      "correct_index": 1,
+      "explanation": "The first seconds decide whether people stay."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Your channel data shows longer clips do better for you, but an article says shorter is better. What do you follow?",
+      "options": [
+        "The article",
+        "Your channel's numbers",
+        "Whatever is easier",
+        "Neither"
+      ],
+      "correct_index": 1,
+      "explanation": "Your own audience's numbers beat general advice."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The first seconds of a clip that make people keep watching are called the ____.",
+      "answers": [
+        "hook",
+        "the hook"
+      ],
+      "explanation": "A strong hook is the most important part of a clip."
+    }
+  ]
+}

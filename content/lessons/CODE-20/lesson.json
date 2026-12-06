@@ -1,0 +1,47 @@
+{
+  "id": "CODE-20",
+  "course_id": "CODE",
+  "title": "Level 20: Boss level 2: build a chat bot",
+  "difficulty": "Advanced",
+  "minutes": 45,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-19"
+  ],
+  "objectives": [
+    "Split a big problem into helper functions.",
+    "Keep state in an object between messages.",
+    "Handle edge cases such as bad commands and empty input."
+  ],
+  "glossary": [
+    {
+      "term": "State",
+      "meaning": "Data a program remembers while it runs, like each user's points."
+    },
+    {
+      "term": "Parser",
+      "meaning": "Code that reads text and turns it into structured data."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Object.keys()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys"
+    },
+    {
+      "title": "MDN: JavaScript Guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": null
+}

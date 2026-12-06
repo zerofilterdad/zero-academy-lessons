@@ -1,0 +1,41 @@
+{
+  "lesson_id": "CODE-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the difference between = and ===?",
+      "options": [
+        "There is none",
+        "= stores a value, === compares two values",
+        "= compares, === stores",
+        "=== is for text only"
+      ],
+      "correct_index": 1,
+      "explanation": "One = puts a value in a variable. === asks whether two values are equal."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "When is (a && b) true?",
+      "options": [
+        "When a is true",
+        "When either is true",
+        "Only when both are true",
+        "Never"
+      ],
+      "correct_index": 2,
+      "explanation": "&& means AND: both sides must be true."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A value that can only be true or false is called a ____.",
+      "answers": [
+        "boolean",
+        "bool"
+      ],
+      "explanation": "true and false are booleans."
+    }
+  ]
+}

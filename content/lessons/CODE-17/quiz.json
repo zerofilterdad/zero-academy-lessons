@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-17",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "const add5 = makeAdder(5); where makeAdder(n) returns x => x + n. What is add5(2)?",
+      "options": [
+        "5",
+        "7",
+        "10",
+        "A function"
+      ],
+      "correct_index": 1,
+      "explanation": "add5 remembers n = 5, so add5(2) is 2 + 5."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is a closure?",
+      "options": [
+        "A function that remembers variables from where it was made",
+        "A way to end a loop",
+        "A closing bracket",
+        "An error"
+      ],
+      "correct_index": 0,
+      "explanation": "The returned function keeps access to the variables around it."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A function you pass into another function, like the one inside map, is called a ____.",
+      "answers": [
+        "callback",
+        "callback function",
+        "call back"
+      ],
+      "explanation": "map, filter and sort all take callbacks."
+    }
+  ]
+}

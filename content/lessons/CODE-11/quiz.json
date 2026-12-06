@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-11",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does \"  gg  \".trim() give?",
+      "options": [
+        "\"  gg\"",
+        "\"gg\"",
+        "\"GG\"",
+        "2"
+      ],
+      "correct_index": 1,
+      "explanation": "trim removes the spaces from both ends."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "If name is \"Sam\", what does `Hi ${name}!` (with backticks) give?",
+      "options": [
+        "Hi ${name}!",
+        "Hi Sam!",
+        "Hi name!",
+        "An error"
+      ],
+      "correct_index": 1,
+      "explanation": "Inside backticks, ${name} is replaced with the value of name."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which string method breaks text into an array of pieces?",
+      "answers": [
+        "split",
+        "split()",
+        ".split"
+      ],
+      "explanation": "split cuts the text at every separator you give it, for example a space."
+    }
+  ]
+}

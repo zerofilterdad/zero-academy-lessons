@@ -1,0 +1,40 @@
+{
+  "lesson_id": "ST-10",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does a \"Missing\" slot tell you?",
+      "options": [
+        "That slot is done",
+        "You still need to make something for it",
+        "The platform is down",
+        "Delete that platform"
+      ],
+      "correct_index": 1,
+      "explanation": "Missing slots are your to-do list."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why treat scheduling like publishing?",
+      "options": [
+        "It costs money",
+        "A scheduled post goes out by itself",
+        "It is slower",
+        "It deletes drafts"
+      ],
+      "correct_index": 1,
+      "explanation": "Once scheduled, it posts without you. Check it first."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A steady small plan beats a big plan you give ____ on.",
+      "answers": [
+        "up"
+      ],
+      "explanation": "Consistency matters more than size."
+    }
+  ]
+}

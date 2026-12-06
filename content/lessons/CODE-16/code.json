@@ -1,0 +1,100 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "greet",
+      "title": "Default greeting",
+      "prompt": "Write `greet(name)` that returns `Hi, NAME!`. If no name is given, use `friend`.",
+      "starter": "function greet(name) {\n  \n}\n",
+      "hint": "function greet(name = \"friend\") { return `Hi, ${name}!`; }",
+      "tests": [
+        {
+          "args": [],
+          "expect": "Hi, friend!"
+        },
+        {
+          "args": [
+            "Sam"
+          ],
+          "expect": "Hi, Sam!"
+        }
+      ],
+      "function": "greet"
+    },
+    {
+      "id": "total",
+      "title": "Add any amount",
+      "prompt": "Write `total(...nums)` that adds up **any number** of numbers. `total(1, 2, 3)` is 6 and `total()` is 0.",
+      "starter": "function total() {\n  \n}\n",
+      "hint": "Put ...nums in the brackets, then add up the nums array like in Level 9.",
+      "tests": [
+        {
+          "args": [
+            1,
+            2,
+            3
+          ],
+          "expect": 6
+        },
+        {
+          "args": [
+            10
+          ],
+          "expect": 10
+        },
+        {
+          "args": [],
+          "expect": 0
+        }
+      ],
+      "function": "total"
+    },
+    {
+      "id": "merge",
+      "title": "Merge settings",
+      "prompt": "Write `mergeSettings(defaults, changes)` that returns a **new** object with everything from `defaults`, where anything in `changes` replaces it.",
+      "starter": "function mergeSettings(defaults, changes) {\n  \n}\n",
+      "hint": "return { ...defaults, ...changes }; the later one wins.",
+      "tests": [
+        {
+          "args": [
+            {
+              "volume": 50,
+              "muted": false
+            },
+            {
+              "volume": 80
+            }
+          ],
+          "expect": {
+            "volume": 80,
+            "muted": false
+          }
+        },
+        {
+          "args": [
+            {
+              "scene": "Live"
+            },
+            {}
+          ],
+          "expect": {
+            "scene": "Live"
+          }
+        },
+        {
+          "args": [
+            {},
+            {
+              "theme": "dark"
+            }
+          ],
+          "expect": {
+            "theme": "dark"
+          }
+        }
+      ],
+      "function": "mergeSettings"
+    }
+  ]
+}

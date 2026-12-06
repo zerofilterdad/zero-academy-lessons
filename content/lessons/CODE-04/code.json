@@ -1,0 +1,105 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "double",
+      "title": "Double it",
+      "prompt": "Finish `double(n)` so it **returns** `n` times 2.",
+      "starter": "function double(n) {\n  // return n times 2\n}\n",
+      "hint": "Inside the braces write: return n * 2;",
+      "tests": [
+        {
+          "args": [
+            4
+          ],
+          "expect": 8
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            -3
+          ],
+          "expect": -6
+        },
+        {
+          "args": [
+            2.5
+          ],
+          "expect": 5
+        }
+      ],
+      "function": "double"
+    },
+    {
+      "id": "greet",
+      "title": "Greeter",
+      "prompt": "Finish `greet(name)` so `greet(\"Sam\")` returns `\"Hello, Sam!\"`.",
+      "starter": "function greet(name) {\n  \n}\n",
+      "hint": "return \"Hello, \" + name + \"!\"; or use a template string.",
+      "tests": [
+        {
+          "args": [
+            "Sam"
+          ],
+          "expect": "Hello, Sam!"
+        },
+        {
+          "args": [
+            "Zero"
+          ],
+          "expect": "Hello, Zero!"
+        },
+        {
+          "args": [
+            "Ava"
+          ],
+          "expect": "Hello, Ava!"
+        }
+      ],
+      "function": "greet"
+    },
+    {
+      "id": "area",
+      "title": "Rectangle area",
+      "prompt": "Write a function `rectangleArea(width, height)` that returns width times height. This time you write the whole function.",
+      "starter": "// Write rectangleArea here\n",
+      "hint": "Start with: function rectangleArea(width, height) { ... } and return width * height inside.",
+      "tests": [
+        {
+          "args": [
+            3,
+            4
+          ],
+          "expect": 12
+        },
+        {
+          "args": [
+            10,
+            2
+          ],
+          "expect": 20
+        },
+        {
+          "args": [
+            1,
+            1
+          ],
+          "expect": 1
+        },
+        {
+          "args": [
+            0,
+            5
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "rectangleArea"
+    }
+  ]
+}

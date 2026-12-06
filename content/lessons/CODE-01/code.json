@@ -1,0 +1,41 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "hello",
+      "title": "Say hello",
+      "prompt": "Print exactly this line:\n\n```\nHello, world!\n```",
+      "starter": "// Type your code below this line\n",
+      "hint": "Use console.log(\"...\") with the exact words, comma and exclamation mark.",
+      "tests": [
+        {
+          "output": "Hello, world!"
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "title": "Three lines",
+      "prompt": "Print these three words, each on its own line:\n\n```\nReady\nSet\nGo!\n```",
+      "starter": "// One console.log for each line\n",
+      "hint": "Every console.log prints a new line. You need three of them.",
+      "tests": [
+        {
+          "output": "Ready\nSet\nGo!"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Let the computer do the math",
+      "prompt": "Make the computer work out **7 + 5** and print the answer. Do not type the answer yourself.",
+      "starter": "// Print the result of 7 + 5\n",
+      "hint": "Numbers go inside the brackets without quote marks: console.log(7 + 5).",
+      "tests": [
+        {
+          "output": "12"
+        }
+      ]
+    }
+  ]
+}

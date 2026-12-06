@@ -1,0 +1,98 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "sum",
+      "title": "Fix: adding up",
+      "prompt": "This function should add every whole number from 1 to n. `sumTo(3)` should be 1 + 2 + 3 = 6, but it gives 3. Find and fix the bug.",
+      "starter": "// sumTo(3) should be 6, but it gives 3. Fix the bug.\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 1; i < n; i++) {\n    total += i;\n  }\n  return total;\n}\n",
+      "hint": "This is an off-by-one bug. Should the loop include n itself?",
+      "tests": [
+        {
+          "args": [
+            3
+          ],
+          "expect": 6
+        },
+        {
+          "args": [
+            1
+          ],
+          "expect": 1
+        },
+        {
+          "args": [
+            10
+          ],
+          "expect": 55
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "sumTo"
+    },
+    {
+      "id": "age",
+      "title": "Fix: who can join",
+      "prompt": "Viewers aged **13 or older** can join. `canJoin(age)` should return `true` or `false`, but 13-year-olds are being turned away. Fix it.",
+      "starter": "// Viewers aged 13 or older can join. Fix the bug.\nfunction canJoin(age) {\n  return age > 13;\n}\n",
+      "hint": "\"13 or older\" includes 13. Which comparison includes the number itself?",
+      "tests": [
+        {
+          "args": [
+            13
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            12
+          ],
+          "expect": false
+        },
+        {
+          "args": [
+            30
+          ],
+          "expect": true
+        }
+      ],
+      "function": "canJoin"
+    },
+    {
+      "id": "count",
+      "title": "Fix: counting words",
+      "prompt": "`countWord(text, word)` should count how many times `word` appears in `text`, **ignoring capital letters**. Run the tests first and read the error.",
+      "starter": "// Count how many times word appears in text, ignoring capital letters.\n// There are two bugs. Run the tests and read the error first.\nfunction countWord(text, word) {\n  const words = text.split(\" \");\n  let count = 0;\n  for (const w of words) {\n    if (w = word) count++;\n  }\n  return count;\n}\n",
+      "hint": "Bug 1: = changes a value, === compares. Bug 2: compare w.toLowerCase() with word.toLowerCase().",
+      "tests": [
+        {
+          "args": [
+            "GG gg wp GG",
+            "gg"
+          ],
+          "expect": 3
+        },
+        {
+          "args": [
+            "hello there",
+            "bye"
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            "Hype hype HYPE",
+            "HYPE"
+          ],
+          "expect": 3
+        }
+      ],
+      "function": "countWord"
+    }
+  ]
+}

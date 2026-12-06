@@ -1,0 +1,47 @@
+{
+  "id": "CODE-17",
+  "course_id": "CODE",
+  "title": "Level 17: Functions that make functions",
+  "difficulty": "Advanced",
+  "minutes": 30,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-16"
+  ],
+  "objectives": [
+    "Treat functions as values.",
+    "Return a function from a function.",
+    "Use closures to keep private state."
+  ],
+  "glossary": [
+    {
+      "term": "Closure",
+      "meaning": "A function together with the variables it remembers from where it was made."
+    },
+    {
+      "term": "Higher-order function",
+      "meaning": "A function that takes or returns another function."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Closures",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures"
+    },
+    {
+      "title": "MDN: Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-18"
+}

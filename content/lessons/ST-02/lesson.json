@@ -1,0 +1,63 @@
+{
+  "id": "ST-02",
+  "course_id": "ST",
+  "title": "Make your audio clear",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer with a microphone",
+  "software": [
+    "OBS Studio (free, from obsproject.com)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-01"
+  ],
+  "objectives": [
+    "Set safe audio levels with the mixer.",
+    "Use microphone filters in a sensible order.",
+    "Check audio by recording and listening back."
+  ],
+  "glossary": [
+    {
+      "term": "Clipping",
+      "meaning": "Distortion when sound is louder than the maximum level."
+    },
+    {
+      "term": "Filter",
+      "meaning": "An effect added to a source in OBS, such as noise suppression."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Only trusting the meters",
+      "remedy": "Always listen to a test recording with headphones."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Studio Knowledge Base",
+      "url": "https://obsproject.com/kb/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "audio",
+      "title": "Set and test your audio",
+      "checklist": [
+        "Voice peaks in the yellow and never hits red",
+        "Game is clearly quieter than my voice",
+        "Added Noise Suppression and a Limiter to the microphone",
+        "Recorded a 1-minute test and listened back with headphones",
+        "Fixed anything that sounded wrong and tested again"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-03"
+}

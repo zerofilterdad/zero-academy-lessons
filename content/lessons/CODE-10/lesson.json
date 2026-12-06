@@ -1,0 +1,43 @@
+{
+  "id": "CODE-10",
+  "course_id": "CODE",
+  "title": "Level 10: Boss level: stream stats",
+  "difficulty": "Intermediate",
+  "minutes": 40,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-09"
+  ],
+  "objectives": [
+    "Plan a solution before coding.",
+    "Combine functions, loops, arrays and objects.",
+    "Handle edge cases such as empty lists."
+  ],
+  "glossary": [
+    {
+      "term": "Edge case",
+      "meaning": "An unusual input at the limits, such as an empty list."
+    },
+    {
+      "term": "Helper function",
+      "meaning": "A small function that does one part of a bigger job."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: JavaScript Guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-11"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ST-11",
+  "course_id": "ST",
+  "title": "Review your growth with real numbers",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Any computer",
+  "software": [
+    "YouTube Studio and Twitch dashboard (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-10"
+  ],
+  "objectives": [
+    "Collect real numbers and mark the gaps.",
+    "Compare results with your own baseline.",
+    "Turn a review into More, Less and Test actions."
+  ],
+  "glossary": [
+    {
+      "term": "Baseline",
+      "meaning": "Your own normal result, used for comparison."
+    },
+    {
+      "term": "CTR",
+      "meaning": "Click-through rate: how often people who see a thumbnail click it."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "YouTube Help: Get started with YouTube Analytics",
+      "url": "https://support.google.com/youtube/answer/9002587"
+    },
+    {
+      "title": "Twitch: Broadcasting Guidelines",
+      "url": "https://help.twitch.tv/s/article/broadcasting-guidelines"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "review",
+      "title": "Do one monthly review",
+      "checklist": [
+        "Wrote down the real numbers for each platform",
+        "Marked anything not available instead of guessing",
+        "Worked out my baseline",
+        "Wrote More, Less and Test lists",
+        "Tied every item to a number"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-12"
+}

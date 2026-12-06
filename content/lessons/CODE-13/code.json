@@ -1,0 +1,76 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "save",
+      "title": "Save the settings",
+      "prompt": "Write `saveSettings(settings)` that returns the settings object as JSON text.",
+      "starter": "function saveSettings(settings) {\n  \n}\n",
+      "hint": "One line: return JSON.stringify(settings);",
+      "tests": [
+        {
+          "args": [
+            {
+              "volume": 80,
+              "muted": false
+            }
+          ],
+          "expect": "{\"volume\":80,\"muted\":false}"
+        },
+        {
+          "args": [
+            {
+              "scene": "Starting soon"
+            }
+          ],
+          "expect": "{\"scene\":\"Starting soon\"}"
+        }
+      ],
+      "function": "saveSettings"
+    },
+    {
+      "id": "volume",
+      "title": "Load the volume",
+      "prompt": "Write `getVolume(text)`. `text` is JSON like `{\"volume\":65,\"muted\":true}`. Return the volume number.",
+      "starter": "function getVolume(text) {\n  \n}\n",
+      "hint": "JSON.parse(text) gives you an object. Read .volume from it.",
+      "tests": [
+        {
+          "args": [
+            "{\"volume\":65,\"muted\":true}"
+          ],
+          "expect": 65
+        },
+        {
+          "args": [
+            "{\"muted\":false,\"volume\":0}"
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "getVolume"
+    },
+    {
+      "id": "viewers",
+      "title": "Add up saved streams",
+      "prompt": "Write `totalViewers(text)`. `text` is a JSON array of streams like `[{\"title\":\"A\",\"viewers\":5}]`. Return the total of all `viewers`.",
+      "starter": "function totalViewers(text) {\n  \n}\n",
+      "hint": "Parse it first. Then add up s.viewers with a loop or reduce, starting from 0.",
+      "tests": [
+        {
+          "args": [
+            "[{\"title\":\"A\",\"viewers\":5},{\"title\":\"B\",\"viewers\":7}]"
+          ],
+          "expect": 12
+        },
+        {
+          "args": [
+            "[]"
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "totalViewers"
+    }
+  ]
+}

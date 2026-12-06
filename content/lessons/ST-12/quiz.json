@@ -1,0 +1,40 @@
+{
+  "lesson_id": "ST-12",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "You cannot find a source for one news claim. What do you do?",
+      "options": [
+        "Keep it, it sounds right",
+        "Cut it",
+        "Say \"rumour\" and keep it",
+        "Ask chat"
+      ],
+      "correct_index": 1,
+      "explanation": "Unconfirmed claims are cut."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How should you treat a brand-new format?",
+      "options": [
+        "Replace everything that works",
+        "As a test, measured against your baseline",
+        "Never try it",
+        "Post it once and forget it"
+      ],
+      "correct_index": 1,
+      "explanation": "Test it, measure it, then decide."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A list of which clip plays under each script line is a shot ____.",
+      "answers": [
+        "list"
+      ],
+      "explanation": "A shot list makes editing fast and keeps captions matched to lines."
+    }
+  ]
+}

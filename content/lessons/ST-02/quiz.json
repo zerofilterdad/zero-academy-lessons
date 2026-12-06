@@ -1,0 +1,42 @@
+{
+  "lesson_id": "ST-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Where should your voice sit on the OBS meter when you talk normally?",
+      "options": [
+        "Always green",
+        "Mostly yellow, never red",
+        "Red is fine",
+        "It does not matter"
+      ],
+      "correct_index": 1,
+      "explanation": "Yellow is loud enough. Red distorts."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which filter stops sudden loud sounds from clipping?",
+      "options": [
+        "Noise Gate",
+        "Limiter",
+        "Color Correction",
+        "Chroma Key"
+      ],
+      "correct_index": 1,
+      "explanation": "A limiter puts a ceiling on how loud the sound can get."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Sound that is too loud and gets distorted is called ____.",
+      "answers": [
+        "clipping",
+        "clip",
+        "clipped"
+      ],
+      "explanation": "Clipping cannot be fixed after recording, so prevent it."
+    }
+  ]
+}

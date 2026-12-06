@@ -1,0 +1,151 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "sort",
+      "title": "Sort the numbers",
+      "prompt": "Write `sortNumbers(nums)` that returns the numbers from smallest to biggest.",
+      "starter": "function sortNumbers(nums) {\n  \n}\n",
+      "hint": "return nums.sort((a, b) => a - b); (a plain sort() gets 10 and 9 in the wrong order)",
+      "tests": [
+        {
+          "args": [
+            [
+              10,
+              9,
+              1,
+              100
+            ]
+          ],
+          "expect": [
+            1,
+            9,
+            10,
+            100
+          ]
+        },
+        {
+          "args": [
+            [
+              5,
+              -2,
+              0
+            ]
+          ],
+          "expect": [
+            -2,
+            0,
+            5
+          ]
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": []
+        }
+      ],
+      "function": "sortNumbers"
+    },
+    {
+      "id": "find",
+      "title": "Find a user",
+      "prompt": "Write `findUser(users, name)` that returns the user object whose `name` matches, or `null` if there is none.",
+      "starter": "function findUser(users, name) {\n  \n}\n",
+      "hint": "users.find(u => u.name === name) gives undefined when nothing matches. Add ?? null.",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "name": "sam",
+                "points": 5
+              },
+              {
+                "name": "riley",
+                "points": 9
+              }
+            ],
+            "riley"
+          ],
+          "expect": {
+            "name": "riley",
+            "points": 9
+          }
+        },
+        {
+          "args": [
+            [
+              {
+                "name": "sam",
+                "points": 5
+              }
+            ],
+            "kai"
+          ],
+          "expect": null
+        }
+      ],
+      "function": "findUser"
+    },
+    {
+      "id": "top",
+      "title": "Top three",
+      "prompt": "Write `topThree(streamers)`. Each streamer looks like `{ name, followers }`. Return an array of the **names** of the three with the most followers, most first. With fewer than three, return them all.",
+      "starter": "function topThree(streamers) {\n  \n}\n",
+      "hint": "Sort by b.followers - a.followers, then .slice(0, 3), then .map(s => s.name).",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "name": "ash",
+                "followers": 40
+              },
+              {
+                "name": "sam",
+                "followers": 900
+              },
+              {
+                "name": "kai",
+                "followers": 15
+              },
+              {
+                "name": "riley",
+                "followers": 300
+              },
+              {
+                "name": "jo",
+                "followers": 120
+              }
+            ]
+          ],
+          "expect": [
+            "sam",
+            "riley",
+            "jo"
+          ]
+        },
+        {
+          "args": [
+            [
+              {
+                "name": "ash",
+                "followers": 2
+              },
+              {
+                "name": "kai",
+                "followers": 8
+              }
+            ]
+          ],
+          "expect": [
+            "kai",
+            "ash"
+          ]
+        }
+      ],
+      "function": "topThree"
+    }
+  ]
+}

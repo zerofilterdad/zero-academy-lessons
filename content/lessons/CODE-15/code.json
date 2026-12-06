@@ -1,0 +1,108 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "safe",
+      "title": "Safe loading",
+      "prompt": "Write `safeParse(text)` that returns the parsed JSON, or `null` if the text is not valid JSON.",
+      "starter": "function safeParse(text) {\n  \n}\n",
+      "hint": "try { return JSON.parse(text); } catch (error) { return null; }",
+      "tests": [
+        {
+          "args": [
+            "{\"ok\":true}"
+          ],
+          "expect": {
+            "ok": true
+          }
+        },
+        {
+          "args": [
+            "not json"
+          ],
+          "expect": null
+        },
+        {
+          "args": [
+            "[1,2]"
+          ],
+          "expect": [
+            1,
+            2
+          ]
+        }
+      ],
+      "function": "safeParse"
+    },
+    {
+      "id": "volume",
+      "title": "Refuse bad volumes",
+      "prompt": "Write `setVolume(level)` that returns `level` if it is from 0 to 100. Otherwise it must **throw** an error with exactly this message: `Volume must be from 0 to 100`",
+      "starter": "function setVolume(level) {\n  \n}\n",
+      "hint": "if (level < 0 || level > 100) { throw new Error(\"Volume must be from 0 to 100\"); } then return level.",
+      "tests": [
+        {
+          "args": [
+            50
+          ],
+          "expect": 50
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            101
+          ],
+          "throws": "Volume must be from 0 to 100"
+        },
+        {
+          "args": [
+            -5
+          ],
+          "throws": "Volume must be from 0 to 100"
+        }
+      ],
+      "function": "setVolume"
+    },
+    {
+      "id": "valid",
+      "title": "Count good save files",
+      "prompt": "Write `countValid(texts)` that returns how many strings in the array are valid JSON.",
+      "starter": "function countValid(texts) {\n  \n}\n",
+      "hint": "Loop over texts. Inside the loop: try { JSON.parse(t); count++; } catch (error) {}",
+      "tests": [
+        {
+          "args": [
+            [
+              "{\"a\":1}",
+              "oops",
+              "[]",
+              "{bad}"
+            ]
+          ],
+          "expect": 2
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            [
+              "1",
+              "\"hi\""
+            ]
+          ],
+          "expect": 2
+        }
+      ],
+      "function": "countValid"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "lesson_id": "CODE-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does console.log(\"Hi\") do?",
+      "options": [
+        "Saves a file called Hi",
+        "Prints Hi on the screen",
+        "Deletes the word Hi",
+        "Opens a website"
+      ],
+      "correct_index": 1,
+      "explanation": "console.log prints whatever is inside its brackets."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Text in JavaScript must go inside ____ marks.",
+      "answers": [
+        "quote",
+        "quotes",
+        "quotation",
+        "quotation marks",
+        "quote marks"
+      ],
+      "explanation": "Text such as \"Hello\" is a string, and strings go inside quote marks."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which line prints Hi?",
+      "options": [
+        "console.log(Hi)",
+        "console.log(\"Hi\")",
+        "Console.Log(\"Hi\")",
+        "print \"Hi\""
+      ],
+      "correct_index": 1,
+      "explanation": "Text needs quote marks, and JavaScript cares about capital letters, so only console.log(\"Hi\") works."
+    }
+  ]
+}

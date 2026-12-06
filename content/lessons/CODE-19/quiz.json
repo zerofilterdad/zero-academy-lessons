@@ -1,0 +1,40 @@
+{
+  "lesson_id": "CODE-19",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which keyword pauses an async function until a promise is finished?",
+      "options": [
+        "wait",
+        "await",
+        "then",
+        "pause"
+      ],
+      "correct_index": 1,
+      "explanation": "await waits for the promise and gives you its value."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does an async function always return?",
+      "options": [
+        "A number",
+        "A promise",
+        "undefined",
+        "A string"
+      ],
+      "correct_index": 1,
+      "explanation": "Even return 5 inside an async function gives a promise of 5."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To use await inside a function, the function must be marked ____.",
+      "answers": [
+        "async"
+      ],
+      "explanation": "async function name() { ... }"
+    }
+  ]
+}

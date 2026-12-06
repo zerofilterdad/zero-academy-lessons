@@ -1,0 +1,113 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "make",
+      "title": "Make a gamer",
+      "prompt": "Write `makeGamer(name, level)` that returns an object with `name`, `level`, and `online` set to `false`.",
+      "starter": "function makeGamer(name, level) {\n  return {\n    \n  };\n}\n",
+      "hint": "Inside the braces: name: name, level: level, online: false",
+      "tests": [
+        {
+          "args": [
+            "Ace",
+            3
+          ],
+          "expect": {
+            "name": "Ace",
+            "level": 3,
+            "online": false
+          }
+        },
+        {
+          "args": [
+            "Nova",
+            10
+          ],
+          "expect": {
+            "name": "Nova",
+            "level": 10,
+            "online": false
+          }
+        }
+      ],
+      "function": "makeGamer"
+    },
+    {
+      "id": "levelup",
+      "title": "Level up",
+      "prompt": "Write `levelUp(player)` that adds 1 to the player's `level` and returns the player.",
+      "starter": "function levelUp(player) {\n  \n}\n",
+      "hint": "player.level = player.level + 1; then return player;",
+      "tests": [
+        {
+          "args": [
+            {
+              "name": "Ace",
+              "level": 3
+            }
+          ],
+          "expect": {
+            "name": "Ace",
+            "level": 4
+          }
+        },
+        {
+          "args": [
+            {
+              "name": "Nova",
+              "level": 0
+            }
+          ],
+          "expect": {
+            "name": "Nova",
+            "level": 1
+          }
+        }
+      ],
+      "function": "levelUp"
+    },
+    {
+      "id": "viewers",
+      "title": "Total viewers",
+      "prompt": "Write `totalViewers(streams)` that adds up the `viewers` of every stream object in the array. An empty array gives 0.",
+      "starter": "function totalViewers(streams) {\n  \n}\n",
+      "hint": "Start total at 0, loop with for (const s of streams), and add s.viewers each time.",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "title": "a",
+                "viewers": 10
+              },
+              {
+                "title": "b",
+                "viewers": 25
+              }
+            ]
+          ],
+          "expect": 35
+        },
+        {
+          "args": [
+            [
+              {
+                "title": "solo",
+                "viewers": 4
+              }
+            ]
+          ],
+          "expect": 4
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "totalViewers"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CODE-14",
+  "course_id": "CODE",
+  "title": "Level 14: Sorting and searching",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-13"
+  ],
+  "objectives": [
+    "Sort numbers and objects with a compare function.",
+    "Find an item with find.",
+    "Test a whole array with some and every."
+  ],
+  "glossary": [
+    {
+      "term": "Compare function",
+      "meaning": "A function that tells sort which of two items goes first."
+    },
+    {
+      "term": "null",
+      "meaning": "A value that means \"nothing here on purpose\"."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Array.prototype.sort()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort"
+    },
+    {
+      "title": "MDN: Array.prototype.find()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-15"
+}

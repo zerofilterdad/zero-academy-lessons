@@ -1,0 +1,127 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "squares",
+      "title": "Squares",
+      "prompt": "Write `squares(nums)` that uses `map` to return each number multiplied by itself.",
+      "starter": "function squares(nums) {\n  \n}\n",
+      "hint": "return nums.map(n => n * n);",
+      "tests": [
+        {
+          "args": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "expect": [
+            1,
+            4,
+            9
+          ]
+        },
+        {
+          "args": [
+            [
+              -4,
+              10
+            ]
+          ],
+          "expect": [
+            16,
+            100
+          ]
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": []
+        }
+      ],
+      "function": "squares"
+    },
+    {
+      "id": "passing",
+      "title": "Who passed?",
+      "prompt": "Write `passing(scores)` that uses `filter` to return only scores of 50 or more.",
+      "starter": "function passing(scores) {\n  \n}\n",
+      "hint": "return scores.filter(s => s >= 50);",
+      "tests": [
+        {
+          "args": [
+            [
+              30,
+              50,
+              90,
+              49
+            ]
+          ],
+          "expect": [
+            50,
+            90
+          ]
+        },
+        {
+          "args": [
+            [
+              10,
+              20
+            ]
+          ],
+          "expect": []
+        },
+        {
+          "args": [
+            [
+              100
+            ]
+          ],
+          "expect": [
+            100
+          ]
+        }
+      ],
+      "function": "passing"
+    },
+    {
+      "id": "title",
+      "title": "Longest title",
+      "prompt": "Write `longestTitle(titles)` that returns the longest string. If two are equally long, return the one that comes first.",
+      "starter": "function longestTitle(titles) {\n  \n}\n",
+      "hint": "reduce can keep the best so far: titles.reduce((best, t) => t.length > best.length ? t : best). Using > (not >=) keeps the first one on a tie.",
+      "tests": [
+        {
+          "args": [
+            [
+              "Hi",
+              "Speedrun night",
+              "Q&A"
+            ]
+          ],
+          "expect": "Speedrun night"
+        },
+        {
+          "args": [
+            [
+              "ab",
+              "cd"
+            ]
+          ],
+          "expect": "ab"
+        },
+        {
+          "args": [
+            [
+              "solo"
+            ]
+          ],
+          "expect": "solo"
+        }
+      ],
+      "function": "longestTitle"
+    }
+  ]
+}

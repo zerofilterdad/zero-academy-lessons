@@ -1,0 +1,41 @@
+{
+  "lesson_id": "CODE-15",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Code inside try throws an error. Which block runs next?",
+      "options": [
+        "catch",
+        "else",
+        "return",
+        "The next try"
+      ],
+      "correct_index": 0,
+      "explanation": "catch runs when something inside try throws."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How do you create and raise your own error?",
+      "options": [
+        "return Error(\"Too big\")",
+        "throw new Error(\"Too big\")",
+        "console.error(\"Too big\")",
+        "catch(\"Too big\")"
+      ],
+      "correct_index": 1,
+      "explanation": "throw new Error(\"...\") stops the function and sends the error to whoever called it."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The keyword that starts a block of code that might fail is ____.",
+      "answers": [
+        "try",
+        "try {}"
+      ],
+      "explanation": "try { ... } catch (error) { ... }"
+    }
+  ]
+}

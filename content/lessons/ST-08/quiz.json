@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-08",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What must the first YouTube chapter timestamp be?",
+      "options": [
+        "0:10",
+        "0:00",
+        "1:00",
+        "Any time"
+      ],
+      "correct_index": 1,
+      "explanation": "Chapters need a first timestamp of 0:00."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What should you read before writing a title and description?",
+      "options": [
+        "Other people's titles only",
+        "The video's transcript or your notes",
+        "Nothing",
+        "The comments"
+      ],
+      "correct_index": 1,
+      "explanation": "The packaging must match what is really in the video."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To get chapters, a video needs at least ____ timestamps.",
+      "answers": [
+        "3",
+        "three"
+      ],
+      "explanation": "At least three timestamps, each at least 10 seconds apart."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "parse",
+      "title": "Read a command",
+      "prompt": "Write `parseCommand(text)`. If the text (ignoring spaces at the ends) starts with `!`, return `{ command, args }`: the word after `!` in lower case, and an array of the other words. Words can be separated by several spaces. If it is not a command, return `null`.",
+      "starter": "function parseCommand(text) {\n  \n}\n",
+      "hint": "Split into words (remove empty ones). If the first word starts with \"!\", the command is words[0].slice(1).toLowerCase() and args is words.slice(1).",
+      "tests": [
+        {
+          "args": [
+            "!so PixelPal"
+          ],
+          "expect": {
+            "command": "so",
+            "args": [
+              "PixelPal"
+            ]
+          }
+        },
+        {
+          "args": [
+            "  !GIVE   sam  5 "
+          ],
+          "expect": {
+            "command": "give",
+            "args": [
+              "sam",
+              "5"
+            ]
+          }
+        },
+        {
+          "args": [
+            "!points"
+          ],
+          "expect": {
+            "command": "points",
+            "args": []
+          }
+        },
+        {
+          "args": [
+            "hello chat"
+          ],
+          "expect": null
+        }
+      ],
+      "function": "parseCommand"
+    },
+    {
+      "id": "top",
+      "title": "Top chatters",
+      "prompt": "Write `topChatters(messages, n)`. Each message looks like `{ user, text }`. Return the names of the `n` users who sent the most messages, most first. If two users sent the same number, put them in alphabetical order.",
+      "starter": "function topChatters(messages, n) {\n  \n}\n",
+      "hint": "Count messages per user in an object. Sort Object.keys(counts) with (a, b) => counts[b] - counts[a] || a.localeCompare(b), then slice(0, n).",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "user": "sam",
+                "text": "hi"
+              },
+              {
+                "user": "riley",
+                "text": "yo"
+              },
+              {
+                "user": "kai",
+                "text": "gg"
+              },
+              {
+                "user": "sam",
+                "text": "lol"
+              },
+              {
+                "user": "ash",
+                "text": "hey"
+              },
+              {
+                "user": "riley",
+                "text": "nice"
+              },
+              {
+                "user": "kai",
+                "text": "wp"
+              },
+              {
+                "user": "sam",
+                "text": "bye"
+              }
+            ],
+            2
+          ],
+          "expect": [
+            "sam",
+            "kai"
+          ]
+        },
+        {
+          "args": [
+            [
+              {
+                "user": "sam",
+                "text": "a"
+              },
+              {
+                "user": "ash",
+                "text": "b"
+              },
+              {
+                "user": "sam",
+                "text": "c"
+              }
+            ],
+            10
+          ],
+          "expect": [
+            "sam",
+            "ash"
+          ]
+        },
+        {
+          "args": [
+            [],
+            3
+          ],
+          "expect": []
+        }
+      ],
+      "function": "topChatters"
+    },
+    {
+      "id": "bot",
+      "title": "The points bot",
+      "prompt": "Write `pointsBot(messages)` that returns an array of the bot's replies, in order. Each message looks like `{ user, text }`.\n\n1. Every message first earns its sender 1 point.\n2. `!points` replies `USER has N points`.\n3. `!give NAME AMOUNT` moves AMOUNT points from the sender to NAME and replies `USER gave AMOUNT points to NAME`. If the sender has fewer points than AMOUNT, nothing moves and the reply is `USER does not have enough points`. If NAME is missing, or AMOUNT is not a whole number above 0, reply `Usage: !give name amount`.\n4. Any other command replies `Unknown command: !COMMAND` (the command in lower case).\n5. Messages that are not commands get no reply.",
+      "starter": "// Copy your parseCommand from challenge 1 here and use it.\n\nfunction pointsBot(messages) {\n  \n}\n",
+      "hint": "Loop over the messages. Add the point first, then const cmd = parseCommand(text); skip if null. Use if / else if for \"points\" and \"give\". Number(\"lots\") is NaN, and Number.isInteger(NaN) is false.",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "user": "sam",
+                "text": "hi chat"
+              },
+              {
+                "user": "sam",
+                "text": "!points"
+              },
+              {
+                "user": "riley",
+                "text": "!give sam 5"
+              },
+              {
+                "user": "sam",
+                "text": "!give riley 2"
+              },
+              {
+                "user": "riley",
+                "text": "!points"
+              },
+              {
+                "user": "kai",
+                "text": "!Dance"
+              }
+            ]
+          ],
+          "expect": [
+            "sam has 2 points",
+            "riley does not have enough points",
+            "sam gave 2 points to riley",
+            "riley has 4 points",
+            "Unknown command: !dance"
+          ]
+        },
+        {
+          "args": [
+            [
+              {
+                "user": "ash",
+                "text": "!give sam lots"
+              },
+              {
+                "user": "ash",
+                "text": "!give"
+              },
+              {
+                "user": "ash",
+                "text": "!give sam 0"
+              }
+            ]
+          ],
+          "expect": [
+            "Usage: !give name amount",
+            "Usage: !give name amount",
+            "Usage: !give name amount"
+          ]
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": []
+        }
+      ],
+      "function": "pointsBot"
+    }
+  ]
+}

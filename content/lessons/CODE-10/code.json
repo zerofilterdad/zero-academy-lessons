@@ -1,0 +1,139 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "avg",
+      "title": "Average viewers",
+      "prompt": "Write `averageViewers(streams)` that returns the average `viewers`, rounded to the nearest whole number. An empty list returns 0.",
+      "starter": "function averageViewers(streams) {\n  \n}\n",
+      "hint": "Return 0 if streams.length is 0. Otherwise total the viewers, divide by the length and use Math.round.",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "viewers": 10
+              },
+              {
+                "viewers": 20
+              },
+              {
+                "viewers": 31
+              }
+            ]
+          ],
+          "expect": 20
+        },
+        {
+          "args": [
+            [
+              {
+                "viewers": 7
+              }
+            ]
+          ],
+          "expect": 7
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": 0,
+          "hint": "Check for an empty list first, before dividing."
+        }
+      ],
+      "function": "averageViewers"
+    },
+    {
+      "id": "best",
+      "title": "Best stream",
+      "prompt": "Write `bestStream(streams)` that returns the `title` of the stream with the most viewers. An empty list returns `null`.",
+      "starter": "function bestStream(streams) {\n  \n}\n",
+      "hint": "Like largest() in Level 7, but compare s.viewers and return best.title at the end. Handle the empty list first.",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "title": "Build",
+                "viewers": 12
+              },
+              {
+                "title": "Speedrun",
+                "viewers": 30
+              },
+              {
+                "title": "Chat",
+                "viewers": 9
+              }
+            ]
+          ],
+          "expect": "Speedrun"
+        },
+        {
+          "args": [
+            [
+              {
+                "title": "Only",
+                "viewers": 1
+              }
+            ]
+          ],
+          "expect": "Only"
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": null
+        }
+      ],
+      "function": "bestStream"
+    },
+    {
+      "id": "report",
+      "title": "Full stream report",
+      "prompt": "Write `streamReport(streams)` that returns an object `{ count, total, average, best }`: how many streams, total viewers, rounded average viewers, and the best title. For an empty list return `{ count: 0, total: 0, average: 0, best: null }`.",
+      "starter": "// You can copy your functions from the last two challenges here and reuse them.\n\nfunction streamReport(streams) {\n  \n}\n",
+      "hint": "Build each value on its own line (count, total, average, best), then return { count: count, total: total, average: average, best: best }.",
+      "tests": [
+        {
+          "args": [
+            [
+              {
+                "title": "Minecraft build",
+                "viewers": 12
+              },
+              {
+                "title": "Speedrun",
+                "viewers": 30
+              },
+              {
+                "title": "Chill chat",
+                "viewers": 9
+              }
+            ]
+          ],
+          "expect": {
+            "count": 3,
+            "total": 51,
+            "average": 17,
+            "best": "Speedrun"
+          }
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": {
+            "count": 0,
+            "total": 0,
+            "average": 0,
+            "best": null
+          }
+        }
+      ],
+      "function": "streamReport"
+    }
+  ]
+}

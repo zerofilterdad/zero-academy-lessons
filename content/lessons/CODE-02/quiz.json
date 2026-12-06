@@ -1,0 +1,40 @@
+{
+  "lesson_id": "CODE-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does this print?  let a = 2;  a = a + 3;  console.log(a);",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "a + 3"
+      ],
+      "correct_index": 2,
+      "explanation": "a starts at 2. The second line replaces it with 2 + 3, so 5 is printed."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Use ____ to make a variable whose value will never change.",
+      "answers": [
+        "const"
+      ],
+      "explanation": "const makes a variable that cannot be given a new value. let allows changes."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does // do at the start of a line?",
+      "options": [
+        "Divides two numbers",
+        "Makes a comment the computer ignores",
+        "Prints the line twice",
+        "Ends the program"
+      ],
+      "correct_index": 1,
+      "explanation": "Comments are notes for people. The computer skips them."
+    }
+  ]
+}

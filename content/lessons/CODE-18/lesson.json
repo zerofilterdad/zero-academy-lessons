@@ -1,0 +1,47 @@
+{
+  "id": "CODE-18",
+  "course_id": "CODE",
+  "title": "Level 18: Classes: build your own objects",
+  "difficulty": "Advanced",
+  "minutes": 30,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-17"
+  ],
+  "objectives": [
+    "Write a class with a constructor and methods.",
+    "Build objects with new and use this.",
+    "Extend a class and call super."
+  ],
+  "glossary": [
+    {
+      "term": "Class",
+      "meaning": "A blueprint for making objects of the same kind."
+    },
+    {
+      "term": "Instance",
+      "meaning": "One object built from a class."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+    },
+    {
+      "title": "MDN: Using classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-19"
+}

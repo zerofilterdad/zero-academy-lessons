@@ -1,0 +1,56 @@
+{
+  "id": "ST-06",
+  "course_id": "ST",
+  "title": "Find and cut a great clip",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "A free video editor, such as DaVinci Resolve or CapCut"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Open a clip with a strong hook.",
+    "Tighten pacing and end on the payoff.",
+    "Run a four-point quality check."
+  ],
+  "glossary": [
+    {
+      "term": "Hook",
+      "meaning": "The opening seconds that grab attention."
+    },
+    {
+      "term": "Payoff",
+      "meaning": "The moment the clip builds up to."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "YouTube Help: Fair use and copyright",
+      "url": "https://support.google.com/youtube/answer/9783148"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "clip",
+      "title": "Make one clip from a marked moment",
+      "checklist": [
+        "Picked a moment from my stream notes",
+        "The clip starts at the action",
+        "Cut pauses and dead time",
+        "It ends right after the payoff",
+        "Passed the audio, captions, framing and ending checks"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-07"
+}

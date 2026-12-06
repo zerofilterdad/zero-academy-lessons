@@ -1,0 +1,41 @@
+{
+  "lesson_id": "CODE-20",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the best first step for a big programming problem?",
+      "options": [
+        "Type everything in one long function",
+        "Break it into small helper functions",
+        "Copy code until it works",
+        "Skip the edge cases"
+      ],
+      "correct_index": 1,
+      "explanation": "Small helpers are easier to write, test and fix."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which of these is an edge case for a chat bot?",
+      "options": [
+        "A normal message",
+        "A message that is only spaces",
+        "A user name",
+        "A command that works"
+      ],
+      "correct_index": 1,
+      "explanation": "Edge cases are unusual inputs at the limits."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To get all the keys of an object as an array, use Object.____(obj).",
+      "answers": [
+        "keys",
+        "keys()"
+      ],
+      "explanation": "Object.keys({ a: 1, b: 2 }) gives [\"a\", \"b\"]."
+    }
+  ]
+}

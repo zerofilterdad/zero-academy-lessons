@@ -1,0 +1,70 @@
+{
+  "id": "ST-01",
+  "course_id": "ST",
+  "title": "Set up OBS Studio and protect your setup",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free, from obsproject.com)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Install OBS safely and run the Auto-Configuration Wizard.",
+    "Build scenes from sources.",
+    "Back up and restore your setup.",
+    "Protect your stream key."
+  ],
+  "glossary": [
+    {
+      "term": "Scene",
+      "meaning": "A layout of sources, like \"Gameplay\" or \"Starting soon\"."
+    },
+    {
+      "term": "Source",
+      "meaning": "One item in a scene: a game, camera, image, text or microphone."
+    },
+    {
+      "term": "Stream key",
+      "meaning": "A secret code that lets OBS stream to your channel."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Changing settings mid-stream",
+      "remedy": "Make changes off-air, after a backup, and test them first."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Studio Quick Start Guide",
+      "url": "https://obsproject.com/kb/quick-start-guide"
+    },
+    {
+      "title": "OBS Studio Knowledge Base",
+      "url": "https://obsproject.com/kb/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "setup",
+      "title": "Build two scenes and back them up",
+      "checklist": [
+        "Installed OBS from obsproject.com",
+        "Made a \"Starting soon\" scene and a \"Gameplay\" scene",
+        "Exported the scene collection to a dated backup folder",
+        "Exported the profile to the same folder",
+        "Checked that no screenshot or recording shows the stream key"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-02"
+}

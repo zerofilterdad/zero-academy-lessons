@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does [1, 2, 3].map(n => n + 1) give?",
+      "options": [
+        "[1, 2, 3]",
+        "[2, 3, 4]",
+        "6",
+        "[1, 2, 3, 4]"
+      ],
+      "correct_index": 1,
+      "explanation": "map runs n + 1 on every item: 2, 3, 4."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does [4, 9, 12].filter(n => n > 5) give?",
+      "options": [
+        "[4]",
+        "[9, 12]",
+        "true",
+        "[4, 9, 12]"
+      ],
+      "correct_index": 1,
+      "explanation": "filter keeps the items where the test is true: 9 and 12."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which array method turns a whole list into a single value, like a total?",
+      "answers": [
+        "reduce",
+        "reduce()",
+        ".reduce"
+      ],
+      "explanation": "reduce combines all items into one value."
+    }
+  ]
+}

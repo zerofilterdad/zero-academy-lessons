@@ -1,0 +1,85 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "welcome",
+      "title": "Welcome message",
+      "prompt": "Write `welcome(name, number)` that returns exactly `Welcome, NAME! You are follower #NUMBER.` Use a template literal.",
+      "starter": "function welcome(name, number) {\n  \n}\n",
+      "hint": "return `Welcome, ${name}! You are follower #${number}.`; (watch the comma, the ! and the full stop)",
+      "tests": [
+        {
+          "args": [
+            "Sam",
+            12
+          ],
+          "expect": "Welcome, Sam! You are follower #12."
+        },
+        {
+          "args": [
+            "Riley",
+            1
+          ],
+          "expect": "Welcome, Riley! You are follower #1."
+        }
+      ],
+      "function": "welcome"
+    },
+    {
+      "id": "initials",
+      "title": "Initials",
+      "prompt": "Write `initials(name)` that returns the first letter of every word, in capitals. Extra spaces must not cause problems: `initials(\"  ada   lovelace \")` is `\"AL\"`.",
+      "starter": "function initials(name) {\n  \n}\n",
+      "hint": "split(\" \") into words, filter out the empty ones, map each word to w[0].toUpperCase(), then join(\"\").",
+      "tests": [
+        {
+          "args": [
+            "Zero Filter Dad"
+          ],
+          "expect": "ZFD"
+        },
+        {
+          "args": [
+            "ada lovelace"
+          ],
+          "expect": "AL"
+        },
+        {
+          "args": [
+            "  extra   spaces here "
+          ],
+          "expect": "ESH"
+        }
+      ],
+      "function": "initials"
+    },
+    {
+      "id": "slug",
+      "title": "Make a web address",
+      "prompt": "Write `slugify(title)` that turns a title into a web-address style \"slug\": trimmed, lower case, words joined by single dashes. `slugify(\"  Late Night Stream \")` is `\"late-night-stream\"`.",
+      "starter": "function slugify(title) {\n  \n}\n",
+      "hint": "toLowerCase(), split(\" \"), filter out empty strings, join(\"-\").",
+      "tests": [
+        {
+          "args": [
+            "  Late Night Stream "
+          ],
+          "expect": "late-night-stream"
+        },
+        {
+          "args": [
+            "Minecraft   Build Day"
+          ],
+          "expect": "minecraft-build-day"
+        },
+        {
+          "args": [
+            "solo"
+          ],
+          "expect": "solo"
+        }
+      ],
+      "function": "slugify"
+    }
+  ]
+}

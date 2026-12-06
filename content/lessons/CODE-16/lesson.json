@@ -1,0 +1,51 @@
+{
+  "id": "CODE-16",
+  "course_id": "CODE",
+  "title": "Level 16: Modern shortcuts: defaults, spread and destructuring",
+  "difficulty": "Advanced",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-15"
+  ],
+  "objectives": [
+    "Give parameters default values.",
+    "Collect arguments with rest and copy with spread.",
+    "Unpack objects and arrays with destructuring."
+  ],
+  "glossary": [
+    {
+      "term": "Spread",
+      "meaning": "... in front of an array or object, which copies its items out."
+    },
+    {
+      "term": "Destructuring",
+      "meaning": "Unpacking values from an object or array into variables."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Default parameters",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters"
+    },
+    {
+      "title": "MDN: Spread syntax",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax"
+    },
+    {
+      "title": "MDN: Destructuring",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-17"
+}

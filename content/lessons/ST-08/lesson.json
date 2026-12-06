@@ -1,0 +1,67 @@
+{
+  "id": "ST-08",
+  "course_id": "ST",
+  "title": "Package a YouTube video",
+  "difficulty": "Intermediate",
+  "minutes": 40,
+  "device": "Any computer",
+  "software": [
+    "YouTube Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-07"
+  ],
+  "objectives": [
+    "Write packaging from the real content.",
+    "Add a description and valid chapters.",
+    "Run an originality check before publishing."
+  ],
+  "glossary": [
+    {
+      "term": "Packaging",
+      "meaning": "The title, thumbnail, description and other text around a video."
+    },
+    {
+      "term": "Chapters",
+      "meaning": "Timestamped sections of a video."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "YouTube Help: Video chapters",
+      "url": "https://support.google.com/youtube/answer/9884579"
+    },
+    {
+      "title": "YouTube Help: Add video thumbnails",
+      "url": "https://support.google.com/youtube/answer/72431"
+    },
+    {
+      "title": "YouTube Help: Fair use and copyright",
+      "url": "https://support.google.com/youtube/answer/9783148"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "package",
+      "title": "Prepare the full package for one video",
+      "checklist": [
+        "Read the transcript or notes first",
+        "Wrote at least three title options and picked one",
+        "Wrote a description with the best line first",
+        "Added chapters starting at 0:00",
+        "Wrote a pinned comment",
+        "Passed the originality check (title, footage, music, claims)"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-09"
+}

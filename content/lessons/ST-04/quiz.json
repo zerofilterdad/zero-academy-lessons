@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which title is better?",
+      "options": [
+        "Minecraft stream",
+        "First time beating the Ender Dragon (no armor)",
+        "STREAM!!! LIVE!!! NOW!!!",
+        "Untitled"
+      ],
+      "correct_index": 1,
+      "explanation": "Specific and interesting, with the hook first."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How much text should a thumbnail usually have?",
+      "options": [
+        "A full sentence",
+        "Three words or fewer",
+        "The whole title again",
+        "No image, only text"
+      ],
+      "correct_index": 1,
+      "explanation": "Thumbnails are tiny on phones. Few, big words."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "YouTube recommends thumbnails of 1280 × ____ pixels.",
+      "answers": [
+        "720",
+        "720 pixels"
+      ],
+      "explanation": "1280 × 720 is 16:9, the same shape as the video."
+    }
+  ]
+}

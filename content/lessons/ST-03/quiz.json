@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why record in MKV?",
+      "options": [
+        "It looks better",
+        "A crash does not ruin the whole file",
+        "It streams faster",
+        "Platforms require it"
+      ],
+      "correct_index": 1,
+      "explanation": "MKV files survive crashes. Remux to MP4 afterwards."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Dropped frames keep climbing during your test stream. What is a sensible first fix?",
+      "options": [
+        "Raise the bitrate",
+        "Lower the bitrate or use a wired connection",
+        "Add more scenes",
+        "Ignore it"
+      ],
+      "correct_index": 1,
+      "explanation": "Dropped frames usually mean the connection cannot keep up."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which OBS dock shows dropped frames? View → Docks → ____",
+      "answers": [
+        "stats",
+        "statistics"
+      ],
+      "explanation": "The Stats dock shows dropped frames, CPU use and more."
+    }
+  ]
+}

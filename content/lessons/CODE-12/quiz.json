@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-12",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "You typed tota instead of total. Which error do you get?",
+      "options": [
+        "SyntaxError",
+        "ReferenceError",
+        "TypeError",
+        "No error"
+      ],
+      "correct_index": 1,
+      "explanation": "A ReferenceError means the name does not exist."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How many times does for (let i = 1; i < 5; i++) run?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "i is 1, 2, 3 and 4. When i becomes 5, i < 5 is false and the loop stops."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which command prints a value so you can see it while debugging? console.____",
+      "answers": [
+        "log",
+        "log()",
+        "console.log"
+      ],
+      "explanation": "console.log prints any value. It is the simplest debugging tool there is."
+    }
+  ]
+}

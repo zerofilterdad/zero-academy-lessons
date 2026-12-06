@@ -1,0 +1,42 @@
+{
+  "lesson_id": "CODE-13",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which turns an object into JSON text?",
+      "options": [
+        "JSON.stringify",
+        "JSON.parse",
+        "console.log",
+        "Object.keys"
+      ],
+      "correct_index": 0,
+      "explanation": "stringify makes a string from an object. parse goes the other way."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does JSON.parse('{\"a\": 1}').a give?",
+      "options": [
+        "\"a\"",
+        "1",
+        "undefined",
+        "{a: 1}"
+      ],
+      "correct_index": 1,
+      "explanation": "parse builds the object { a: 1 }, and .a reads 1 from it."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In JSON, keys must be wrapped in ____ quotes.",
+      "answers": [
+        "double",
+        "double quote",
+        "double quotes"
+      ],
+      "explanation": "JSON only accepts double quote marks."
+    }
+  ]
+}

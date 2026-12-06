@@ -1,0 +1,40 @@
+{
+  "lesson_id": "ST-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What shape are YouTube Shorts and TikTok videos?",
+      "options": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "1:1 only"
+      ],
+      "correct_index": 1,
+      "explanation": "9:16, tall like a phone screen."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why check automatic captions?",
+      "options": [
+        "They are always perfect",
+        "They often get names and game words wrong",
+        "Platforms delete captions",
+        "They make the file bigger"
+      ],
+      "correct_index": 1,
+      "explanation": "Wrong captions look careless and confuse viewers."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A vertical video at full HD is 1080 × ____ pixels.",
+      "answers": [
+        "1920"
+      ],
+      "explanation": "1080 wide and 1920 tall."
+    }
+  ]
+}

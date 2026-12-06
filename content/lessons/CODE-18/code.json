@@ -1,0 +1,41 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "counter",
+      "title": "A Counter class",
+      "prompt": "Write the `Counter` class so the lines at the bottom print `follows: 7` and then `raids: 0`.\n\n- `constructor(label)` saves the label and sets `count` to 0.\n- `add(amount)` adds `amount` to the count, or 1 if no amount is given.\n- `describe()` returns text like `follows: 7`.",
+      "starter": "class Counter {\n  // constructor(label), add(amount), describe()\n}\n\n// Do not change the lines below.\nconst follows = new Counter(\"follows\");\nfollows.add();\nfollows.add();\nfollows.add(5);\nconsole.log(follows.describe());\nconst raids = new Counter(\"raids\");\nconsole.log(raids.describe());\n",
+      "hint": "add(amount = 1) { this.count += amount; } and describe() { return `${this.label}: ${this.count}`; }",
+      "tests": [
+        {
+          "output": "follows: 7\nraids: 0"
+        }
+      ]
+    },
+    {
+      "id": "streamer",
+      "title": "Live or offline",
+      "prompt": "Write a `Streamer` class so the lines at the bottom print the three status lines shown in the test.\n\n- `constructor(name)` saves the name. A new streamer is offline.\n- `goLive(game)` makes them live, playing `game`.\n- `endStream()` makes them offline.\n- `status()` returns `NAME is live playing GAME` or `NAME is offline`.",
+      "starter": "class Streamer {\n  \n}\n\n// Do not change the lines below.\nconst s = new Streamer(\"PixelPal\");\nconsole.log(s.status());\ns.goLive(\"Minecraft\");\nconsole.log(s.status());\ns.endStream();\nconsole.log(s.status());\n",
+      "hint": "Store the game in this.game (null when offline). In status(), use if (this.game) to pick which text to return.",
+      "tests": [
+        {
+          "output": "PixelPal is offline\nPixelPal is live playing Minecraft\nPixelPal is offline"
+        }
+      ]
+    },
+    {
+      "id": "mod",
+      "title": "Moderators",
+      "prompt": "The `Viewer` class is done. Write `class Moderator extends Viewer` where `canTimeout()` returns `true` and `badge()` returns the name followed by ` [MOD]`.",
+      "starter": "class Viewer {\n  constructor(name) {\n    this.name = name;\n  }\n  canTimeout() {\n    return false;\n  }\n  badge() {\n    return this.name;\n  }\n}\n\n// Write class Moderator here.\n\n\n// Do not change the lines below.\nconst v = new Viewer(\"sam\");\nconst m = new Moderator(\"riley\");\nconsole.log(v.badge(), v.canTimeout());\nconsole.log(m.badge(), m.canTimeout());\n",
+      "hint": "class Moderator extends Viewer { canTimeout() { return true; } badge() { return super.badge() + \" [MOD]\"; } }",
+      "tests": [
+        {
+          "output": "sam false\nriley [MOD] true"
+        }
+      ]
+    }
+  ]
+}

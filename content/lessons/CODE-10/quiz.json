@@ -1,0 +1,40 @@
+{
+  "lesson_id": "CODE-10",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the best first step on a new coding problem?",
+      "options": [
+        "Start typing quickly",
+        "Work out the input, the output and the edge cases",
+        "Copy code from the internet",
+        "Make the code as short as possible"
+      ],
+      "correct_index": 1,
+      "explanation": "Knowing what goes in, what comes out and the tricky cases (like empty lists) prevents most bugs."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why test with an empty list?",
+      "options": [
+        "It is faster",
+        "Edge cases like empty input often break code",
+        "Tests require it",
+        "It never matters"
+      ],
+      "correct_index": 1,
+      "explanation": "Dividing by zero or reading list[0] on an empty list are classic bugs. Edge cases find them."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A tricky input at the limits, such as an empty list, is called an ____ case.",
+      "answers": [
+        "edge"
+      ],
+      "explanation": "Edge cases sit at the edges of what a function accepts."
+    }
+  ]
+}

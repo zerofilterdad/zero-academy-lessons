@@ -1,0 +1,71 @@
+{
+  "id": "ST-03",
+  "course_id": "ST",
+  "title": "Run a test before you go live",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free, from obsproject.com)",
+    "A Twitch or YouTube account"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Nothing in this lesson needs a paid service."
+  },
+  "prerequisites": [
+    "ST-02"
+  ],
+  "objectives": [
+    "Test scenes and audio with a local recording.",
+    "Test the connection with a private stream.",
+    "Use official recommended settings."
+  ],
+  "glossary": [
+    {
+      "term": "Bitrate",
+      "meaning": "How much data per second the stream uses. Higher looks better but needs a stronger connection."
+    },
+    {
+      "term": "Dropped frames",
+      "meaning": "Frames that never reached the platform because the connection could not keep up."
+    },
+    {
+      "term": "Remux",
+      "meaning": "Copy a recording into a different file type without re-encoding it."
+    }
+  ],
+  "mistakes": [],
+  "refs": [
+    {
+      "title": "Twitch: Broadcasting Guidelines",
+      "url": "https://help.twitch.tv/s/article/broadcasting-guidelines"
+    },
+    {
+      "title": "YouTube Help: Choose live encoder settings",
+      "url": "https://support.google.com/youtube/answer/2853702"
+    },
+    {
+      "title": "OBS Studio Knowledge Base",
+      "url": "https://obsproject.com/kb/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Zero Filter Studios' own streaming and content workflow, with links to the official help pages. Menu names can change between OBS versions and platform updates; when they differ, follow the official page.",
+  "tasks": [
+    {
+      "id": "test",
+      "title": "Do a full off-air test",
+      "checklist": [
+        "Recorded a test and watched it back",
+        "Every scene shows the right sources",
+        "Ran a private or unlisted test stream",
+        "Dropped frames stayed low in the Stats dock",
+        "Checked my settings against the platform's official recommendations"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ST-04"
+}

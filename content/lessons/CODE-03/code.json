@@ -1,0 +1,41 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "snacks",
+      "title": "Snack money",
+      "prompt": "Print the total cost: `price` times `snacks`.",
+      "starter": "const price = 3;\nconst snacks = 4;\n// Print the total cost\n",
+      "hint": "Multiply with *: console.log(price * snacks).",
+      "tests": [
+        {
+          "output": "12"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Share the pizza",
+      "prompt": "Print how many **whole** slices each person gets. Then, on the next line, print how many slices are left over.",
+      "starter": "const pizzaSlices = 17;\nconst people = 5;\n// Line 1: whole slices each person gets\n// Line 2: slices left over\n",
+      "hint": "Math.floor(pizzaSlices / people) gives whole slices. pizzaSlices % people gives the leftovers.",
+      "tests": [
+        {
+          "output": "3\n2"
+        }
+      ]
+    },
+    {
+      "id": "average",
+      "title": "Average score",
+      "prompt": "Print the average of `a`, `b` and `c`, rounded to the nearest whole number.",
+      "starter": "const a = 7;\nconst b = 8;\nconst c = 10;\n// Print the rounded average\n",
+      "hint": "Add them inside brackets first, divide by 3, then wrap it all in Math.round(...).",
+      "tests": [
+        {
+          "output": "8"
+        }
+      ]
+    }
+  ]
+}

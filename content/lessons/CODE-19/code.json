@@ -1,0 +1,84 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "viewers",
+      "title": "Ask the server",
+      "prompt": "Write `async function getViewers(name)` that waits for `fetchChannel(name)` and returns the channel's `viewers`.",
+      "starter": "// A pretend server. Do not change this helper.\n// It waits a moment, then gives back channel data, or fails for an unknown channel.\nconst CHANNELS = {\n  pixelpal: { viewers: 42, live: true },\n  nightowl: { viewers: 7, live: true },\n  sleepycat: { viewers: 0, live: false },\n};\nfunction fetchChannel(name) {\n  return new Promise((resolve, reject) => {\n    setTimeout(() => {\n      if (CHANNELS[name]) resolve(CHANNELS[name]);\n      else reject(new Error(\"No channel called \" + name));\n    }, 20);\n  });\n}\n\nasync function getViewers(name) {\n  \n}\n",
+      "hint": "const channel = await fetchChannel(name); return channel.viewers;",
+      "tests": [
+        {
+          "args": [
+            "pixelpal"
+          ],
+          "expect": 42
+        },
+        {
+          "args": [
+            "sleepycat"
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "getViewers"
+    },
+    {
+      "id": "sum",
+      "title": "Add up several channels",
+      "prompt": "Write `async function sumViewers(names)` that returns the total viewers of all the channels in `names`.",
+      "starter": "// A pretend server. Do not change this helper.\n// It waits a moment, then gives back channel data, or fails for an unknown channel.\nconst CHANNELS = {\n  pixelpal: { viewers: 42, live: true },\n  nightowl: { viewers: 7, live: true },\n  sleepycat: { viewers: 0, live: false },\n};\nfunction fetchChannel(name) {\n  return new Promise((resolve, reject) => {\n    setTimeout(() => {\n      if (CHANNELS[name]) resolve(CHANNELS[name]);\n      else reject(new Error(\"No channel called \" + name));\n    }, 20);\n  });\n}\n\nasync function sumViewers(names) {\n  \n}\n",
+      "hint": "A for...of loop with await inside works: let total = 0; for (const n of names) { const c = await fetchChannel(n); total += c.viewers; }",
+      "tests": [
+        {
+          "args": [
+            [
+              "pixelpal",
+              "nightowl"
+            ]
+          ],
+          "expect": 49
+        },
+        {
+          "args": [
+            [
+              "nightowl",
+              "sleepycat",
+              "pixelpal"
+            ]
+          ],
+          "expect": 49
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "sumViewers"
+    },
+    {
+      "id": "safe",
+      "title": "Unknown channels",
+      "prompt": "Write `async function safeViewers(name)` that returns the viewers, or `0` if the channel does not exist (when `fetchChannel` fails).",
+      "starter": "// A pretend server. Do not change this helper.\n// It waits a moment, then gives back channel data, or fails for an unknown channel.\nconst CHANNELS = {\n  pixelpal: { viewers: 42, live: true },\n  nightowl: { viewers: 7, live: true },\n  sleepycat: { viewers: 0, live: false },\n};\nfunction fetchChannel(name) {\n  return new Promise((resolve, reject) => {\n    setTimeout(() => {\n      if (CHANNELS[name]) resolve(CHANNELS[name]);\n      else reject(new Error(\"No channel called \" + name));\n    }, 20);\n  });\n}\n\nasync function safeViewers(name) {\n  \n}\n",
+      "hint": "Wrap the await in try { ... } catch (error) { return 0; }",
+      "tests": [
+        {
+          "args": [
+            "nightowl"
+          ],
+          "expect": 7
+        },
+        {
+          "args": [
+            "nobody"
+          ],
+          "expect": 0
+        }
+      ],
+      "function": "safeViewers"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "box",
+      "title": "Fill the box",
+      "prompt": "Make a variable called `game` that holds the text `Minecraft`, then print the variable (not the text directly).",
+      "starter": "// Make the variable here\n\n// Print it here\n",
+      "hint": "const game = \"Minecraft\"; then console.log(game) with no quote marks around game.",
+      "tests": [
+        {
+          "output": "Minecraft"
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "title": "Change a value",
+      "prompt": "Add 5 to `score`, then print `score`.",
+      "starter": "let score = 10;\n// Add 5 to score on the next line\n\nconsole.log(score);\n",
+      "hint": "score = score + 5; takes the old value, adds 5 and stores the result back in score.",
+      "tests": [
+        {
+          "output": "15"
+        }
+      ]
+    },
+    {
+      "id": "sentence",
+      "title": "Build a sentence",
+      "prompt": "Use the two variables to print exactly:\n\n```\nZeroFilterDad has 42 viewers\n```",
+      "starter": "const streamer = \"ZeroFilterDad\";\nconst viewers = 42;\n// Print the sentence using streamer and viewers\n",
+      "hint": "Try a template string: console.log(`${streamer} has ${viewers} viewers`). Watch the spaces.",
+      "tests": [
+        {
+          "output": "ZeroFilterDad has 42 viewers"
+        }
+      ]
+    }
+  ]
+}

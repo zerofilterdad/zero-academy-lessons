@@ -1,0 +1,40 @@
+{
+  "lesson_id": "ST-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why turn off notifications before going live?",
+      "options": [
+        "They slow OBS down",
+        "Pop-ups can show private information on stream",
+        "Platforms require it",
+        "They change your bitrate"
+      ],
+      "correct_index": 1,
+      "explanation": "Anything on screen is on stream, including private messages."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Something hilarious just happened on stream. What should you do?",
+      "options": [
+        "Remember it later",
+        "Mark it or write down the time now",
+        "Restart the stream",
+        "Nothing"
+      ],
+      "correct_index": 1,
+      "explanation": "Marking it now makes clipping fast later."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The scene you start a stream on is usually called \"Starting ____\".",
+      "answers": [
+        "soon"
+      ],
+      "explanation": "A Starting soon scene gives viewers time to arrive."
+    }
+  ]
+}

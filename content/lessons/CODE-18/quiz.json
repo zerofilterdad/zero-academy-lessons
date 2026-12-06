@@ -1,0 +1,40 @@
+{
+  "lesson_id": "CODE-18",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which word builds a new object from a class?",
+      "options": [
+        "new",
+        "make",
+        "class",
+        "this"
+      ],
+      "correct_index": 0,
+      "explanation": "new Viewer(\"sam\") runs the constructor and gives back the new object."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Inside a method, what is this?",
+      "options": [
+        "The class itself",
+        "The object the method was called on",
+        "The last variable you made",
+        "Always undefined"
+      ],
+      "correct_index": 1,
+      "explanation": "In sam.describe(), this is sam."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "class Moderator ____ Viewer means Moderator builds on Viewer.",
+      "answers": [
+        "extends"
+      ],
+      "explanation": "extends makes a class that starts with everything the other class has."
+    }
+  ]
+}

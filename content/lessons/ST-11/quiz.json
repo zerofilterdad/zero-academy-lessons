@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-11",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What should you compare a new video with?",
+      "options": [
+        "The biggest creators",
+        "Your own baseline",
+        "Random channels",
+        "Nothing"
+      ],
+      "correct_index": 1,
+      "explanation": "Your own normal shows whether it worked for your audience."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "A number you need is not available. What do you write?",
+      "options": [
+        "A guess",
+        "\"Not available\"",
+        "Zero",
+        "The highest possible number"
+      ],
+      "correct_index": 1,
+      "explanation": "Never fill gaps with guesses."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Your own normal result, such as the average of your last 10 videos, is your ____.",
+      "answers": [
+        "baseline",
+        "base line"
+      ],
+      "explanation": "Compare new results with your baseline."
+    }
+  ]
+}

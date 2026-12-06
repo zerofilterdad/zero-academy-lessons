@@ -1,0 +1,73 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "adder",
+      "title": "Make an adder",
+      "prompt": "Write `makeAdder(n)` that **returns a function**. The returned function takes `x` and returns `x + n`.",
+      "starter": "function makeAdder(n) {\n  \n}\n",
+      "hint": "return x => x + n;",
+      "tests": [
+        {
+          "args": [
+            5
+          ],
+          "call": [
+            3
+          ],
+          "expect": 8
+        },
+        {
+          "args": [
+            -1
+          ],
+          "call": [
+            10
+          ],
+          "expect": 9
+        }
+      ],
+      "function": "makeAdder"
+    },
+    {
+      "id": "greeting",
+      "title": "Make a greeter",
+      "prompt": "Write `makeGreeting(greeting)` that returns a function. That function takes `name` and returns `GREETING, NAME!`. So `makeGreeting(\"Welcome\")(\"Sam\")` is `\"Welcome, Sam!\"`.",
+      "starter": "function makeGreeting(greeting) {\n  \n}\n",
+      "hint": "return name => `${greeting}, ${name}!`;",
+      "tests": [
+        {
+          "args": [
+            "Welcome"
+          ],
+          "call": [
+            "Sam"
+          ],
+          "expect": "Welcome, Sam!"
+        },
+        {
+          "args": [
+            "GG"
+          ],
+          "call": [
+            "everyone"
+          ],
+          "expect": "GG, everyone!"
+        }
+      ],
+      "function": "makeGreeting"
+    },
+    {
+      "id": "counter",
+      "title": "Separate counters",
+      "prompt": "Finish `makeCounter()` so each counter it makes counts on its own. The lines at the bottom must print `1`, `2`, `3` and then `1`.",
+      "starter": "function makeCounter() {\n  // Keep a count here, then return a function that adds 1 and returns the new count.\n}\n\n// Do not change the lines below.\nconst follows = makeCounter();\nconst subs = makeCounter();\nconsole.log(follows());\nconsole.log(follows());\nconsole.log(follows());\nconsole.log(subs());\n",
+      "hint": "Inside makeCounter: let count = 0; then return () => { count++; return count; };",
+      "tests": [
+        {
+          "output": "1\n2\n3\n1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "CODE-09",
+  "course_id": "CODE",
+  "title": "Level 9: Array power tools: map, filter, reduce",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-08"
+  ],
+  "objectives": [
+    "Write arrow functions.",
+    "Transform arrays with map.",
+    "Pick items with filter.",
+    "Combine items with reduce."
+  ],
+  "glossary": [
+    {
+      "term": "Arrow function",
+      "meaning": "A short function written with =>."
+    },
+    {
+      "term": "Callback",
+      "meaning": "A function you hand to another function, like the one inside map."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Array.prototype.map()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+    },
+    {
+      "title": "MDN: Array.prototype.filter()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter"
+    },
+    {
+      "title": "MDN: Array.prototype.reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-10"
+}

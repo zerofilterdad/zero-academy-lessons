@@ -1,0 +1,41 @@
+{
+  "lesson_id": "ST-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What can a post from your stream be based on?",
+      "options": [
+        "Anything that sounds good",
+        "Only things that really happened",
+        "Other streamers' stories",
+        "Guesses about the future"
+      ],
+      "correct_index": 1,
+      "explanation": "Real moments only. Invented ones damage trust."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which line sounds most human?",
+      "options": [
+        "Unleash the epic journey!!! 🚀🔥💯",
+        "I really thought that jump would work.",
+        "#gaming #stream #live #fun",
+        "Content incoming."
+      ],
+      "correct_index": 1,
+      "explanation": "It sounds like something a person would actually say."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Before posting, read each post out ____.",
+      "answers": [
+        "loud",
+        "aloud"
+      ],
+      "explanation": "Reading out loud catches robotic wording."
+    }
+  ]
+}

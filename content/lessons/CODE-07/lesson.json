@@ -1,0 +1,51 @@
+{
+  "id": "CODE-07",
+  "course_id": "CODE",
+  "title": "Level 7: Arrays: lists of things",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: the code runs inside the Academy"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-06"
+  ],
+  "objectives": [
+    "Create arrays and read items by index.",
+    "Use length and push.",
+    "Loop over an array with for...of."
+  ],
+  "glossary": [
+    {
+      "term": "Array",
+      "meaning": "A list of values in one variable."
+    },
+    {
+      "term": "Index",
+      "meaning": "The position of an item, counting from 0."
+    },
+    {
+      "term": "Element",
+      "meaning": "One item in an array."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Arrays",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Arrays"
+    },
+    {
+      "title": "MDN: for...of",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original exercises. Every challenge test was checked against a reference solution with Node.js 22 (tests/test_coding.py).",
+  "next_lesson": "CODE-08"
+}
