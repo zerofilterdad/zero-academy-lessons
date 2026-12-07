@@ -1,0 +1,113 @@
+{
+  "id": "PD-01",
+  "course_id": "PD",
+  "title": "Record remote guests cleanly for free with VDO.Ninja and OBS",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "VDO.Ninja (free in web browser)",
+    "OBS Studio (free)",
+    "Audacity (free, optional for local double-ender backup)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. VDO.Ninja, OBS Studio, and Audacity cost $0 with no watermarks or accounts required."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Create a VDO.Ninja group room and bring each guest into OBS Studio on an isolated Solo Link.",
+    "Configure VDO.Ninja audio parameters safely using &proaudio and acoustic echo cancellation controls.",
+    "Set up crash-safe MKV multi-track recording in OBS Studio with up to 6 independent audio tracks.",
+    "Record a local double-ender WAV backup at 48 kHz and align tracks with a 3-2-1 clap sync."
+  ],
+  "glossary": [
+    {
+      "term": "WebRTC",
+      "meaning": "Browser technology that sends live audio and video directly between computers with very low delay."
+    },
+    {
+      "term": "Solo Link",
+      "meaning": "A VDO.Ninja URL that outputs one guest's clean video and audio feed by itself for OBS Studio."
+    },
+    {
+      "term": "AEC (Acoustic Echo Cancellation)",
+      "meaning": "Automatic browser processing that blocks speaker sound from leaking back into a microphone."
+    },
+    {
+      "term": "Matroska (.mkv)",
+      "meaning": "A crash-safe video container format that keeps your recording playable even if OBS or your PC crashes."
+    },
+    {
+      "term": "Double-ender",
+      "meaning": "Recording each speaker's microphone locally on their own computer so internet glitches do not ruin the audio."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Adding &proaudio only to the Director link",
+      "remedy": "Append &proaudio to both each guest's invite link and each OBS receiver link so high-bitrate audio actually activates."
+    },
+    {
+      "problem": "Letting a guest use open speakers with &proaudio enabled",
+      "remedy": "Require closed-back headphones or wired earbuds, or add &aec=1 if a guest cannot use headphones."
+    },
+    {
+      "problem": "Recording directly to MP4 instead of MKV",
+      "remedy": "Record to .mkv in OBS Studio and use File > Remux Recordings afterward to convert losslessly to .mp4."
+    },
+    {
+      "problem": "Capturing Desktop Audio while monitoring a Browser Source",
+      "remedy": "Avoid setting a Browser Source to Monitor and Output while Desktop Audio is active, or the guest will be recorded twice with echo."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "VDO.Ninja works in Chrome, but the OBS Browser Source stays blank or fails to connect",
+      "check": "Check Windows Firewall rules for OBS Studio.",
+      "recovery": "Add a Windows Firewall exception for OBS, run OBS as administrator if needed, or use VDO.Ninja's Electron Capture app as a fallback."
+    },
+    {
+      "symptom": "Echo appears in your OBS recording, but not inside the live VDO.Ninja call",
+      "check": "Open Edit > Advanced Audio Properties and inspect Monitoring and Desktop Audio.",
+      "recovery": "Turn off Monitor and Output on the Browser Source or mute Desktop Audio so the guest is not captured on two paths."
+    },
+    {
+      "symptom": "Video stutters or CPU spikes when 7 or more guests join on camera",
+      "check": "Count active mesh WebRTC video feeds in the group room.",
+      "recovery": "Use &broadcast or &novideo on guest links, or lower group-view quality so guests use less bandwidth while OBS still pulls full-quality solo feeds."
+    }
+  ],
+  "refs": [
+    {
+      "title": "VDO.Ninja Documentation Hub",
+      "url": "https://docs.vdo.ninja"
+    },
+    {
+      "title": "VDO.Ninja Solo Links Parameter",
+      "url": "https://docs.vdo.ninja/advanced-options/url-parameters/solo"
+    },
+    {
+      "title": "OBS Studio Multi-Track Audio Recording Guide",
+      "url": "https://obsproject.com/kb/multiple-audio-track-recording-guide"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official VDO.Ninja and OBS Studio documentation as of December 2026. Exact menu wording can change slightly between OBS versions; follow the linked official docs if a label moves.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Run a two-device test recording with VDO.Ninja and OBS",
+      "checklist": [
+        "Created a VDO.Ninja group room and opened the Director's Control Room",
+        "Joined from a second device (phone or second browser tab) wearing headphones",
+        "Added the guest Solo Link as a 1920x1080 OBS Browser Source",
+        "Configured OBS Advanced Recording to .mkv with Tracks 1, 2, and 3 enabled",
+        "Recorded a 30-second test with a 3-2-1 clap and remuxed the .mkv to .mp4"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PD-02"
+}

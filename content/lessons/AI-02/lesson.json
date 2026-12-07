@@ -1,0 +1,125 @@
+{
+  "id": "AI-02",
+  "course_id": "AI",
+  "title": "Give context, examples, and structure",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Any computer or phone with a web browser",
+  "software": [
+    "Any free AI chat tool (ChatGPT, Claude, or Gemini)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All techniques work in free web chat interfaces."
+  },
+  "prerequisites": [
+    "AI-01"
+  ],
+  "objectives": [
+    "Use 3 to 5 varied examples to steer tone, format, and edge cases.",
+    "Place long source documents above your question and instructions.",
+    "Separate instructions, context, examples, and inputs with XML-style tags.",
+    "Write direct action requests without aggressive all-caps shouting words.",
+    "Recognize which formatting tricks, such as response prefixes or prefilling, are vendor-specific."
+  ],
+  "glossary": [
+    {
+      "term": "Few-shot prompting",
+      "meaning": "Including a small set of sample inputs and outputs inside your prompt so the model copies the pattern."
+    },
+    {
+      "term": "XML tags",
+      "meaning": "Angle-bracket labels like <context> and </context> used to mark where each section of a prompt starts and ends."
+    },
+    {
+      "term": "Response prefix",
+      "meaning": "Starting the model's answer with a partial pattern, such as an opening JSON brace, so it continues in that format."
+    },
+    {
+      "term": "Prompt chaining",
+      "meaning": "Splitting a large job into smaller prompts where the output of one step feeds into the next."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Giving only one example so the model copies its exact wording too closely.",
+      "remedy": "Provide 3 to 5 varied examples that cover different cases using the same structure."
+    },
+    {
+      "problem": "Putting your question above a long pasted transcript or document.",
+      "remedy": "Put long source material at the top inside <document> tags and place your question at the bottom."
+    },
+    {
+      "problem": "Using aggressive wording like 'CRITICAL: YOU MUST' in every rule.",
+      "remedy": "State calm, direct instructions because newer models can over-react to shouting words."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The AI mixes up your instructions with the text you pasted for editing.",
+      "check": "Check whether your instructions and source material are separated clearly.",
+      "recovery": "Wrap your rules in <instructions> tags and your pasted text in <input> or <document> tags."
+    },
+    {
+      "symptom": "The AI gives advice about how to fix your draft instead of actually making the edit.",
+      "check": "Look at your opening verb to see if you asked it to 'suggest' changes.",
+      "recovery": "Change 'Can you suggest edits' to a direct command such as 'Rewrite this paragraph to...'."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Anthropic: Claude prompting best practices",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    },
+    {
+      "title": "OpenAI: Prompt engineering guide",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+    },
+    {
+      "title": "Google: Gemini prompting strategies",
+      "url": "https://aistudio.google.com/docs/prompting-strategies"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from Anthropic, OpenAI, and Google official prompting guides checked on 2026-12-06. Model features such as prefill support can change across releases; check each vendor's current guide.",
+  "tasks": [
+    {
+      "id": "structured-prompt",
+      "title": "Build a tagged prompt with 3 varied examples",
+      "checklist": [
+        "Placed the pasted source text above the final question",
+        "Wrapped instructions, examples, and source text in matching XML-style tags",
+        "Included 3 varied examples that share the same output format",
+        "Used a direct action verb instead of 'can you suggest'",
+        "Removed any all-caps shouting words like CRITICAL or MUST"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AI-03",
+  "lab": {
+    "type": "prompt",
+    "start": "Summarize my stream.",
+    "examples": [
+      {
+        "title": "Stream recap",
+        "bad": "Summarize my stream.",
+        "good": "[transcript pasted first] Using the transcript above, write a 120-word recap post for Discord. Tone: friendly, first person. Include 3 highlights with timestamps and one call to join next stream (Friday 8pm CT). Don't invent events that aren't in the transcript.",
+        "why": "Puts the long transcript first, sets exact word count and tone, asks for timestamps, and forbids invented events."
+      },
+      {
+        "title": "Research table",
+        "bad": "Tell me about OBS settings.",
+        "good": "I stream 1080p30 on a GTX 1660 and 10 Mbps upload. Recommend OBS output settings as a table (setting, value, why). If a value depends on info I didn't give, ask me instead of guessing.",
+        "why": "Gives exact hardware and upload context, specifies output columns, and instructs the model to ask instead of guessing."
+      },
+      {
+        "title": "Code fix",
+        "bad": "Fix my script.",
+        "good": "This Python script should rename clips to YYYY-MM-DD_game.mp4 but crashes with the error below. Explain the cause in 2 sentences, then give the fixed script. <script>...</script> <error>...</error>",
+        "why": "States the intended behavior, separates code and error with XML tags, and limits the explanation length."
+      }
+    ]
+  }
+}

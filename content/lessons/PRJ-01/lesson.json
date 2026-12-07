@@ -1,0 +1,95 @@
+{
+  "id": "PRJ-01",
+  "course_id": "PRJ",
+  "title": "Build a stream timestamp and YouTube chapter logger",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Uses only the Python standard library offline."
+  },
+  "prerequisites": [
+    "PY-10"
+  ],
+  "objectives": [
+    "Parse MM:SS and HH:MM:SS timestamps into integer seconds and reject invalid values.",
+    "Format integer seconds into zero-padded MM:SS or HH:MM:SS strings with f-strings.",
+    "Sort highlight markers numerically instead of alphabetically.",
+    "Validate a chapter list against YouTube's official Video Chapters rules."
+  ],
+  "glossary": [
+    {
+      "term": "Timestamp",
+      "meaning": "A clock mark like 00:45 or 01:05:12 that points to an exact moment in a video."
+    },
+    {
+      "term": "Zero-padding",
+      "meaning": "Adding leading zeros to a number so 5 seconds displays as 05 instead of 5."
+    },
+    {
+      "term": "Video chapters",
+      "meaning": "Clickable sections in a YouTube video progress bar created from timestamps in the description."
+    },
+    {
+      "term": "VOD",
+      "meaning": "Video on Demand, the recorded replay of a livestream uploaded for later viewing."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Sorting timestamps as text strings instead of integer seconds.",
+      "remedy": "Convert every timestamp to integer seconds first so 2:00 always comes before 10:00."
+    },
+    {
+      "problem": "Forgetting to add a 00:00 chapter when your first highlight happened later in the stream.",
+      "remedy": "Always check that the earliest chapter starts at 0 seconds and report an error if it does not."
+    },
+    {
+      "problem": "Accepting impossible clock numbers like 01:75 or negative numbers.",
+      "remedy": "Check that minutes and seconds are between 0 and 59 and raise ValueError when they are out of range."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "parse_timestamp accepts 01:75 instead of raising ValueError.",
+      "check": "Inspect whether your code checks seconds < 60 and minutes < 60 after converting strings to int.",
+      "recovery": "Add a range check that raises ValueError(\"Invalid timestamp\") whenever minutes >= 60, seconds >= 60, or any part is negative."
+    },
+    {
+      "symptom": "Long VOD chapters mix 00:00 and 01:05:03 formats.",
+      "check": "Check whether you pass force_hours=True when any chapter or the video duration reaches 3600 seconds.",
+      "recovery": "Compute needs_hours before formatting and pass force_hours=needs_hours to format_timestamp for every line."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Video chapters",
+      "url": "https://support.google.com/youtube/answer/9884579"
+    },
+    {
+      "title": "Python 3 Docs: Format Specification Mini-Language",
+      "url": "https://docs.python.org/3/library/string.html#format-specification-mini-language"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube chapter rules checked against official YouTube Help docs; Python challenges verified with apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and verify the chapter logger tool",
+      "checklist": [
+        "Review YouTube's three core Video Chapters rules.",
+        "Pass the parse_timestamp challenge including invalid input checks.",
+        "Pass the format_timestamp challenge for both MM:SS and HH:MM:SS.",
+        "Pass the build_youtube_chapters challenge with sorting and rule validation."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PRJ-02"
+}

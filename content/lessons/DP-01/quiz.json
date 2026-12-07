@@ -1,0 +1,67 @@
+{
+  "lesson_id": "DP-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why are small digital products a low-risk place for creators to start?",
+      "options": [
+        "They guarantee viral channel growth",
+        "They have $0 marginal reproduction cost and need no inventory or shipping",
+        "They require a paid storefront plan to launch",
+        "They never need audience validation"
+      ],
+      "correct_index": 1,
+      "explanation": "Once you make a digital file, each extra copy costs $0 to reproduce and requires no physical inventory or shipping."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the best first place to look for a digital product idea?",
+      "options": [
+        "Repeated questions in your comments, chat, and direct messages",
+        "Random trends outside your niche",
+        "A 20-hour course outline you have not tested",
+        "Paid ad keywords you have never tried"
+      ],
+      "correct_index": 0,
+      "explanation": "Repeated audience questions point directly to real problems people already want solved."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How should you test demand before building a full 10-LUT paid pack?",
+      "options": [
+        "Buy a custom storefront theme first",
+        "Wait until you have 100,000 followers",
+        "Share a free sample such as 2 LUTs and measure downloads, replies, and opt-ins",
+        "Build three more packs at the same time"
+      ],
+      "correct_index": 2,
+      "explanation": "A small free or low-friction sample lets you measure real interest before spending weeks building the full pack."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which price range fits a tripwire or micro-product on the starter price ladder?",
+      "options": [
+        "$0 only",
+        "$100 to $250",
+        "$50 to $99",
+        "$5 to $19"
+      ],
+      "correct_index": 3,
+      "explanation": "On the starter price ladder, a tripwire or micro-product sits at $5 to $19, between a $0 lead magnet and a $20 to $49+ core toolkit."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "A free, useful download that gives a fast win and invites people to join your email list is called a ____ magnet.",
+      "answers": [
+        "lead",
+        "lead magnet"
+      ],
+      "explanation": "A lead magnet is a $0 download such as a 1-page checklist or starter preset that tests demand and grows your email list."
+    }
+  ]
+}

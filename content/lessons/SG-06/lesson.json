@@ -1,0 +1,103 @@
+{
+  "id": "SG-06",
+  "course_id": "SG",
+  "title": "Grow on X",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Phone or Windows computer",
+  "software": [
+    "X app or web browser (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Posting, replying, and checking post analytics on X cost $0. Do not buy X Premium expecting guaranteed payouts."
+  },
+  "prerequisites": [
+    "SG-05"
+  ],
+  "objectives": [
+    "Explain how X's Grok-based Phoenix ranker works compared with the outdated 2023 rules.",
+    "Explain why old claims like 'a reply equals 150 likes' no longer describe how X ranks posts.",
+    "Understand the Original Content Rewards Program that replaced Creator Revenue Sharing on September 7, 2026.",
+    "Run a free 48-hour test to see which original post formats earn real replies."
+  ],
+  "glossary": [
+    {
+      "term": "Phoenix",
+      "meaning": "X's Grok-based transformer recommendation model that predicts the probability of user actions and dwell time."
+    },
+    {
+      "term": "Dwell time",
+      "meaning": "How long a user pauses to read or watch a post before scrolling away."
+    },
+    {
+      "term": "Original Content Rewards Program",
+      "meaning": "X's creator payout program that replaced Creator Revenue Sharing in September 2026 and pays on unique Home Timeline impressions from Premium users."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Quoting 2023 multiplier charts like 'a reply equals 150 likes' as current rules.",
+      "remedy": "Remember X's 2026 Grok ranker weights predicted probabilities and dwell time, not fixed raw action counts."
+    },
+    {
+      "problem": "Reposting other people's videos hoping to earn payouts.",
+      "remedy": "Publish original posts, clips, and takeaways. X's payout program requires original content."
+    },
+    {
+      "problem": "Buying X Premium expecting guaranteed creator payouts.",
+      "remedy": "Treat X as a free discovery and community channel first. Even meeting thresholds does not guarantee admission."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your posts get impressions but almost no replies.",
+      "check": "Review whether your last 5 posts were mostly bare links or one-way announcements.",
+      "recovery": "Write short, clear tips or genuine questions that invite readers to share their own experience."
+    },
+    {
+      "symptom": "You want to confirm the exact thresholds for Original Content Rewards.",
+      "check": "Remember that threshold numbers reported in tech press were not confirmed on X's full help page during our research.",
+      "recovery": "Open Profile > Creator Studio > Original Content Rewards inside X to check the live requirements for your account."
+    }
+  ],
+  "refs": [
+    {
+      "title": "GitHub: xai-org/x-algorithm",
+      "url": "https://github.com/xai-org/x-algorithm"
+    },
+    {
+      "title": "X Help: Original Content Rewards Program",
+      "url": "https://help.x.com/en/using-x/original-content-rewards"
+    },
+    {
+      "title": "X Help: Creator Revenue Sharing",
+      "url": "https://help.x.com/en/using-x/creator-revenue-sharing"
+    },
+    {
+      "title": "X Help: Creator Monetization Standards",
+      "url": "https://help.x.com/rules-and-policies/content-monetization-standards"
+    },
+    {
+      "title": "Social Media Today: X Publishes AI-Powered Algorithm Code (secondary coverage)",
+      "url": "https://www.socialmediatoday.com/news/x-formerly-twitter-publishes-ai-powered-algorithm-code/810015/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from X Help snippets, xai-org/x-algorithm summaries, and press coverage checked on 2026-12-06. Because X's full Original Content Rewards help page returned HTTP 403, numeric thresholds are flagged as unconfirmed press reports and should be verified in Creator Studio.",
+  "tasks": [
+    {
+      "id": "x-format-test",
+      "title": "Run a 48-hour original post format test on X",
+      "checklist": [
+        "Wrote 3 original posts in my niche: 1 question, 1 short tip, and 1 link post",
+        "Waited 48 hours after posting all three",
+        "Compared impressions and replies in post analytics",
+        "Checked Profile > Creator Studio > Original Content Rewards to see live eligibility info"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SG-07"
+}

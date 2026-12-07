@@ -1,0 +1,69 @@
+{
+  "lesson_id": "GD-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should your one-page brand style guide include a 1:1 square icon or avatar mark in addition to your full wordmark?",
+      "options": [
+        "So it stays recognizable inside tiny circular profile pictures on YouTube, Twitch, X, and Discord",
+        "Because full horizontal logos cannot be exported as PNG",
+        "To increase the file size of your PDF",
+        "Because YouTube requires square thumbnails"
+      ],
+      "correct_index": 0,
+      "explanation": "A full wordmark becomes unreadable when shrunk into a tiny circular avatar; a 1:1 icon mark stays crisp."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which corner of a 1280x720 YouTube thumbnail should stay clear of key text?",
+      "options": [
+        "Top-left corner",
+        "Top-right corner",
+        "Bottom-right corner, where the YouTube timestamp overlay sits",
+        "Exact dead center"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube places its video duration timestamp in the bottom-right corner, which covers any text placed there."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The minimum empty buffer around all four sides of a logo so nearby text does not crowd it is called ____ space.",
+      "answers": [
+        "clear",
+        "Clear",
+        "safe",
+        "Safe"
+      ],
+      "explanation": "Clear space (safe spacing) protects the logo from crowding by nearby text, borders, or other graphics."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which logo color variants belong on a complete one-page creator style guide?",
+      "options": [
+        "Only one neon gradient version",
+        "Full-color on dark, full-color on light, and monochrome (all-white and all-black)",
+        "Only a stretched wide version",
+        "Four different unrelated logos"
+      ],
+      "correct_index": 1,
+      "explanation": "Having dark-mode, light-mode, and monochrome variants prepares your brand for overlays, watermarks, and merch."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where should you place your logo, tagline, and schedule on a channel banner?",
+      "options": [
+        "Scattered across all four outer corners",
+        "Along the very bottom edge",
+        "Only in the top-left pixel corner",
+        "Centered inside the mobile and desktop safe zone so edges crop cleanly across devices"
+      ],
+      "correct_index": 3,
+      "explanation": "Centering key banner info inside the mobile and desktop safe zone prevents cropping on phones, desktops, and TVs."
+    }
+  ]
+}

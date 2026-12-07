@@ -1,0 +1,106 @@
+{
+  "id": "CM-04",
+  "course_id": "CM",
+  "title": "Write rules and build a mod team",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Discord app (Windows or web) (free)",
+    "Web browser (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Writing rules, logging mod actions, and training volunteer mods cost nothing."
+  },
+  "prerequisites": [
+    "CM-03"
+  ],
+  "objectives": [
+    "Write 5 to 8 clear community rules that name both the behavior and the consequence.",
+    "Choose and train moderators starting with limited trial permissions.",
+    "Use a shared mod log and escalation ladder so every mod acts consistently.",
+    "Protect volunteer moderators from burnout.",
+    "Practice calm responses to 10 real-world moderation scenarios."
+  ],
+  "glossary": [
+    {
+      "term": "Escalation ladder",
+      "meaning": "A predictable step-by-step response to rule breaking: warn, timeout, kick, ban, and platform report."
+    },
+    {
+      "term": "Mod log",
+      "meaning": "A private record of moderation actions and reasons, such as #mod-log in Discord or viewer-card comments on Twitch."
+    },
+    {
+      "term": "Trial mod",
+      "meaning": "A new moderator who starts with limited permissions like Time Out Members and Manage Messages before earning Ban access."
+    },
+    {
+      "term": "Timeout",
+      "meaning": "A temporary, reversible pause that cools down a situation without permanently removing the member."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing vague rules like Be nice or No drama.",
+      "remedy": "Name the exact behavior and the consequence so members and mods know where the line is."
+    },
+    {
+      "problem": "Arguing with a moderator's decision in public chat.",
+      "remedy": "Always discuss disagreements privately in #mod-chat, adjust the action if agreed, and update your escalation guide."
+    },
+    {
+      "problem": "Giving brand-new mods Ban or Administrator permissions on day one.",
+      "remedy": "Start trusted regulars as trial mods with Time Out Members and Manage Messages first."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Different mods hand out totally different punishments for the same rule break.",
+      "check": "Check whether your mods have a written escalation guide and a shared mod log.",
+      "recovery": "Write a one-page escalation guide in #mod-chat and require a short note in #mod-log or Twitch viewer cards for every action."
+    },
+    {
+      "symptom": "A trusted mod suddenly stops showing up to streams.",
+      "check": "Check if they have been carrying every stream alone or dealing with constant conflict.",
+      "recovery": "Message them privately to check in, rotate shifts, and remind them it is always okay to take a break with no guilt."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Help: How to Manage Harassment in Chat",
+      "url": "https://help.twitch.tv/s/article/how-to-manage-harassment-in-chat"
+    },
+    {
+      "title": "Discord Help: How to Protect Your Server from Raids 101",
+      "url": "https://support.discord.com/hc/en-us/articles/10989121220631"
+    },
+    {
+      "title": "YouTube Help: Moderate live chat",
+      "url": "https://support.google.com/youtube/answer/9826490"
+    },
+    {
+      "title": "Twitch Help: Suspicious User Controls",
+      "url": "https://help.twitch.tv/s/article/suspicious-user-controls"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Platform moderation features (Twitch chat rules, warnings, viewer cards, Shield Mode, Discord raid actions, YouTube live chat controls) are based on official help pages checked on 2026-12-06. Burnout tips and general de-escalation examples are practical community guidance.",
+  "tasks": [
+    {
+      "id": "rules-and-scenarios",
+      "title": "Draft your rules and complete the 10-scenario drill",
+      "checklist": [
+        "Wrote 5 to 8 clear rules with both behavior and consequence",
+        "Pinned the rules in #rules and mirrored them for Twitch chat rules (one per line)",
+        "Wrote a one-page escalation ladder in #mod-chat",
+        "Walked through all 10 moderation scenarios and noted your calm response for each",
+        "Set a clear burnout rule that lets mods skip any stream with no guilt"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CM-05"
+}

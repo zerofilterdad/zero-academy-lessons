@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Facebook Feed Ranking Pipeline</text>
+  <text x="400" y="64" fill="#a5b5ca" font-size="16" text-anchor="middle">Meta Transparency Center 4-step flow + March 2026 originality filter</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="108" width="166" height="120" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="107" y="138" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">1. Inventory</text>
+  <text x="107" y="168" fill="#edf3fc" font-size="16" text-anchor="middle">Friends, Pages,</text>
+  <text x="107" y="192" fill="#edf3fc" font-size="16" text-anchor="middle">and Groups</text>
+  <text x="107" y="216" fill="#a5b5ca" font-size="16" text-anchor="middle">(minus violations)</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="190" y1="168" x2="214" y2="168" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="220,168 209,161 209,175" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="222" y="108" width="166" height="120" rx="10" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="305" y="138" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">2. Signals</text>
+  <text x="305" y="168" fill="#edf3fc" font-size="16" text-anchor="middle">Likes, comments,</text>
+  <text x="305" y="192" fill="#edf3fc" font-size="16" text-anchor="middle">reshares, views</text>
+  <text x="305" y="216" fill="#a5b5ca" font-size="16" text-anchor="middle">(thousands used)</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="388" y1="168" x2="412" y2="168" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="418,168 407,161 407,175" fill="#70e6ff"/>
+
+  <!-- Step 3 -->
+  <rect x="420" y="108" width="166" height="120" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="503" y="138" fill="#e6c78a" font-size="17" font-weight="700" text-anchor="middle">3. Predictions</text>
+  <text x="503" y="168" fill="#edf3fc" font-size="16" text-anchor="middle">Will you reply</text>
+  <text x="503" y="192" fill="#edf3fc" font-size="16" text-anchor="middle">or rate it</text>
+  <text x="503" y="216" fill="#e6c78a" font-size="16" font-weight="600" text-anchor="middle">"worth your time"?</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="586" y1="168" x2="610" y2="168" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="616,168 605,161 605,175" fill="#8bdfbd"/>
+
+  <!-- Step 4 -->
+  <rect x="618" y="108" width="158" height="120" rx="10" fill="#1b3530" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="697" y="138" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">4. Score</text>
+  <text x="697" y="168" fill="#edf3fc" font-size="16" text-anchor="middle">Relevance score</text>
+  <text x="697" y="192" fill="#edf3fc" font-size="16" text-anchor="middle">+ balanced feed</text>
+  <text x="697" y="216" fill="#8bdfbd" font-size="16" text-anchor="middle">Original boosted</text>
+
+  <!-- Downward arrow for Unoriginal Filter -->
+  <line x1="503" y1="228" x2="503" y2="286" stroke="#ff8a8a" stroke-width="3"/>
+  <polygon points="503,296 494,282 512,282" fill="#ff8a8a"/>
+
+  <!-- Unoriginal penalty box -->
+  <rect x="120" y="300" width="560" height="114" rx="12" fill="#2b1b22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="400" y="330" fill="#ff8a8a" font-size="18" font-weight="700" text-anchor="middle">Unoriginal Content Filter (March 2026)</text>
+  <text x="400" y="360" fill="#edf3fc" font-size="16" text-anchor="middle">Watch-along reactions, clip stitches, borders, speed changes</text>
+  <text x="400" y="390" fill="#a5b5ca" font-size="16" text-anchor="middle">Result: deprioritized in Feed/Reels, non-recommendable, or demonetized</text>
+</svg>

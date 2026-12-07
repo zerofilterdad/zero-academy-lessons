@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">The 4 C.R.A.P. Layout Principles</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Fix cluttered graphics with four fast visual checks</text>
+
+  <!-- Panel 1: Contrast -->
+  <rect x="40" y="90" width="345" height="155" rx="10" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="122" fill="#39baff" font-size="18" font-weight="700">1. Contrast</text>
+  <text x="60" y="148" fill="#a5b5ca" font-size="16">Make different things clearly different</text>
+  <text x="60" y="190" fill="#edf3fc" font-size="28" font-weight="800">BIG TITLE</text>
+  <text x="60" y="218" fill="#a5b5ca" font-size="16">Small regular subtitle (2x-3x gap)</text>
+
+  <!-- Panel 2: Repetition -->
+  <rect x="415" y="90" width="345" height="155" rx="10" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="435" y="122" fill="#70e6ff" font-size="18" font-weight="700">2. Repetition</text>
+  <text x="435" y="148" fill="#a5b5ca" font-size="16">Repeat accents across every card</text>
+  <rect x="435" y="168" width="90" height="54" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="2"/>
+  <rect x="445" y="178" width="40" height="8" rx="4" fill="#70e6ff"/>
+  <rect x="540" y="168" width="90" height="54" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="2"/>
+  <rect x="550" y="178" width="40" height="8" rx="4" fill="#70e6ff"/>
+  <rect x="645" y="168" width="90" height="54" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="2"/>
+  <rect x="655" y="178" width="40" height="8" rx="4" fill="#70e6ff"/>
+
+  <!-- Panel 3: Alignment -->
+  <rect x="40" y="265" width="345" height="155" rx="10" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="60" y="297" fill="#8bdfbd" font-size="18" font-weight="700">3. Alignment</text>
+  <text x="60" y="323" fill="#a5b5ca" font-size="16">Share one clean invisible edge</text>
+  <line x1="72" y1="336" x2="72" y2="404" stroke="#8bdfbd" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="84" y="356" fill="#edf3fc" font-size="18" font-weight="700">Episode 04</text>
+  <text x="84" y="378" fill="#edf3fc" font-size="16">Stream Setup Guide</text>
+  <text x="84" y="400" fill="#a5b5ca" font-size="16">Live Friday 7 PM</text>
+
+  <!-- Panel 4: Proximity -->
+  <rect x="415" y="265" width="345" height="155" rx="10" fill="#182436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="435" y="297" fill="#e6c78a" font-size="18" font-weight="700">4. Proximity</text>
+  <text x="435" y="323" fill="#a5b5ca" font-size="16">Group related items, space apart others</text>
+  <rect x="435" y="338" width="140" height="64" rx="6" fill="#101925" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="447" y="362" fill="#edf3fc" font-size="16" font-weight="700">Title + Sub</text>
+  <text x="447" y="386" fill="#a5b5ca" font-size="16">Tightly paired</text>
+  <rect x="615" y="338" width="125" height="64" rx="6" fill="#101925" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="632" y="376" fill="#edf3fc" font-size="16">Portrait</text>
+</svg>

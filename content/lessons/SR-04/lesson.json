@@ -1,0 +1,106 @@
+{
+  "id": "SR-04",
+  "course_id": "SR",
+  "title": "Write for the ear, not for an essay",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer, phone, or notebook",
+  "software": [
+    "Any text editor or notebook",
+    "Any free voice recorder app (for the read-aloud pass)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A text editor and your phone or computer voice recorder are enough."
+  },
+  "prerequisites": [
+    "SR-03"
+  ],
+  "objectives": [
+    "Replace stiff essay phrasing with conversational spoken English.",
+    "Break dense multi-clause sentences into one clear idea per sentence.",
+    "Use active voice, front-loaded attribution, and verbal signposts for one-pass listening.",
+    "Run a mandatory read-aloud pass to catch stumbles and breath traps before filming."
+  ],
+  "glossary": [
+    {
+      "term": "Print voice",
+      "meaning": "Formal, academic, or bureaucratic phrasing that looks fine on paper but sounds stiff when spoken aloud."
+    },
+    {
+      "term": "Attribution first",
+      "meaning": "Naming the source at the start of a spoken sentence so listeners know who is speaking before hearing the claim."
+    },
+    {
+      "term": "Verbal signpost",
+      "meaning": "A short transition phrase such as Here's the catch or Next that guides the listener smoothly to the next idea."
+    },
+    {
+      "term": "Read-aloud pass",
+      "meaning": "Reading an entire script out loud at normal speaking speed to catch breath traps, tongue-twisters, and stiff lines before filming."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing long sentences with parenthetical asides that force you to gasp for air.",
+      "remedy": "Split complex thoughts into short sentences with one idea each."
+    },
+    {
+      "problem": "Editing your script silently in your head instead of speaking it out loud.",
+      "remedy": "Always run a read-aloud pass at normal speaking speed and rewrite every spot where you stumble."
+    },
+    {
+      "problem": "Mechanically describing every visual that viewers can already see on screen.",
+      "remedy": "Write to the visuals by adding context, emotion, or explanation instead of repeating the picture."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your voice sounds robotic or stiff when you practice on camera.",
+      "check": "Scan your script for formal words like utilize, missing contractions, or long stacked clauses.",
+      "recovery": "Rewrite each line as if explaining it to one friend over coffee, using contractions and everyday words."
+    },
+    {
+      "symptom": "You keep stumbling over the same sentence during takes.",
+      "check": "Say the line aloud slowly to spot tongue-twisters, awkward s-sounds, or missing breath points.",
+      "recovery": "Swap out the clashing words or split the line into two shorter sentences instead of blaming your delivery."
+    },
+    {
+      "symptom": "Listeners get lost halfway through a quote or statistic.",
+      "check": "Check whether you put the source at the very end of the sentence.",
+      "recovery": "Move the attribution to the front of the sentence so the listener knows who said it right away."
+    }
+  ],
+  "refs": [
+    {
+      "title": "NPR Training: How to Write a Script for the Ear",
+      "url": "https://www.npr.org/2023/02/17/1156597697/how-to-write-script-speech-podcast-voice"
+    },
+    {
+      "title": "Poynter: 5 Tips for Writing for TV Scripts",
+      "url": "https://www.poynter.org/educators-students/2016/5-tips-for-writing-for-tv-scripts/"
+    },
+    {
+      "title": "Wistia: Scripting Tips",
+      "url": "https://wistia.com/blog/wistias-scripting-tips"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Grounded in broadcast journalism and creator scripting guides from NPR Training, Poynter, and Wistia verified in December 2026. These are craft practices rather than platform rules.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete an essay-to-ear rewrite and read-aloud test",
+      "checklist": [
+        "Picked a 120-word formal blog or essay paragraph to rewrite",
+        "Converted formal words to plain speech and added natural contractions",
+        "Split long clauses into one clear idea per sentence using active voice",
+        "Recorded a 30-second voice memo reading the rewrite aloud at normal speed",
+        "Circled every stiff phrase or breath trap and rewrote it until it rolled off the tongue cleanly"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SR-05"
+}

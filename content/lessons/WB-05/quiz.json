@@ -1,0 +1,67 @@
+{
+  "lesson_id": "WB-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why is <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> required in the HTML head?",
+      "options": [
+        "It tells mobile browsers to match the page width to the device screen width instead of shrinking a desktop view",
+        "It automatically enables HTTPS encryption",
+        "It replaces CSS Grid with Flexbox on phones",
+        "It downloads Google Fonts faster"
+      ],
+      "correct_index": 0,
+      "explanation": "Without the viewport meta tag, mobile browsers zoom out to simulate a wide desktop screen."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "On Windows, pressing Ctrl + Shift + ____ inside Chrome, Edge, or Firefox DevTools toggles mobile Device Mode / Responsive Design Mode.",
+      "answers": [
+        "M",
+        "m"
+      ],
+      "explanation": "Ctrl + Shift + M toggles Device Toolbar / Responsive Design Mode in Chrome, Edge, and Firefox."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "In Chrome DevTools Show media queries bar, what color represents min-width media queries?",
+      "options": [
+        "Green",
+        "Orange",
+        "Blue",
+        "Red"
+      ],
+      "correct_index": 1,
+      "explanation": "In Chrome DevTools, orange bars represent min-width media queries and blue bars represent max-width queries."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which CSS rule stops images and SVGs from overflowing narrow mobile containers?",
+      "options": [
+        "width: 1200px; height: 800px;",
+        "display: none;",
+        "max-width: 100%; height: auto; display: block;",
+        "overflow: scroll;"
+      ],
+      "correct_index": 2,
+      "explanation": "Setting max-width: 100% with height: auto keeps images fluid while preserving their aspect ratio."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which browser DevTools includes visual grid and flex badges in the DOM tree with line numbers, track sizes, and flex shrink/grow overlays?",
+      "options": [
+        "Windows Notepad",
+        "Git Bash",
+        "Only paid cloud emulators",
+        "Firefox DevTools"
+      ],
+      "correct_index": 3,
+      "explanation": "Firefox DevTools provides visual CSS Grid and Flexbox inspectors via grid and flex badges in the DOM tree."
+    }
+  ]
+}

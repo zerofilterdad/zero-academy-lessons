@@ -1,0 +1,112 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "even-minutes",
+      "title": "Even minutes",
+      "prompt": "Write `even_minutes(n)` using a list comprehension to return all even integers from `0` to `n` inclusive.",
+      "starter": "def even_minutes(n):\n    pass\n",
+      "hint": "return [i for i in range(n + 1) if i % 2 == 0]",
+      "function": "even_minutes",
+      "tests": [
+        {
+          "args": [
+            6
+          ],
+          "expect": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": [
+            0
+          ]
+        },
+        {
+          "args": [
+            5
+          ],
+          "expect": [
+            0,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hashtagify",
+      "title": "Hashtag maker",
+      "prompt": "Write `hashtagify(title)` that returns `\"#\"` followed by each word in `title` capitalized and joined with no spaces. An empty string returns `\"#\"`.",
+      "starter": "def hashtagify(title):\n    pass\n",
+      "hint": "return \"#\" + \"\".join([w.capitalize() for w in title.split()])",
+      "function": "hashtagify",
+      "tests": [
+        {
+          "args": [
+            "best clutch ever"
+          ],
+          "expect": "#BestClutchEver"
+        },
+        {
+          "args": [
+            "gg ez"
+          ],
+          "expect": "#GgEz"
+        },
+        {
+          "args": [
+            ""
+          ],
+          "expect": "#"
+        }
+      ]
+    },
+    {
+      "id": "word-lengths",
+      "title": "Word lengths",
+      "prompt": "Write `word_lengths(words)` using a dictionary comprehension that maps each word in `words` to its length.",
+      "starter": "def word_lengths(words):\n    pass\n",
+      "hint": "return {w: len(w) for w in words}",
+      "function": "word_lengths",
+      "tests": [
+        {
+          "args": [
+            [
+              "stream",
+              "gg",
+              "raid"
+            ]
+          ],
+          "expect": {
+            "stream": 6,
+            "gg": 2,
+            "raid": 4
+          }
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": {}
+        },
+        {
+          "args": [
+            [
+              "live"
+            ]
+          ],
+          "expect": {
+            "live": 4
+          }
+        }
+      ]
+    }
+  ]
+}

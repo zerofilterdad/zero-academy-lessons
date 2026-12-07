@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Loudness Targets: Official Specs vs. Community Guidelines</text>
+
+  <!-- Legend -->
+  <rect x="40" y="58" width="18" height="18" rx="4" fill="#8bdfbd"/>
+  <text x="66" y="73" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600">Official Loudness Spec</text>
+  <rect x="285" y="58" width="18" height="18" rx="4" fill="#e6c78a"/>
+  <text x="311" y="73" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600">Community Guideline (No Official Upload LUFS Spec)</text>
+
+  <!-- Row 1: EBU R 128 -->
+  <rect x="40" y="96" width="720" height="56" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="130" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">EBU R 128 (Broadcast)</text>
+  <rect x="300" y="110" width="165" height="28" rx="6" fill="#8bdfbd"/>
+  <text x="382" y="130" text-anchor="middle" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">-23.0 LUFS</text>
+  <text x="485" y="130" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Max -1.0 dBTP (Official)</text>
+
+  <!-- Row 2: Apple Podcasts -->
+  <rect x="40" y="164" width="720" height="56" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Apple Podcasts</text>
+  <rect x="300" y="178" width="165" height="28" rx="6" fill="#8bdfbd"/>
+  <text x="382" y="198" text-anchor="middle" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">-16 LKFS (±1)</text>
+  <text x="485" y="198" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Max -1.0 dBTP (Official)</text>
+
+  <!-- Row 3: Spotify -->
+  <rect x="40" y="232" width="720" height="56" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="266" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Spotify (Normal)</text>
+  <rect x="300" y="246" width="165" height="28" rx="6" fill="#8bdfbd"/>
+  <text x="382" y="266" text-anchor="middle" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">-14 LUFS</text>
+  <text x="485" y="266" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">-1.0 dBTP (-2 loud, Official)</text>
+
+  <!-- Row 4: YouTube -->
+  <rect x="40" y="300" width="720" height="56" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="58" y="334" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">YouTube</text>
+  <rect x="300" y="314" width="165" height="28" rx="6" fill="#e6c78a"/>
+  <text x="382" y="334" text-anchor="middle" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">~ -14 LUFS</text>
+  <text x="485" y="334" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Community; 48 kHz AAC/Opus</text>
+
+  <!-- Row 5: Twitch -->
+  <rect x="40" y="368" width="720" height="56" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="58" y="402" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Twitch</text>
+  <rect x="300" y="382" width="165" height="28" rx="6" fill="#e6c78a"/>
+  <text x="382" y="402" text-anchor="middle" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">~ -16 to -14</text>
+  <text x="485" y="402" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Community; 96–160k AAC-LC</text>
+</svg>

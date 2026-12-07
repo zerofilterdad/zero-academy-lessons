@@ -1,0 +1,100 @@
+{
+  "id": "ED-03",
+  "course_id": "ED",
+  "title": "Set up DaVinci Resolve and learn the seven pages",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "DaVinci Resolve 21 (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. DaVinci Resolve 21 free adds no watermark and exports up to UHD 60 fps."
+  },
+  "prerequisites": [
+    "ED-02"
+  ],
+  "objectives": [
+    "Verify Windows system requirements for DaVinci Resolve 21 before installing.",
+    "Identify each of Resolve's seven classic pages and know which ones beginners use daily.",
+    "Set timeline resolution and frame rate in Project Settings before importing clips.",
+    "Generate proxy media or optimized media to smooth out choppy playback."
+  ],
+  "glossary": [
+    {
+      "term": "Page",
+      "meaning": "One of Resolve's built-in workspaces along the bottom bar, such as Media, Edit, Fairlight, or Deliver."
+    },
+    {
+      "term": "Timeline frame rate",
+      "meaning": "The frames per second of your edit sequence, which locks once a timeline exists in a Resolve project."
+    },
+    {
+      "term": "Proxy media",
+      "meaning": "Smaller, easier-to-decode copies of your video clips used while editing so playback stays smooth."
+    },
+    {
+      "term": "Optimized media",
+      "meaning": "Edit-friendly copies generated inside Resolve to speed up heavy codecs like H.265 or AV1."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Importing clips before setting the timeline frame rate in Project Settings.",
+      "remedy": "Set Timeline frame rate and Playback frame rate in Project Settings before creating your first timeline."
+    },
+    {
+      "problem": "Trying to export from the Edit page or getting lost in the Fusion page on day one.",
+      "remedy": "Stick to Media, Edit, Fairlight, and Deliver at first, and export on the Deliver page."
+    },
+    {
+      "problem": "Forgetting to untick Use Project Settings when creating a 1080x1920 vertical timeline.",
+      "remedy": "Untick Use Project Settings in the New Timeline dialog so you can set 1080x1920 without changing the whole project."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Timeline frame rate is grayed out in Project Settings.",
+      "check": "See if a timeline already exists in your Media Pool.",
+      "recovery": "Resolve locks project timeline frame rate once a timeline exists. Create a new project or create a new timeline with Use Project Settings unticked."
+    },
+    {
+      "symptom": "4K or H.265/AV1 footage stutters during playback in Resolve Free.",
+      "check": "Remember that hardware H.264/H.265 decode is listed as a Studio feature, so free relies more on CPU/single GPU.",
+      "recovery": "Right-click the clips on the Media page, choose Generate Proxy Media, and enable Playback > Use Proxy Media if Available."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Blackmagic Design: DaVinci Resolve 21 Readme (Windows)",
+      "url": "https://www.blackmagicdesign.com/us/support/content/readme/1dcfa6f38ebc4031a3a8561eea3aeee3"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Studio vs Free",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+    },
+    {
+      "title": "PetaPixel: DaVinci Resolve 21 release overview",
+      "url": "https://petapixel.com/2026/06/03/davinci-resolve-21-officially-released-with-new-photo-editing-ai-tools/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Resolve 21 release details, Windows requirements, and Free vs Studio limits are verified from Blackmagic readme and product pages. Exact Resolve 21 menu labels for Project Settings, vertical timeline, and proxies were not re-verified in the 21 manual; if your version differs, check the Help menu or official manual.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Create a horizontal project and a vertical project",
+      "checklist": [
+        "Open DaVinci Resolve 21 and click each page button along the bottom bar.",
+        "Create a project named Long_1080p30 and set Timeline resolution to 1920x1080 and frame rate to 30 fps before importing.",
+        "Import one test clip on the Media page.",
+        "Create a second project named Short_vertical and set up a 1080x1920 vertical timeline.",
+        "Generate Proxy Media on one heavy clip and confirm Playback uses proxies when available."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-04"
+}

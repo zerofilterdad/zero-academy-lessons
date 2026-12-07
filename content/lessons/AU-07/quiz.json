@@ -1,0 +1,68 @@
+{
+  "lesson_id": "AU-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which two platforms publish official Integrated Loudness targets (-14 dB LUFS and -16 dB LKFS)?",
+      "options": [
+        "Twitch and YouTube",
+        "Spotify and Apple Podcasts",
+        "OBS Studio and Audacity",
+        "None of them publish official loudness targets"
+      ],
+      "correct_index": 1,
+      "explanation": "Spotify publishes -14 dB LUFS (Normal) and Apple Podcasts publishes -16 dB LKFS (+/- 1 dB) as official specifications."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What happens when you upload a very quiet video (for example, -24 LUFS) to YouTube?",
+      "options": [
+        "YouTube automatically boosts it up to -14 LUFS",
+        "YouTube rejects the upload with an error",
+        "YouTube does not turn quiet uploads up, so the video plays quietly",
+        "YouTube converts it to 96 kbps mono"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube playback normalization turns down audio louder than about -14 LUFS, but it does not turn up quiet uploads."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The global loudness and true-peak measurement algorithm standard is ITU-R ____.",
+      "answers": [
+        "BS.1770",
+        "BS.1770-5",
+        "bs.1770"
+      ],
+      "explanation": "ITU-R BS.1770 (current revision BS.1770-5) defines how LUFS/LKFS and True Peak (dBTP) are measured."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does Twitch's official Broadcasting Guidelines recommend for audio codec and bitrate compatibility?",
+      "options": [
+        "Mandatory -14.0 LUFS in WAV format",
+        "AAC-LC, Stereo or Mono, 96 kbps recommended (up to 160 kbps supported)",
+        "MP3 at 384 kbps only",
+        "EBU R 128 at -23.0 LUFS mandatory"
+      ],
+      "correct_index": 1,
+      "explanation": "Twitch has no official LUFS spec; its official guidelines specify AAC-LC, Stereo or Mono, 96 kbps recommended (up to 160 kbps supported)."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which free FFmpeg filter measures ITU-R BS.1770 Integrated Loudness, LRA, and True Peak from the command line?",
+      "options": [
+        "ebur128",
+        "rnnoise",
+        "deesser",
+        "sidechain"
+      ],
+      "correct_index": 0,
+      "explanation": "Running ffmpeg -i input.mp4 -af ebur128=peak=true -f null - prints exact Integrated Loudness, LRA, and True Peak."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">What Copyright Protects vs. What It Does Not</text>
+
+  <!-- Left box: Protected -->
+  <rect x="40" y="72" width="340" height="270" rx="12" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="210" y="106" fill="#8bdfbd" font-size="20" font-weight="700" text-anchor="middle">Protected by Copyright</text>
+  <text x="64" y="144" fill="#edf3fc" font-size="17">- Songs and music recordings</text>
+  <text x="64" y="178" fill="#edf3fc" font-size="17">- Movies, clips, and streams</text>
+  <text x="64" y="212" fill="#edf3fc" font-size="17">- Photos and artwork</text>
+  <text x="64" y="246" fill="#edf3fc" font-size="17">- Scripts, books, and web text</text>
+  <text x="64" y="280" fill="#edf3fc" font-size="17">- Original software code</text>
+  <text x="64" y="320" fill="#a5b5ca" font-size="16">Unpublished works are also protected.</text>
+
+  <!-- Right box: Not Protected -->
+  <rect x="420" y="72" width="340" height="270" rx="12" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="590" y="106" fill="#e6c78a" font-size="20" font-weight="700" text-anchor="middle">Not Protected by Copyright</text>
+  <text x="444" y="144" fill="#edf3fc" font-size="17">- Facts and raw information</text>
+  <text x="444" y="178" fill="#edf3fc" font-size="17">- Ideas and concepts</text>
+  <text x="444" y="212" fill="#edf3fc" font-size="17">- Systems and methods</text>
+  <text x="444" y="246" fill="#edf3fc" font-size="17">- Names and video titles</text>
+  <text x="444" y="280" fill="#edf3fc" font-size="17">- Slogans and short phrases</text>
+  <text x="444" y="320" fill="#a5b5ca" font-size="16">Names/slogans may use trademark.</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="40" y="364" width="720" height="60" rx="10" fill="#1b2b40" stroke="#39baff" stroke-width="2"/>
+  <text x="400" y="390" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">Key Rule: Buying a copy does not give you the copyright.</text>
+  <text x="400" y="413" fill="#a5b5ca" font-size="16" text-anchor="middle">A photo is protected, even though the real-world subject is not.</text>
+</svg>

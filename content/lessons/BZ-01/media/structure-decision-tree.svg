@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Business Structure Decision Tree</text>
+
+  <!-- Node 1: Co-owners? -->
+  <rect x="275" y="60" width="250" height="54" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="400" y="93" text-anchor="middle" fill="#edf3fc" font-size="18" font-weight="600">Do you have co-owners?</text>
+
+  <!-- Branch Yes (Left) -->
+  <line x1="330" y1="114" x2="180" y2="170" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="232" y="142" fill="#8bdfbd" font-size="16" font-weight="700">YES</text>
+  <rect x="45" y="170" width="270" height="86" rx="10" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="180" y="202" text-anchor="middle" fill="#8bdfbd" font-size="18" font-weight="700">Multi-Member LLC</text>
+  <text x="180" y="226" text-anchor="middle" fill="#edf3fc" font-size="16">Write an operating agreement</text>
+  <text x="180" y="246" text-anchor="middle" fill="#a5b5ca" font-size="16">Default tax: partnership</text>
+
+  <!-- Branch No (Right) -->
+  <line x1="470" y1="114" x2="575" y2="170" stroke="#70e6ff" stroke-width="2.5"/>
+  <text x="545" y="142" fill="#70e6ff" font-size="16" font-weight="700">NO</text>
+  <rect x="425" y="170" width="330" height="64" rx="10" fill="#182638" stroke="#70e6ff" stroke-width="2"/>
+  <text x="590" y="198" text-anchor="middle" fill="#edf3fc" font-size="17" font-weight="600">Meaningful liability risk?</text>
+  <text x="590" y="221" text-anchor="middle" fill="#a5b5ca" font-size="16">Products, clients, or sponsors</text>
+
+  <!-- Sub-branch Yes -> SMLLC -->
+  <line x1="510" y1="234" x2="430" y2="290" stroke="#39baff" stroke-width="2.5"/>
+  <text x="444" y="268" fill="#39baff" font-size="16" font-weight="700">YES</text>
+  <rect x="305" y="290" width="235" height="78" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="422" y="320" text-anchor="middle" fill="#39baff" font-size="18" font-weight="700">Single-Member LLC</text>
+  <text x="422" y="346" text-anchor="middle" fill="#edf3fc" font-size="16">Liability shield + pass-through</text>
+
+  <!-- Sub-branch No -> Sole Prop -->
+  <line x1="655" y1="234" x2="670" y2="290" stroke="#e6c78a" stroke-width="2.5"/>
+  <text x="680" y="268" fill="#e6c78a" font-size="16" font-weight="700">NO</text>
+  <rect x="565" y="290" width="210" height="78" rx="10" fill="#182638" stroke="#e6c78a" stroke-width="2"/>
+  <text x="670" y="320" text-anchor="middle" fill="#e6c78a" font-size="18" font-weight="700">Sole Prop + DBA</text>
+  <text x="670" y="346" text-anchor="middle" fill="#edf3fc" font-size="16">$0 start, no shield</text>
+
+  <!-- Side branch: S-Corp -->
+  <rect x="45" y="300" width="235" height="120" rx="10" fill="#182638" stroke="#e6c78a" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="162" y="330" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="700">Later: Steady Profit?</text>
+  <text x="162" y="356" text-anchor="middle" fill="#edf3fc" font-size="16">Ask a CPA about an</text>
+  <text x="162" y="378" text-anchor="middle" fill="#edf3fc" font-size="16">S-corp election (Form 2553)</text>
+  <text x="162" y="404" text-anchor="middle" fill="#a5b5ca" font-size="16">Adds payroll &amp; filings</text>
+
+  <text x="540" y="424" text-anchor="middle" fill="#a5b5ca" font-size="16">General education only; check state &amp; IRS rules.</text>
+</svg>

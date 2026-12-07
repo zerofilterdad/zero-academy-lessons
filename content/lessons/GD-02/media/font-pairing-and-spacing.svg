@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Font Pairing &amp; Line Height Quick Guide</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Stick to 1-2 SIL OFL fonts and tune spacing by role</text>
+
+  <!-- Left: Pairing -->
+  <rect x="40" y="92" width="350" height="320" rx="10" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="124" fill="#39baff" font-size="18" font-weight="700">Good Pairing (Clear Contrast)</text>
+  <rect x="60" y="140" width="310" height="105" rx="8" fill="#101925" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="76" y="176" fill="#edf3fc" font-size="26" font-weight="800">BOLD DISPLAY TITLE</text>
+  <text x="76" y="206" fill="#a5b5ca" font-size="16">Clean sans-serif body (Regular 400)</text>
+  <text x="76" y="230" fill="#8bdfbd" font-size="16">Or use a superfamily: IBM Plex / Roboto</text>
+
+  <text x="60" y="280" fill="#ff8a8a" font-size="18" font-weight="700">Avoid (Too Similar or Too Thin)</text>
+  <rect x="60" y="294" width="310" height="96" rx="8" fill="#101925" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="76" y="324" fill="#edf3fc" font-size="18">Roboto + Open Sans (almost identical)</text>
+  <text x="76" y="352" fill="#a5b5ca" font-size="16">Thin 100-200 vanishes on busy video</text>
+  <text x="76" y="378" fill="#a5b5ca" font-size="16">3-4 random fonts create visual noise</text>
+
+  <!-- Right: Spacing -->
+  <rect x="410" y="92" width="350" height="320" rx="10" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="430" y="124" fill="#70e6ff" font-size="18" font-weight="700">Line Height &amp; Weight Rules</text>
+
+  <rect x="430" y="140" width="310" height="96" rx="8" fill="#101925" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="446" y="166" fill="#e6c78a" font-size="16" font-weight="700">Headlines: 1.0 - 1.2 line height</text>
+  <text x="446" y="196" fill="#edf3fc" font-size="22" font-weight="800">TIGHT TWO-LINE</text>
+  <text x="446" y="220" fill="#edf3fc" font-size="22" font-weight="800">HEADLINE BLOCK</text>
+
+  <rect x="430" y="252" width="310" height="138" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="446" y="278" fill="#70e6ff" font-size="16" font-weight="700">Body: 1.4 - 1.6 line height</text>
+  <text x="446" y="308" fill="#edf3fc" font-size="16">Keep lines at 45-75 characters.</text>
+  <text x="446" y="336" fill="#edf3fc" font-size="16">Bold 700 / SemiBold 600 / Reg 400.</text>
+  <text x="446" y="364" fill="#a5b5ca" font-size="16">ALL CAPS labels: +2% to +8% track.</text>
+</svg>

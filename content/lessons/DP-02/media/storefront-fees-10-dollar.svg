@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">What You Keep on a $10 Sale (US Stripe Card, Dec 2026)</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Green = Creator keeps | Red = Platform + processor fees (Stripe 2.9% + $0.30 = $0.59)</text>
+
+  <!-- Row 1: Payhip Free -->
+  <text x="40" y="114" fill="#edf3fc" font-size="16" font-weight="700">Payhip Free (5%)</text>
+  <rect x="240" y="94" width="445" height="30" rx="6" fill="#8bdfbd"/>
+  <rect x="685" y="94" width="55" height="30" rx="6" fill="#ff8a8a"/>
+  <text x="252" y="115" fill="#101925" font-size="16" font-weight="700">Keep $8.91</text>
+  <text x="692" y="115" fill="#101925" font-size="16" font-weight="700">$1.09</text>
+
+  <!-- Row 2: Ko-fi Free Shop -->
+  <text x="40" y="170" fill="#edf3fc" font-size="16" font-weight="700">Ko-fi Free Shop (5%)</text>
+  <rect x="240" y="150" width="445" height="30" rx="6" fill="#8bdfbd"/>
+  <rect x="685" y="150" width="55" height="30" rx="6" fill="#ff8a8a"/>
+  <text x="252" y="171" fill="#101925" font-size="16" font-weight="700">Keep $8.91 (own tax)</text>
+  <text x="692" y="171" fill="#101925" font-size="16" font-weight="700">$1.09</text>
+
+  <!-- Row 3: Ko-fi Gold -->
+  <text x="40" y="226" fill="#edf3fc" font-size="16" font-weight="700">Ko-fi Gold ($12/mo)</text>
+  <rect x="240" y="206" width="470" height="30" rx="6" fill="#39baff"/>
+  <rect x="710" y="206" width="30" height="30" rx="6" fill="#ff8a8a"/>
+  <text x="252" y="227" fill="#101925" font-size="16" font-weight="700">Keep $9.41 (before $12/mo plan)</text>
+  <text x="746" y="227" fill="#ff8a8a" font-size="16">$0.59</text>
+
+  <!-- Row 4: Gumroad Direct -->
+  <text x="40" y="282" fill="#edf3fc" font-size="16" font-weight="700">Gumroad Direct</text>
+  <rect x="240" y="262" width="395" height="30" rx="6" fill="#70e6ff"/>
+  <rect x="635" y="262" width="105" height="30" rx="6" fill="#ff8a8a"/>
+  <text x="252" y="283" fill="#101925" font-size="16" font-weight="700">Keep ~$7.91 (full MoR)</text>
+  <text x="646" y="283" fill="#101925" font-size="16" font-weight="700">~$2.09</text>
+
+  <!-- Row 5: Gumroad Discover -->
+  <text x="40" y="338" fill="#edf3fc" font-size="16" font-weight="700">Gumroad Discover</text>
+  <rect x="240" y="318" width="350" height="30" rx="6" fill="#e6c78a"/>
+  <rect x="590" y="318" width="150" height="30" rx="6" fill="#ff8a8a"/>
+  <text x="252" y="339" fill="#101925" font-size="16" font-weight="700">Keep $7.00 (30% flat)</text>
+  <text x="632" y="339" fill="#101925" font-size="16" font-weight="700">$3.00 fee</text>
+
+  <!-- Footer note -->
+  <rect x="40" y="378" width="720" height="46" rx="8" fill="#162436" stroke="#39baff" stroke-width="1.5"/>
+  <text x="58" y="407" fill="#edf3fc" font-size="16">Tip: Turn OFF Ko-fi Contributor mode (Settings &gt; Payment) for 0% platform fee on tips.</text>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AI-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "How many examples does Anthropic recommend for few-shot prompting?",
+      "options": [
+        "1 example only",
+        "3 to 5 varied examples",
+        "15 to 20 identical examples",
+        "0 examples"
+      ],
+      "correct_index": 1,
+      "explanation": "Anthropic recommends 3 to 5 relevant, diverse examples wrapped in example tags."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "When pasting long documents, where should you place your question and instructions?",
+      "options": [
+        "At the very top, before the documents",
+        "Split in half between two paragraphs of the document",
+        "At the end, after the documents",
+        "In a separate chat window"
+      ],
+      "correct_index": 2,
+      "explanation": "In Anthropic's tests, putting the query at the end after long documents improved response quality by up to 30%."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Google calls starting the output with a partial pattern, such as an opening JSON brace, a response ____.",
+      "answers": [
+        "prefix",
+        "Prefix"
+      ],
+      "explanation": "Google's Gemini guide calls this technique a response prefix."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why does Anthropic advise dropping aggressive wording like 'CRITICAL: YOU MUST'?",
+      "options": [
+        "Newer models can over-react to aggressive wording",
+        "All-caps words are deleted by the browser",
+        "Models cannot read capital letters",
+        "It triggers an instant account ban"
+      ],
+      "correct_index": 0,
+      "explanation": "Anthropic notes that newer models follow calm, direct instructions closely and can over-react to aggressive shouting words."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which statement about assistant prefilling is accurate?",
+      "options": [
+        "Every AI vendor requires assistant prefilling for JSON",
+        "Anthropic supports assistant prefilling on all future Claude models",
+        "Google forbids response prefixes on Gemini",
+        "It is vendor-specific: Gemini supports prefixes, while Claude 4.6 onward dropped assistant prefilling"
+      ],
+      "correct_index": 3,
+      "explanation": "Gemini still recommends response prefixes, whereas Anthropic dropped assistant prefilling from Claude 4.6 models onward."
+    }
+  ]
+}

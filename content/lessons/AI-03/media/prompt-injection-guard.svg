@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Direct versus indirect prompt injection and human approval gate">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">Direct vs. Indirect Prompt Injection</text>
+  <text x="40" y="66" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">OWASP 2026: no reliable prevention exists, so guard actions with human approval.</text>
+
+  <text x="40" y="108" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Direct Injection</text>
+  <rect x="40" y="120" width="220" height="68" rx="8" fill="#172436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="150" y="150" text-anchor="middle" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">User Prompt</text>
+  <text x="150" y="174" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"Ignore prior rules..."</text>
+
+  <line x1="264" y1="154" x2="324" y2="154" stroke="#ff8a8a" stroke-width="3"/>
+  <polygon points="332,154 320,147 320,161" fill="#ff8a8a"/>
+
+  <rect x="336" y="120" width="160" height="68" rx="8" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="416" y="160" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">AI Model</text>
+
+  <text x="40" y="232" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Indirect Injection (Hidden in Outside Content)</text>
+  <rect x="40" y="246" width="205" height="84" rx="8" fill="#172436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="142" y="278" text-anchor="middle" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Web Page / Email</text>
+  <text x="142" y="304" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Hidden text inside</text>
+
+  <line x1="249" y1="288" x2="287" y2="288" stroke="#ff8a8a" stroke-width="3"/>
+  <polygon points="295,288 283,281 283,295" fill="#ff8a8a"/>
+
+  <rect x="298" y="246" width="125" height="84" rx="8" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="360" y="294" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">AI Model</text>
+
+  <line x1="427" y1="288" x2="465" y2="288" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="473,288 461,281 461,295" fill="#e6c78a"/>
+
+  <rect x="476" y="246" width="145" height="84" rx="8" fill="#1b2b40" stroke="#8bdfbd" stroke-width="3"/>
+  <text x="548" y="278" text-anchor="middle" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Human Gate</text>
+  <text x="548" y="304" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Review first</text>
+
+  <line x1="625" y1="288" x2="653" y2="288" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="661,288 649,281 649,295" fill="#8bdfbd"/>
+
+  <rect x="664" y="246" width="96" height="84" rx="8" fill="#172436" stroke="#a5b5ca" stroke-width="2"/>
+  <text x="712" y="282" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Tool /</text>
+  <text x="712" y="306" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Publish</text>
+
+  <rect x="40" y="362" width="720" height="54" rx="8" fill="#172436" stroke="#8bdfbd" stroke-width="1"/>
+  <text x="60" y="395" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Rule: Limit permissions and require human approval before posting or sending.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">4-Column Creator WIP Board</text>
+  <text x="40" y="76" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Stop starting, start finishing: cap active work at 1 to 2 projects</text>
+
+  <rect x="40" y="104" width="168" height="225" rx="10" fill="#162436" stroke="#a5b5ca" stroke-width="2"/>
+  <text x="54" y="134" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Parking Lot</text>
+  <text x="54" y="158" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Unlimited</text>
+  <rect x="54" y="176" width="140" height="54" rx="6" fill="#101925" stroke="#283d57"/>
+  <text x="64" y="200" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Shiny ideas</text>
+  <text x="64" y="220" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Wait 72 hrs</text>
+
+  <rect x="224" y="104" width="168" height="225" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="238" y="134" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Up Next</text>
+  <text x="238" y="158" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Max 2 items</text>
+  <rect x="238" y="176" width="140" height="44" rx="6" fill="#101925" stroke="#283d57"/>
+  <text x="248" y="204" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Queued #1</text>
+  <rect x="238" y="232" width="140" height="44" rx="6" fill="#101925" stroke="#283d57"/>
+  <text x="248" y="260" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Queued #2</text>
+
+  <rect x="408" y="104" width="168" height="225" rx="10" fill="#14293d" stroke="#39baff" stroke-width="3"/>
+  <text x="422" y="134" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">In Progress</text>
+  <text x="422" y="158" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">WIP: 1-2 MAX</text>
+  <rect x="422" y="176" width="140" height="54" rx="6" fill="#101925" stroke="#39baff"/>
+  <text x="432" y="200" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Active Video</text>
+  <text x="432" y="220" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Finish first!</text>
+
+  <rect x="592" y="104" width="168" height="225" rx="10" fill="#13262d" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="606" y="134" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Shipped</text>
+  <text x="606" y="158" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Published!</text>
+  <rect x="606" y="176" width="140" height="44" rx="6" fill="#101925" stroke="#8bdfbd"/>
+  <text x="616" y="204" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Video #11</text>
+  <rect x="606" y="232" width="140" height="44" rx="6" fill="#101925" stroke="#8bdfbd"/>
+  <text x="616" y="260" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Video #12</text>
+
+  <rect x="40" y="352" width="720" height="70" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="64" y="382" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Little's Law: Cycle Time = WIP / Throughput</text>
+  <text x="64" y="408" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Fixed weekly hours + more open projects = slower shipping. Ship or archive first.</text>
+</svg>

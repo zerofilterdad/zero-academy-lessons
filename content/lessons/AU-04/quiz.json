@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AU-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "If your compressor Ratio is set to 3:1 and your voice rises 3 dB above the Threshold, how much louder does the output get above the Threshold?",
+      "options": [
+        "9 dB",
+        "3 dB",
+        "1 dB",
+        "0 dB (total silence)"
+      ],
+      "correct_index": 2,
+      "explanation": "A 3:1 ratio reduces every 3 dB above the threshold down to 1 dB above the threshold."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Where should the Limiter always sit in your audio filter chain?",
+      "options": [
+        "First, before Noise Suppression",
+        "Right after EQ and before the Compressor",
+        "Last, at the very end of the chain",
+        "It does not matter where it sits"
+      ],
+      "correct_index": 2,
+      "explanation": "Placing the Limiter last ensures no later EQ boost or compressor make-up gain can push audio past 0 dBFS."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The compressor control that sets the volume level where reduction begins is called the ____.",
+      "answers": [
+        "threshold",
+        "Threshold"
+      ],
+      "explanation": "Threshold is the dB level at which the compressor begins turning loud audio down."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you set your Limiter ceiling to -1.0 to -2.0 dB instead of 0.0 dB?",
+      "options": [
+        "To leave headroom for inter-sample peaks and lossy encoding (AAC/MP3/Opus)",
+        "Because 0.0 dB mutes the microphone completely",
+        "Because microphones cannot record above -2.0 dB",
+        "To lower CPU usage in OBS Studio"
+      ],
+      "correct_index": 0,
+      "explanation": "Leaving 1 to 2 dB of ceiling headroom protects against inter-sample peaks and distortion during lossy encoding."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why does Noise Suppression go before the Compressor in the recommended live filter chain?",
+      "options": [
+        "So the Compressor does not amplify steady fan or room hum during pauses",
+        "Because OBS refuses to load a Compressor before Noise Suppression",
+        "Because Noise Suppression acts as a brick-wall limiter",
+        "To add bass via the proximity effect"
+      ],
+      "correct_index": 0,
+      "explanation": "Removing steady background noise first keeps the compressor and make-up gain from pulling room hiss up louder."
+    }
+  ]
+}

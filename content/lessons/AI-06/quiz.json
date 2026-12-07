@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AI-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What separates a Project from an Area in the PARA method?",
+      "options": [
+        "Projects are archived immediately while Areas are deleted",
+        "A Project has a specific goal and an end, while an Area is an ongoing responsibility",
+        "Projects are only for paid work while Areas are for hobbies",
+        "There is no difference between them"
+      ],
+      "correct_index": 1,
+      "explanation": "In PARA, Projects are short-term efforts with a goal and a finish line, whereas Areas are ongoing responsibilities."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "In the CODE workflow, the four steps are Capture, Organize, ____, and Express.",
+      "answers": [
+        "Distill",
+        "distill"
+      ],
+      "explanation": "CODE stands for Capture, Organize, Distill, Express."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Where should finished projects go in PARA?",
+      "options": [
+        "0-Inbox",
+        "2-Areas",
+        "4-Archives",
+        "Templates"
+      ],
+      "correct_index": 2,
+      "explanation": "Archives holds inactive items moved out of Projects, Areas, and Resources."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What technique does Tiago Forte use for the Distill step?",
+      "options": [
+        "Progressive Summarization",
+        "Random tagging",
+        "Deleting old notes every Friday",
+        "Copying every note into three folders"
+      ],
+      "correct_index": 0,
+      "explanation": "Progressive Summarization highlights key ideas in layers each time you return to a note."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "As of December 2026, what is true about Obsidian's pricing?",
+      "options": [
+        "It requires a $10 monthly subscription just to open local notes",
+        "It is free with no limits including commercial use, while Sync and Publish are optional paid add-ons",
+        "It only runs in a cloud browser and cannot store local files",
+        "Commercial use is forbidden on all plans"
+      ],
+      "correct_index": 1,
+      "explanation": "As of December 2026, Obsidian is free with no limits including commercial use; Sync and Publish are optional paid add-ons."
+    }
+  ]
+}

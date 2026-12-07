@@ -1,0 +1,220 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "sanitize-youtube-text",
+      "title": "Sanitize YouTube text",
+      "prompt": "Write `sanitize_youtube_text(text)` that removes all `<` and `>` characters, collapses repeated spaces/tabs on each line while preserving `\\n` line breaks, and strips leading/trailing whitespace from the final string.",
+      "starter": "def sanitize_youtube_text(text):\n    pass\n",
+      "hint": "Replace '<' and '>' with '', then run [' '.join(line.split()) for line in cleaned.splitlines()], join with '\\n', and call .strip().",
+      "function": "sanitize_youtube_text",
+      "tests": [
+        {
+          "args": [
+            "Top <5> OBS Tips > Everything"
+          ],
+          "expect": "Top 5 OBS Tips Everything"
+        },
+        {
+          "args": [
+            "  Line   one  \n\n  Line <two>   here  "
+          ],
+          "expect": "Line one\n\nLine two here"
+        },
+        {
+          "args": [
+            "   <>   "
+          ],
+          "expect": ""
+        }
+      ]
+    },
+    {
+      "id": "format-hashtags",
+      "title": "Clean and deduplicate hashtags",
+      "prompt": "Write `format_hashtags(raw_tags, max_tags=3)`. For each string in `raw_tags`, keep only alphanumeric characters and underscores (`ch.isalnum() or ch == \"_\"`), skip empty results, lowercase it, and prepend `#`. Remove duplicates while keeping first-seen order, and cap the result at `min(max_tags, 60)` (return `[]` if `max_tags <= 0`).",
+      "starter": "def format_hashtags(raw_tags, max_tags=3):\n    pass\n",
+      "hint": "Use a seen set and result list. Clean each tag with ''.join(ch for ch in raw if ch.isalnum() or ch == '_').lower().",
+      "function": "format_hashtags",
+      "tests": [
+        {
+          "args": [
+            [
+              "gaming setup",
+              "#GamingSetup",
+              "obs studio",
+              "  ",
+              "!!!"
+            ]
+          ],
+          "expect": [
+            "#gamingsetup",
+            "#obsstudio"
+          ]
+        },
+        {
+          "args": [
+            [
+              "one",
+              "two",
+              "three",
+              "four"
+            ],
+            3
+          ],
+          "expect": [
+            "#one",
+            "#two",
+            "#three"
+          ]
+        },
+        {
+          "args": [
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            0
+          ],
+          "expect": []
+        },
+        {
+          "label": "Clamps to 60 even when max_tags is higher",
+          "args": [
+            [
+              "t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10",
+              "t11", "t12", "t13", "t14", "t15", "t16", "t17", "t18", "t19", "t20",
+              "t21", "t22", "t23", "t24", "t25", "t26", "t27", "t28", "t29", "t30",
+              "t31", "t32", "t33", "t34", "t35", "t36", "t37", "t38", "t39", "t40",
+              "t41", "t42", "t43", "t44", "t45", "t46", "t47", "t48", "t49", "t50",
+              "t51", "t52", "t53", "t54", "t55", "t56", "t57", "t58", "t59", "t60",
+              "t61", "t62"
+            ],
+            65
+          ],
+          "expect": [
+            "#t1", "#t2", "#t3", "#t4", "#t5", "#t6", "#t7", "#t8", "#t9", "#t10",
+            "#t11", "#t12", "#t13", "#t14", "#t15", "#t16", "#t17", "#t18", "#t19", "#t20",
+            "#t21", "#t22", "#t23", "#t24", "#t25", "#t26", "#t27", "#t28", "#t29", "#t30",
+            "#t31", "#t32", "#t33", "#t34", "#t35", "#t36", "#t37", "#t38", "#t39", "#t40",
+            "#t41", "#t42", "#t43", "#t44", "#t45", "#t46", "#t47", "#t48", "#t49", "#t50",
+            "#t51", "#t52", "#t53", "#t54", "#t55", "#t56", "#t57", "#t58", "#t59", "#t60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-metadata-package",
+      "title": "Validate a YouTube metadata package",
+      "prompt": "Write `build_metadata_package(title, hook, links, hashtags)`. Sanitize `title` and `hook`. Format each `[label, url]` in `links` as `\"Label: url\"` (sanitized) joined by `\"\\n\"`. Clean and deduplicate all `hashtags` (keeping all unique cleaned tags so you can detect `> 60`). Join non-empty parts (`clean_hook`, `links_block`, `\" \".join(clean_tags)`) with `\"\\n\\n\"` to build `description`. Collect exact warnings in this order:\n- Empty title: `\"Title cannot be empty\"`\n- `len(clean_title) > 100`: `\"Title exceeds 100 characters\"`\n- `len(clean_hook) > 155`: `\"Opening hook exceeds 155 characters\"`\n- `len(description) > 5000`: `\"Description exceeds 5000 characters\"`\n- `len(clean_tags) > 60`: `\"Too many hashtags (over 60)\"`\n- `3 < len(clean_tags) <= 60`: `\"Only the first 3 hashtags show above the title\"`\nSet `valid` to `True` only when `1 <= len(clean_title) <= 100`, `len(description) <= 5000`, and `len(clean_tags) <= 60`. Return `{\"title\", \"description\", \"hashtags\", \"title_length\", \"description_length\", \"warnings\", \"valid\"}`.",
+      "starter": "def build_metadata_package(title, hook, links, hashtags):\n    pass\n",
+      "hint": "Reuse your sanitize and hashtag logic. Keep all unique cleaned hashtags before checking > 60, then compute lengths, warnings, and valid.",
+      "function": "build_metadata_package",
+      "tests": [
+        {
+          "label": "Clean valid package",
+          "args": [
+            "Top <3> Mic Tips",
+            "Fix your stream audio in 5 minutes.",
+            [
+              [
+                "Guide",
+                "https://example.com/mic"
+              ]
+            ],
+            [
+              "Audio Tips",
+              "#audiotips",
+              "OBS"
+            ]
+          ],
+          "expect": {
+            "title": "Top 3 Mic Tips",
+            "description": "Fix your stream audio in 5 minutes.\n\nGuide: https://example.com/mic\n\n#audiotips #obs",
+            "hashtags": [
+              "#audiotips",
+              "#obs"
+            ],
+            "title_length": 14,
+            "description_length": 84,
+            "warnings": [],
+            "valid": true
+          }
+        },
+        {
+          "label": "Long opening hook and 4 hashtags still valid with warnings",
+          "args": [
+            "Audio Checklist",
+            "This opening hook is intentionally written to be longer than one hundred and fifty five characters so that our validator flags the YouTube above the fold preview warning right away.",
+            [],
+            [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          ],
+          "expect": {
+            "title": "Audio Checklist",
+            "description": "This opening hook is intentionally written to be longer than one hundred and fifty five characters so that our validator flags the YouTube above the fold preview warning right away.\n\n#a #b #c #d",
+            "hashtags": [
+              "#a",
+              "#b",
+              "#c",
+              "#d"
+            ],
+            "title_length": 15,
+            "description_length": 194,
+            "warnings": [
+              "Opening hook exceeds 155 characters",
+              "Only the first 3 hashtags show above the title"
+            ],
+            "valid": true
+          }
+        },
+        {
+          "label": "Title over 100 chars is invalid",
+          "args": [
+            "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "Short hook.",
+            [],
+            []
+          ],
+          "expect": {
+            "title": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "description": "Short hook.",
+            "hashtags": [],
+            "title_length": 101,
+            "description_length": 11,
+            "warnings": [
+              "Title exceeds 100 characters"
+            ],
+            "valid": false
+          }
+        },
+        {
+          "label": "Empty title is invalid",
+          "args": [
+            "  <>  ",
+            "Short hook.",
+            [],
+            []
+          ],
+          "expect": {
+            "title": "",
+            "description": "Short hook.",
+            "hashtags": [],
+            "title_length": 0,
+            "description_length": 11,
+            "warnings": [
+              "Title cannot be empty"
+            ],
+            "valid": false
+          }
+        }
+      ]
+    }
+  ]
+}

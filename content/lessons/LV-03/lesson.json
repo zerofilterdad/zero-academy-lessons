@@ -1,0 +1,109 @@
+{
+  "id": "LV-03",
+  "course_id": "LV",
+  "title": "Use polls, predictions, and Q&A tools",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Twitch Stream Manager (free)",
+    "YouTube Studio Live Control Room on a computer (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Built-in polls, predictions, Channel Points, and YouTube Q&A cost nothing to use."
+  },
+  "prerequisites": [
+    "LV-02"
+  ],
+  "objectives": [
+    "Use polls, predictions, and Channel Points to give quiet viewers a one-click way to join in.",
+    "Interpret Twitch's platform-reported engagement numbers accurately without overclaiming cause and effect.",
+    "Run a Twitch Prediction fairly using virtual Channel Points.",
+    "Set up YouTube Live polls and Q&A sessions on a computer while respecting platform limits."
+  ],
+  "glossary": [
+    {
+      "term": "Channel Points",
+      "meaning": "Virtual points viewers earn on a Twitch channel and spend on custom perks or Predictions."
+    },
+    {
+      "term": "Prediction",
+      "meaning": "A Twitch interactive event where viewers wager virtual Channel Points on an upcoming stream outcome."
+    },
+    {
+      "term": "Chat bot",
+      "meaning": "An automated helper that posts command answers like !schedule or timed reminders in chat."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Setting Channel Point reward prices so high that regular viewers can never afford them.",
+      "remedy": "Start with 3 to 5 low-cost rewards tied directly to stream actions, such as picking the next song or naming a character."
+    },
+    {
+      "problem": "Leaving a Twitch Prediction open after the outcome is already clear.",
+      "remedy": "Click End Submissions before the risky moment begins, then resolve the winner honestly right afterward."
+    },
+    {
+      "problem": "Running automated bot timers every two minutes in a quiet chat.",
+      "remedy": "Space timed reminders out, such as no more often than every 15 to 20 minutes, so your chat does not turn into a wall of bot text."
+    },
+    {
+      "problem": "Trying to create a YouTube Live poll from a phone.",
+      "remedy": "Create YouTube Live polls from YouTube on a computer, where poll creation is supported."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You cannot see Channel Points or Predictions in your Twitch Stream Manager.",
+      "check": "Verify your current channel eligibility and feature settings.",
+      "recovery": "Check the current Twitch Help page for Channel Points and Predictions eligibility, as exact account rules and limits can change."
+    },
+    {
+      "symptom": "A YouTube Live moderator says they cannot pick or manage Q&A questions.",
+      "check": "Check the difference between chat moderators and channel roles in YouTube Studio.",
+      "recovery": "YouTube chat moderators cannot manage the Q&A question list; only the channel owner or users with Manager or Editor channel permissions can manage it."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Creator Camp: Engaging Viewers",
+      "url": "https://www.twitch.tv/creatorcamp/en/level1/establish-your-brand/engaging-viewers"
+    },
+    {
+      "title": "Twitch Blog: Channel Points Predictions",
+      "url": "https://blog.twitch.tv/en/2020/12/12/channel-points-predictions-let-your-viewers-guess-your-destiny"
+    },
+    {
+      "title": "Twitch Legal: Predictions Terms and Conditions",
+      "url": "https://legal.twitch.com/legal/predictions-terms-and-conditions"
+    },
+    {
+      "title": "YouTube Help: Use Live Chat",
+      "url": "https://support.google.com/youtube/answer/2524549"
+    },
+    {
+      "title": "YouTube Help: Learn about Live Chat",
+      "url": "https://support.google.com/youtube/answer/15268877"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Twitch Creator Camp, Twitch Predictions blog/terms, and YouTube Help as of December 2026. Twitch Help Center pages for exact Channel Points eligibility, earning rates, and reward caps could not be loaded during research; check the current Twitch Help page for those details.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Plan interactive moments for one 2-hour stream",
+      "checklist": [
+        "Write 3 real-choice poll questions with 2 to 4 options each",
+        "Write 2 Prediction prompts tied to uncertain stream moments",
+        "Draft 4 low-cost Channel Point reward ideas tied to stream actions (or Q&A prompts for YouTube)",
+        "List 3 basic chat commands (!schedule, !discord, !rules) with short answers",
+        "Verify your current platform eligibility on Twitch Help or YouTube Help before going live"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-04"
+}

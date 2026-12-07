@@ -1,0 +1,101 @@
+{
+  "id": "DP-04",
+  "course_id": "DP",
+  "title": "Write a clear product page that earns trust",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "A plain text editor or your chosen free storefront (Payhip, Ko-fi, or Gumroad)",
+    "A screenshot or screen recording tool (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Writing a clear product page and capturing previews costs $0."
+  },
+  "prerequisites": [
+    "DP-03"
+  ],
+  "objectives": [
+    "Write an outcome-first headline and subheadline in plain language without hype.",
+    "Choose visual previews that let buyers inspect digital files before paying.",
+    "Write an exact What's Included manifest with file formats, counts, resolutions, and software compatibility.",
+    "Add a Requirements and Not For section plus an instant delivery and refund note near the buy button."
+  ],
+  "glossary": [
+    {
+      "term": "Outcome-first headline",
+      "meaning": "A product title that states who the product is for and what problem it solves in plain words."
+    },
+    {
+      "term": "Product manifest",
+      "meaning": "An exact list of every file format, file count, resolution, and supported app included in the download."
+    },
+    {
+      "term": "Call-to-Action (CTA)",
+      "meaning": "The buy button and nearby note telling the buyer what happens right after they click."
+    },
+    {
+      "term": "Watermarked preview",
+      "meaning": "A sample image or PDF page marked with a faint label so buyers can inspect quality without downloading the full paid file."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using vague hype instead of listing exact files and supported software.",
+      "remedy": "Write a clear What's Included manifest with exact formats, resolutions, and software versions."
+    },
+    {
+      "problem": "Publishing a product page with only a logo or text and no real previews.",
+      "remedy": "Add real screenshots, before/after LUT comparisons, a 15-30 second walkthrough clip, or a watermarked PDF sample page."
+    },
+    {
+      "problem": "Leaving out a Requirements or Not For section.",
+      "remedy": "State what software or skill level is required so incompatible buyers do not purchase by mistake."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Buyers keep messaging to ask if your product works with their software.",
+      "check": "Read your What's Included and Requirements sections to see if exact app names and versions are listed.",
+      "recovery": "Add a clear compatibility line (for example, Works in OBS Studio 30+ or DaVinci Resolve 18+) near the top of the page."
+    },
+    {
+      "symptom": "Visitors view your product page but leave without buying.",
+      "check": "Check whether the page shows real visual proof of the files and explains instant delivery clearly.",
+      "recovery": "Add before/after screenshots or a 15-30 second preview GIF and place your refund and instant delivery notes right next to the buy button."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Payhip Pricing and Storefront Features (Official)",
+      "url": "https://payhip.com/pricing"
+    },
+    {
+      "title": "Gumroad Pricing (Official)",
+      "url": "https://gumroad.com/pricing"
+    },
+    {
+      "title": "Ko-fi Help Center (Official)",
+      "url": "https://help.ko-fi.com/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on documented creator product-page fundamentals as of December 2026. Conversion rates vary by traffic source and offer and were not tested on a live storefront.",
+  "tasks": [
+    {
+      "id": "draft-product-page",
+      "title": "Draft a complete, trust-building product page",
+      "checklist": [
+        "Wrote an outcome-first headline and subheadline in plain language",
+        "Prepared at least 2 real visual previews (screenshots, before/after, short walkthrough, or watermarked sample)",
+        "Listed every file format, count, resolution, and supported software in a What's Included manifest",
+        "Added a Requirements and Not For section to prevent wrong purchases",
+        "Placed instant delivery, license summary, and refund policy notes right next to the buy button"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "DP-05"
+}

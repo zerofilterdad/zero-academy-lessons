@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Strip Photo GPS Metadata (EXIF) on Windows</text>
+
+  <!-- Step 1 -->
+  <rect x="38" y="96" width="218" height="170" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="147" y="130" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">1. Right-Click Photo</text>
+  <text x="147" y="164" fill="#edf3fc" font-size="16" text-anchor="middle">Open Properties</text>
+  <text x="147" y="192" fill="#edf3fc" font-size="16" text-anchor="middle">then click the</text>
+  <text x="147" y="220" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">Details Tab</text>
+
+  <line x1="256" y1="181" x2="286" y2="181" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="280,175 290,181 280,187" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="291" y="96" width="218" height="170" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="130" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">2. Remove Data</text>
+  <text x="400" y="164" fill="#edf3fc" font-size="16" text-anchor="middle">Click "Remove</text>
+  <text x="400" y="190" fill="#edf3fc" font-size="16" text-anchor="middle">Properties and</text>
+  <text x="400" y="216" fill="#edf3fc" font-size="16" text-anchor="middle">Personal Information"</text>
+  <text x="400" y="244" fill="#a5b5ca" font-size="16" text-anchor="middle">and save clean copy.</text>
+
+  <line x1="509" y1="181" x2="539" y2="181" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="533,175 543,181 533,187" fill="#70e6ff"/>
+
+  <!-- Step 3 -->
+  <rect x="544" y="96" width="218" height="170" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="653" y="130" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">3. Prevent Future</text>
+  <text x="653" y="164" fill="#edf3fc" font-size="16" text-anchor="middle">Turn OFF camera</text>
+  <text x="653" y="190" fill="#edf3fc" font-size="16" text-anchor="middle">location tagging</text>
+  <text x="653" y="216" fill="#edf3fc" font-size="16" text-anchor="middle">in phone settings.</text>
+  <text x="653" y="244" fill="#8bdfbd" font-size="16" text-anchor="middle">Verify Details is empty.</text>
+
+  <!-- Bottom note -->
+  <rect x="38" y="312" width="724" height="96" rx="10" fill="#2a1a22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="400" y="348" fill="#ff8a8a" font-size="18" font-weight="700" text-anchor="middle">Do Not Rely on Social Platforms to Strip EXIF</text>
+  <text x="400" y="380" fill="#edf3fc" font-size="16" text-anchor="middle">Always strip GPS metadata yourself and check the image for street signs or landmarks.</text>
+</svg>

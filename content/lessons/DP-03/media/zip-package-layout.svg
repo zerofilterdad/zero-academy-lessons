@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Clean Digital Product Package &amp; Policy Checklist</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Keep files organized, license rules clear, and refund policy visible before checkout</text>
+
+  <!-- Left box: ZIP Structure -->
+  <rect x="40" y="96" width="340" height="314" rx="12" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="130" fill="#39baff" font-size="18" font-weight="700">MyProduct_v1.0.zip</text>
+
+  <rect x="60" y="150" width="300" height="58" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="76" y="176" fill="#70e6ff" font-size="16" font-weight="700">01_Start_Here_README.pdf</text>
+  <text x="76" y="198" fill="#a5b5ca" font-size="16">Import steps + support email</text>
+
+  <rect x="60" y="222" width="300" height="58" rx="8" fill="#101925" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="76" y="248" fill="#8bdfbd" font-size="16" font-weight="700">02_Files/</text>
+  <text x="76" y="270" fill="#a5b5ca" font-size="16">PNGs, .cube LUTs, or links</text>
+
+  <rect x="60" y="294" width="300" height="58" rx="8" fill="#101925" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="76" y="320" fill="#e6c78a" font-size="16" font-weight="700">03_License.txt</text>
+  <text x="76" y="342" fill="#a5b5ca" font-size="16">Personal vs. Commercial rules</text>
+
+  <text x="60" y="388" fill="#edf3fc" font-size="16">Test unzip on a clean device first!</text>
+
+  <!-- Right top box: License Rules -->
+  <rect x="410" y="96" width="350" height="156" rx="12" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="430" y="128" fill="#e6c78a" font-size="18" font-weight="700">3 License Questions</text>
+  <text x="430" y="160" fill="#8bdfbd" font-size="16">Personal: Own channels allowed</text>
+  <text x="430" y="190" fill="#39baff" font-size="16">Commercial: Paid client rules</text>
+  <text x="430" y="220" fill="#ff8a8a" font-size="16">Prohibited: No resell or repost</text>
+
+  <!-- Right bottom box: Refund & Support -->
+  <rect x="410" y="272" width="350" height="138" rx="12" fill="#162436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="430" y="304" fill="#ff8a8a" font-size="18" font-weight="700">Refund Policy (Avoid Chargebacks)</text>
+  <text x="430" y="336" fill="#edf3fc" font-size="16">Show above or next to Buy button</text>
+  <text x="430" y="364" fill="#edf3fc" font-size="16">14-day fix/refund for broken files</text>
+  <text x="430" y="392" fill="#a5b5ca" font-size="16">List real support@example.com</text>
+</svg>

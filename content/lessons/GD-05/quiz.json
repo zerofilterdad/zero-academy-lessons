@@ -1,0 +1,67 @@
+{
+  "lesson_id": "GD-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which exact sizes must you upload manually for Twitch subscriber badges?",
+      "options": [
+        "One file at 512x512px using Auto-Resize",
+        "18x18px, 36x36px, and 72x72px transparent PNGs under 25 KB each",
+        "28x28px, 56x56px, and 112x112px JPGs",
+        "100x100px and 200x200px SVGs"
+      ],
+      "correct_index": 1,
+      "explanation": "Twitch subscriber badges do not use Auto-Resize; you must upload 18x18px, 36x36px, and 72x72px transparent PNGs, each 25 KB or smaller."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "For photosensitivity safety, a Twitch animated emote must have at most 60 frames and must not flash or flicker more than ____ times in a 1-second period.",
+      "answers": [
+        "3",
+        "three"
+      ],
+      "explanation": "Twitch requires animated GIF emotes to stay at or under 60 frames and never flash more than 3 times in 1 second."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How much of the 1:1 square canvas should an emote or badge silhouette fill so it stays readable at 28x28px or 18x18px?",
+      "options": [
+        "85% to 95%",
+        "20% to 30%",
+        "50% with wide empty margins",
+        "10% centered in the square"
+      ],
+      "correct_index": 0,
+      "explanation": "Filling 85% to 95% of the square maximizes visual size so the silhouette reads clearly at tiny chat dimensions."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you test transparent emotes over both #18181B and #FFFFFF backgrounds?",
+      "options": [
+        "Twitch requires two separate color versions of every emote",
+        "It reduces the PNG file size below 25 KB",
+        "Viewers use both dark mode and light mode chat, so outlines must stay visible on both",
+        "It enables Auto-Resize for subscriber badges"
+      ],
+      "correct_index": 2,
+      "explanation": "Testing against dark (#18181B) and light (#FFFFFF) ensures dark edges do not disappear in dark mode and light edges do not vanish in light mode."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is a good target duration for clean stream alert animations?",
+      "options": [
+        "30 to 45 seconds",
+        "15 to 20 seconds",
+        "Permanent on screen all stream",
+        "3 to 5 seconds"
+      ],
+      "correct_index": 3,
+      "explanation": "Keeping alerts to 3 to 5 seconds with high-contrast text and balanced volume keeps gameplay and conversation front and center."
+    }
+  ]
+}

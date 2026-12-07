@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">DaVinci Resolve: Seven Classic Pages (Left to Right)</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Highlighted boxes = the 4 pages beginners use every day</text>
+
+  <!-- 7 Page Boxes -->
+  <!-- 1 Media -->
+  <rect x="24" y="120" width="98" height="120" rx="10" fill="#182738" stroke="#39baff" stroke-width="3"/>
+  <text x="73" y="160" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">Media</text>
+  <text x="73" y="190" fill="#edf3fc" font-size="16" text-anchor="middle">Import</text>
+  <text x="73" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">&amp; bins</text>
+
+  <!-- 2 Cut -->
+  <rect x="132" y="120" width="98" height="120" rx="10" fill="#14202e" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="181" y="160" fill="#a5b5ca" font-size="18" font-weight="700" text-anchor="middle">Cut</text>
+  <text x="181" y="190" fill="#a5b5ca" font-size="16" text-anchor="middle">Fast</text>
+  <text x="181" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">shorts</text>
+
+  <!-- 3 Edit -->
+  <rect x="240" y="120" width="98" height="120" rx="10" fill="#182738" stroke="#8bdfbd" stroke-width="3"/>
+  <text x="289" y="160" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">Edit</text>
+  <text x="289" y="190" fill="#edf3fc" font-size="16" text-anchor="middle">Main</text>
+  <text x="289" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">timeline</text>
+
+  <!-- 4 Fusion -->
+  <rect x="348" y="120" width="98" height="120" rx="10" fill="#14202e" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="397" y="160" fill="#a5b5ca" font-size="18" font-weight="700" text-anchor="middle">Fusion</text>
+  <text x="397" y="190" fill="#a5b5ca" font-size="16" text-anchor="middle">Node</text>
+  <text x="397" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">VFX</text>
+
+  <!-- 5 Color -->
+  <rect x="456" y="120" width="98" height="120" rx="10" fill="#14202e" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="505" y="160" fill="#a5b5ca" font-size="18" font-weight="700" text-anchor="middle">Color</text>
+  <text x="505" y="190" fill="#a5b5ca" font-size="16" text-anchor="middle">Correct</text>
+  <text x="505" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">&amp; grade</text>
+
+  <!-- 6 Fairlight -->
+  <rect x="564" y="120" width="98" height="120" rx="10" fill="#182738" stroke="#70e6ff" stroke-width="3"/>
+  <text x="613" y="160" fill="#70e6ff" font-size="18" font-weight="700" text-anchor="middle">Fairlight</text>
+  <text x="613" y="190" fill="#edf3fc" font-size="16" text-anchor="middle">Audio</text>
+  <text x="613" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">mixing</text>
+
+  <!-- 7 Deliver -->
+  <rect x="672" y="120" width="104" height="120" rx="10" fill="#182738" stroke="#e6c78a" stroke-width="3"/>
+  <text x="724" y="160" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">Deliver</text>
+  <text x="724" y="190" fill="#edf3fc" font-size="16" text-anchor="middle">Export</text>
+  <text x="724" y="212" fill="#a5b5ca" font-size="16" text-anchor="middle">MP4</text>
+
+  <!-- Flow arrow underneath -->
+  <line x1="60" y1="295" x2="730" y2="295" stroke="#39baff" stroke-width="3"/>
+  <polygon points="730,287 746,295 730,303" fill="#39baff"/>
+  <text x="400" y="330" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="middle">Workflow: Import  -&gt;  Cut / Edit  -&gt;  Effects  -&gt;  Color  -&gt;  Audio  -&gt;  Export</text>
+  <text x="400" y="368" fill="#a5b5ca" font-size="16" text-anchor="middle">Resolve 21 also adds a Photo page. Free and Studio share the same pages.</text>
+</svg>

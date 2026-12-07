@@ -1,0 +1,66 @@
+{
+  "lesson_id": "PR-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "How does the World Health Organization classify burn-out (ICD-11 code QD85)?",
+      "options": [
+        "As a medical disease you should self-diagnose",
+        "As an occupational phenomenon from unmanaged chronic workplace stress, not a medical condition",
+        "As a YouTube algorithm penalty",
+        "As a normal requirement for growing a channel"
+      ],
+      "correct_index": 1,
+      "explanation": "WHO classifies burn-out strictly as an occupational phenomenon, not a medical condition, and cautions against using it to self-diagnose depression or anxiety."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why do views sometimes dip on your first video back after taking a planned break on YouTube?",
+      "options": [
+        "YouTube runs a hidden punishment timer against inactive channels",
+        "YouTube permanently removes your subscribers",
+        "Viewers temporarily build habits around other channels while you are away, and strong returning videos rebuild momentum",
+        "Breaks delete your past watch time"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube's recommendation system responds to viewer signals and habits, not a hidden punishment penalty."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In the United States, you can call or text ____ anytime for free, confidential 24/7 crisis support.",
+      "answers": [
+        "988"
+      ],
+      "explanation": "The 988 Suicide and Crisis Lifeline provides free, confidential 24/7 support by call or text in the US."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which of the following is an example of an input metric you directly control?",
+      "options": [
+        "Finishing one script and running your pre-flight checklist",
+        "Hourly click-through rate swings",
+        "Unexpected algorithm spikes",
+        "How many strangers share your video overnight"
+      ],
+      "correct_index": 0,
+      "explanation": "Input metrics track actions you control, such as scripts finished, checklists used, and videos shipped."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What should you do with Studio analytics and comment notifications during a planned break?",
+      "options": [
+        "Check them every hour to make sure views do not drop",
+        "Reply to every negative comment right before bed",
+        "Keep notifications loud so you stay motivated",
+        "Mute them or log out so your mind can actually recover"
+      ],
+      "correct_index": 3,
+      "explanation": "Checking numbers while supposedly resting keeps your brain in work mode and prevents real recovery."
+    }
+  ]
+}

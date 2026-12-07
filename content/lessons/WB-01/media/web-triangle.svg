@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="The core web triangle: HTML, CSS, and JavaScript">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700" text-anchor="middle">The Core Web Triangle</text>
+  <text x="400" y="68" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Each language owns one clear job</text>
+
+  <!-- Triangle lines -->
+  <polygon points="400,115 190,340 610,340" fill="none" stroke="#2f4966" stroke-width="3"/>
+
+  <!-- HTML top -->
+  <rect x="270" y="95" width="260" height="92" rx="12" fill="#18273a" stroke="#39baff" stroke-width="2.5"/>
+  <text x="400" y="130" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="middle">HTML</text>
+  <text x="400" y="156" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Structure &amp; Meaning</text>
+  <text x="400" y="177" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Headings, links, forms</text>
+
+  <!-- CSS bottom left -->
+  <rect x="60" y="290" width="260" height="105" rx="12" fill="#18273a" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="190" y="325" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="middle">CSS</text>
+  <text x="190" y="352" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Visual Presentation</text>
+  <text x="190" y="376" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Colors, fonts, layout</text>
+
+  <!-- JS bottom right -->
+  <rect x="480" y="290" width="260" height="105" rx="12" fill="#18273a" stroke="#e6c78a" stroke-width="2.5"/>
+  <text x="610" y="325" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="middle">JavaScript</text>
+  <text x="610" y="352" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Behavior &amp; Interactivity</text>
+  <text x="610" y="376" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Clicks, updates, data</text>
+
+  <!-- Center label -->
+  <rect x="330" y="220" width="140" height="44" rx="22" fill="#152233" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="400" y="248" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Web Page</text>
+</svg>

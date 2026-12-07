@@ -1,0 +1,98 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "safe-ratio",
+      "title": "Safe ratio",
+      "prompt": "Write `safe_ratio(a, b)` that returns `a / b`, or `None` if `ZeroDivisionError` happens.",
+      "starter": "def safe_ratio(a, b):\n    pass\n",
+      "hint": "Use try: return a / b and except ZeroDivisionError: return None.",
+      "function": "safe_ratio",
+      "tests": [
+        {
+          "args": [
+            10,
+            4
+          ],
+          "expect": 2.5
+        },
+        {
+          "args": [
+            1,
+            0
+          ],
+          "expect": null
+        },
+        {
+          "args": [
+            0,
+            5
+          ],
+          "expect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "parse-bits",
+      "title": "Parse bits",
+      "prompt": "Write `parse_bits(text)` that returns `int(text)`, or `0` if converting raises `ValueError`.",
+      "starter": "def parse_bits(text):\n    pass\n",
+      "hint": "Use try: return int(text) and except ValueError: return 0.",
+      "function": "parse_bits",
+      "tests": [
+        {
+          "args": [
+            "250"
+          ],
+          "expect": 250
+        },
+        {
+          "args": [
+            "abc"
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            " 42 "
+          ],
+          "expect": 42
+        }
+      ]
+    },
+    {
+      "id": "validate-title",
+      "title": "Validate stream title",
+      "prompt": "Write `validate_title(title)` that strips whitespace and returns the cleaned title. If the stripped title is empty, raise `ValueError(\"Title cannot be empty\")`. If it is longer than 140 characters, raise `ValueError(\"Title is too long\")`.",
+      "starter": "def validate_title(title):\n    pass\n",
+      "hint": "clean = title.strip(); if not clean: raise ValueError(\"Title cannot be empty\"); if len(clean) > 140: raise ValueError(\"Title is too long\"); return clean",
+      "function": "validate_title",
+      "tests": [
+        {
+          "args": [
+            "  Hello "
+          ],
+          "expect": "Hello"
+        },
+        {
+          "args": [
+            ""
+          ],
+          "throws": "Title cannot be empty"
+        },
+        {
+          "args": [
+            "   "
+          ],
+          "throws": "Title cannot be empty"
+        },
+        {
+          "args": [
+            "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          ],
+          "throws": "Title is too long"
+        }
+      ]
+    }
+  ]
+}

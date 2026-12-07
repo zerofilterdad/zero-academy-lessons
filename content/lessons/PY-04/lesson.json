@@ -1,0 +1,91 @@
+{
+  "id": "PY-04",
+  "course_id": "PY",
+  "title": "Level 4: Loops and range",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-03"
+  ],
+  "objectives": [
+    "Loop directly over items with for x in items instead of C-style index loops.",
+    "Generate counting-up and counting-down sequences with range(start, stop, step).",
+    "Track both index and value cleanly with enumerate().",
+    "Exit a loop early with return or break when a target value is found."
+  ],
+  "glossary": [
+    {
+      "term": "range()",
+      "meaning": "A built-in sequence of whole numbers from start up to (but never including) stop."
+    },
+    {
+      "term": "enumerate()",
+      "meaning": "A built-in helper that yields (index, item) pairs as you loop over a sequence."
+    },
+    {
+      "term": "Accumulator",
+      "meaning": "A variable initialized before a loop (such as total = 0) that builds up a result step by step."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Expecting range(5) to include 5.",
+      "remedy": "Remember that range always stops one step before the end value: range(5) gives 0, 1, 2, 3, 4."
+    },
+    {
+      "problem": "Writing range(n, 0) without a negative step when counting down.",
+      "remedy": "Pass -1 as the third argument: range(n, 0, -1) counts down from n to 1."
+    },
+    {
+      "problem": "Returning -1 inside the loop on the first non-matching item.",
+      "remedy": "Only return -1 after the entire loop finishes without finding a match."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "countdown(3) returns ['LIVE'] with no numbers.",
+      "check": "Look at your range() arguments.",
+      "recovery": "Use range(n, 0, -1) so the step is -1 instead of the default +1."
+    },
+    {
+      "symptom": "first_over returns -1 even when a later value meets the goal.",
+      "check": "Check the indentation of return -1.",
+      "recovery": "Unindent return -1 so it sits outside the for loop and only runs if no item matched."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: More Control Flow Tools (for and range)",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      "title": "Python Tutorial: Data Structures (Looping Techniques)",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 4 Python challenges",
+      "checklist": [
+        "Trace how range(start, stop, step) excludes the stop value.",
+        "Pass countdown(n) using a downward range loop.",
+        "Pass sum_donations(amounts) with an accumulator loop.",
+        "Pass first_over(views, goal) using enumerate() and early return."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-05"
+}

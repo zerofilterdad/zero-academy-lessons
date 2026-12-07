@@ -1,0 +1,110 @@
+{
+  "id": "WB-04",
+  "course_id": "WB",
+  "title": "Build modern layouts with Flexbox and CSS Grid",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Any text or code editor (such as Notepad or VS Code)",
+    "Any modern web browser (Chrome, Edge, or Firefox)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Flexbox and CSS Grid are built into every modern browser."
+  },
+  "prerequisites": [
+    "WB-03"
+  ],
+  "objectives": [
+    "Choose between one-dimensional Flexbox and two-dimensional CSS Grid for any layout task.",
+    "Align and wrap items along the main axis and cross axis in a Flexbox container.",
+    "Build multi-column page layouts with CSS Grid, fr units, gap, and grid-template-areas.",
+    "Create an intrinsic responsive card grid that adapts to screen width without media queries.",
+    "Combine CSS Grid for an outer card grid with Flexbox inside each card and navbar."
+  ],
+  "glossary": [
+    {
+      "term": "Flexbox",
+      "meaning": "A one-dimensional CSS layout method for arranging items in a single row or a single column."
+    },
+    {
+      "term": "CSS Grid",
+      "meaning": "A two-dimensional CSS layout method for controlling rows and columns at the same time."
+    },
+    {
+      "term": "Main axis",
+      "meaning": "The primary direction flex items flow, set by flex-direction (row or column)."
+    },
+    {
+      "term": "Cross axis",
+      "meaning": "The axis perpendicular to the main axis in Flexbox, controlled by align-items."
+    },
+    {
+      "term": "fr unit",
+      "meaning": "A CSS Grid fraction unit that divides remaining free space proportionally among tracks."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Forcing Flexbox to act like a strict two-dimensional grid.",
+      "remedy": "Use CSS Grid for two-dimensional card grids and page shells, and use Flexbox inside individual rows, navbars, or cards."
+    },
+    {
+      "problem": "Forgetting flex-wrap: wrap on a horizontal navbar.",
+      "remedy": "Add flex-wrap: wrap so links move cleanly to a second line on narrow screens instead of overflowing."
+    },
+    {
+      "problem": "Using minmax(16rem, 1fr) without min(100%, 16rem).",
+      "remedy": "Wrap the minimum track size as minmax(min(100%, 16rem), 1fr) so very narrow screens under 256px do not overflow horizontally."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "justify-content does not center items vertically in a row flex container.",
+      "check": "Check flex-direction: in a row, justify-content controls horizontal alignment and align-items controls vertical alignment.",
+      "recovery": "Use align-items: center for cross-axis centering, or switch flex-direction to column if you want a vertical stack."
+    },
+    {
+      "symptom": "Cards in a CSS Grid spill off the right side of a narrow phone screen.",
+      "check": "Inspect grid-template-columns for a fixed minimum track width larger than the viewport.",
+      "recovery": "Use grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: CSS layout overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Css_layout"
+    },
+    {
+      "title": "MDN: Flexbox guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Css_layout/Flexbox"
+    },
+    {
+      "title": "MDN: CSS Grid layout guide",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Css_layout/Grids"
+    },
+    {
+      "title": "MDN: Relationship of grid layout to other layout methods",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Relationship_of_grid_layout_with_other_layout_methods"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on MDN Web Docs as of December 2026. All properties shown are standard modern CSS supported across Chrome, Edge, and Firefox.",
+  "tasks": [
+    {
+      "id": "flex-grid-layout",
+      "title": "Add a Flexbox navbar and responsive CSS Grid cards to your page",
+      "checklist": [
+        "Turned the navigation bar into a Flexbox container with gap and flex-wrap: wrap",
+        "Aligned navbar items cleanly using justify-content and align-items",
+        "Created a project cards section using display: grid and repeat(auto-fit, minmax(min(100%, 16rem), 1fr))",
+        "Used Flexbox inside each card to align the title, description, and bottom button",
+        "Resized the browser window from wide to narrow to confirm the cards reflow with zero horizontal scrollbar"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-05"
+}

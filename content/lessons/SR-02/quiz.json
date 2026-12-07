@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SR-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In YouTube Studio's Key moments for audience retention, what do Spikes usually indicate?",
+      "options": [
+        "Sections where viewers closed the app",
+        "Slow channel intros",
+        "Moments viewers rewatched or shared",
+        "Missing captions"
+      ],
+      "correct_index": 2,
+      "explanation": "Spikes show moments where viewers rewatched or shared a high-value payoff or demonstration."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why do many experienced writers outline Act III before Act I and Act II?",
+      "options": [
+        "Because Act III is always the longest act",
+        "So every earlier beat clearly sets up or escalates toward a concrete payoff",
+        "Because YouTube requires three acts in every upload",
+        "To avoid writing a title"
+      ],
+      "correct_index": 1,
+      "explanation": "Starting from the payoff ensures every beat in Act I and Act II earns its place."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A surprise finding or complication halfway through Act II that keeps the middle from sagging is called a ____ shift.",
+      "answers": [
+        "midpoint",
+        "mid-point"
+      ],
+      "explanation": "A midpoint shift raises stakes or introduces a complication so Act II does not become a flat list."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the job of a micro open loop in Act II?",
+      "options": [
+        "To bridge viewers into the next beat before they hit a natural exit ramp",
+        "To replace the Act III payoff completely",
+        "To add channel housekeeping in the middle",
+        "To leave the main question unanswered forever"
+      ],
+      "correct_index": 0,
+      "explanation": "Micro loops open a smaller question as one section resolves so viewers stay for the next beat."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which three parts turn a single tutorial scene from a dry lecture into a story?",
+      "options": [
+        "Greeting, logo, and sponsor read",
+        "Title, tags, and end screen",
+        "Intro, outro, and credits",
+        "Setup, conflict, and payoff"
+      ],
+      "correct_index": 3,
+      "explanation": "Setup (planting), conflict (friction), and payoff (reward) give even informational scenes momentum."
+    }
+  ]
+}

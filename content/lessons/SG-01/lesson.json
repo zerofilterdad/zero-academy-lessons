@@ -1,0 +1,104 @@
+{
+  "id": "SG-01",
+  "course_id": "SG",
+  "title": "Build one growth plan for every platform",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer or phone",
+  "software": [
+    "A web browser",
+    "A free video editor",
+    "A notes app or spreadsheet"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Planning, editing your own clips, and posting natively cost $0."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Set a clear topic focus and a weekly posting pace you can keep.",
+    "Explain the original content rule used by Facebook, Instagram, X, and TikTok in 2026.",
+    "Turn one recording or stream into native posts for multiple platforms.",
+    "Spot common social growth myths and avoid fake follower traps."
+  ],
+  "glossary": [
+    {
+      "term": "Original content",
+      "meaning": "Video, images, or text you created yourself, or third-party material you changed in a meaningful way with new context or analysis."
+    },
+    {
+      "term": "Repurposing",
+      "meaning": "Re-editing your own recording into separate native posts tailored for each platform."
+    },
+    {
+      "term": "Native export",
+      "meaning": "A clean video file saved directly from your own editor without another social app's logo or watermark."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Reposting someone else's clip with a credit caption or border.",
+      "remedy": "Film your own content, or use official Collab and Remix tools while adding real commentary."
+    },
+    {
+      "problem": "Downloading a posted clip from one app and uploading the watermarked file elsewhere.",
+      "remedy": "Export a clean master clip from your own video editor and upload that file to each platform."
+    },
+    {
+      "problem": "Buying followers or using follow-for-follow groups.",
+      "remedy": "Grow with real viewers. Fake followers lower engagement and can disqualify you from creator payouts."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You burn out trying to post every day on six platforms.",
+      "check": "Count how many hours your current weekly schedule takes.",
+      "recovery": "Cut back to one core recording per week and turn it into 2 or 3 clean clips. Consistency matters more than posting daily."
+    },
+    {
+      "symptom": "Your clips look identical everywhere and get few views.",
+      "check": "Check whether you copied the same caption, length, and crop to every app.",
+      "recovery": "Adjust the hook, caption, and length for each platform using your original project file."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Instagram Creators: Rewarding original creators on Instagram",
+      "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"
+    },
+    {
+      "title": "Meta Newsroom: Rewarding Original Creators on Facebook",
+      "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/"
+    },
+    {
+      "title": "TikTok Newsroom: How TikTok recommends videos #ForYou",
+      "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you"
+    },
+    {
+      "title": "YouTube Help: YouTube Partner Program overview and eligibility",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en"
+    },
+    {
+      "title": "X Help: Original Content Rewards Program",
+      "url": "https://help.x.com/en/using-x/original-content-rewards"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on official platform policy pages and newsroom posts checked on 2026-12-06. Strategy workflows are labeled as practice rather than official platform rules.",
+  "tasks": [
+    {
+      "id": "weekly-plan",
+      "title": "Map one recording into a one-week multi-platform plan",
+      "checklist": [
+        "Picked one past stream or recording I own",
+        "Planned 1 long-form recap, 3 vertical clips, and 1 text post",
+        "Wrote down platform, length, shape, hook, and original value added for each post",
+        "Confirmed every export comes from my own editor with no app watermark",
+        "Set a weekly schedule I can actually keep for 30 days"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SG-02"
+}

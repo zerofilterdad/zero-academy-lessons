@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Caption Styles: Readability vs Motion</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Keep highlight colors at 4.5:1 contrast · Pair stylized open captions with a standard SRT or VTT</text>
+
+  <!-- Card 1: Standard -->
+  <rect x="40" y="100" width="225" height="310" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="132" fill="#8bdfbd" font-size="18" font-weight="700">Standard 2-Line</text>
+
+  <rect x="58" y="155" width="189" height="90" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <rect x="74" y="176" width="157" height="50" rx="6" fill="#090f17" fill-opacity="0.9"/>
+  <text x="86" y="198" fill="#edf3fc" font-size="16">Three seconds left,</text>
+  <text x="80" y="218" fill="#edf3fc" font-size="16">watch this final play!</text>
+
+  <text x="58" y="282" fill="#8bdfbd" font-size="16" font-weight="700">Most accessible</text>
+  <text x="58" y="310" fill="#edf3fc" font-size="16">Whole phrase visible.</text>
+  <text x="58" y="336" fill="#a5b5ca" font-size="16">Works as closed</text>
+  <text x="58" y="360" fill="#a5b5ca" font-size="16">SRT or WebVTT.</text>
+
+  <!-- Card 2: Karaoke -->
+  <rect x="288" y="100" width="225" height="310" rx="10" fill="#162233" stroke="#70e6ff" stroke-width="2"/>
+  <text x="306" y="132" fill="#70e6ff" font-size="18" font-weight="700">Karaoke Highlight</text>
+
+  <rect x="306" y="155" width="189" height="90" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <rect x="322" y="176" width="157" height="50" rx="6" fill="#090f17" fill-opacity="0.9"/>
+  <text x="334" y="198" fill="#edf3fc" font-size="16">Three seconds left,</text>
+  <text x="328" y="218" fill="#a5b5ca" font-size="16">watch </text>
+  <text x="378" y="218" fill="#e6c78a" font-size="16" font-weight="700">this</text>
+  <text x="412" y="218" fill="#a5b5ca" font-size="16"> play!</text>
+
+  <text x="306" y="282" fill="#70e6ff" font-size="16" font-weight="700">Balanced choice</text>
+  <text x="306" y="310" fill="#edf3fc" font-size="16">Phrase stays visible.</text>
+  <text x="306" y="336" fill="#a5b5ca" font-size="16">Highlight must pass</text>
+  <text x="306" y="360" fill="#a5b5ca" font-size="16">4.5:1 contrast.</text>
+
+  <!-- Card 3: Word-by-word pop -->
+  <rect x="536" y="100" width="225" height="310" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="554" y="132" fill="#e6c78a" font-size="18" font-weight="700">Word-by-Word Pop</text>
+
+  <rect x="554" y="155" width="189" height="90" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <rect x="602" y="182" width="94" height="38" rx="6" fill="#292519" stroke="#e6c78a"/>
+  <text x="617" y="207" fill="#e6c78a" font-size="18" font-weight="700">FINAL!</text>
+
+  <text x="554" y="282" fill="#ff8a8a" font-size="16" font-weight="700">Use with caution</text>
+  <text x="554" y="310" fill="#edf3fc" font-size="16">High motion; can</text>
+  <text x="554" y="336" fill="#a5b5ca" font-size="16">exceed 20 cps. Open</text>
+  <text x="554" y="360" fill="#a5b5ca" font-size="16">captions only.</text>
+</svg>

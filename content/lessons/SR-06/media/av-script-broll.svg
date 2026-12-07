@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="40" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Two-Column AV Script &amp; Visual Variety Plan</text>
+  <text x="400" y="66" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Plan A-roll, B-roll, and screen captures while scripting — not in a frantic edit</text>
+
+  <!-- Two-Column AV Table Sketch -->
+  <rect x="40" y="92" width="460" height="232" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <rect x="40" y="92" width="230" height="38" rx="10" fill="#1c324a"/>
+  <rect x="270" y="92" width="230" height="38" rx="10" fill="#1c324a"/>
+  <line x1="270" y1="92" x2="270" y2="324" stroke="#39baff" stroke-width="1.5"/>
+  <line x1="40" y1="130" x2="500" y2="130" stroke="#39baff" stroke-width="1.5"/>
+  <text x="155" y="117" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">AUDIO (Spoken)</text>
+  <text x="385" y="117" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">VISUAL (Planned)</text>
+
+  <!-- Row 1 -->
+  <text x="56" y="162" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"State the hook clearly..."</text>
+  <text x="286" y="162" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">A-Roll: Talking head</text>
+  <line x1="40" y1="184" x2="500" y2="184" stroke="#253b54" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <text x="56" y="216" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"Show the real problem..."</text>
+  <text x="286" y="216" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">B-Roll: Close-up insert</text>
+  <line x1="40" y1="238" x2="500" y2="238" stroke="#253b54" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <text x="56" y="270" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"Adjust this one slider..."</text>
+  <text x="286" y="270" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Screen: 1080p zoomed UI</text>
+  <line x1="40" y1="292" x2="500" y2="292" stroke="#253b54" stroke-width="1"/>
+
+  <!-- Row 4 -->
+  <text x="56" y="314" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"Hear the clean payoff."</text>
+  <text x="286" y="314" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16">A-Roll: Slight 4K punch-in</text>
+
+  <!-- Right Side: Shot Scale Variety -->
+  <rect x="524" y="92" width="236" height="232" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="642" y="122" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Shot Scale Variety</text>
+
+  <rect x="544" y="140" width="196" height="48" rx="8" fill="#0d1520" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="642" y="170" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Wide: Context</text>
+
+  <rect x="544" y="200" width="196" height="48" rx="8" fill="#0d1520" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="642" y="230" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Medium: Action</text>
+
+  <rect x="544" y="260" width="196" height="48" rx="8" fill="#0d1520" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="642" y="290" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Close-up: Detail</text>
+
+  <!-- Bottom Guardrail -->
+  <rect x="40" y="346" width="720" height="74" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="400" y="376" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Pattern Interrupt Guardrail: Serve Clarity, Not Noise</text>
+  <text x="400" y="404" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Group B-roll by setup -&gt; Hide clutter &amp; notifications -&gt; Keep text legible on phones</text>
+</svg>

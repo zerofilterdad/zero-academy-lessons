@@ -1,0 +1,109 @@
+{
+  "id": "CL-02",
+  "course_id": "CL",
+  "title": "Correct first, then grade",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Zero Academy LUT Lab (built in)",
+    "DaVinci Resolve (free) or CapCut Desktop"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Practice directly in the built-in LUT Lab."
+  },
+  "prerequisites": [
+    "CL-01"
+  ],
+  "objectives": [
+    "Follow the six-step order from technical correction to creative look.",
+    "Use Lift, Gamma, and Gain to shape shadows, midtones, and highlights.",
+    "Avoid clipping by watching the waveform and clip warning before applying a look.",
+    "Dial a creative look back to 50 to 80 percent so clips still match."
+  ],
+  "glossary": [
+    {
+      "term": "Color correction",
+      "meaning": "Fixing exposure, white balance, and contrast per clip so footage looks natural and matched."
+    },
+    {
+      "term": "Color grading",
+      "meaning": "Adding a creative mood or style after correction is done."
+    },
+    {
+      "term": "Lift",
+      "meaning": "The control that raises or lowers the darkest parts of the image (shadows and blacks)."
+    },
+    {
+      "term": "Gamma",
+      "meaning": "The control that brightens or darkens the midtones without moving pure black or white."
+    },
+    {
+      "term": "Gain",
+      "meaning": "The control that raises or lowers the brightest parts of the image (highlights and whites)."
+    },
+    {
+      "term": "Split tone",
+      "meaning": "Pushing shadows toward one hue (such as teal) and highlights toward another (such as orange)."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Dropping a creative LUT at 100 percent onto an un-corrected clip.",
+      "remedy": "Fix exposure, white balance, and contrast first, then add the creative look at 50 to 80 percent."
+    },
+    {
+      "problem": "Moving Lift, Gamma, and Gain all at once until the image clips.",
+      "remedy": "Start from neutral (Lift 0, Gamma 1, Gain 1) and adjust one range at a time while checking the waveform."
+    },
+    {
+      "problem": "Expecting a LUT or color sliders to add film grain.",
+      "remedy": "Remember that grain is spatial (pixel texture), so add it as a separate effect after grading."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Applying a look makes faces look muddy or blows out white highlights.",
+      "check": "Turn the look off and check whether the clip was already too dark or too bright on the waveform.",
+      "recovery": "Reset the look, fix exposure and white balance on the first pass, and re-apply the look at 50 to 80 percent."
+    },
+    {
+      "symptom": "Two clips from the same room look completely different after adding the same look.",
+      "check": "Compare the RGB parade of both clips before the look is applied.",
+      "recovery": "Match exposure and white balance on each clip individually before applying the shared creative look."
+    }
+  ],
+  "refs": [
+    {
+      "title": "W3C WAI: Relative Luminance",
+      "url": "https://www.w3.org/WAI/GL/wiki/Relative_luminance"
+    },
+    {
+      "title": "Adobe Cube LUT Specification 1.0 (mirror)",
+      "url": "https://kono.phpage.fr/images/a/a1/Adobe-cube-lut-specification-1.0.pdf"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Grading order, Lift/Gamma/Gain behavior, and clipping guidance follow standard color-grading practice documented in our research notes. Exact wheel labels vary slightly between editors.",
+  "tasks": [
+    {
+      "id": "correct-then-grade",
+      "title": "Run a two-pass grade in the LUT Lab",
+      "checklist": [
+        "Start from the Neutral preset in the LUT Lab below",
+        "Fix exposure and temperature first until neutral areas look balanced",
+        "Adjust Lift, Gamma, or Gain gently without pushing the waveform flat at 0 or 100",
+        "Keep clipped pixels below about 2 percent",
+        "Add a subtle creative look (such as warm highlights or cool shadows) and compare before and after"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CL-03",
+  "lab": {
+    "type": "lut",
+    "intro": "Start with Neutral. Fix exposure and temperature first, then try a look."
+  }
+}

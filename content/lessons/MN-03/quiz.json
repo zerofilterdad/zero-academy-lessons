@@ -1,0 +1,67 @@
+{
+  "lesson_id": "MN-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which view count should you put in your media kit?",
+      "options": [
+        "Your single highest-viewed video ever",
+        "Your average views per video or stream over the last 30 to 90 days",
+        "A guess of what next month might get",
+        "Only views from your friends"
+      ],
+      "correct_index": 1,
+      "explanation": "A trustworthy media kit shows realistic average views over the last 30 to 90 days, not one outlier video."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Using the formula (Average views / 1,000) x CPM, a channel with 5,000 average views at an example $30 CPM computes a rate of $____.",
+      "answers": [
+        "150",
+        "$150"
+      ],
+      "explanation": "(5,000 / 1,000) x $30 = 5 x $30 = $150."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does 'net 30' mean in a sponsorship contract?",
+      "options": [
+        "You must post 30 videos",
+        "The brand keeps 30% of your fee",
+        "The brand pays you within 30 days after you send your invoice",
+        "You have 30 days to reply to an email"
+      ],
+      "correct_index": 2,
+      "explanation": "Net 30 means payment is due 30 days after the invoice date (net 60 means 60 days)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How does the documented fake 'collaboration platform' scam take over a creator's account?",
+      "options": [
+        "It asks you to sign in with Google, then changes your recovery email, phone number, and backup codes",
+        "It mails a physical paper check to your address",
+        "It asks you to turn on YouTube's paid-promotion checkbox",
+        "It sends a link to the official FTC website"
+      ],
+      "correct_index": 0,
+      "explanation": "ESET documented scammers who negotiate by email, lure creators to sign in with Google on a fake portal, and hijack recovery settings and backup codes."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should usage rights and exclusivity be priced separately from your base integration rate?",
+      "options": [
+        "They are required by the FTC",
+        "They only apply to channels with 1 million subscribers",
+        "They replace the need for a written contract",
+        "They let the brand reuse your clip in ads or block you from working with competing sponsors"
+      ],
+      "correct_index": 3,
+      "explanation": "Usage rights give the brand extra commercial value and exclusivity limits your other deals, so both should be priced as separate add-ons."
+    }
+  ]
+}

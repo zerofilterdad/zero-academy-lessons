@@ -1,0 +1,285 @@
+{
+  "language": "javascript",
+  "challenges": [
+    {
+      "id": "parse-command",
+      "title": "Parse and sanitize a chat command",
+      "prompt": "Write `parseCommand(message, prefix = \"!\")`. Trim `message`. Return `null` if it does not start with `prefix` or has no command name right after `prefix` (like `\"!\"` or `\"!   \"`). Split on `/\\s+/`, lowercase the command name (without `prefix`), and sanitize each arg by removing ASCII control chars (`[\\x00-\\x1f\\x7f]`), stripping leading `/` or `.` characters, truncating to 100 chars, and dropping empty args. Return `{ command, args, rawArgs }` where `rawArgs` is `args.join(\" \")`.",
+      "starter": "function parseCommand(message, prefix = \"!\") {\n  \n}\n",
+      "hint": "Trim message, check startsWith(prefix) and that the character right after prefix is not whitespace. Then split on /\\s+/, clean each arg with replace(/[\\x00-\\x1f\\x7f]/g, '').replace(/^[/.]+/, '').slice(0, 100).",
+      "function": "parseCommand",
+      "tests": [
+        {
+          "args": [
+            "   !DiScOrD   arg1   arg2  "
+          ],
+          "expect": {
+            "command": "discord",
+            "args": [
+              "arg1",
+              "arg2"
+            ],
+            "rawArgs": "arg1 arg2"
+          }
+        },
+        {
+          "args": [
+            "!echo /timeout @viewer 600"
+          ],
+          "expect": {
+            "command": "echo",
+            "args": [
+              "timeout",
+              "@viewer",
+              "600"
+            ],
+            "rawArgs": "timeout @viewer 600"
+          }
+        },
+        {
+          "args": [
+            "!"
+          ],
+          "expect": null
+        },
+        {
+          "args": [
+            "!   hello"
+          ],
+          "expect": null
+        },
+        {
+          "args": [
+            "hello chat"
+          ],
+          "expect": null
+        }
+      ]
+    },
+    {
+      "id": "evaluate-cooldown",
+      "title": "Check global and per-user cooldowns",
+      "prompt": "Write `evaluateCooldown(lastGlobalMs, lastUserMs, nowMs, globalCooldownMs, userCooldownMs, isModBypass)`.\n- If `isModBypass` is `true`, return `{ allowed: true, reason: \"OK\", retryAfterMs: 0 }`.\n- If `lastGlobalMs !== null && lastGlobalMs !== undefined` and `nowMs - lastGlobalMs < globalCooldownMs`, return `{ allowed: false, reason: \"GLOBAL_COOLDOWN\", retryAfterMs: globalCooldownMs - (nowMs - lastGlobalMs) }`.\n- If `lastUserMs !== null && lastUserMs !== undefined` and `nowMs - lastUserMs < userCooldownMs`, return `{ allowed: false, reason: \"USER_COOLDOWN\", retryAfterMs: userCooldownMs - (nowMs - lastUserMs) }`.\n- Otherwise return `{ allowed: true, reason: \"OK\", retryAfterMs: 0 }`.",
+      "starter": "function evaluateCooldown(lastGlobalMs, lastUserMs, nowMs, globalCooldownMs, userCooldownMs, isModBypass) {\n  \n}\n",
+      "hint": "Check isModBypass first, then check lastGlobalMs !== null && lastGlobalMs !== undefined (so 0 works!), then check lastUserMs the same way.",
+      "function": "evaluateCooldown",
+      "tests": [
+        {
+          "label": "Zero timestamp still enforces global cooldown",
+          "args": [
+            0,
+            null,
+            2000,
+            5000,
+            15000,
+            false
+          ],
+          "expect": {
+            "allowed": false,
+            "reason": "GLOBAL_COOLDOWN",
+            "retryAfterMs": 3000
+          }
+        },
+        {
+          "label": "Exact boundary allows command",
+          "args": [
+            1000,
+            null,
+            6000,
+            5000,
+            15000,
+            false
+          ],
+          "expect": {
+            "allowed": true,
+            "reason": "OK",
+            "retryAfterMs": 0
+          }
+        },
+        {
+          "label": "Per-user cooldown blocks after global clears",
+          "args": [
+            1000,
+            1000,
+            8000,
+            5000,
+            15000,
+            false
+          ],
+          "expect": {
+            "allowed": false,
+            "reason": "USER_COOLDOWN",
+            "retryAfterMs": 8000
+          }
+        },
+        {
+          "label": "Mod bypass skips active cooldown",
+          "args": [
+            1000,
+            1000,
+            2000,
+            5000,
+            15000,
+            true
+          ],
+          "expect": {
+            "allowed": true,
+            "reason": "OK",
+            "retryAfterMs": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "run-chat-session",
+      "title": "Run a full Map-backed chat session",
+      "prompt": "Write `runChatSession(commandsConfig, events)`.\n- `commandsConfig` is an array of `{ name, globalCooldownMs, userCooldownMs, modBypass, reply }`. Store commands in a `Map` by lowercase `name`.\n- Track cooldowns in two `Map` instances: `globalLast` (key `command`) and `userLast` (key `` `${command}:${userId}` ``).\n- For each event `{ userId, role, message, nowMs }`:\n  1. Parse with `parseCommand(message)`. If `null`, push `{ ok: false, reason: \"NOT_A_COMMAND\", retryAfterMs: 0 }`.\n  2. If command is not registered, push `{ ok: false, reason: \"UNKNOWN_COMMAND\", retryAfterMs: 0 }`.\n  3. `bypass = Boolean(cmd.modBypass && (role === \"mod\" || role === \"broadcaster\"))`.\n  4. Check cooldowns. If blocked, push `{ ok: false, reason, retryAfterMs }` without updating timestamps.\n  5. If allowed, build `response` by replacing `{user}` with `userId` and `{args}` with `parsed.rawArgs`. If `!bypass`, set `globalLast` and `userLast` to `nowMs`. Push `{ ok: true, response }`.",
+      "starter": "function runChatSession(commandsConfig, events) {\n  \n}\n",
+      "hint": "Define parseCommand and evaluateCooldown helpers inside your code. Use new Map() for commands, globalLast, and userLast so usernames like __proto__ or constructor never collide.",
+      "function": "runChatSession",
+      "tests": [
+        {
+          "label": "Global, per-user, boundary, and mod bypass flow",
+          "args": [
+            [
+              {
+                "name": "discord",
+                "globalCooldownMs": 5000,
+                "userCooldownMs": 15000,
+                "modBypass": true,
+                "reply": "Join Discord, {user}!"
+              }
+            ],
+            [
+              {
+                "userId": "PixelPanda",
+                "role": "viewer",
+                "message": "!discord",
+                "nowMs": 1000
+              },
+              {
+                "userId": "NightOwl",
+                "role": "viewer",
+                "message": "!DISCORD",
+                "nowMs": 3000
+              },
+              {
+                "userId": "ModKai",
+                "role": "mod",
+                "message": "!discord",
+                "nowMs": 3500
+              },
+              {
+                "userId": "NightOwl",
+                "role": "viewer",
+                "message": "!discord",
+                "nowMs": 6000
+              },
+              {
+                "userId": "PixelPanda",
+                "role": "viewer",
+                "message": "!discord",
+                "nowMs": 12000
+              }
+            ]
+          ],
+          "expect": [
+            {
+              "ok": true,
+              "response": "Join Discord, PixelPanda!"
+            },
+            {
+              "ok": false,
+              "reason": "GLOBAL_COOLDOWN",
+              "retryAfterMs": 3000
+            },
+            {
+              "ok": true,
+              "response": "Join Discord, ModKai!"
+            },
+            {
+              "ok": true,
+              "response": "Join Discord, NightOwl!"
+            },
+            {
+              "ok": false,
+              "reason": "USER_COOLDOWN",
+              "retryAfterMs": 4000
+            }
+          ]
+        },
+        {
+          "label": "Prototype-pollution usernames and unknown commands stay safe",
+          "args": [
+            [
+              {
+                "name": "echo",
+                "globalCooldownMs": 0,
+                "userCooldownMs": 10000,
+                "modBypass": false,
+                "reply": "{user}: {args}"
+              }
+            ],
+            [
+              {
+                "userId": "__proto__",
+                "role": "viewer",
+                "message": "!echo /ban mod",
+                "nowMs": 0
+              },
+              {
+                "userId": "constructor",
+                "role": "viewer",
+                "message": "!echo hello",
+                "nowMs": 1000
+              },
+              {
+                "userId": "__proto__",
+                "role": "viewer",
+                "message": "!echo again",
+                "nowMs": 4000
+              },
+              {
+                "userId": "viewer1",
+                "role": "viewer",
+                "message": "just chatting",
+                "nowMs": 5000
+              },
+              {
+                "userId": "viewer1",
+                "role": "viewer",
+                "message": "!missing",
+                "nowMs": 5000
+              }
+            ]
+          ],
+          "expect": [
+            {
+              "ok": true,
+              "response": "__proto__: ban mod"
+            },
+            {
+              "ok": true,
+              "response": "constructor: hello"
+            },
+            {
+              "ok": false,
+              "reason": "USER_COOLDOWN",
+              "retryAfterMs": 6000
+            },
+            {
+              "ok": false,
+              "reason": "NOT_A_COMMAND",
+              "retryAfterMs": 0
+            },
+            {
+              "ok": false,
+              "reason": "UNKNOWN_COMMAND",
+              "retryAfterMs": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

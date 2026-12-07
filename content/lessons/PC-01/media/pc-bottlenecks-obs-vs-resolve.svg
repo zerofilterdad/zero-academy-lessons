@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Five Creator PC Parts: OBS Studio vs. DaVinci Resolve</text>
+  <text x="400" y="62" fill="#a5b5ca" font-size="16" text-anchor="middle">Different apps push different parts to 100%</text>
+
+  <!-- Column headers -->
+  <rect x="24" y="80" width="136" height="36" rx="6" fill="#1b2a3e"/>
+  <text x="92" y="104" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">PC Part</text>
+
+  <rect x="172" y="80" width="296" height="36" rx="6" fill="#1b2a3e"/>
+  <text x="320" y="104" fill="#39baff" font-size="16" font-weight="700" text-anchor="middle">OBS Studio (Real-Time)</text>
+
+  <rect x="480" y="80" width="296" height="36" rx="6" fill="#1b2a3e"/>
+  <text x="628" y="104" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">DaVinci Resolve (Editing)</text>
+
+  <!-- Row 1: CPU -->
+  <rect x="24" y="126" width="136" height="54" rx="6" fill="#162334" stroke="#39baff" stroke-width="1.5"/>
+  <text x="92" y="159" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">CPU</text>
+  <rect x="172" y="126" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="188" y="149" fill="#edf3fc" font-size="16">Games, audio filters, x264</text>
+  <text x="188" y="170" fill="#ff8a8a" font-size="16">Limit: Encoding lag</text>
+  <rect x="480" y="126" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="496" y="149" fill="#edf3fc" font-size="16">Codec decode, Fusion math</text>
+  <text x="496" y="170" fill="#e6c78a" font-size="16">Limit: Choppy scrubbing</text>
+
+  <!-- Row 2: GPU -->
+  <rect x="24" y="188" width="136" height="54" rx="6" fill="#162334" stroke="#39baff" stroke-width="1.5"/>
+  <text x="92" y="221" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">GPU</text>
+  <rect x="172" y="188" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="188" y="211" fill="#edf3fc" font-size="16">Scene compositing, NVENC/AMF</text>
+  <text x="188" y="232" fill="#ff8a8a" font-size="16">Limit: Rendering lag</text>
+  <rect x="480" y="188" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="496" y="211" fill="#edf3fc" font-size="16">Color grading, effects, scaling</text>
+  <text x="496" y="232" fill="#e6c78a" font-size="16">Limit: Slow playback/renders</text>
+
+  <!-- Row 3: VRAM -->
+  <rect x="24" y="250" width="136" height="54" rx="6" fill="#162334" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="92" y="283" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">VRAM</text>
+  <rect x="172" y="250" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="188" y="273" fill="#edf3fc" font-size="16">Game textures + overlays</text>
+  <text x="188" y="294" fill="#ff8a8a" font-size="16">Limit: Stutters or crashes</text>
+  <rect x="480" y="250" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="496" y="273" fill="#edf3fc" font-size="16">4K frames, nodes, noise red.</text>
+  <text x="496" y="294" fill="#ff8a8a" font-size="16">Limit: GPU Memory Full</text>
+
+  <!-- Row 4: RAM -->
+  <rect x="24" y="312" width="136" height="54" rx="6" fill="#162334" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="92" y="345" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">RAM</text>
+  <rect x="172" y="312" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="188" y="335" fill="#edf3fc" font-size="16">Windows, game, browser tools</text>
+  <text x="188" y="356" fill="#e6c78a" font-size="16">Limit: Slow app switching</text>
+  <rect x="480" y="312" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="496" y="335" fill="#edf3fc" font-size="16">Timelines + Fusion cache</text>
+  <text x="496" y="356" fill="#8bdfbd" font-size="16">Target: 16 GB min / 32 GB rec.</text>
+
+  <!-- Row 5: Storage -->
+  <rect x="24" y="374" width="136" height="54" rx="6" fill="#162334" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="92" y="407" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">Storage</text>
+  <rect x="172" y="374" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="188" y="397" fill="#edf3fc" font-size="16">Steady local recording writes</text>
+  <text x="188" y="418" fill="#a5b5ca" font-size="16">SSD safe; slow HDD struggles</text>
+  <rect x="480" y="374" width="296" height="54" rx="6" fill="#162334"/>
+  <text x="496" y="397" fill="#edf3fc" font-size="16">Multi-clip reads + cache</text>
+  <text x="496" y="418" fill="#8bdfbd" font-size="16">Target: Fast internal NVMe</text>
+</svg>

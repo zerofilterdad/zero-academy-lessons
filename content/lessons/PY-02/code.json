@@ -1,0 +1,92 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "minutes-to-clock",
+      "title": "Stream clock",
+      "prompt": "Write `minutes_to_clock(m)` that converts a total number of minutes `m` into `\"H:MM\"` format. For example, `125` gives `\"2:05\"` and `60` gives `\"1:00\"`.",
+      "starter": "def minutes_to_clock(m):\n    pass\n",
+      "hint": "Use m // 60 for hours and m % 60 for minutes, then return f\"{m // 60}:{m % 60:02d}\".",
+      "function": "minutes_to_clock",
+      "tests": [
+        {
+          "args": [
+            125
+          ],
+          "expect": "2:05"
+        },
+        {
+          "args": [
+            60
+          ],
+          "expect": "1:00"
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": "0:00"
+        }
+      ]
+    },
+    {
+      "id": "avg-viewers",
+      "title": "Average viewers",
+      "prompt": "Write `avg_viewers(total, streams)` that returns the average viewers per stream rounded to 1 decimal place.",
+      "starter": "def avg_viewers(total, streams):\n    pass\n",
+      "hint": "return round(total / streams, 1)",
+      "function": "avg_viewers",
+      "tests": [
+        {
+          "args": [
+            1000,
+            3
+          ],
+          "expect": 333.3
+        },
+        {
+          "args": [
+            90,
+            4
+          ],
+          "expect": 22.5
+        },
+        {
+          "args": [
+            50,
+            2
+          ],
+          "expect": 25.0
+        }
+      ]
+    },
+    {
+      "id": "bits-to-dollars",
+      "title": "Bits to dollars",
+      "prompt": "Write `bits_to_dollars(bits)` where 100 bits equal 1 dollar. Return the dollar amount as a float.",
+      "starter": "def bits_to_dollars(bits):\n    pass\n",
+      "hint": "return bits / 100",
+      "function": "bits_to_dollars",
+      "tests": [
+        {
+          "args": [
+            500
+          ],
+          "expect": 5.0
+        },
+        {
+          "args": [
+            1234
+          ],
+          "expect": 12.34
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": 0.0
+        }
+      ]
+    }
+  ]
+}

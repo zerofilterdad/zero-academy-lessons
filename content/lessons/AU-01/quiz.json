@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AU-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which microphone type needs +48V phantom power on an XLR audio interface?",
+      "options": [
+        "Moving-coil dynamic microphone",
+        "Condenser microphone",
+        "Every microphone with a cardioid pattern",
+        "Only microphones with a pop filter"
+      ],
+      "correct_index": 1,
+      "explanation": "Condenser microphones use a charged capacitor plate and need +48V phantom power on XLR interfaces (or USB bus power for USB models)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Where is the maximum noise rejection (null point) on a cardioid microphone?",
+      "options": [
+        "Directly in front at 0 degrees",
+        "Directly behind at 180 degrees",
+        "Only at the top of the stand",
+        "Equal in all directions"
+      ],
+      "correct_index": 1,
+      "explanation": "A cardioid pattern picks up best at 0 degrees in front and rejects the most sound at 180 degrees behind the capsule."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The extra bass boost you hear when speaking close to a directional microphone is called the ____ effect.",
+      "answers": [
+        "proximity",
+        "Proximity"
+      ],
+      "explanation": "The proximity effect boosts low frequencies when you speak within about 12 inches of a directional mic."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the recommended community guideline for average normal speech on your software meter during gain staging?",
+      "options": [
+        "-40 dBFS to -30 dBFS",
+        "-2 dBFS to 0 dBFS",
+        "-18 dBFS to -12 dBFS",
+        "+6 dBFS to +12 dBFS"
+      ],
+      "correct_index": 2,
+      "explanation": "Aiming for -18 to -12 dBFS for normal speech leaves clean headroom up to -6 dBFS for loud peaks without clipping at 0 dBFS."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "How can you reduce harsh P and B air bursts if you do not have a pop filter?",
+      "options": [
+        "Angle the microphone 30 to 45 degrees off-axis from your mouth",
+        "Turn the gain knob all the way up to 0 dBFS",
+        "Point the rear 180-degree null at your mouth",
+        "Move the microphone six feet away"
+      ],
+      "correct_index": 0,
+      "explanation": "Angling the mic 30 to 45 degrees lets plosive air bursts pass across the capsule instead of hitting it straight on."
+    }
+  ]
+}

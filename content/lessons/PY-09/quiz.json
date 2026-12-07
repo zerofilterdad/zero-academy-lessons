@@ -1,0 +1,66 @@
+{
+  "lesson_id": "PY-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which exception does Python raise when you run int(\"abc\")?",
+      "options": [
+        "ZeroDivisionError",
+        "KeyError",
+        "ValueError",
+        "IndexError"
+      ],
+      "correct_index": 2,
+      "explanation": "Passing a non-numeric string like \"abc\" to int() raises a ValueError."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Which Python keyword replaces JavaScript's throw when triggering an exception?",
+      "answers": [
+        "raise"
+      ],
+      "explanation": "Python uses raise, as in raise ValueError(\"Title cannot be empty\")."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "In a try / except / else / finally block, when does the else block run?",
+      "options": [
+        "Only when no exception was raised in the try block",
+        "Only when an exception was caught",
+        "Always, even after an exception",
+        "Before the try block"
+      ],
+      "correct_index": 0,
+      "explanation": "The else block runs only if the try block finishes without raising an exception."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you avoid writing a bare except: with no exception type?",
+      "options": [
+        "It is a syntax error in Python 3.14",
+        "It catches every error, including typos and unrelated bugs, hiding real problems",
+        "It slows down division by 10x",
+        "It prevents finally from running"
+      ],
+      "correct_index": 1,
+      "explanation": "A bare except: swallows unexpected errors like NameError typos instead of letting you fix them."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What does int(\" 42 \") return in Python?",
+      "options": [
+        "ValueError",
+        "\"42\"",
+        "0",
+        "42"
+      ],
+      "correct_index": 3,
+      "explanation": "Python's int() ignores leading and trailing spaces and returns the integer 42."
+    }
+  ]
+}

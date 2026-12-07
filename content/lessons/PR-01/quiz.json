@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PR-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to research on deliberate practice cited in this lesson, roughly how many hours of true deep cognitive work can most people sustain per day?",
+      "options": [
+        "1 to 2 hours",
+        "3 to 4 hours",
+        "8 to 10 hours",
+        "12 or more hours"
+      ],
+      "correct_index": 1,
+      "explanation": "Most people max out at roughly 3 to 4 hours of true deep cognitive work per day, which is why part-time creators cannot brute-force another full shift late at night."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which task belongs in a low-energy weeknight slot after an eight-hour workday?",
+      "options": [
+        "Sorting footage and writing video descriptions",
+        "Writing a complex script from scratch",
+        "Recording an energetic on-camera video",
+        "Running a three-hour livestream"
+      ],
+      "correct_index": 0,
+      "explanation": "File sorting and metadata are shallow admin tasks that fit low-energy slots, while scripting, recording, and streaming need high energy."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The smallest publishing schedule you can still hit during your worst week of the month is called your ____ cadence.",
+      "answers": [
+        "floor",
+        "floor cadence"
+      ],
+      "explanation": "A floor cadence is your minimum viable consistency so you do not quit when life gets busy."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do when real life interrupts a scheduled creator block?",
+      "options": [
+        "Stay up past midnight to force the work",
+        "Give up on your schedule until next month",
+        "Spend 30 seconds moving the block to another open slot",
+        "Double your upload goal to make up for it"
+      ],
+      "correct_index": 2,
+      "explanation": "Spending 30 seconds to re-block keeps your system alive without stealing sleep or triggering all-or-nothing quitting."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why did Schwartz and McCarthy argue you should manage energy instead of just time?",
+      "options": [
+        "Because time can be expanded if you skip sleep",
+        "Because energy is renewable, and working while drained causes slower output and more errors",
+        "Because shallow work requires more energy than deep work",
+        "Because daily uploads require zero planning"
+      ],
+      "correct_index": 1,
+      "explanation": "Time is finite, while physical, emotional, mental, and purposeful energy is renewable. Working depleted lowers quality and raises mistakes."
+    }
+  ]
+}

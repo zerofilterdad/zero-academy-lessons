@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">OBS Chroma Key: Defaults and Tuning</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Start from OBS defaults, then nudge Similarity, Smoothness, and Spill Reduction</text>
+
+  <!-- Left box: Sliders sketch -->
+  <rect x="40" y="96" width="375" height="315" rx="12" fill="#182538" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="227" y="128" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">Documented OBS Defaults</text>
+
+  <!-- Slider 1: Similarity -->
+  <text x="64" y="168" fill="#edf3fc" font-size="16" font-weight="600">Similarity</text>
+  <text x="388" y="168" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="end">400</text>
+  <rect x="64" y="180" width="324" height="10" rx="5" fill="#101925"/>
+  <rect x="64" y="180" width="130" height="10" rx="5" fill="#39baff"/>
+  <circle cx="194" cy="185" r="9" fill="#edf3fc" stroke="#39baff" stroke-width="2.5"/>
+
+  <!-- Slider 2: Smoothness -->
+  <text x="64" y="232" fill="#edf3fc" font-size="16" font-weight="600">Smoothness</text>
+  <text x="388" y="232" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="end">80</text>
+  <rect x="64" y="244" width="324" height="10" rx="5" fill="#101925"/>
+  <rect x="64" y="244" width="60" height="10" rx="5" fill="#8bdfbd"/>
+  <circle cx="124" cy="249" r="9" fill="#edf3fc" stroke="#8bdfbd" stroke-width="2.5"/>
+
+  <!-- Slider 3: Spill Reduction -->
+  <text x="64" y="296" fill="#edf3fc" font-size="16" font-weight="600">Key Color Spill Reduction</text>
+  <text x="388" y="296" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="end">100</text>
+  <rect x="64" y="308" width="324" height="10" rx="5" fill="#101925"/>
+  <rect x="64" y="308" width="76" height="10" rx="5" fill="#e6c78a"/>
+  <circle cx="140" cy="313" r="9" fill="#edf3fc" stroke="#e6c78a" stroke-width="2.5"/>
+
+  <text x="64" y="358" fill="#a5b5ca" font-size="16">Key Color Type: Green</text>
+  <text x="64" y="384" fill="#a5b5ca" font-size="16">Opacity: 1.0 | Contrast/Bright/Gamma: 0.0</text>
+
+  <!-- Right box: What each mistake looks like -->
+  <rect x="440" y="96" width="320" height="94" rx="10" fill="#321b22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="460" y="124" fill="#ff8a8a" font-size="17" font-weight="700">Similarity Too Low</text>
+  <text x="460" y="150" fill="#edf3fc" font-size="16">Green patches or shadows stay</text>
+  <text x="460" y="172" fill="#edf3fc" font-size="16">visible behind your chair.</text>
+
+  <rect x="440" y="206" width="320" height="94" rx="10" fill="#14302b" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="460" y="234" fill="#8bdfbd" font-size="17" font-weight="700">Balanced Tuning</text>
+  <text x="460" y="260" fill="#edf3fc" font-size="16">Clean solid edges. Raise Spill</text>
+  <text x="460" y="282" fill="#edf3fc" font-size="16">Reduction if hair looks green.</text>
+
+  <rect x="440" y="316" width="320" height="94" rx="10" fill="#321b22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="460" y="344" fill="#ff8a8a" font-size="17" font-weight="700">Similarity Too High</text>
+  <text x="460" y="370" fill="#edf3fc" font-size="16">Filter eats into your skin, hair,</text>
+  <text x="460" y="392" fill="#edf3fc" font-size="16">or shirt and makes you ghostly.</text>
+</svg>

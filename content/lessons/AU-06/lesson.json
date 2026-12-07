@@ -1,0 +1,101 @@
+{
+  "id": "AU-06",
+  "course_id": "AU",
+  "title": "Mix voice, game audio, music, and sound effects",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)",
+    "DaVinci Resolve Free (Fairlight)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free built-in OBS Studio and DaVinci Resolve Fairlight tools, plus free royalty-free sound sources like YouTube Audio Library and CC0 Freesound assets."
+  },
+  "prerequisites": [
+    "AU-05"
+  ],
+  "objectives": [
+    "Separate microphone, game audio, voice chat, music, and alerts onto independent tracks in OBS Studio.",
+    "Balance voice, game audio, chat, and background music using clear peak-meter starting points.",
+    "Set up free sidechain ducking in OBS Studio and DaVinci Resolve Fairlight so music lowers automatically when you talk.",
+    "Build punchy sound effects with three-layer stacking, frequency carving, and license checks."
+  ],
+  "glossary": [
+    {
+      "term": "Multi-track recording",
+      "meaning": "Saving your mic, game, chat, and music on separate audio tracks inside one video file so you can adjust each one later."
+    },
+    {
+      "term": "Sidechain compression (auto-ducking)",
+      "meaning": "Using your microphone signal to automatically turn down game audio or music only while you speak, then smoothly bring it back up."
+    },
+    {
+      "term": "Frequency carving",
+      "meaning": "Dipping a narrow EQ range (such as 1 to 4 kHz) on music or sound effects so they do not clash with spoken voice clarity."
+    },
+    {
+      "term": "CC0 (Public Domain)",
+      "meaning": "A license allowing free commercial and non-commercial use without attribution, unlike CC-BY (attribution required) or personal-use-only licenses."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Capturing all desktop audio on a single track so you cannot turn down loud game explosions during editing.",
+      "remedy": "Use OBS Application Audio Capture (Windows) to split Game, Discord/Voice Chat, Music, and Alerts onto separate mixer channels and Tracks 1 to 6."
+    },
+    {
+      "problem": "Putting the sidechain Compressor filter on the Microphone instead of the Game or Music source.",
+      "remedy": "Add the Compressor to the Game or Music source, then set Sidechain/Ducking Source to your Microphone."
+    },
+    {
+      "problem": "Setting sidechain Release too fast (for example, 50 ms), causing music to pump wildly between every word.",
+      "remedy": "Use a smooth Release around 300 to 500 ms so background music rises back up gently during pauses."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My sidechain compressor in OBS is turning my voice down instead of turning the music down.",
+      "check": "Check which audio source holds the Compressor filter.",
+      "recovery": "Remove the ducking Compressor from your Mic, add it to the Music or Game source, and select your Mic as the Sidechain/Ducking Source."
+    },
+    {
+      "symptom": "Sound effects clash with my narration even after I lower the SFX track volume.",
+      "check": "Check whether the sound effects have heavy energy in the 1 to 4 kHz vocal clarity zone.",
+      "recovery": "Apply a gentle EQ dip in the 1 to 4 kHz range on your SFX bus so your voice stays clear on top."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Studio Knowledge Base: Advanced Audio Properties",
+      "url": "https://obsproject.com/kb/advanced-audio-properties"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Compressor Filter (Sidechain Ducking)",
+      "url": "https://obsproject.com/kb/compressor-filter"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Fairlight Training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from OBS Studio and Blackmagic Design documentation plus creator mixing hierarchy and SFX layering guidelines. Always verify your mix with a 2-minute test recording on both headphones and phone speakers.",
+  "tasks": [
+    {
+      "id": "mix-and-duck",
+      "title": "Balance a multi-track mix with auto-ducking",
+      "checklist": [
+        "Split at least two sources (such as Mic and Game or Music) onto separate tracks in OBS Advanced Audio Properties",
+        "Set Voice peaks around -18 to -12 dB average (-6 dB max) and Game or Music lower in the hierarchy",
+        "Configured sidechain auto-ducking on Music or Game triggered by my Microphone (in OBS or Fairlight Free)",
+        "Recorded a 2-minute test clip with talking, gameplay, and music",
+        "Verified the test clip on both headphones and phone speakers to confirm my voice stays easy to hear"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-07"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "BZ-03",
+  "course_id": "BZ",
+  "title": "Register a DBA or assumed name",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Any computer or phone",
+  "software": [
+    "Web browser",
+    "Notes app or PDF viewer"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Searching name indexes is free. Filing an actual DBA carries a small county or state fee that varies by location."
+  },
+  "prerequisites": [
+    "BZ-01"
+  ],
+  "objectives": [
+    "Explain what a DBA (assumed or fictitious name) does and does not protect.",
+    "Decide when a sole proprietor or an LLC needs a DBA.",
+    "Compare county-level and state-level DBA filing using Texas as a worked example.",
+    "Search your county and state name indexes for conflicts before filing."
+  ],
+  "glossary": [
+    {
+      "term": "DBA (Doing Business As)",
+      "meaning": "A registered trade, fictitious, or assumed name that lets you operate under a brand name different from your legal name."
+    },
+    {
+      "term": "Assumed name certificate",
+      "meaning": "The form filed with a county clerk or Secretary of State to register a DBA."
+    },
+    {
+      "term": "County clerk",
+      "meaning": "The local county office that handles public records, including sole proprietor DBA filings in states like Texas."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Thinking a DBA gives you personal liability protection.",
+      "remedy": "Remember that a DBA is only a trade name; it does not create a separate legal entity."
+    },
+    {
+      "problem": "Filing a Texas LLC's assumed name with the county clerk instead of the Secretary of State.",
+      "remedy": "In Texas, LLCs and corporations file assumed names with the Secretary of State (Form 503), while sole proprietors file with the county clerk."
+    },
+    {
+      "problem": "Assuming a DBA gives you exclusive trademark rights to a name.",
+      "remedy": "Know that several businesses in one state can share the same DBA, and trademark law still applies (covered in BZ-05)."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You are not sure whether to file your DBA with the city, county, or state.",
+      "check": "Look up your state's Secretary of State website and your county clerk website.",
+      "recovery": "Follow the rule for your business structure in your state; for example, Texas splits sole proprietors (county) and LLCs (state)."
+    },
+    {
+      "symptom": "A bank asks for proof before opening an account under your brand name.",
+      "check": "Check whether your brand name matches your legal personal name or exact LLC name.",
+      "recovery": "If it differs, bring your filed DBA certificate along with your EIN to open the account."
+    }
+  ],
+  "refs": [
+    {
+      "title": "SBA: Register your business",
+      "url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business"
+    },
+    {
+      "title": "SBA: Choose a business structure",
+      "url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure"
+    },
+    {
+      "title": "Texas Governor's Office: Business Structure 101",
+      "url": "https://gov.texas.gov/uploads/files/business/Business_Structure_101.pdf"
+    },
+    {
+      "title": "Tarrant County Clerk: Assumed Names",
+      "url": "https://www.tarrantcountytx.gov/content/main/en/county-clerk/vital-records/assumed-names.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts verified against SBA, Texas Governor's Office, and Texas county clerk pages as of December 2026; the Texas SOS Form 503 direct instructions URL returned HTTP 404 on 2026-12-06, so learners are told to confirm the $25 fee and renewal period directly on the Texas SOS website.",
+  "tasks": [
+    {
+      "id": "dba-search",
+      "title": "Check name availability and locate your local DBA form",
+      "checklist": [
+        "Decided whether your brand name differs from your legal name or LLC name",
+        "Searched your state Secretary of State business database for your brand name",
+        "Searched your county clerk assumed name index (if your state uses county filing)",
+        "Located the official DBA form and checked the current fee and notarization rule without filing"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "BZ-04"
+}

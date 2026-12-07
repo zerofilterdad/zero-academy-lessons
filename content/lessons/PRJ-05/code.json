@@ -1,0 +1,222 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "safe-div",
+      "title": "Guard division against zero",
+      "prompt": "Write `safe_div(numerator, denominator, default=0.0)` that returns `default` when `denominator <= 0`, and otherwise returns `numerator / denominator`.",
+      "starter": "def safe_div(numerator, denominator, default=0.0):\n    pass\n",
+      "hint": "Check if denominator <= 0: return default, else return numerator / denominator.",
+      "function": "safe_div",
+      "tests": [
+        {
+          "args": [
+            50,
+            1000
+          ],
+          "expect": 0.05
+        },
+        {
+          "args": [
+            10,
+            0
+          ],
+          "expect": 0.0
+        },
+        {
+          "args": [
+            10,
+            -5,
+            -1.0
+          ],
+          "expect": -1.0
+        },
+        {
+          "args": [
+            0,
+            100
+          ],
+          "expect": 0.0
+        }
+      ]
+    },
+    {
+      "id": "score-video-row",
+      "title": "Score a single CSV video row",
+      "prompt": "Write `score_video_row(row)` where `row` is a dict of strings with keys `video_id`, `title`, `impressions`, `clicks`, `views`, `watch_time_sec`, `duration_sec`. Strip `video_id` and `title` (both must be non-empty). Parse the five numeric columns as non-negative `int`s; raise `ValueError(\"Invalid row\")` if any required key is missing, empty, negative, or non-integer. Compute `ctr_pct = round(safe_div(clicks, impressions) * 100, 2)`, `avd_sec = round(safe_div(watch_time_sec, views), 2)`, and `retention_pct = round(safe_div(avd_sec, duration_sec) * 100, 2)`. Return a dict containing all 7 parsed fields plus `ctr_pct`, `avd_sec`, and `retention_pct`.",
+      "starter": "def score_video_row(row):\n    pass\n",
+      "hint": "Validate video_id and title are non-empty strings, parse the 5 integers inside try/except (ValueError, TypeError), check each >= 0, then compute the three rounded metrics with safe_div.",
+      "function": "score_video_row",
+      "tests": [
+        {
+          "label": "Standard video row",
+          "args": [
+            {
+              "video_id": "v1",
+              "title": "OBS, Mic, & Lights",
+              "impressions": "1000",
+              "clicks": "50",
+              "views": "50",
+              "watch_time_sec": "5000",
+              "duration_sec": "200"
+            }
+          ],
+          "expect": {
+            "video_id": "v1",
+            "title": "OBS, Mic, & Lights",
+            "impressions": 1000,
+            "clicks": 50,
+            "views": 50,
+            "watch_time_sec": 5000,
+            "duration_sec": 200,
+            "ctr_pct": 5.0,
+            "avd_sec": 100.0,
+            "retention_pct": 50.0
+          }
+        },
+        {
+          "label": "Zero impressions, views, and duration stay safe",
+          "args": [
+            {
+              "video_id": "v0",
+              "title": "Draft",
+              "impressions": "0",
+              "clicks": "0",
+              "views": "0",
+              "watch_time_sec": "0",
+              "duration_sec": "0"
+            }
+          ],
+          "expect": {
+            "video_id": "v0",
+            "title": "Draft",
+            "impressions": 0,
+            "clicks": 0,
+            "views": 0,
+            "watch_time_sec": 0,
+            "duration_sec": 0,
+            "ctr_pct": 0.0,
+            "avd_sec": 0.0,
+            "retention_pct": 0.0
+          }
+        },
+        {
+          "label": "Looped Short allows retention over 100%",
+          "args": [
+            {
+              "video_id": "s1",
+              "title": "Quick Tip",
+              "impressions": "200",
+              "clicks": "20",
+              "views": "10",
+              "watch_time_sec": "400",
+              "duration_sec": "30"
+            }
+          ],
+          "expect": {
+            "video_id": "s1",
+            "title": "Quick Tip",
+            "impressions": 200,
+            "clicks": 20,
+            "views": 10,
+            "watch_time_sec": 400,
+            "duration_sec": 30,
+            "ctr_pct": 10.0,
+            "avd_sec": 40.0,
+            "retention_pct": 133.33
+          }
+        },
+        {
+          "label": "Non-numeric cell raises ValueError",
+          "args": [
+            {
+              "video_id": "v2",
+              "title": "Broken",
+              "impressions": "abc",
+              "clicks": "10",
+              "views": "5",
+              "watch_time_sec": "100",
+              "duration_sec": "60"
+            }
+          ],
+          "throws": "Invalid row"
+        }
+      ]
+    },
+    {
+      "id": "analyze-creator-csv",
+      "title": "Analyze a full creator analytics CSV",
+      "prompt": "Write `analyze_creator_csv(csv_text)` using `csv.DictReader(io.StringIO(csv_text.strip()))`. For each data row (numbered starting at 1), score it with `score_video_row`; if it raises `ValueError`, append the row number to `skipped_rows` and continue. Compute weighted `totals`: `impressions`, `clicks`, `views`, `overall_ctr_pct = round(safe_div(total_clicks, total_impressions) * 100, 2)`, and `overall_avd_sec = round(safe_div(total_watch_time, total_views), 2)`. Set `top_by_ctr` to the `video_id` of the valid video with the highest `ctr_pct` (or `None` if no valid videos). Return `{\"video_count\", \"skipped_rows\", \"videos\", \"totals\", \"top_by_ctr\"}`.",
+      "starter": "import csv\nimport io\n\n\ndef analyze_creator_csv(csv_text):\n    pass\n",
+      "hint": "Use enumerate(reader, start=1). Wrap score_video_row(row) in try/except ValueError to collect skipped_rows. Accumulate raw totals for weighted overall_ctr_pct and overall_avd_sec.",
+      "function": "analyze_creator_csv",
+      "tests": [
+        {
+          "label": "Weighted CTR, quoted comma, and skipped malformed row",
+          "args": [
+            "video_id,title,impressions,clicks,views,watch_time_sec,duration_sec\nv1,\"OBS, Mic, & Lights\",100,10,10,600,120\nv2,Broken,abc,10,5,100,60\nv3,Long Stream,10000,200,190,19000,600\n"
+          ],
+          "expect": {
+            "video_count": 2,
+            "skipped_rows": [
+              2
+            ],
+            "videos": [
+              {
+                "video_id": "v1",
+                "title": "OBS, Mic, & Lights",
+                "impressions": 100,
+                "clicks": 10,
+                "views": 10,
+                "watch_time_sec": 600,
+                "duration_sec": 120,
+                "ctr_pct": 10.0,
+                "avd_sec": 60.0,
+                "retention_pct": 50.0
+              },
+              {
+                "video_id": "v3",
+                "title": "Long Stream",
+                "impressions": 10000,
+                "clicks": 200,
+                "views": 190,
+                "watch_time_sec": 19000,
+                "duration_sec": 600,
+                "ctr_pct": 2.0,
+                "avd_sec": 100.0,
+                "retention_pct": 16.67
+              }
+            ],
+            "totals": {
+              "impressions": 10100,
+              "clicks": 210,
+              "views": 200,
+              "overall_ctr_pct": 2.08,
+              "overall_avd_sec": 98.0
+            },
+            "top_by_ctr": "v1"
+          }
+        },
+        {
+          "label": "Header-only CSV returns zeroed summary",
+          "args": [
+            "video_id,title,impressions,clicks,views,watch_time_sec,duration_sec\n"
+          ],
+          "expect": {
+            "video_count": 0,
+            "skipped_rows": [],
+            "videos": [],
+            "totals": {
+              "impressions": 0,
+              "clicks": 0,
+              "views": 0,
+              "overall_ctr_pct": 0.0,
+              "overall_avd_sec": 0.0
+            },
+            "top_by_ctr": null
+          }
+        }
+      ]
+    }
+  ]
+}

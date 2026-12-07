@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="46" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Normalized Video Archive Folder Tree</text>
+  <text x="400" y="74" text-anchor="middle" fill="#a5b5ca" font-size="16">Every folder and file segment is sanitized before joining</text>
+
+  <!-- Path banner -->
+  <rect x="55" y="105" width="690" height="58" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="400" y="141" text-anchor="middle" fill="#70e6ff" font-size="19" font-weight="bold">2026 / 2026-12 / Space_Quest / 2026-12-06_Boss_Clutch.mp4</text>
+
+  <!-- Connector lines -->
+  <line x1="140" y1="163" x2="140" y2="215" stroke="#39baff" stroke-width="2"/>
+  <line x1="275" y1="163" x2="275" y2="215" stroke="#8bdfbd" stroke-width="2"/>
+  <line x1="440" y1="163" x2="440" y2="215" stroke="#e6c78a" stroke-width="2"/>
+  <line x1="635" y1="163" x2="635" y2="215" stroke="#70e6ff" stroke-width="2"/>
+
+  <!-- Segment cards -->
+  <rect x="45" y="215" width="165" height="175" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="127" y="248" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">Year</text>
+  <text x="127" y="282" text-anchor="middle" fill="#edf3fc" font-size="16">2026</text>
+  <text x="127" y="320" text-anchor="middle" fill="#a5b5ca" font-size="16">Validated from</text>
+  <text x="127" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">YYYY-MM-DD</text>
+
+  <rect x="225" y="215" width="165" height="175" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="307" y="248" text-anchor="middle" fill="#8bdfbd" font-size="17" font-weight="bold">Year-Month</text>
+  <text x="307" y="282" text-anchor="middle" fill="#edf3fc" font-size="16">2026-12</text>
+  <text x="307" y="320" text-anchor="middle" fill="#a5b5ca" font-size="16">Sorts naturally</text>
+  <text x="307" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">by calendar</text>
+
+  <rect x="405" y="215" width="165" height="175" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="487" y="248" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="bold">Safe Game</text>
+  <text x="487" y="282" text-anchor="middle" fill="#edf3fc" font-size="16">Space_Quest</text>
+  <text x="487" y="320" text-anchor="middle" fill="#a5b5ca" font-size="16">Sanitized folder</text>
+  <text x="487" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">max 60 chars</text>
+
+  <rect x="585" y="215" width="170" height="175" rx="10" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="670" y="248" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">Safe File</text>
+  <text x="670" y="282" text-anchor="middle" fill="#edf3fc" font-size="16">Boss_Clutch.mp4</text>
+  <text x="670" y="320" text-anchor="middle" fill="#a5b5ca" font-size="16">Date prefix +</text>
+  <text x="670" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">safe stem + ext</text>
+</svg>

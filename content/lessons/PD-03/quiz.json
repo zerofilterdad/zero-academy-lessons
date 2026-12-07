@@ -1,0 +1,66 @@
+{
+  "lesson_id": "PD-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which loudness target and true peak ceiling works cleanly across both podcast apps and YouTube without harsh limiting?",
+      "options": [
+        "-6 LUFS with 0.0 dBTP",
+        "-24 LUFS with -6.0 dBTP",
+        "-15 to -16 LUFS with -1.0 dBTP",
+        "-10 LUFS with +1.0 dBTP"
+      ],
+      "correct_index": 2,
+      "explanation": "Mastering around -15 to -16 LUFS with a -1.0 dBTP ceiling sits neatly between Apple Podcasts (-16 LUFS stereo) and YouTube/Spotify (-14 LUFS)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which feature is Studio-only in DaVinci Resolve (as of December 2026) and requires a free-tier workaround?",
+      "options": [
+        "AI Voice Isolation and AI Smart Reframe",
+        "Multicam editing",
+        "9:16 vertical timelines",
+        "Fairlight LUFS loudness normalization"
+      ],
+      "correct_index": 0,
+      "explanation": "Multicam, 9:16 timelines, and Fairlight LUFS are in DaVinci Resolve Free, whereas AI Voice Isolation and AI Smart Reframe require Studio."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To build vertical Shorts in DaVinci Resolve Free, create a new timeline, uncheck Use Project Settings, and set the resolution to 1080 x ____.",
+      "answers": [
+        "1920"
+      ],
+      "explanation": "A standard 9:16 vertical Full HD timeline is 1080 pixels wide by 1920 pixels tall."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What audio export settings satisfy both YouTube and Spotify for Creators on your 16:9 H.264 MP4 video master?",
+      "options": [
+        "Mono MP3 at 64 kbps and 22.05 kHz",
+        "AAC stereo at 192 to 320 kbps and 48 kHz",
+        "Uncompressed 96 kHz surround sound",
+        "WAV mono at 32 kbps"
+      ],
+      "correct_index": 1,
+      "explanation": "AAC stereo at 192 to 320 kbps and 48 kHz inside an H.264 MP4 satisfies both YouTube and Spotify video podcast specs."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you press M to drop Timeline Markers during your main 45-minute edit?",
+      "options": [
+        "Markers automatically upload clips to TikTok",
+        "Markers lower the file size of your MP4 export",
+        "Markers enable AI Smart Reframe in the free version",
+        "Markers flag strong 30 to 60 second moments immediately so you do not have to re-watch the whole show to make Shorts"
+      ],
+      "correct_index": 3,
+      "explanation": "Marking great moments while doing your main cut lets you pull 3 to 5 Shorts directly into your 9:16 timeline later."
+    }
+  ]
+}

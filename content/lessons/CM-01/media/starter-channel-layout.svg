@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-size="24" font-weight="700">Starter Discord Channel Layout</text>
+  <text x="40" y="74" fill="#a5b5ca" font-size="16">Start small with 3 categories and 6 channels so chat stays active.</text>
+
+  <rect x="40" y="104" width="225" height="296" rx="12" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="58" y="138" fill="#39baff" font-size="18" font-weight="700">INFO (Read-Only)</text>
+  <rect x="54" y="158" width="197" height="64" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <text x="66" y="184" fill="#edf3fc" font-size="17" font-weight="700">#rules</text>
+  <text x="66" y="210" fill="#a5b5ca" font-size="16">Short server rules</text>
+  <rect x="54" y="236" width="197" height="64" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <text x="66" y="262" fill="#edf3fc" font-size="17" font-weight="700">#announcements</text>
+  <text x="66" y="288" fill="#a5b5ca" font-size="16">Followable updates</text>
+  <text x="64" y="344" fill="#70e6ff" font-size="16">Members read only.</text>
+  <text x="64" y="370" fill="#70e6ff" font-size="16">Only staff posts.</text>
+
+  <rect x="288" y="104" width="225" height="296" rx="12" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="306" y="138" fill="#8bdfbd" font-size="18" font-weight="700">COMMUNITY</text>
+  <rect x="302" y="158" width="197" height="64" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <text x="314" y="184" fill="#edf3fc" font-size="17" font-weight="700">#general</text>
+  <text x="314" y="210" fill="#a5b5ca" font-size="16">Everyday chat</text>
+  <rect x="302" y="236" width="197" height="64" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <text x="314" y="262" fill="#edf3fc" font-size="17" font-weight="700">#clips</text>
+  <text x="314" y="288" fill="#a5b5ca" font-size="16">Stream highlights</text>
+  <text x="312" y="344" fill="#8bdfbd" font-size="16">Open to verified</text>
+  <text x="312" y="370" fill="#8bdfbd" font-size="16">members to chat.</text>
+
+  <rect x="536" y="104" width="224" height="296" rx="12" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="554" y="138" fill="#e6c78a" font-size="18" font-weight="700">STAFF (Private)</text>
+  <rect x="550" y="158" width="196" height="64" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <text x="562" y="184" fill="#edf3fc" font-size="17" font-weight="700">#mod-log</text>
+  <text x="562" y="210" fill="#a5b5ca" font-size="16">AutoMod alerts</text>
+  <rect x="550" y="236" width="196" height="64" rx="8" fill="#101925" stroke="#2c3e55"/>
+  <text x="562" y="262" fill="#edf3fc" font-size="17" font-weight="700">#mod-chat</text>
+  <text x="562" y="288" fill="#a5b5ca" font-size="16">Private mod notes</text>
+  <text x="560" y="344" fill="#e6c78a" font-size="16">Hidden from chat.</text>
+  <text x="560" y="370" fill="#e6c78a" font-size="16">Mods &amp; owner only.</text>
+</svg>

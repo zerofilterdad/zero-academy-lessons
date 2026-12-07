@@ -1,0 +1,108 @@
+{
+  "id": "AN-02",
+  "course_id": "AN",
+  "title": "Understand Search vs Browse and Suggested discovery",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Computer or phone with a web browser",
+  "software": [
+    "YouTube Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All traffic source reports are built into YouTube Studio."
+  },
+  "prerequisites": [
+    "AN-01"
+  ],
+  "objectives": [
+    "Explain the three pillars that rank videos in YouTube Search: Relevance, Engagement, and Quality.",
+    "Distinguish Browse (Home) and Suggested (Up Next) recommendations from active Search discovery.",
+    "Identify the three performance signals YouTube tracks for recommendations: Appeal, Engagement, and Satisfaction.",
+    "Separate verified YouTube discovery rules from myths about tags and upload breaks."
+  ],
+  "glossary": [
+    {
+      "term": "Browse Features",
+      "meaning": "Traffic from the YouTube Home feed, Subscriptions feed, and other browsing pages."
+    },
+    {
+      "term": "Suggested Videos",
+      "meaning": "Traffic from the Up Next list and recommendations shown beside or after another video."
+    },
+    {
+      "term": "Satisfaction signals",
+      "meaning": "Viewer feedback such as likes, shares, returning to the channel, and post-watch satisfaction surveys."
+    },
+    {
+      "term": "External traffic",
+      "meaning": "Views coming from outside YouTube, such as Google Search, websites, social posts, or newsletters."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Stuffing 500 characters of keyword tags expecting higher search rank.",
+      "remedy": "Focus on a clear title, thumbnail, and natural description; use tags mainly for commonly misspelled words."
+    },
+    {
+      "problem": "Forcing low-quality uploads out of fear that taking a break will ruin the channel.",
+      "remedy": "Take breaks when needed. YouTube evaluates each video on its own viewer performance and does not penalize breaks."
+    },
+    {
+      "problem": "Using the same title style for a Search tutorial and a Browse entertainment video.",
+      "remedy": "Match your packaging to the surface: clear problem phrasing for Search, broad curiosity and visual clarity for Browse."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My friend searched the exact same phrase as me, and my video appeared in a different spot.",
+      "check": "Remember that YouTube Search personalizes results using individual watch and search history when enabled.",
+      "recovery": "Check YouTube Studio Reach traffic sources instead of manually searching your own video to judge search performance."
+    },
+    {
+      "symptom": "My tutorial gets steady views every week, but almost zero Home feed traffic.",
+      "check": "Open the Reach tab and inspect the split between YouTube Search and Browse features.",
+      "recovery": "That is normal for specific how-to topics. Search videos often have lower short-term spikes but strong evergreen longevity."
+    }
+  ],
+  "refs": [
+    {
+      "title": "How YouTube Works: Algorithm-based recommendations",
+      "url": "https://www.youtube.com/howyoutubeworks/recommendations/"
+    },
+    {
+      "title": "How YouTube Works: How YouTube search works",
+      "url": "https://www.youtube.com/howyoutubeworks/product-features/search/"
+    },
+    {
+      "title": "YouTube Help: Add tags to your YouTube videos",
+      "url": "https://support.google.com/youtube/answer/146402"
+    },
+    {
+      "title": "YouTube Help: Performance FAQ and troubleshooting",
+      "url": "https://support.google.com/youtube/answer/141805"
+    },
+    {
+      "title": "YouTube Help: Search and discovery tips",
+      "url": "https://support.google.com/youtube/answer/11914225"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Discovery pillars, recommendation signals, and myth clarifications are documented from official YouTube Help and How YouTube Works pages as of December 2026.",
+  "tasks": [
+    {
+      "id": "traffic-source-map",
+      "title": "Classify your last three videos by main traffic source",
+      "checklist": [
+        "Opened YouTube Studio Reach tab for three published videos",
+        "Checked How viewers find this video for each upload",
+        "Identified whether each video is driven mainly by Search, Browse, Suggested, or External",
+        "Reviewed one video's title and description to confirm it matches its primary discovery surface",
+        "Removed any stuffed keyword lists from video tags or descriptions"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AN-03"
+}

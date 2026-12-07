@@ -1,0 +1,103 @@
+{
+  "id": "RS-02",
+  "course_id": "RS",
+  "title": "Rust: Ownership, borrowing, Option, Result, and match",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "rustup and Cargo (or Rust Playground online)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline with local Cargo."
+  },
+  "prerequisites": [
+    "RS-01"
+  ],
+  "objectives": [
+    "State Rust's three ownership rules and explain what happens when a String moves versus clones.",
+    "Apply the borrowing rule: many immutable references (&) OR one mutable reference (&mut) at a time.",
+    "Handle missing values with Option<T> (Some/None) instead of null.",
+    "Handle recoverable errors with Result<T, E> (Ok/Err) and exhaustive match blocks."
+  ],
+  "glossary": [
+    {
+      "term": "Ownership",
+      "meaning": "Rust's rule that every value has one owner at a time and is freed when its owner leaves scope."
+    },
+    {
+      "term": "Borrowing (& / &mut)",
+      "meaning": "Lending access to a value without transferring ownership, either read-only (&) or editable (&mut)."
+    },
+    {
+      "term": "Option<T>",
+      "meaning": "Rust's built-in enum with Some(value) and None that replaces null."
+    },
+    {
+      "term": "Result<T, E>",
+      "meaning": "Rust's built-in enum with Ok(value) and Err(error) for operations that can fail."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using a String variable after moving it to another variable.",
+      "remedy": "Borrow it with & instead of moving, or call .clone() if you genuinely need two separate copies."
+    },
+    {
+      "problem": "Holding two mutable references (&mut) to the same value at the same time.",
+      "remedy": "Ensure only one &mut exists at a time, and finish using it before creating another reference."
+    },
+    {
+      "problem": "Forgetting to handle None or Err in a match block.",
+      "remedy": "Cover every variant in match because Rust requires match expressions to be exhaustive."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Compiler prints error[E0382]: borrow of moved value.",
+      "check": "Trace where the value was assigned to another variable or passed by value into a function.",
+      "recovery": "Pass a reference (&value) instead of moving ownership, or use .clone() if a second copy is required."
+    },
+    {
+      "symptom": "Compiler rejects a match expression with 'non-exhaustive patterns'.",
+      "check": "Check whether you handled both Some and None (for Option) or both Ok and Err (for Result).",
+      "recovery": "Add the missing arm so every possible variant is handled explicitly."
+    }
+  ],
+  "refs": [
+    {
+      "title": "The Rust Book: What Is Ownership?",
+      "url": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html"
+    },
+    {
+      "title": "The Rust Book: References and Borrowing",
+      "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html"
+    },
+    {
+      "title": "The Rust Book: Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+    },
+    {
+      "title": "The Rust Book: Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Every Rust snippet and compiler error in this lesson was compiled and verified locally with rustc 1.100.0 (0ef1bc386 2026-11-09).",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Trace Rust ownership, Option, and Result examples",
+      "checklist": [
+        "Study the move, clone, and borrow diagram.",
+        "Predict the output of the move vs. clone snippet and explain why using b fails.",
+        "Trace the Option<usize> and match example.",
+        "Complete all five quiz questions."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CP-01"
+}

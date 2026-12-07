@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AN-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why does checking 60-minute and 48-hour real-time view charts hurt creative decisions?",
+      "options": [
+        "Real-time charts delete older analytics data",
+        "Short-term swings are heavy with daily and sample-size noise, tempting premature edits",
+        "YouTube slows impressions when creators open Studio too often",
+        "Real-time charts only count desktop viewers"
+      ],
+      "correct_index": 1,
+      "explanation": "Hourly and 48-hour charts fluctuate with time of day, weekday habits, and tiny samples, causing noise-driven anxiety and premature title or thumbnail changes."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How many actionable metrics should you track on your weekly review sheet?",
+      "options": [
+        "1 metric only (raw subscriber count)",
+        "15 to 20 metrics covering every Studio tab",
+        "3 to 5 metrics tied directly to creative decisions",
+        "Only lifetime views and total video count"
+      ],
+      "correct_index": 2,
+      "explanation": "Track 3 to 5 actionable metrics tied to concrete decisions (topic, packaging, hook, loyalty) and leave vanity totals out of the weekly operational sheet."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "During Minutes 10 to 15 of the weekly review, commit to exactly ____ concrete experiment for next week.",
+      "answers": [
+        "1",
+        "one"
+      ],
+      "explanation": "Committing to one concrete adjustment per week keeps the change testable and stops you from feeling overwhelmed."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the small-channel guardrail before pivoting your channel strategy?",
+      "options": [
+        "Evaluate patterns across at least 4 comparable uploads or a rolling 28-day window",
+        "Pivot immediately after 1 underperforming video",
+        "Wait 2 full years before making any adjustment",
+        "Change your niche whenever a video drops in the first 60 minutes"
+      ],
+      "correct_index": 0,
+      "explanation": "Small channels have high upload-to-upload variance; patterns only become actionable across 4 or more comparable uploads or a 28-day rolling window."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which Google Search Console metric belongs on a creator's weekly review sheet?",
+      "options": [
+        "Total site file size",
+        "Raw social media follower count",
+        "Hourly server uptime percentage",
+        "28-day non-branded search clicks, impressions, and top rising or falling queries"
+      ],
+      "correct_index": 3,
+      "explanation": "Non-branded search clicks, impressions, and rising/falling queries directly show what topics audiences search for and which pages need updates."
+    }
+  ]
+}

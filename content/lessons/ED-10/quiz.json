@@ -1,0 +1,69 @@
+{
+  "lesson_id": "ED-10",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In the general-practice 3-2-1 backup rule, what do the numbers 3, 2, and 1 stand for?",
+      "options": [
+        "3 hard drives, 2 editors, 1 timeline",
+        "3 copies of the data, 2 different media types, 1 copy offsite",
+        "3 exports, 2 bitrates, 1 audio track",
+        "3 folders, 2 bins, 1 password"
+      ],
+      "correct_index": 1,
+      "explanation": "The 3-2-1 backup practice means 3 total copies, across 2 different media types, with at least 1 copy stored offsite."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What happens in DaVinci Resolve if you move or rename a raw video file on your hard drive after importing it?",
+      "options": [
+        "Resolve automatically deletes the clip from your drive",
+        "Resolve re-renders it into 4K",
+        "The clip shows a Media Offline warning until you relink it",
+        "Nothing changes on the timeline"
+      ],
+      "correct_index": 2,
+      "explanation": "Resolve links to files on disk, so moving or renaming them after import triggers Media Offline until you relink."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Why should you start file names with an ISO date like 2026-12-06 and end with v01?",
+      "options": [
+        "Files sort cleanly by date and the highest version number is always the newest cut",
+        "YouTube rejects uploads without a date in the filename",
+        "DaVinci Resolve only imports files starting with 2026",
+        "It shrinks the MP4 file size"
+      ],
+      "correct_index": 0,
+      "explanation": "YYYY-MM-DD dates sort chronologically, and version numbers like v01 and v02 avoid confusing names like final2."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Where do you enable Live Save and Project Backups in DaVinci Resolve?",
+      "options": [
+        "Deliver > Render Queue",
+        "Fairlight > Loudness Meter",
+        "Playback > Proxy Media",
+        "Preferences > User > Project Save and Load"
+      ],
+      "correct_index": 3,
+      "explanation": "Live Save and Project Backups live under Preferences > User > Project Save and Load (verify in the Help menu if a future version moves them)."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Inside DaVinci Resolve's Media Pool, the folders you create to mirror your disk structure are called ____.",
+      "answers": [
+        "bins",
+        "Bins",
+        "bin",
+        "Bin"
+      ],
+      "explanation": "Resolve calls Media Pool folders bins, mirroring your numbered folders on disk."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "BZ-02",
+  "course_id": "BZ",
+  "title": "Form an LLC step by step",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Any computer or phone",
+  "software": [
+    "Web browser",
+    "Notes app or spreadsheet"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "The practice name search is free. Actually forming and keeping an LLC requires state filing and annual fees that vary by state."
+  },
+  "prerequisites": [
+    "BZ-01"
+  ],
+  "objectives": [
+    "Follow the standard 7-step order to form a US LLC.",
+    "Explain what a registered agent and an operating agreement do.",
+    "Compare sample state LLC formation and annual fees as of December 2026 and verify them on official state sites.",
+    "Explain why forming in Wyoming or Delaware rarely helps a home-based creator in another state.",
+    "Run a free business name search on your state's Secretary of State website without filing."
+  ],
+  "glossary": [
+    {
+      "term": "Registered agent",
+      "meaning": "A person or company located in your state of registration who receives official notices and legal papers for your LLC."
+    },
+    {
+      "term": "Articles or Certificate of Formation",
+      "meaning": "The official state filing that creates your LLC."
+    },
+    {
+      "term": "Operating agreement",
+      "meaning": "An internal written document explaining who owns the LLC, how it is managed, and what happens if ownership changes."
+    },
+    {
+      "term": "Foreign qualification",
+      "meaning": "Registering an LLC formed in one state so it can legally operate in another state, usually with a Certificate of Authority."
+    },
+    {
+      "term": "Good standing",
+      "meaning": "Active status with the state showing your LLC has filed required reports and paid required taxes."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Forming an LLC in Wyoming or Delaware while working from home in another state and skipping home-state registration.",
+      "remedy": "Form in the state where you live and work so you do not have to foreign-register and pay two states."
+    },
+    {
+      "problem": "Forgetting your state's annual or biennial report and losing good standing.",
+      "remedy": "Put your state report and tax due dates on a repeating calendar reminder the day your LLC is approved."
+    },
+    {
+      "problem": "Missing New York's 120-day publication rule or being surprised by California's $800 annual LLC tax.",
+      "remedy": "Check your own state's official Secretary of State and tax agency pages for special rules before you file."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your preferred LLC name is already taken in your state's database.",
+      "check": "Search for minor variations and check whether a similar name is already registered in your state.",
+      "recovery": "Pick a distinct name that is not confusingly similar, and check trademarks too (covered in BZ-05)."
+    },
+    {
+      "symptom": "Two websites list different LLC fees for your state.",
+      "check": "Aggregator sites sometimes carry outdated numbers or disagree with each other.",
+      "recovery": "Always confirm the exact fee and due date on your state's official .gov Secretary of State and tax agency pages."
+    }
+  ],
+  "refs": [
+    {
+      "title": "SBA: Register your business",
+      "url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business"
+    },
+    {
+      "title": "Texas Comptroller: 2026 franchise tax forms",
+      "url": "https://comptroller.texas.gov/taxes/franchise/forms/2026-franchise.php"
+    },
+    {
+      "title": "California FTB: Limited liability company",
+      "url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company"
+    },
+    {
+      "title": "NY Department of State: Certificate of Publication",
+      "url": "https://dos.ny.gov/certificate-publication-domestic-limited-liability-company-0"
+    },
+    {
+      "title": "LLC University: LLC annual fees by state (aggregator)",
+      "url": "https://www.llcuniversity.com/llc-annual-fees-by-state/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Official rules verified on SBA, Texas Comptroller, CA FTB, and NY DOS as of December 2026; the multi-state fee list comes from an aggregator (updated 2026-06-10) and was not individually checked on all 14 state portals.",
+  "tasks": [
+    {
+      "id": "name-search",
+      "title": "Run a free state name search and estimate your costs",
+      "checklist": [
+        "Found your state's official .gov Secretary of State business search page",
+        "Searched three candidate LLC names without filing anything",
+        "Recorded whether each candidate name appears available or taken",
+        "Checked your state's official formation fee and annual report or tax rule",
+        "Drafted a short operating agreement checklist (owners, management, exit rules)"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "BZ-03"
+}

@@ -1,0 +1,66 @@
+{
+  "lesson_id": "LV-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Who benefits when you narrate out loud even if nobody is typing in chat?",
+      "options": [
+        "Only Twitch moderators",
+        "Lurkers, drop-in viewers, and future VOD or clip viewers",
+        "Only paid subscribers",
+        "Nobody until chat has at least 10 people"
+      ],
+      "correct_index": 1,
+      "explanation": "Lurkers, first-time drop-in viewers, and people watching replays or clips all hear your commentary even when live chat is silent."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "The three-beat narration pattern taught in this lesson is: what, ____, next.",
+      "answers": [
+        "why"
+      ],
+      "explanation": "Saying what you are doing, why you are doing it, and what you will try next keeps commentary flowing naturally."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does Twitch Creator Camp suggest talking about if you struggle to keep a stream active?",
+      "options": [
+        "Your live viewer count every five minutes",
+        "Complaints about how slow chat is",
+        "Things you could talk about for hours, such as a favorite game, show, or something new you learned",
+        "Reading the platform terms of service out loud"
+      ],
+      "correct_index": 2,
+      "explanation": "Twitch Creator Camp suggests leaning on topics you genuinely enjoy and could talk about for hours."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do with your live viewer count while streaming?",
+      "options": [
+        "Hide it so you focus on your show and the people present",
+        "Read it out loud whenever a new person joins",
+        "Ask chat why the number dropped",
+        "Refresh it every ten seconds"
+      ],
+      "correct_index": 0,
+      "explanation": "Hiding the viewer count prevents you from getting discouraged or making quiet lurkers feel put on the spot."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "According to Twitch Creator Camp, when are viewers most engaged during a stream?",
+      "options": [
+        "Only during the middle hour",
+        "Only after two hours",
+        "Only during loading screens",
+        "In the first 15 minutes and the last 15 minutes"
+      ],
+      "correct_index": 3,
+      "explanation": "Twitch Creator Camp notes that viewer engagement peaks in the first 15 and last 15 minutes, so starting with steady energy matters."
+    }
+  ]
+}

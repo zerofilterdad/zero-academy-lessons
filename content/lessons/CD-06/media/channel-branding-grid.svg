@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Channel Art and Stream Overlay Layout Grid</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Verified YouTube specs, consistent Twitch panel width, and clean 16:9 overlay zones</text>
+
+  <!-- Card 1: YouTube Profile & Watermark -->
+  <rect x="35" y="96" width="230" height="318" rx="12" fill="#182538" stroke="#39baff" stroke-width="2"/>
+  <text x="150" y="128" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">YouTube Icons</text>
+
+  <!-- Profile circle -->
+  <circle cx="150" cy="186" r="36" fill="#233750" stroke="#70e6ff" stroke-width="2.5"/>
+  <text x="150" y="192" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">98x98</text>
+  <text x="150" y="246" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Profile Picture</text>
+  <text x="150" y="268" fill="#a5b5ca" font-size="16" text-anchor="middle">Max 15 MB, no anim. GIF</text>
+
+  <!-- Watermark square -->
+  <rect x="122" y="294" width="56" height="56" rx="8" fill="#14302b" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="150" y="328" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">150+</text>
+  <text x="150" y="374" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Video Watermark</text>
+  <text x="150" y="396" fill="#a5b5ca" font-size="16" text-anchor="middle">Square 150x150+, &lt;1 MB</text>
+
+  <!-- Card 2: Twitch Panels & Note -->
+  <rect x="285" y="96" width="230" height="318" rx="12" fill="#182538" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="128" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">Twitch Panels</text>
+
+  <!-- Panel box -->
+  <rect x="315" y="152" width="170" height="62" rx="8" fill="#2d2922" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="182" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="middle">320 px WIDE</text>
+  <text x="400" y="204" fill="#e6c78a" font-size="16" text-anchor="middle">(consistent across guides)</text>
+
+  <text x="305" y="246" fill="#edf3fc" font-size="16">Height varies (100-600 px).</text>
+  <text x="305" y="270" fill="#edf3fc" font-size="16">Wider files scale down.</text>
+
+  <!-- Conflict warning -->
+  <rect x="305" y="294" width="190" height="102" rx="8" fill="#321b22" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="400" y="320" fill="#ff8a8a" font-size="16" font-weight="700" text-anchor="middle">Check Upload Screen</text>
+  <text x="400" y="344" fill="#edf3fc" font-size="16" text-anchor="middle">Other Twitch sizes</text>
+  <text x="400" y="366" fill="#edf3fc" font-size="16" text-anchor="middle">conflict in guides.</text>
+  <text x="400" y="388" fill="#a5b5ca" font-size="16" text-anchor="middle">Verify on Dashboard.</text>
+
+  <!-- Card 3: 16:9 Stream Overlay -->
+  <rect x="535" y="96" width="230" height="318" rx="12" fill="#182538" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="650" y="128" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">16:9 Stream Overlay</text>
+
+  <!-- Mini 16:9 canvas -->
+  <rect x="557" y="152" width="186" height="105" rx="6" fill="#111b29" stroke="#70e6ff" stroke-width="2"/>
+  <text x="650" y="208" fill="#a5b5ca" font-size="16" text-anchor="middle">Clean center action</text>
+  <!-- Corner webcam box -->
+  <rect x="684" y="204" width="52" height="32" rx="4" fill="#14302b" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="710" y="225" fill="#8bdfbd" font-size="16" text-anchor="middle">Cam</text>
+  <!-- Top thin bar -->
+  <rect x="565" y="158" width="110" height="16" rx="3" fill="#1a2f4a"/>
+
+  <text x="555" y="292" fill="#edf3fc" font-size="16">- Transparent PNGs</text>
+  <text x="555" y="320" fill="#edf3fc" font-size="16">- Keep center clear</text>
+  <text x="555" y="348" fill="#edf3fc" font-size="16">- Same 2 fonts &amp; colors</text>
+  <text x="555" y="376" fill="#edf3fc" font-size="16">- Lightweight corners</text>
+</svg>

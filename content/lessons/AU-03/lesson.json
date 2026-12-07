@@ -1,0 +1,119 @@
+{
+  "id": "AU-03",
+  "course_id": "AU",
+  "title": "Shape your voice with EQ, noise suppression, gates, and de-essing",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)",
+    "Audacity (free)",
+    "DaVinci Resolve Free (Fairlight)",
+    "Optional free plugins: TDR Nova, ReaPlugs, Techivation T-De-Esser 2"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free built-in filters and optional free VST plugins only."
+  },
+  "prerequisites": [
+    "AU-02"
+  ],
+  "objectives": [
+    "Use an equalizer (EQ) to cut rumble and mud without making your voice sound thin.",
+    "Choose the right tool among Noise Suppression, Noise Gate, and Expander.",
+    "Tame harsh S and Sh sounds with a free de-esser in OBS, Audacity, or Fairlight.",
+    "Avoid over-processing artifacts like metallic voice or choppy sentence tails."
+  ],
+  "glossary": [
+    {
+      "term": "Equalizer (EQ)",
+      "meaning": "A tone-shaping volume control split by pitch (frequency) so you can adjust lows, mids, and highs separately."
+    },
+    {
+      "term": "High-pass filter (HPF)",
+      "meaning": "An EQ filter that cuts very low frequencies (like 70 to 100 Hz rumble) while letting higher speech pass through."
+    },
+    {
+      "term": "Noise suppression",
+      "meaning": "A filter that continuously reduces steady background noise like PC fans or air conditioning even while you speak."
+    },
+    {
+      "term": "Noise gate",
+      "meaning": "An automatic mute switch that silences your mic below a Close Threshold and opens it above an Open Threshold."
+    },
+    {
+      "term": "Expander",
+      "meaning": "A smoother alternative to a noise gate that gently turns down quiet noise by a set ratio instead of cutting abruptly to silence."
+    },
+    {
+      "term": "De-esser",
+      "meaning": "A filter that automatically ducks harsh high-frequency S, Sh, and T spikes (typically 5 to 8 kHz) without muffling the rest of your voice."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Cranking Noise Suppression too aggressively so your voice sounds watery or metallic.",
+      "remedy": "Fix room noise physically first, then use gentle noise suppression (such as RNNoise in OBS) and listen back on headphones."
+    },
+    {
+      "problem": "Setting Noise Gate thresholds too tight so the starts and ends of quiet words get chopped off.",
+      "remedy": "Leave breathing room between Close and Open thresholds, or switch to an Expander with a gentle 2:1 or 3:1 ratio."
+    },
+    {
+      "problem": "Boosting 2 to 5 kHz too much in EQ to chase clarity.",
+      "remedy": "Keep presence boosts gentle (+1 to +2 dB) because too much upper midrange causes listener fatigue and harsh S sounds."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My background fan noise disappears when I am quiet, then rushes back in loudly every time I talk.",
+      "check": "Check whether you are using a hard Noise Gate without any Noise Suppression.",
+      "recovery": "Add gentle Noise Suppression before the gate, or swap the Noise Gate for an Expander set to 2:1 or 3:1."
+    },
+    {
+      "symptom": "I cannot find a built-in De-Esser filter in OBS Studio.",
+      "check": "OBS Studio does not include a built-in de-esser.",
+      "recovery": "Load a free VST2 plugin such as TDR Nova (dynamic EQ band at 5 to 8 kHz) or ReaPlugs ReaComp through the OBS VST 2.x Plug-in filter."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Studio Knowledge Base: Audio Filters",
+      "url": "https://obsproject.com/kb/audio-filters"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Noise Suppression Filter",
+      "url": "https://obsproject.com/kb/noise-suppression-filter"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Noise Gate Filter",
+      "url": "https://obsproject.com/kb/noise-gate-filter"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Expander Filter",
+      "url": "https://obsproject.com/kb/expander-filter"
+    },
+    {
+      "title": "Tokyo Dawn Labs: TDR Nova (Free Dynamic EQ)",
+      "url": "https://www.tokyodawn.net/tdr-nova/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from official OBS Studio, Audacity, Blackmagic Design, and free plugin documentation plus creator vocal EQ starting points. Menu labels may vary slightly between software versions.",
+  "tasks": [
+    {
+      "id": "tone-and-cleanup",
+      "title": "Build a clean vocal tone and noise setup",
+      "checklist": [
+        "Added a High-Pass Filter around 70 to 100 Hz to remove low rumble",
+        "Tested a gentle 2 to 3 dB cut in 150 to 300 Hz if my voice sounded boxy or muddy",
+        "Set up Noise Suppression (such as RNNoise in OBS) and verified my voice does not sound metallic",
+        "Tested an Expander (2:1 or 3:1) or Noise Gate so quiet word endings are not clipped off",
+        "Checked my S and Sh sounds on headphones and tested a free de-esser if they sounded sharp"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-04"
+}

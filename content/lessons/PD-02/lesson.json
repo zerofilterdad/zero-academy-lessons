@@ -1,0 +1,102 @@
+{
+  "id": "PD-02",
+  "course_id": "PD",
+  "title": "Prepare and host interviews that get real stories",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Any text editor or free form tool for a 1-page guest brief",
+    "VDO.Ninja (free)",
+    "OBS Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Good interview craft depends on preparation and listening, not paid software."
+  },
+  "prerequisites": [
+    "PD-01"
+  ],
+  "objectives": [
+    "Write a concise 1-page pre-interview brief that prepares guests without making them sound scripted.",
+    "Replace closed yes/no prompts with open-ended story questions and focused follow-ups.",
+    "Run a 5-minute guest pre-flight tech check before hitting record.",
+    "Collect clear, plain-language guest publishing permissions before releasing an episode."
+  ],
+  "glossary": [
+    {
+      "term": "Discussion pillars",
+      "meaning": "Three to five broad topic bullets sent ahead of time so a guest can recall stories without reading a script."
+    },
+    {
+      "term": "Spike",
+      "meaning": "A sudden shift in emotion, laughter, hesitation, or strong opinion that signals a story worth following."
+    },
+    {
+      "term": "Room tone",
+      "meaning": "Five seconds of quiet room sound recorded on purpose so editors can smooth out cuts naturally."
+    },
+    {
+      "term": "dBFS",
+      "meaning": "Decibels relative to full scale, the digital audio meter scale where 0 dBFS is clipping and -12 to -6 dBFS is a safe speech peak."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Sending a rigid word-for-word script to the guest",
+      "remedy": "Send 3 to 5 discussion pillars instead so answers stay natural and conversational."
+    },
+    {
+      "problem": "Asking stacked multi-part questions or yes/no questions",
+      "remedy": "Ask one open-ended question at a time starting with How, Why, or Walk me through."
+    },
+    {
+      "problem": "Jumping in the instant a guest pauses",
+      "remedy": "Hold a 2-second pause so guests can add their sharpest thought and you get clean edit points."
+    },
+    {
+      "problem": "Skipping written or recorded permission before publishing clips",
+      "remedy": "Confirm in plain language ahead of time that the episode will be published as full video, audio RSS, and vertical Shorts."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Guest gives one-word or surface-level answers",
+      "check": "Notice if you are asking closed yes/no questions or rushing to the next bullet.",
+      "recovery": "Follow up with 'Wait, say more about that' or 'What did that look like in practice?'"
+    },
+    {
+      "symptom": "Guest audio sounds distant and echoey even with a good mic on their desk",
+      "check": "Check the browser input device during Minute 2 of the pre-flight check.",
+      "recovery": "Switch the browser microphone away from the laptop or webcam mic to their real microphone and aim for -12 to -6 dBFS peaks in OBS."
+    }
+  ],
+  "refs": [
+    {
+      "title": "VDO.Ninja Documentation Hub",
+      "url": "https://docs.vdo.ninja"
+    },
+    {
+      "title": "OBS Studio Multi-Track Audio Recording Guide",
+      "url": "https://obsproject.com/kb/multiple-audio-track-recording-guide"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on established broadcast and podcasting best practices and official VDO.Ninja and OBS Studio docs as of December 2026. Guest release notes are educational baseline hygiene, not legal advice.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Draft a 1-page guest brief and practice open questions",
+      "checklist": [
+        "Wrote a 2 to 3 sentence show angle and 3 to 5 discussion pillars (not a script)",
+        "Included start time with time zone, 10-minute buffer, and tech checklist",
+        "Rewrote 3 yes/no questions into open How, Why, or Walk-me-through prompts",
+        "Added a plain-language permission note covering full video, audio RSS, and vertical Shorts",
+        "Practiced the 5-minute pre-flight tech check on your own mic and camera"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PD-03"
+}

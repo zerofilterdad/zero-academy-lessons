@@ -1,0 +1,120 @@
+{
+  "id": "SR-03",
+  "course_id": "SR",
+  "title": "Script tight 30 to 60 second Shorts",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer, phone, or notebook",
+  "software": [
+    "Any text editor or notebook",
+    "YouTube Studio (free, optional for Shorts analytics)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A timer and a text editor are all you need."
+  },
+  "prerequisites": [
+    "SR-02"
+  ],
+  "objectives": [
+    "Distinguish official YouTube Shorts rules from short-form scripting craft.",
+    "Write a first-frame hook that pairs visual contrast or motion with a concrete opening line.",
+    "Compress a Short down to one clear idea in 75 to 150 spoken words.",
+    "Choose between a clean ending and a natural seamless loop."
+  ],
+  "glossary": [
+    {
+      "term": "Viewed vs. Swiped Away",
+      "meaning": "A YouTube Studio Shorts metric showing how often viewers stayed to watch versus swiping past in the feed."
+    },
+    {
+      "term": "First-frame hook",
+      "meaning": "An opening 1 to 3 second visual and spoken line that earns attention with zero warm-up."
+    },
+    {
+      "term": "Visual reset",
+      "meaning": "A planned change on screen such as a cutaway, zoom, prop, or short text line that keeps mobile viewers engaged."
+    },
+    {
+      "term": "Seamless loop",
+      "meaning": "An optional ending line that connects grammatically back into the first word when a Short auto-replays."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Opening with a 3-second greeting like Hey guys welcome back while viewers swipe away.",
+      "remedy": "Start directly on the problem, motion, or end result in frame one."
+    },
+    {
+      "problem": "Cramming a 10-minute topic into 60 seconds by talking frantically.",
+      "remedy": "Narrow the Short to one single takeaway, transformation, or punchline."
+    },
+    {
+      "problem": "Tacking on a slow 8-second like-and-subscribe outro after the payoff is over.",
+      "remedy": "End cleanly right after the payoff or bridge naturally into a loop."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your script runs 200 words and takes over 75 seconds to read aloud.",
+      "check": "Count how many separate ideas or tips are packed into the draft.",
+      "recovery": "Cut everything except one core idea until the draft sits around 75 to 110 words."
+    },
+    {
+      "symptom": "YouTube Studio shows high Swiped Away numbers on your Shorts.",
+      "check": "Watch the first 2 seconds with the sound muted to see if anything clear happens visually.",
+      "recovery": "Replace static greetings with immediate motion, visual contrast, or the end result on frame one."
+    },
+    {
+      "symptom": "Your seamless loop sounds forced or confusing.",
+      "check": "Read the last line straight into the first line out loud to test if it sounds like normal speech.",
+      "recovery": "Drop the loop gimmick and use a clean stop right after the payoff."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Upload YouTube Shorts up to 3 minutes",
+      "url": "https://support.google.com/youtube/answer/15424877?hl=en"
+    },
+    {
+      "title": "YouTube Help: Shorts tips",
+      "url": "https://support.google.com/youtube/answer/12934772?hl=en"
+    },
+    {
+      "title": "YouTube Help: Content tab analytics tips",
+      "url": "https://support.google.com/youtube/answer/12942217?hl=en"
+    },
+    {
+      "title": "YouTube Official Blog: Shorts Hub",
+      "url": "https://blog.youtube/topic-hub/shorts/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Shorts length limits, copyrighted audio notes, and YouTube Studio Shorts metrics come from official YouTube Help documentation verified in December 2026. Pacing and loop mechanics are craft practice.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Script one 45-second Short under 110 words",
+      "checklist": [
+        "Picked one single clear tip, transformation, or story",
+        "Wrote a first-frame hook under 10 words paired with an exact opening visual",
+        "Structured the middle into a tight 3 to 20 second complication or progression",
+        "Wrote a clean payoff ending with no slow outro",
+        "Drafted an optional alternate seamless-loop ending and timed the script aloud under 45 seconds"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SR-04",
+  "lab": {
+    "type": "retention",
+    "seconds": 45,
+    "hook": "Stop pointing your desk mic straight at your keyboard.",
+    "rehooks": [
+      15,
+      30
+    ],
+    "payoff": 40
+  }
+}

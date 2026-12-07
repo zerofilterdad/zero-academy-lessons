@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CM-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "A Discord AutoMod Custom Keyword rule can hold up to ____ terms.",
+      "answers": [
+        "1,000",
+        "1000"
+      ],
+      "explanation": "Each Custom Keyword rule supports up to 1,000 terms of up to 60 characters each."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does the AutoMod wildcard pattern *cat match?",
+      "options": [
+        "Only words starting with cat",
+        "Words ending with cat",
+        "Only the exact phrase cat",
+        "Any message sent by a bot"
+      ],
+      "correct_index": 1,
+      "explanation": "A leading asterisk (*cat) is a suffix wildcard that matches words ending in cat."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Why should you test your AutoMod rules using an alt account instead of your owner account?",
+      "options": [
+        "AutoMod only works on mobile accounts",
+        "Owner accounts cannot send messages in #general",
+        "Members with Administrator or Manage Server are always exempt from AutoMod",
+        "AutoMod blocks the owner permanently"
+      ],
+      "correct_index": 2,
+      "explanation": "Members with Administrator or Manage Server always bypass AutoMod, so testing from an owner account will not trigger your rules."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the maximum number of unique mentions you can set in Block Mention Spam?",
+      "options": [
+        "10",
+        "25",
+        "100",
+        "50"
+      ],
+      "correct_index": 3,
+      "explanation": "Block Mention Spam lets you set a limit of up to 50 unique mentions per message."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which Discord Verification Level requires a verified phone number?",
+      "options": [
+        "Highest",
+        "Low",
+        "High",
+        "None"
+      ],
+      "correct_index": 0,
+      "explanation": "Highest adds a verified phone requirement, and a verified phone also overrides every other verification requirement."
+    }
+  ]
+}

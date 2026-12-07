@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">Daily Creation vs. Weekly Batching</text>
+  <text x="40" y="76" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Cut switching costs, attention residue, and repeated gear setup</text>
+
+  <rect x="40" y="102" width="720" height="145" rx="12" fill="#231924" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="64" y="134" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">DAILY CREATION (6+ switches every day)</text>
+  <rect x="64" y="152" width="95" height="44" rx="6" fill="#162436" stroke="#a5b5ca"/>
+  <text x="84" y="180" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Script</text>
+  <text x="167" y="180" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18">-&gt;</text>
+  <rect x="192" y="152" width="95" height="44" rx="6" fill="#162436" stroke="#a5b5ca"/>
+  <text x="210" y="180" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Setup</text>
+  <text x="295" y="180" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18">-&gt;</text>
+  <rect x="320" y="152" width="95" height="44" rx="6" fill="#162436" stroke="#a5b5ca"/>
+  <text x="336" y="180" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Record</text>
+  <text x="423" y="180" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18">-&gt;</text>
+  <rect x="448" y="152" width="95" height="44" rx="6" fill="#162436" stroke="#a5b5ca"/>
+  <text x="476" y="180" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Edit</text>
+  <text x="551" y="180" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18">-&gt;</text>
+  <rect x="576" y="152" width="160" height="44" rx="6" fill="#162436" stroke="#a5b5ca"/>
+  <text x="594" y="180" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Thumb &amp; Post</text>
+  <text x="64" y="226" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Result: Constant rule-switching, attention residue, and daily teardown</text>
+
+  <rect x="40" y="272" width="720" height="150" rx="12" fill="#13262d" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="64" y="304" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">WEEKLY BATCHING (1 task mode per session)</text>
+
+  <rect x="64" y="324" width="155" height="52" rx="8" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="80" y="346" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Mon (1h)</text>
+  <text x="80" y="368" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Outlines</text>
+
+  <rect x="235" y="324" width="155" height="52" rx="8" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="251" y="346" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Wed (2h)</text>
+  <text x="251" y="368" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Record Batch</text>
+
+  <rect x="406" y="324" width="155" height="52" rx="8" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="422" y="346" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Fri/Sat (2-3h)</text>
+  <text x="422" y="368" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Edit Batch</text>
+
+  <rect x="577" y="324" width="160" height="52" rx="8" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="593" y="346" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Sun (1h)</text>
+  <text x="593" y="368" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Package &amp; Reply</text>
+
+  <text x="64" y="406" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Result: Setup once, stay in flow, and build a backup video buffer</text>
+</svg>

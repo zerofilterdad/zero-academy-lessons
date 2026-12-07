@@ -1,0 +1,111 @@
+{
+  "id": "PD-05",
+  "course_id": "PD",
+  "title": "Run live co-streams and multi-guest shows without echo",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)",
+    "Twitch Stream Together (free on Twitch Creator Dashboard)",
+    "YouTube Go Live Together (free on YouTube mobile app)",
+    "VDO.Ninja (free in web browser)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Twitch Stream Together, YouTube Go Live Together, VDO.Ninja, and OBS Studio all cost $0."
+  },
+  "prerequisites": [
+    "PD-04"
+  ],
+  "objectives": [
+    "Choose the right free live co-streaming tool for Twitch, YouTube mobile, or YouTube desktop multi-guest shows.",
+    "Explain how mix-minus prevents guests from hearing their own delayed voice and causing echo loops.",
+    "Configure OBS Studio safely so Browser Source audio is never double-captured with Desktop Audio.",
+    "Apply live collab etiquette, Backstage vetting, and a 1-click OBS kill-switch scene to protect your channel."
+  ],
+  "glossary": [
+    {
+      "term": "Mix-minus",
+      "meaning": "An audio return feed sent to a remote guest containing everything they need to hear except their own voice."
+    },
+    {
+      "term": "Backstage",
+      "meaning": "A private waiting area in Twitch Stream Together where the host and moderators test a guest's audio and video before pushing them live."
+    },
+    {
+      "term": "Kill-switch scene",
+      "meaning": "A pre-built OBS scene or hotkey that instantly mutes and hides guest feeds if something unsafe happens live."
+    },
+    {
+      "term": "Virtual audio bus",
+      "meaning": "Software audio routing (such as VB-Cable or OBS Application Audio Capture) that separates apps onto independent channels for manual mix-minus."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Watching the live public stream with unmuted speakers while sitting in the collab call",
+      "remedy": "Keep the public stream player muted (or closed) so delayed broadcast audio never feeds back into the live call."
+    },
+    {
+      "problem": "Double-capturing a Browser Source in OBS Studio alongside Desktop Audio",
+      "remedy": "Bring guests in through a Browser Source, keep your mic as a dedicated Audio Input Capture, and never route Browser Source Monitor back into Desktop Audio or the call."
+    },
+    {
+      "problem": "Pushing an unvetted guest straight onto the live stream",
+      "remedy": "Always check guests in Backstage or the Waiting Room first because the host channel carries platform strike liability."
+    },
+    {
+      "problem": "Trying to run a 4-person 16:9 desktop show inside YouTube Go Live Together",
+      "remedy": "Use VDO.Ninja plus OBS Studio for desktop 16:9 multi-guest YouTube shows; reserve Go Live Together for mobile vertical 1-guest-at-a-time streams."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Guests say they hear their own voice echoing back a half-second later",
+      "check": "Check whether your Desktop Audio, a soundboard/Discord bridge, or an unmuted public stream tab is feeding guest audio back into the call.",
+      "recovery": "Mute the public stream tab, verify OBS is not looping Browser Source audio into your mic/call, or separate Discord/game audio onto virtual buses for manual mix-minus."
+    },
+    {
+      "symptom": "YouTube Go Live Together is missing in the YouTube mobile app",
+      "check": "Open YouTube Studio > Settings > Channel > Feature Eligibility to confirm mobile live streaming eligibility, phone verification (can take up to 24 hours), and clean 90-day strike standing.",
+      "recovery": "Complete phone verification and wait up to 24 hours, check current eligibility thresholds in YouTube Studio, or stream from desktop via VDO.Ninja and OBS Studio."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Help: Getting Started with Stream Together",
+      "url": "https://help.twitch.tv/s/article/getting-started-with-stream-together"
+    },
+    {
+      "title": "Twitch Help: How to Use Stream Together",
+      "url": "https://help.twitch.tv/s/article/how-to-use-stream-together"
+    },
+    {
+      "title": "YouTube Help: Invite a Guest with Go Live Together",
+      "url": "https://support.google.com/youtube/answer/12502741"
+    },
+    {
+      "title": "VDO.Ninja Documentation Hub",
+      "url": "https://docs.vdo.ninja"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official Twitch Stream Together, YouTube Go Live Together, and VDO.Ninja documentation as of December 2026. Platform participant caps and mobile live eligibility thresholds can change; verify on the linked official pages.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Set up a live collab scene and 1-click safety kill-switch in OBS",
+      "checklist": [
+        "Built a live collab OBS scene with a dedicated Host Mic input and a Browser Source placeholder for guests",
+        "Verified Browser Source audio is not double-captured by Desktop Audio",
+        "Created a 1-click Kill-Switch / BRB scene in OBS that hides and mutes guest sources instantly",
+        "Wrote a 5-minute pre-stream alignment checklist covering duration, topic limits, and end-of-stream raids",
+        "Checked Feature Eligibility in YouTube Studio or Stream Together access in Twitch Creator Dashboard"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

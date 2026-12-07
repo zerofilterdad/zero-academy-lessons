@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PY-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Given def format_alert(user, amount=5, currency=\"USD\"), what does format_alert(\"Ava\", currency=\"EUR\") return?",
+      "options": [
+        "\"Ava tipped EUR USD\"",
+        "\"Ava tipped 5 EUR\"",
+        "TypeError because amount was skipped",
+        "\"Ava tipped None EUR\""
+      ],
+      "correct_index": 1,
+      "explanation": "Passing currency=\"EUR\" as a keyword argument keeps the default amount=5 and overrides only currency."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which function header is a SyntaxError in Python?",
+      "options": [
+        "def make_overlay(text, color=\"purple\"):",
+        "def format_alert(user, amount=5, currency=\"USD\"):",
+        "def make_overlay(color=\"purple\", text):",
+        "def stream_stats(viewers):"
+      ],
+      "correct_index": 2,
+      "explanation": "Required parameters (without defaults) must always come before parameters that have default values."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "What immutable sequence type is commonly used to return multiple values at once from a Python function?",
+      "answers": [
+        "tuple",
+        "a tuple"
+      ],
+      "explanation": "A tuple such as (low, high, avg) lets a function return multiple values cleanly."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you avoid def add_tag(tag, tags=[]): in Python?",
+      "options": [
+        "The same default list is shared across every call that omits tags",
+        "Python does not allow lists as parameters",
+        "It causes an IndentationError",
+        "Default lists are converted to tuples"
+      ],
+      "correct_index": 0,
+      "explanation": "Default values are evaluated once when def runs, so a mutable default list is shared across calls; use tags=None instead."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What does stream_stats([10, 20, 30]) return when it returns (min, max, round(avg, 1))?",
+      "options": [
+        "(10, 20, 30)",
+        "(30, 10, 20.0)",
+        "(10, 30, 60.0)",
+        "(10, 30, 20.0)"
+      ],
+      "correct_index": 3,
+      "explanation": "min is 10, max is 30, and 60 / 3 is 20.0."
+    }
+  ]
+}

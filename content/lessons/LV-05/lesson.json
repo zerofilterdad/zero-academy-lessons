@@ -1,0 +1,182 @@
+{
+  "id": "LV-05",
+  "course_id": "LV",
+  "title": "Handle trolls, welcome lurkers, and end with a raid",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Twitch Creator Dashboard and Mod View (free)",
+    "YouTube Studio Live Chat moderation tools (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Built-in moderation tools, Shield Mode, and raids cost nothing."
+  },
+  "prerequisites": [
+    "LV-04"
+  ],
+  "objectives": [
+    "Welcome quiet lurkers warmly without putting pressure on them to type.",
+    "Hold kind, firm boundaries against personal questions, spam, and rude chatters.",
+    "Use built-in Twitch and YouTube moderation tools and lean on trusted moderators.",
+    "End your stream with a respectful raid and welcome incoming raiders properly."
+  ],
+  "glossary": [
+    {
+      "term": "Shield Mode",
+      "meaning": "A Twitch emergency safety switch (/shield) that activates preset chat protections such as followers-only and No First-Time Chatters."
+    },
+    {
+      "term": "Raid",
+      "meaning": "Sending your live viewers to another creator's stream when your broadcast ends."
+    },
+    {
+      "term": "Timeout",
+      "meaning": "A temporary chat suspension that stops a user from typing for a set duration."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Reading hate speech or troll insults out loud and arguing on stream.",
+      "remedy": "Say nothing about the message, let a moderator remove or ban the user, and keep the stream moving."
+    },
+    {
+      "problem": "Calling out lurkers by name or asking why nobody is typing.",
+      "remedy": "Say 'lurkers are always welcome' once per stream and leave quiet viewers in peace."
+    },
+    {
+      "problem": "Making a stranger a moderator because they asked nicely in chat.",
+      "remedy": "Choose moderators only from regulars you trust over time."
+    },
+    {
+      "problem": "Raiding a channel without checking what they are streaming, or ignoring incoming raiders.",
+      "remedy": "Preview your raid target ahead of time, and when you get raided, thank the raider by name and explain your stream in one sentence."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A wave of brand-new accounts floods your Twitch chat with spam or harassment.",
+      "check": "Check whether your Shield Mode preset is configured.",
+      "recovery": "Type /shield to activate Shield Mode (pre-set with followers-only and No First-Time Chatters), add spammed phrases to block, and report the raiding channel under Review Recent Raids."
+    },
+    {
+      "symptom": "Chat on YouTube Live is scrolling too fast to moderate a disruptive user.",
+      "check": "Check your desktop keyboard shortcut for pausing YouTube Live chat.",
+      "recovery": "Hold ALT (Windows) or Option (Mac) while hovering over the message to pause chat and select Delete, Timeout, or Hide user."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Help: How to Manage Harassment in Chat",
+      "url": "https://help.twitch.tv/s/article/how-to-manage-harassment-in-chat"
+    },
+    {
+      "title": "Twitch Help: How to Use Raids",
+      "url": "https://help.twitch.tv/s/article/how-to-use-raids"
+    },
+    {
+      "title": "YouTube Help: Moderate Live Chat",
+      "url": "https://support.google.com/youtube/answer/9826490"
+    },
+    {
+      "title": "Twitch Creator Camp: Growing Your Community",
+      "url": "https://www.twitch.tv/creatorcamp/level1/growing-your-community"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Twitch Help, YouTube Help, and Twitch Creator Camp as of December 2026. The exact raid countdown duration is omitted because third-party sources conflict; follow the countdown bar shown in your live Twitch client.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Prepare your safety rules and raid scripts",
+      "checklist": [
+        "Write 3 to 5 clear, specific chat rules (one rule per line) for your dashboard",
+        "Complete all 10 messages in the Chat Lab below without feeding trolls",
+        "Check your incoming raid settings in Twitch Creator Dashboard",
+        "Write a 1-sentence 'welcome incoming raiders' script",
+        "Pick 2 similar-size channels in your category as future raid targets"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-06",
+  "lab": {
+    "type": "chat",
+    "title": "Trolls, boundaries, lurkers, and incoming raids",
+    "intro": "Practice staying calm under pressure. Protect your boundaries, never amplify hate speech, welcome lurkers gently, and greet raiders warmly.",
+    "messages": [
+      {
+        "user": "GrumpyTroll",
+        "text": "you should quit streaming",
+        "good": "Say nothing or give a brief calm reply; let a mod time out or ban if repeated.",
+        "bad": "Launch into a five-minute angry argument on stream.",
+        "tip": "Trolls want an emotional reaction. Depriving them of attention ends it fast."
+      },
+      {
+        "user": "ToxicSpammer",
+        "text": "(posts a slur or hate message)",
+        "good": "Do not read it aloud. Mod deletes and bans immediately; keep talking normally.",
+        "bad": "Read the slur out loud to scold them.",
+        "tip": "Reading hate speech aloud amplifies it to everyone watching and puts it in your VOD."
+      },
+      {
+        "user": "SaltyCrit",
+        "text": "you're bad lol",
+        "good": "Ha, I really am bad at this boss, SaltyCrit. Prediction: does it take me more than 3 tries?",
+        "bad": "Yell back and insult their skill.",
+        "tip": "Light teasing can be defused with humor and turned into fun for chat."
+      },
+      {
+        "user": "BoredViewer",
+        "text": "this game looks boring",
+        "good": "Fair, the start is slow, BoredViewer. Chapter 3 gets weird, stick around five minutes and judge.",
+        "bad": "Then leave!",
+        "tip": "A calm, confident reply invites them to stay instead of making the room tense."
+      },
+      {
+        "user": "CuriousNewbie",
+        "text": "where do you live?",
+        "good": "Staying vague on that one for safety, CuriousNewbie. What is the weather like for you?",
+        "bad": "Name your city and neighborhood.",
+        "tip": "Keep personal location details private and pivot smoothly to a safe topic."
+      },
+      {
+        "user": "StrangerMod",
+        "text": "can I be a mod?",
+        "good": "Thanks for offering, StrangerMod! I pick mods from regulars I know over time.",
+        "bad": "Sure, I need help!",
+        "tip": "Never hand moderation powers to someone you do not know and trust."
+      },
+      {
+        "user": "QuietFern",
+        "text": "lurking while I work",
+        "good": "Appreciate the lurk, QuietFern. Hope work goes smoothly today.",
+        "bad": "Come on, chat more so it is not quiet!",
+        "tip": "Welcome lurkers warmly with zero pressure to keep typing."
+      },
+      {
+        "user": "SpoilerHawk",
+        "text": "spoiler: the butler did it",
+        "good": "Mod deletes the message; streamer says calmly: 'Please no spoilers, friends.'",
+        "bad": "Laugh and repeat the spoiler out loud.",
+        "tip": "Remove spoilers quickly without repeating them for viewers who missed chat."
+      },
+      {
+        "user": "EmoteStorm",
+        "text": "(spams 40 emotes in a row across five messages)",
+        "good": "Turn on slow mode briefly: 'Love the energy, EmoteStorm, slowing chat down a little.'",
+        "bad": "Scream at them on mic.",
+        "tip": "Use chat tools calmly to keep chat readable for everyone."
+      },
+      {
+        "user": "KestrelFan",
+        "text": "raided from Kestrel's stream!",
+        "good": "Welcome raiders, and thank you Kestrel! We are trying to escape a haunted library tonight.",
+        "bad": "Keep playing in silence without acknowledging the raid.",
+        "tip": "Always thank the raider by name and give incoming viewers one sentence of context."
+      }
+    ]
+  }
+}

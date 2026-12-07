@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CS-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What hidden data inside a photo file can reveal where the picture was taken?",
+      "options": [
+        "The image aspect ratio",
+        "GPS coordinates stored in EXIF metadata",
+        "The file's color palette",
+        "The JPEG compression level"
+      ],
+      "correct_index": 1,
+      "explanation": "Photos can store GPS coordinates, timestamps, and device details in EXIF metadata."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Is relying on a social media platform to strip photo metadata on upload a safe privacy strategy?",
+      "options": [
+        "Yes, every platform strips all metadata every time",
+        "Yes, as long as the photo is under 5 MB",
+        "No, you should strip metadata yourself and turn off camera location tagging",
+        "Yes, if you post from a Windows PC"
+      ],
+      "correct_index": 2,
+      "explanation": "Privacy guides warn not to rely on platforms to strip metadata; remove EXIF yourself and turn off GPS tagging in your camera settings."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "On Twitch, you can turn on Shield Mode quickly from chat by typing the command ____.",
+      "answers": [
+        "/shield",
+        "shield"
+      ],
+      "explanation": "Typing /shield activates your Shield Mode safety presets (and /shieldoff turns it off)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How long do held comments stay in YouTube Studio under the Held tab?",
+      "options": [
+        "Up to 60 days",
+        "24 hours",
+        "7 days",
+        "Forever"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube Help states that held comments remain in YouTube Studio for up to 60 days."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In cities with an opt-in anti-swatting registry (like the 2018 Seattle Police Smart911 example), do police skip 911 calls to registered addresses?",
+      "options": [
+        "Yes, registered addresses are ignored",
+        "Yes, unless the caller leaves a voicemail",
+        "Yes, because a national registry blocks all fake calls",
+        "No, police still respond to every 911 call, though dispatchers may call ahead to check"
+      ],
+      "correct_index": 3,
+      "explanation": "Police still respond to every emergency call; a registry only gives dispatchers context and a number to call ahead."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "DP-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which permission setting should you use when sharing a Notion or Google Sheets template link with buyers?",
+      "options": [
+        "Public Edit",
+        "View / Duplicate only",
+        "Private with no link access",
+        "Comment and Delete"
+      ],
+      "correct_index": 1,
+      "explanation": "Setting template links to View / Duplicate prevents buyers from overwriting your master template."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which file format gives LUT buyers broad compatibility across DaVinci Resolve, Premiere Pro, CapCut, and OBS?",
+      "options": [
+        ".cube",
+        ".docx",
+        ".mp3",
+        ".exe"
+      ],
+      "correct_index": 0,
+      "explanation": "Standard .cube LUT files work across major editors and OBS, especially when paired with the intended color space (Rec.709 or Log)."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Where should you display your refund policy on your product page?",
+      "options": [
+        "Hidden only inside a separate blog post",
+        "Only after the buyer emails you",
+        "Above or right next to the buy button",
+        "Nowhere, because digital goods never need a policy"
+      ],
+      "correct_index": 2,
+      "explanation": "Placing your refund policy above or next to the buy button sets clear expectations and reduces surprise chargebacks."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you include a real support email and a fix-or-refund promise for corrupted files?",
+      "options": [
+        "It eliminates Stripe and PayPal processing fees",
+        "It lets buyers resell your raw files",
+        "It replaces the need for a ZIP archive",
+        "It encourages buyers to contact you first instead of filing costly chargebacks"
+      ],
+      "correct_index": 3,
+      "explanation": "Hiding your policy or support email causes chargebacks, which can cost roughly $15+ in dispute fees as of December 2026 and hurt account standing."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "To keep buyers from reselling or sharing raw files publicly, list those rules under ____ Uses in your LICENSE.txt file.",
+      "answers": [
+        "Prohibited",
+        "prohibited uses"
+      ],
+      "explanation": "A clear license separates Personal/Single-Creator Use, Client/Commercial Use, and Prohibited Uses."
+    }
+  ]
+}

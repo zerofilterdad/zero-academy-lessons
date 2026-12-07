@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SR-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why does writing for video require shorter, simpler sentences than writing a school essay?",
+      "options": [
+        "Video viewers can only hear each sentence once in real time without skimming back",
+        "Video platforms ban sentences longer than eight words",
+        "Short sentences make video files smaller",
+        "Essays are never read aloud"
+      ],
+      "correct_index": 0,
+      "explanation": "Unlike readers who can reread a dense paragraph, viewers process spoken sentences in one real-time pass."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How should you handle attribution in a spoken script?",
+      "options": [
+        "Hide the source in the description only",
+        "Put the source at the very end of the sentence",
+        "Put attribution first so listeners know who is speaking before the claim",
+        "Skip naming sources completely"
+      ],
+      "correct_index": 2,
+      "explanation": "Saying YouTube says before the claim tells the ear who is speaking right away."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Before filming, you should always run a ____ pass at normal speaking speed to catch stumbles and breath traps.",
+      "answers": [
+        "read-aloud",
+        "read aloud"
+      ],
+      "explanation": "A read-aloud pass reveals awkward phrasing, tongue-twisters, and breath traps that silent editing misses."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which rewrite best replaces stiff print voice with natural spoken English?",
+      "options": [
+        "One must utilize the vehicle prior to departure",
+        "Do not forget to use the car before you leave",
+        "Don't forget to take the car before you leave",
+        "The vehicle should be utilized by you before leaving"
+      ],
+      "correct_index": 2,
+      "explanation": "Using everyday words (car, take) and natural contractions (Don't) sounds conversational and human."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When your narration accompanies clear video footage, what should your spoken words do?",
+      "options": [
+        "Describe every tiny object already visible on screen",
+        "Add context, emotion, or explanation that complements the visuals",
+        "Repeat the on-screen text word for word",
+        "Fill every single second with nonstop speech"
+      ],
+      "correct_index": 1,
+      "explanation": "Writing to the visuals means complementing what is on screen instead of mechanically narrating what viewers already see."
+    }
+  ]
+}

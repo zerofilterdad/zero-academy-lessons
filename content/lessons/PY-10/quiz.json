@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PY-10",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "What is the exact name of Python's class initializer method (the equivalent of JavaScript's constructor)?",
+      "answers": [
+        "__init__",
+        "def __init__"
+      ],
+      "explanation": "Python classes initialize new instances in __init__(self, ...)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What must be the first parameter of every normal instance method inside a Python class?",
+      "options": [
+        "this",
+        "self",
+        "cls",
+        "init"
+      ],
+      "correct_index": 1,
+      "explanation": "Python passes the instance explicitly as the first parameter, conventionally named self."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How do you create a Stream instance in Python?",
+      "options": [
+        "Stream(\"Speedrun\")",
+        "new Stream(\"Speedrun\")",
+        "Stream.new(\"Speedrun\")",
+        "create Stream(\"Speedrun\")"
+      ],
+      "correct_index": 0,
+      "explanation": "Python does not use the new keyword; you call the class name directly like a function."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "On Windows, which folder inside a virtual environment (.venv) holds the Activate script?",
+      "options": [
+        "bin",
+        "Lib",
+        "Scripts",
+        "venv"
+      ],
+      "correct_index": 2,
+      "explanation": "On Windows you activate a virtual environment with .venv\\Scripts\\Activate."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which command lists installed Python runtimes when using the Windows Python install manager?",
+      "options": [
+        "pip list",
+        "python --runtimes",
+        "venv list",
+        "py list"
+      ],
+      "correct_index": 3,
+      "explanation": "The Python install manager provides py list to display installed runtimes."
+    }
+  ]
+}

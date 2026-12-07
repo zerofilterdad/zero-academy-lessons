@@ -1,0 +1,107 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "rank",
+      "title": "Creator rank",
+      "prompt": "Write `rank(followers)` that returns `\"Rookie\"` for below 100, `\"Rising\"` for below 1000, `\"Partner-track\"` for below 10000, and `\"Legend\"` otherwise.",
+      "starter": "def rank(followers):\n    pass\n",
+      "hint": "Use if followers < 100:, elif followers < 1000:, elif followers < 10000:, else:.",
+      "function": "rank",
+      "tests": [
+        {
+          "args": [
+            50
+          ],
+          "expect": "Rookie"
+        },
+        {
+          "args": [
+            100
+          ],
+          "expect": "Rising"
+        },
+        {
+          "args": [
+            999
+          ],
+          "expect": "Rising"
+        },
+        {
+          "args": [
+            10000
+          ],
+          "expect": "Legend"
+        }
+      ]
+    },
+    {
+      "id": "fizz-raid",
+      "title": "Fizz raid",
+      "prompt": "Write `fizz_raid(n)` that returns `\"RaidHype\"` if `n` is divisible by both 3 and 5, `\"Raid\"` if divisible by 3, `\"Hype\"` if divisible by 5, and `str(n)` otherwise.",
+      "starter": "def fizz_raid(n):\n    pass\n",
+      "hint": "Check n % 3 == 0 and n % 5 == 0 first, then n % 3 == 0, then n % 5 == 0, else return str(n).",
+      "function": "fizz_raid",
+      "tests": [
+        {
+          "args": [
+            15
+          ],
+          "expect": "RaidHype"
+        },
+        {
+          "args": [
+            9
+          ],
+          "expect": "Raid"
+        },
+        {
+          "args": [
+            10
+          ],
+          "expect": "Hype"
+        },
+        {
+          "args": [
+            7
+          ],
+          "expect": "7"
+        }
+      ]
+    },
+    {
+      "id": "ready-to-stream",
+      "title": "Pre-stream check",
+      "prompt": "Write `ready_to_stream(mic, cam, internet)` that returns `\"Go live\"` if `mic` and `internet` are both truthy (`cam` is optional), otherwise `\"Fix setup\"`.",
+      "starter": "def ready_to_stream(mic, cam, internet):\n    pass\n",
+      "hint": "if mic and internet: return \"Go live\" else return \"Fix setup\".",
+      "function": "ready_to_stream",
+      "tests": [
+        {
+          "args": [
+            true,
+            false,
+            true
+          ],
+          "expect": "Go live"
+        },
+        {
+          "args": [
+            true,
+            true,
+            false
+          ],
+          "expect": "Fix setup"
+        },
+        {
+          "args": [
+            false,
+            true,
+            true
+          ],
+          "expect": "Fix setup"
+        }
+      ]
+    }
+  ]
+}

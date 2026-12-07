@@ -1,0 +1,103 @@
+{
+  "id": "PR-01",
+  "course_id": "PR",
+  "title": "Build a realistic creator schedule around real life",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer, phone, or paper planner",
+  "software": [
+    "Any free calendar app (Google Calendar, Outlook, or Apple Calendar)",
+    "Optional: paper notebook or plain text file"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A free calendar app or a sheet of paper is enough."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Tell the difference between energy management research and practical creator habits.",
+    "Match high-energy and low-energy creator tasks to realistic time blocks around a job or family.",
+    "Pick a floor cadence you can keep during a busy or stressful week.",
+    "Set a hard shutdown time and a 30-second re-blocking rule when life interrupts."
+  ],
+  "glossary": [
+    {
+      "term": "Deep work",
+      "meaning": "Mentally demanding creation such as scripting, filming, editing, or live streaming."
+    },
+    {
+      "term": "Shallow work",
+      "meaning": "Lower-effort admin tasks such as sorting files, writing descriptions, or scheduling posts."
+    },
+    {
+      "term": "Floor cadence",
+      "meaning": "The smallest publishing schedule you can still hit during your hardest week of the month."
+    },
+    {
+      "term": "Time-blocking",
+      "meaning": "Assigning specific tasks to fixed blocks on a calendar instead of working from a loose to-do list."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Promising daily uploads while working a full-time job or caring for family.",
+      "remedy": "Set a floor cadence like one long-form video every two weeks or one to two fixed streams per week."
+    },
+    {
+      "problem": "Scheduling scripting or filming late at night after an eight-hour workday.",
+      "remedy": "Save high-energy creative work for mornings or weekends, and move file sorting or metadata to weeknights."
+    },
+    {
+      "problem": "Quitting your schedule for the whole week after one missed block.",
+      "remedy": "Spend 30 seconds moving the missed block to your next open slot and keep going."
+    },
+    {
+      "problem": "Reformatting every idea for five to seven platforms manually.",
+      "remedy": "Focus on one main format first so admin overhead does not eat your creative hours."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You sit down at your scheduled block and stare at a blank screen.",
+      "check": "Check whether you put a deep work task into a low-energy time slot.",
+      "recovery": "Swap that block to a shallow task like file cleanup, and move scripting to a higher-energy morning or weekend slot."
+    },
+    {
+      "symptom": "Creator work keeps spilling past bedtime or into family time.",
+      "check": "Check whether your calendar block has a clear stop time.",
+      "recovery": "Add a hard shutdown alarm 10 minutes before your stop time so you can save files and close apps cleanly."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Harvard Business Review: Manage Your Energy, Not Your Time (2007)",
+      "url": "https://hbr.org/2007/10/manage-your-energy-not-your-time"
+    },
+    {
+      "title": "Cal Newport: Deep Work and Fixed-Schedule Productivity",
+      "url": "https://calnewport.com"
+    },
+    {
+      "title": "Time-Block Planner",
+      "url": "https://timeblockplanner.com"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Built from published energy management and knowledge-work frameworks (Schwartz and McCarthy, Cal Newport) and 2025-2026 creator cadence reports. Practical scheduling habits are educational workflow suggestions that you should adjust to your own life.",
+  "tasks": [
+    {
+      "id": "schedule-plan",
+      "title": "Build your weekly creator energy schedule",
+      "checklist": [
+        "Marked my fixed job, sleep, and family hours on a blank week first",
+        "Labeled my remaining free slots as high-energy or low-energy",
+        "Matched deep work tasks to high-energy slots and admin tasks to low-energy slots",
+        "Picked one floor cadence I can hit during a bad week",
+        "Set a hard shutdown time on every creator block"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PR-02"
+}

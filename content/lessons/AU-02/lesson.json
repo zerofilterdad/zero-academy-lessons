@@ -1,0 +1,100 @@
+{
+  "id": "AU-02",
+  "course_id": "AU",
+  "title": "Tame room echo on a $0 to $50 budget",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer and your recording room",
+  "software": [
+    "Audacity (free) or OBS Studio (free) for test recordings"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free household soft surfaces work first. Optional quilted moving blankets cost about $10 to $25 each as of December 2026."
+  },
+  "prerequisites": [
+    "AU-01"
+  ],
+  "objectives": [
+    "Explain why hard flat surfaces create hollow room echo in recordings.",
+    "Improve direct-to-reflected sound ratio for $0 by adjusting mic distance.",
+    "Place household soft surfaces or under-$50 moving blankets where reflections hit first.",
+    "Separate acoustic absorption myths from real soundproofing."
+  ],
+  "glossary": [
+    {
+      "term": "Direct-to-reflected ratio",
+      "meaning": "How much of your mic signal is your direct voice versus sound bounced off walls and desks."
+    },
+    {
+      "term": "Early reflection",
+      "meaning": "Sound that bounces off a nearby hard surface like a desk or wall and hits the mic milliseconds after your voice."
+    },
+    {
+      "term": "Flutter echo",
+      "meaning": "Fast, ringing bounce between two bare parallel walls."
+    },
+    {
+      "term": "Acoustic absorption",
+      "meaning": "Soft, thick material that soaks up room echo inside a space, without blocking outside traffic."
+    },
+    {
+      "term": "Soundproofing",
+      "meaning": "Heavy mass and airtight sealing that stops sound from entering or leaving a room."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Buying cheap 1-inch thin foam squares expecting them to block outside traffic or fix bass boom.",
+      "remedy": "Use thick blankets, curtains, rugs, or heavy quilted moving blankets instead, and remember that foam does not soundproof a room."
+    },
+    {
+      "problem": "Sitting dead-center in a square room or pushed flat into a bare corner.",
+      "remedy": "Move off-center and pull away from bare corners so low frequencies do not build up unevenly."
+    },
+    {
+      "problem": "Ignoring the bare hard desk right under the microphone.",
+      "remedy": "Put a desk mat, folded towel, or blanket on the desk surface to stop early desk-bounce reflections."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My voice still sounds like I am speaking in a bathroom after turning down gain.",
+      "check": "Check how far the microphone is from your mouth and whether bare drywall sits right behind you.",
+      "recovery": "Move the mic to 2 to 6 inches from your mouth and hang a thick blanket or duvet behind you or opposite the mic."
+    },
+    {
+      "symptom": "Voiceovers sound cleaner in my bedroom than at my desk, but my desk sounds hollow.",
+      "check": "Clap once at your desk and listen for a sharp metallic ring off monitor screens, windows, and the desktop.",
+      "recovery": "Add a desk mat or folded towel on the desk, close heavy curtains over windows, and point your cardioid mic rear toward the hardest wall."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Shure Educational Guides and Insights",
+      "url": "https://www.shure.com/en-US/insights"
+    },
+    {
+      "title": "RODE Official Guides",
+      "url": "https://rode.com/en/about/news-info"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Shure and RODE room-acoustics guidance and creator budget treatment guidelines. Every room has different dimensions and surfaces, so confirm every change with a short test recording.",
+  "tasks": [
+    {
+      "id": "room-echo-test",
+      "title": "Run a before-and-after room echo test",
+      "checklist": [
+        "Recorded a 15-second baseline voice clip in my untreated room",
+        "Moved my mic within 2 to 6 inches and aimed its cardioid rear away from reflective walls",
+        "Added at least two $0 soft surfaces (desk mat or towel, blanket behind me, curtains closed, or rug)",
+        "Checked that I am not sitting dead-center in a square room or pushed flat into a bare corner",
+        "Recorded an after clip and compared both clips on headphones"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-03"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "PRJ-05",
+  "course_id": "PRJ",
+  "title": "Build a creator analytics CSV summary calculator",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Uses only Python stdlib csv and io.StringIO offline."
+  },
+  "prerequisites": [
+    "PRJ-04"
+  ],
+  "objectives": [
+    "Parse CSV text in memory with io.StringIO and csv.DictReader so quoted commas never break columns.",
+    "Guard divide-by-zero edge cases with a reusable safe_div helper.",
+    "Compute CTR, Average View Duration (AVD), and Retention percentage per video.",
+    "Calculate weighted channel totals instead of averaging individual video percentages."
+  ],
+  "glossary": [
+    {
+      "term": "CTR (Click-Through Rate)",
+      "meaning": "The percentage of thumbnail impressions that resulted in a click: (clicks / impressions) * 100."
+    },
+    {
+      "term": "AVD (Average View Duration)",
+      "meaning": "Total watch time in seconds divided by total views for a video or channel."
+    },
+    {
+      "term": "io.StringIO",
+      "meaning": "A Python standard library class that wraps a plain string so file readers like csv.DictReader can read it in memory."
+    },
+    {
+      "term": "Weighted average",
+      "meaning": "An overall rate computed from summed totals (total clicks / total impressions) rather than averaging each video's percentage."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Splitting CSV lines with line.split(',').",
+      "remedy": "Use csv.DictReader with io.StringIO so titles containing commas inside quotes stay in one column."
+    },
+    {
+      "problem": "Averaging each video's CTR percentage to get overall channel CTR.",
+      "remedy": "Sum all clicks and all impressions first, then compute (total_clicks / total_impressions) * 100."
+    },
+    {
+      "problem": "Forgetting that csv.DictReader returns every field as a string.",
+      "remedy": "Convert numeric columns with int() inside a try/except ValueError block before doing arithmetic."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your script crashes with ZeroDivisionError on a new or zero-view video.",
+      "check": "Look for raw / operators where impressions, views, or duration_sec might be 0.",
+      "recovery": "Route every division through safe_div(numerator, denominator, 0.0)."
+    },
+    {
+      "symptom": "overall_ctr_pct equals 6.0 instead of 2.08 when combining a 100-impression video and a 10,000-impression video.",
+      "check": "Check whether you averaged the per-video ctr_pct values instead of summing raw clicks and impressions.",
+      "recovery": "Compute overall_ctr_pct = round(safe_div(total_clicks, total_impressions) * 100, 2)."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Impressions and click-through rate FAQs",
+      "url": "https://support.google.com/youtube/answer/7628154"
+    },
+    {
+      "title": "YouTube Help: Measure key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415"
+    },
+    {
+      "title": "Python 3 Docs: csv module",
+      "url": "https://docs.python.org/3/library/csv.html"
+    },
+    {
+      "title": "Python 3 Docs: io.StringIO",
+      "url": "https://docs.python.org/3/library/io.html#io.StringIO"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube analytics definitions verified against YouTube Help; Python stdlib CSV challenges verified with apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and verify the CSV analytics calculator",
+      "checklist": [
+        "Review CTR, AVD, retention formulas, and why weighted totals matter.",
+        "Pass the safe_div challenge to prevent ZeroDivisionError.",
+        "Pass the score_video_row challenge for single CSV rows including looped Shorts.",
+        "Pass the analyze_creator_csv challenge with quoted commas, skipped rows, and weighted totals."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PRJ-06"
+}

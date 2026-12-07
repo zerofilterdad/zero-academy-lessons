@@ -1,0 +1,97 @@
+{
+  "id": "SG-07",
+  "course_id": "SG",
+  "title": "Grow on Twitch",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer or phone",
+  "software": [
+    "Twitch app or web browser (free)",
+    "Twitch Creator Dashboard (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Streaming on Twitch and using Creator Dashboard cost $0."
+  },
+  "prerequisites": [
+    "SG-06"
+  ],
+  "objectives": [
+    "Explain how Twitch discovery prioritizes live channels, categories, and languages.",
+    "Use Twitch's 2026 monetization tools and track the lowered Affiliate requirements.",
+    "Distinguish between Affiliate payouts, Partner applications, and Partner Plus reports.",
+    "Build a 30-day stream schedule paired with off-platform clips, raids, and collaborations."
+  ],
+  "glossary": [
+    {
+      "term": "Twitch Affiliate",
+      "meaning": "The first payout-eligible creator tier on Twitch, which unlocks automatic cash payouts at a $50 balance."
+    },
+    {
+      "term": "Spendable Balance",
+      "meaning": "A Twitch feature launched in the US in May 2026 that lets streamers spend earned balance on Bits and gift subs before reaching payout eligibility."
+    },
+    {
+      "term": "Raid",
+      "meaning": "Sending your live viewers to another streamer's channel when you end your broadcast to build community."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Expecting cash payouts as soon as you turn on subs and Bits.",
+      "remedy": "Remember that while every streamer can enable subs and Bits after May 2026, cash payouts still require Affiliate or Partner status and a $50 balance."
+    },
+    {
+      "problem": "Streaming at random times without telling viewers when you will be live.",
+      "remedy": "Pick a fixed weekday and time so regular viewers know when to show up and build your 3-viewer average."
+    },
+    {
+      "problem": "Using viewbots or follow-for-follow schemes.",
+      "remedy": "Avoid fake traffic completely. It cannot build a real community and risks breaking Twitch rules."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You streamed several times, but nobody new found your channel in Browse.",
+      "check": "Verify that your stream Category and Language tags are set accurately before going live.",
+      "recovery": "Choose a specific, accurate Category, set your Language, and post vertical clips from your stream on Shorts, TikTok, or Reels to bring viewers in."
+    },
+    {
+      "symptom": "You hit the Affiliate numbers, but payouts have not started yet.",
+      "check": "Watch your email and Twitch Creator Dashboard for the official Affiliate onboarding invite.",
+      "recovery": "Complete Affiliate onboarding when invited, and remember automatic payouts trigger once your balance reaches $50."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Blog: Monetization for all (May 13, 2026)",
+      "url": "https://blog.twitch.tv/en/2026/05/13/monetization-for-all/"
+    },
+    {
+      "title": "Twitch Legal: Recommendations on Twitch",
+      "url": "https://legal.twitch.com/legal/recommendations-on-twitch/"
+    },
+    {
+      "title": "Twitch Partners: Program overview",
+      "url": "https://www.twitch.tv/p/en/partners"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Monetization and Affiliate criteria come from Twitch's official May 13, 2026 blog post, and discovery signals come from Twitch Legal excerpts checked on 2026-12-06. Exact Creator Dashboard sub-menu labels, bitrate limits, and Partner Plus thresholds were not verified hands-on.",
+  "tasks": [
+    {
+      "id": "twitch-30day-plan",
+      "title": "Build a 30-day Twitch schedule and discovery routine",
+      "checklist": [
+        "Planned at least 4 streams of 1 hour or longer on a fixed weekday and time",
+        "Set an accurate Category and Language for my streams",
+        "Posted my schedule on my Twitch profile",
+        "Planned one clean vertical clip per stream to share on another platform",
+        "Checked Twitch Creator Dashboard to track followers and average viewers"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

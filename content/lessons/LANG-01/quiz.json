@@ -1,0 +1,68 @@
+{
+  "lesson_id": "LANG-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to the 2026 Stack Overflow Developer Survey blog post, which language led overall usage at 62 percent?",
+      "options": [
+        "Python",
+        "JavaScript",
+        "Rust",
+        "C++"
+      ],
+      "correct_index": 1,
+      "explanation": "The 2026 Stack Overflow survey blog post reported JavaScript at 62 percent, ahead of Python, SQL, and HTML/CSS at 58 percent each."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Unity uses ____ for game scripting.",
+      "answers": [
+        "C#",
+        "C sharp",
+        "csharp"
+      ],
+      "explanation": "Unity scripting uses C#, while Unreal Engine uses C++."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which language is used for Unreal Engine gameplay and engine code?",
+      "options": [
+        "C++",
+        "Python",
+        "Go",
+        "TypeScript"
+      ],
+      "correct_index": 0,
+      "explanation": "Unreal Engine gameplay and engine code are written in C++."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "You want to write a short local script to automate stream tasks and chart viewer data. Which language is the best match from this lesson?",
+      "options": [
+        "C#",
+        "Rust",
+        "Python",
+        "C++"
+      ],
+      "correct_index": 2,
+      "explanation": "Python is the go-to language for automation, AI, and data work."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which pair of languages is highlighted in this lesson for safe systems tools, cloud servers, and fast CLI tools?",
+      "options": [
+        "JavaScript and C#",
+        "Python and HTML",
+        "C++ and TypeScript",
+        "Rust and Go"
+      ],
+      "correct_index": 3,
+      "explanation": "Rust excels at safe systems and performance-critical tools, and Go is designed for networked cloud servers and fast CLI tools."
+    }
+  ]
+}

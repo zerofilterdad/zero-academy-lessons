@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="34" fill="#edf3fc" font-size="21" font-weight="700" text-anchor="middle">CapCut Desktop Layout: Five Core Areas</text>
+
+  <!-- Top Bar with Export Button -->
+  <rect x="28" y="50" width="744" height="38" rx="6" fill="#182738" stroke="#2c445c" stroke-width="1.5"/>
+  <text x="48" y="75" fill="#a5b5ca" font-size="16">Project: Short_Clip_01</text>
+  <rect x="652" y="56" width="110" height="26" rx="6" fill="#39baff"/>
+  <text x="707" y="75" fill="#101925" font-size="16" font-weight="700" text-anchor="middle">5. Export</text>
+
+  <!-- 1. Media Panel -->
+  <rect x="28" y="98" width="215" height="175" rx="8" fill="#182738" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="135" y="126" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">1. Media Panel</text>
+  <text x="135" y="156" fill="#edf3fc" font-size="16" text-anchor="middle">Import clips</text>
+  <text x="135" y="182" fill="#a5b5ca" font-size="16" text-anchor="middle">Audio &amp; Text</text>
+  <text x="135" y="208" fill="#a5b5ca" font-size="16" text-anchor="middle">Captions tab</text>
+  <text x="135" y="242" fill="#ff8a8a" font-size="16" text-anchor="middle">Skip Pro badges</text>
+
+  <!-- 2. Player -->
+  <rect x="253" y="98" width="274" height="175" rx="8" fill="#14202e" stroke="#70e6ff" stroke-width="2"/>
+  <text x="390" y="126" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">2. Player Preview</text>
+  <rect x="352" y="140" width="76" height="114" rx="6" fill="#101925" stroke="#edf3fc" stroke-width="1.5"/>
+  <text x="390" y="198" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">9:16</text>
+  <text x="390" y="220" fill="#a5b5ca" font-size="16" text-anchor="middle">Ratio</text>
+
+  <!-- 3. Properties Panel -->
+  <rect x="537" y="98" width="235" height="175" rx="8" fill="#182738" stroke="#e6c78a" stroke-width="2"/>
+  <text x="654" y="126" fill="#e6c78a" font-size="16" font-weight="700" text-anchor="middle">3. Properties Panel</text>
+  <text x="654" y="158" fill="#edf3fc" font-size="16" text-anchor="middle">Scale &amp; Position</text>
+  <text x="654" y="186" fill="#edf3fc" font-size="16" text-anchor="middle">Speed &amp; Curves</text>
+  <text x="654" y="214" fill="#a5b5ca" font-size="16" text-anchor="middle">Animation &amp; Audio</text>
+  <text x="654" y="244" fill="#a5b5ca" font-size="16" text-anchor="middle">Keyframe diamonds</text>
+
+  <!-- 4. Timeline -->
+  <rect x="28" y="285" width="744" height="140" rx="8" fill="#182738" stroke="#39baff" stroke-width="2"/>
+  <text x="48" y="313" fill="#39baff" font-size="16" font-weight="700">4. Timeline (Magnetic Main Track closes gaps automatically)</text>
+
+  <rect x="48" y="328" width="290" height="32" rx="4" fill="#2c3a22" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="193" y="350" fill="#e6c78a" font-size="16" text-anchor="middle">Text / Captions Track</text>
+
+  <rect x="48" y="370" width="210" height="38" rx="4" fill="#1e3a57" stroke="#39baff" stroke-width="1.5"/>
+  <text x="153" y="395" fill="#edf3fc" font-size="16" text-anchor="middle">Clip 1 (Ctrl+B Split)</text>
+
+  <rect x="264" y="370" width="230" height="38" rx="4" fill="#1e3a57" stroke="#39baff" stroke-width="1.5"/>
+  <text x="379" y="395" fill="#edf3fc" font-size="16" text-anchor="middle">Clip 2 (auto-snapped)</text>
+
+  <!-- Playhead -->
+  <line x1="261" y1="322" x2="261" y2="416" stroke="#ff8a8a" stroke-width="3"/>
+</svg>

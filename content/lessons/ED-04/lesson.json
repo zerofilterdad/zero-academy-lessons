@@ -1,0 +1,100 @@
+{
+  "id": "ED-04",
+  "course_id": "ED",
+  "title": "Cut fast on the DaVinci Resolve Edit page",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows or Mac computer",
+  "software": [
+    "DaVinci Resolve 21 (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All Edit page cutting tools work in DaVinci Resolve free."
+  },
+  "prerequisites": [
+    "ED-03"
+  ],
+  "objectives": [
+    "Navigate a timeline quickly using J, K, and L playback keys plus In and Out marks.",
+    "Split clips with the Blade tool (B) or playhead split (Ctrl/Cmd+B) and switch back to Selection (A).",
+    "Remove dead air cleanly with Ripple Delete (Shift+Backspace on Windows, Shift+Delete on Mac).",
+    "Fine-tune edit points with Trim Edit mode (T), Dynamic Trim (W), Snapping (N), and frame nudging."
+  ],
+  "glossary": [
+    {
+      "term": "Ripple Delete",
+      "meaning": "Deleting a selected clip and automatically pulling all later clips left to close the gap."
+    },
+    {
+      "term": "Blade tool",
+      "meaning": "The razor tool used to slice a clip into two separate pieces on the timeline."
+    },
+    {
+      "term": "Snapping",
+      "meaning": "A magnet-like toggle that makes clips and the playhead lock onto edit points and markers."
+    },
+    {
+      "term": "Trim Edit mode",
+      "meaning": "An edit mode for adjusting cut points using ripple, roll, slip, or slide trims."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Pressing plain Backspace and leaving empty black gaps across the timeline.",
+      "remedy": "Use Shift+Backspace (Windows) or Shift+Delete (Mac) to ripple delete and close the gap."
+    },
+    {
+      "problem": "Forgetting you are still in Blade mode and accidentally slicing clips when clicking.",
+      "remedy": "Press A immediately after cutting to return to Selection mode."
+    },
+    {
+      "problem": "Unlinking audio and video by mistake so dialogue drifts out of sync.",
+      "remedy": "Keep Linked Selection turned on during basic cutting so video and audio move together."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A keyboard shortcut does not match what is written in this lesson.",
+      "check": "Open DaVinci Resolve > Keyboard Customization to inspect the active preset on your computer.",
+      "recovery": "Verify the key bound to Split Clip, Ripple Delete, or Trim Edit Mode, because default shortcut sheets come from community guides and vary by OS."
+    },
+    {
+      "symptom": "Clips will not snap cleanly together and leave tiny one-frame gaps.",
+      "check": "Look at the magnet icon on the timeline toolbar.",
+      "recovery": "Press N to toggle Snapping back on."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Storyblocks: DaVinci Resolve keyboard shortcuts",
+      "url": "https://www.storyblocks.com/resources/blog/davinci-resolve-keyboard-shortcuts"
+    },
+    {
+      "title": "Motion Array: DaVinci Resolve keyboard shortcuts",
+      "url": "https://motionarray.com/learn/davinci-resolve/davinci-resolve-keyboard-shortcuts/"
+    },
+    {
+      "title": "Blackmagic Design: Legacy Resolve Keyboard Shortcuts PDF",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-15-Keyboard-Shortcuts.pdf"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Shortcut keys come from 2026 community cheat sheets (Storyblocks and Motion Array); Blackmagic's official shortcut PDF is dated Resolve 15. Learners should verify active bindings in DaVinci Resolve > Keyboard Customization.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Trim a 5-minute talking clip by 20 to 30 percent",
+      "checklist": [
+        "Import a 5-minute talking clip recorded on your phone or webcam.",
+        "Use J, K, and L to scan through the footage at 2x speed.",
+        "Split out pauses and filler words using B or Ctrl/Cmd+B.",
+        "Close every gap with Ripple Delete (Shift+Backspace on Windows or Shift+Delete on Mac).",
+        "Confirm the edited timeline is 20 to 30 percent shorter with no accidental black gaps."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-05"
+}

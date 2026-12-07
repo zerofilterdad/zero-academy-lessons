@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="HTML5 page landmark layout diagram">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="23" font-weight="700" text-anchor="middle">HTML5 Landmark Structure</text>
+  <text x="400" y="62" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Native elements give screen readers a built-in page map</text>
+
+  <!-- Header -->
+  <rect x="45" y="82" width="710" height="58" rx="10" fill="#18273a" stroke="#39baff" stroke-width="2"/>
+  <text x="70" y="117" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">&lt;header&gt;</text>
+  <text x="200" y="117" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Role: banner — Site logo, title, skip link</text>
+
+  <!-- Nav -->
+  <rect x="45" y="152" width="710" height="50" rx="10" fill="#18273a" stroke="#70e6ff" stroke-width="2"/>
+  <text x="70" y="183" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">&lt;nav&gt;</text>
+  <text x="200" y="183" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Role: navigation — Primary links (use aria-label if multiple)</text>
+
+  <!-- Main -->
+  <rect x="45" y="214" width="470" height="146" rx="10" fill="#18273a" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="70" y="246" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">&lt;main&gt; (one per page)</text>
+  <text x="70" y="274" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Role: main — Unique primary content</text>
+  <rect x="70" y="290" width="420" height="52" rx="8" fill="#121f30" stroke="#4d6b8a" stroke-width="1.5"/>
+  <text x="90" y="321" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">&lt;h1&gt;, &lt;section&gt;, &lt;h2&gt;, &lt;form&gt; with &lt;label&gt;</text>
+
+  <!-- Aside -->
+  <rect x="530" y="214" width="225" height="146" rx="10" fill="#18273a" stroke="#e6c78a" stroke-width="2"/>
+  <text x="552" y="246" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">&lt;aside&gt;</text>
+  <text x="552" y="276" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Role:</text>
+  <text x="552" y="300" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">complementary</text>
+  <text x="552" y="330" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Sidebar / callouts</text>
+
+  <!-- Footer -->
+  <rect x="45" y="372" width="710" height="56" rx="10" fill="#18273a" stroke="#39baff" stroke-width="2"/>
+  <text x="70" y="406" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">&lt;footer&gt;</text>
+  <text x="200" y="406" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Role: contentinfo — Copyright, legal, author links</text>
+</svg>

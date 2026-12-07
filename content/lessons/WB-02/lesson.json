@@ -1,0 +1,115 @@
+{
+  "id": "WB-02",
+  "course_id": "WB",
+  "title": "Write clean, accessible HTML5 pages",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Any text or code editor (such as Notepad or VS Code)",
+    "Any modern web browser (Chrome, Edge, or Firefox)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Plain HTML files open directly in any web browser."
+  },
+  "prerequisites": [
+    "WB-01"
+  ],
+  "objectives": [
+    "Apply the First Rule of ARIA by choosing native HTML elements over generic divs.",
+    "Structure a page with HTML5 landmarks and a logical h1 to h6 heading outline.",
+    "Use links, buttons, and image alt text correctly for keyboard and screen-reader users.",
+    "Build an accessible form with explicit labels, fieldsets, and semantic input types.",
+    "Verify keyboard navigation across a plain HTML page using the Tab key."
+  ],
+  "glossary": [
+    {
+      "term": "Semantic HTML",
+      "meaning": "HTML tags that describe the meaning of content, such as nav, main, button, and footer."
+    },
+    {
+      "term": "Landmark",
+      "meaning": "A page region such as header, nav, main, aside, or footer that lets screen-reader users jump directly to that section."
+    },
+    {
+      "term": "ARIA",
+      "meaning": "Accessible Rich Internet Applications, attributes that add accessibility info when native HTML alone is not enough."
+    },
+    {
+      "term": "WCAG 2.2",
+      "meaning": "Web Content Accessibility Guidelines 2.2, the W3C standard for making web content usable by everyone."
+    },
+    {
+      "term": "Alt text",
+      "meaning": "The alt attribute on an image that describes its meaning or stays empty for decorative graphics."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using a div or span as a clickable button.",
+      "remedy": "Use a native button element so keyboard focus, Enter and Space activation, and screen-reader announcements work automatically."
+    },
+    {
+      "problem": "Skipping heading levels just to make text smaller.",
+      "remedy": "Keep headings in logical order from h1 to h6 and use CSS to change visual font sizes."
+    },
+    {
+      "problem": "Leaving out labels on form inputs or relying only on placeholder text.",
+      "remedy": "Pair every input with a visible label element whose for attribute matches the input id."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Clicking a form label does not focus its text box.",
+      "check": "Compare the label's for attribute with the input's id attribute.",
+      "recovery": "Make sure the for and id values match character for character and that each id is unique on the page."
+    },
+    {
+      "symptom": "Pressing Tab skips over an interactive element.",
+      "check": "Check whether you used a generic div or forgot href on an anchor tag.",
+      "recovery": "Replace clickable divs with native button elements and add a valid href to links."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Introduction to HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML"
+    },
+    {
+      "title": "MDN: HTML — A good basis for accessibility",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML"
+    },
+    {
+      "title": "MDN: ARIA landmark roles",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/landmark_role"
+    },
+    {
+      "title": "MDN: The Form element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
+    },
+    {
+      "title": "W3C: How to Meet WCAG 2.2 (Quick Reference)",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on MDN Web Docs and W3C WCAG 2.2 documentation as of December 2026. Screen-reader announcements can vary slightly by browser and assistive tool.",
+  "tasks": [
+    {
+      "id": "profile-html",
+      "title": "Build a clean, accessible single-page HTML profile",
+      "checklist": [
+        "Created index.html with header, nav, main, section, and footer landmarks",
+        "Added a visible-on-focus skip link to main content",
+        "Used one logical h1 to h3 heading outline without skipping levels",
+        "Added at least one meaningful image with descriptive alt text",
+        "Built a contact form with explicit label elements and a button type=\"submit\"",
+        "Opened index.html in a browser and navigated every link and form control using only the Tab key"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-03"
+}

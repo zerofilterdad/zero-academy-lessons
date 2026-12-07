@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Two-Layer Disclosure Workflow</text>
+  <text x="400" y="68" text-anchor="middle" fill="#a5b5ca" font-size="16">Use platform tools AND your own clear disclosure together</text>
+
+  <!-- Layer 1 -->
+  <rect x="60" y="110" width="310" height="190" rx="12" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="215" y="146" text-anchor="middle" fill="#39baff" font-size="18" font-weight="700">Layer 1: Platform Toggle</text>
+  <text x="80" y="184" fill="#edf3fc" font-size="16">YouTube Studio:</text>
+  <text x="80" y="208" fill="#a5b5ca" font-size="16">Show more -> Paid Promotion</text>
+  <text x="80" y="246" fill="#edf3fc" font-size="16">Twitch Stream Manager:</text>
+  <text x="80" y="270" fill="#a5b5ca" font-size="16">Tick "Branded Content" box</text>
+
+  <!-- Plus sign -->
+  <text x="400" y="218" text-anchor="middle" fill="#e6c78a" font-size="36" font-weight="700">+</text>
+
+  <!-- Layer 2 -->
+  <rect x="430" y="110" width="310" height="190" rx="12" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="585" y="146" text-anchor="middle" fill="#8bdfbd" font-size="18" font-weight="700">Layer 2: Your Disclosure</text>
+  <text x="450" y="184" fill="#edf3fc" font-size="16">- Spoken clearly in the video</text>
+  <text x="450" y="214" fill="#edf3fc" font-size="16">- Plain text label on screen</text>
+  <text x="450" y="244" fill="#edf3fc" font-size="16">- Top of description / caption</text>
+  <text x="450" y="274" fill="#edf3fc" font-size="16">- Repeated on livestreams</text>
+
+  <!-- Result bar -->
+  <rect x="60" y="336" width="680" height="72" rx="10" fill="#15202e" stroke="#70e6ff" stroke-width="2"/>
+  <text x="400" y="368" text-anchor="middle" fill="#70e6ff" font-size="18" font-weight="700">Result: Clear to viewers AND aligned with FTC guidance</text>
+  <text x="400" y="394" text-anchor="middle" fill="#a5b5ca" font-size="16">You remain legally responsible for disclosure even when a brand writes the brief.</text>
+</svg>

@@ -1,0 +1,113 @@
+{
+  "id": "AI-04",
+  "course_id": "AI",
+  "title": "Automation basics for creators",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer or any computer with a web browser",
+  "software": [
+    "Free tier of Zapier, Make, or IFTTT",
+    "Optional: self-hosted n8n Community edition or Windows 11 Power Automate for desktop"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All cloud tiers listed below have $0 free plans as of December 2026, and local tools cost nothing."
+  },
+  "prerequisites": [
+    "AI-03"
+  ],
+  "objectives": [
+    "Break any repetitive task into a trigger, one or more actions, and a saved workflow.",
+    "Add a human-in-the-loop approval step so AI drafts content without auto-publishing.",
+    "Compare free automation tiers as of December 2026 and pick the right tool for your volume.",
+    "Design a safe creator workflow from stream end or new clip to scheduled post."
+  ],
+  "glossary": [
+    {
+      "term": "Trigger",
+      "meaning": "The event that starts an automation, such as a stream ending or a file arriving in a folder."
+    },
+    {
+      "term": "Action",
+      "meaning": "A step the automation performs after the trigger fires, such as drafting text or creating a calendar row."
+    },
+    {
+      "term": "Workflow",
+      "meaning": "The saved chain of one trigger and one or more actions that runs automatically."
+    },
+    {
+      "term": "Polling interval",
+      "meaning": "How often an automation tool checks for new data, such as every 15 minutes or once per hour."
+    },
+    {
+      "term": "Human-in-the-loop",
+      "meaning": "A workflow rule that pauses for a person to review and approve a draft before anything goes public."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Connecting a noisy trigger to Zapier Free and burning all 100 monthly tasks in two days.",
+      "remedy": "Count how often the trigger fires each month and pick Make, IFTTT, or a local tool for high-volume tasks."
+    },
+    {
+      "problem": "Letting an automation auto-publish AI text directly to social media or Discord.",
+      "remedy": "Send AI drafts to a private review channel or Drafts folder and require your manual approval before posting."
+    },
+    {
+      "problem": "Thinking a workflow is broken when it is just waiting for a 15-minute or hourly polling check.",
+      "remedy": "Check the tool's polling interval and use its manual Run or Test button while building."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A Zapier Free workflow refuses to save a third step.",
+      "check": "Count the steps in your Classic Zap.",
+      "recovery": "Zapier Free Classic Zaps allow two steps only (1 trigger plus 1 action). Split the workflow or build it in Make, IFTTT, or self-hosted n8n."
+    },
+    {
+      "symptom": "An IFTTT Free applet has not fired ten minutes after the trigger event.",
+      "check": "Remember that IFTTT Free polls once per hour.",
+      "recovery": "Wait for the next hourly check or trigger a manual check inside the IFTTT dashboard."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Zapier pricing",
+      "url": "https://zapier.com/pricing"
+    },
+    {
+      "title": "Make pricing",
+      "url": "https://www.make.com/en/pricing"
+    },
+    {
+      "title": "IFTTT plans",
+      "url": "https://ifttt.ai/plans"
+    },
+    {
+      "title": "n8n Community edition features",
+      "url": "https://docs.n8n.io/hosting/community-edition-features"
+    },
+    {
+      "title": "Microsoft: Power Automate availability in Windows 11",
+      "url": "https://learn.microsoft.com/en-us/power-platform-release-plan/2021wave2/power-automate/power-automate-availability-windows"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Free-tier quotas come from vendor pricing pages checked on 2026-12-06. Make's active scenario limits and Microsoft's consumer free-tier limits for Power Automate for desktop were not confirmed on official pricing pages.",
+  "tasks": [
+    {
+      "id": "workflow-map",
+      "title": "Map one creator workflow with a human approval gate",
+      "checklist": [
+        "Picked one weekly creator chore (such as a stream recap or clip caption)",
+        "Named the exact trigger that starts the workflow",
+        "Listed the draft action and where the private draft lands",
+        "Placed a human approval gate before any public post or schedule step",
+        "Chose a free tool whose monthly limit fits how often the trigger fires"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AI-05"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SR-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, what is the maximum length for a vertical or square video to be automatically classified as a YouTube Short?",
+      "options": [
+        "30 seconds",
+        "60 seconds",
+        "3 minutes (180 seconds)",
+        "5 minutes"
+      ],
+      "correct_index": 2,
+      "explanation": "Official YouTube Help documentation states that vertical or square videos up to 3 minutes (180 seconds) are classified as Shorts."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which YouTube Studio Shorts metric directly reflects whether your opening seconds held feed viewers?",
+      "options": [
+        "Viewed vs. Swiped Away",
+        "Watch time share",
+        "Channel memberships",
+        "End screen clicks"
+      ],
+      "correct_index": 0,
+      "explanation": "Viewed vs. Swiped Away in Analytics > Content > Shorts shows how often viewers stayed versus swiping past."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A 30 to 60 second Short script is roughly 75 to ____ spoken words.",
+      "answers": [
+        "150",
+        "150 words"
+      ],
+      "explanation": "Craft practice targets roughly 75 to 150 spoken words for a tight 30 to 60 second Short."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do when your Short topic feels too big for 45 seconds?",
+      "options": [
+        "Talk twice as fast so everything fits",
+        "Add a longer channel logo at the start",
+        "Skip the payoff and put it in the comments",
+        "Narrow the Short to one single clear idea"
+      ],
+      "correct_index": 3,
+      "explanation": "A Short works best when it focuses on one takeaway, transformation, or punchline instead of rushing through many topics."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the best default way to end a 30 to 60 second Short?",
+      "options": [
+        "Add an 8-second like-and-subscribe speech",
+        "Stop cleanly right after the payoff lands",
+        "Fade to black for 5 seconds",
+        "Repeat the opening greeting"
+      ],
+      "correct_index": 1,
+      "explanation": "Stopping cleanly right after the payoff avoids triggering early swipes during a slow outro."
+    }
+  ]
+}

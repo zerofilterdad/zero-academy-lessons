@@ -1,0 +1,114 @@
+{
+  "id": "PD-04",
+  "course_id": "PD",
+  "title": "Publish your podcast via RSS to Spotify, Apple Podcasts, and YouTube",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Spotify for Creators (free web portal)",
+    "Apple Podcasts Connect (free web portal)",
+    "YouTube Studio (free web portal)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. As of December 2026, Spotify for Creators offers $0 free unlimited audio and video podcast hosting with an open RSS feed."
+  },
+  "prerequisites": [
+    "PD-03"
+  ],
+  "objectives": [
+    "Explain how an RSS 2.0 XML feed distributes one podcast upload to every listening app.",
+    "Upload audio or video episodes to Spotify for Creators using official technical specs.",
+    "Prepare square show artwork and submit your RSS feed to Apple Podcasts Connect.",
+    "Choose the right YouTube Podcast path (direct video upload vs. RSS audio ingestion) without creating duplicates."
+  ],
+  "glossary": [
+    {
+      "term": "RSS 2.0 Feed",
+      "meaning": "A public XML file created by your podcast host that lists your show details and episode audio links so podcast apps update automatically."
+    },
+    {
+      "term": "GUID",
+      "meaning": "Globally Unique Identifier, a permanent XML tag for each episode that must never change so apps do not duplicate downloads."
+    },
+    {
+      "term": "Enclosure Tag",
+      "meaning": "The XML tag inside an RSS feed that points directly to an episode's audio file URL, byte length, and media type."
+    },
+    {
+      "term": "HTTP 301 Redirect",
+      "meaning": "A permanent web redirect used with <itunes:new-feed-url> to move your podcast to a new host without losing subscribers."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Uploading transparent PNG cover art or oversized/blurry images to Apple Podcasts",
+      "remedy": "Export square 1:1 RGB artwork at 72 dpi (1400 x 1400 to 3000 x 3000 px) in JPEG or PNG with a solid background and no transparency."
+    },
+    {
+      "problem": "Connecting an audio RSS feed to the same YouTube Podcast playlist where you already upload full MP4 videos",
+      "remedy": "Pick one path per playlist: upload 16:9 MP4s directly for video podcasts, or use RSS ingestion only for audio-only shows."
+    },
+    {
+      "problem": "Expecting Spotify native video to appear as video inside Apple Podcasts",
+      "remedy": "Remember that Spotify native video plays as video on Spotify only; external apps reading your RSS feed automatically receive the audio version."
+    },
+    {
+      "problem": "Leaving <itunes:email> out of your RSS feed or putting HTML tags in YouTube RSS titles",
+      "remedy": "Enable your email in your RSS feed settings for YouTube verification and keep titles and descriptions free of HTML tags or angle brackets."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Apple Podcasts Connect rejects your RSS feed during validation",
+      "check": "Verify you have at least 1 published episode, valid 1400 to 3000 px RGB artwork with no alpha channel, and a host supporting HTTP HEAD and byte-range requests.",
+      "recovery": "Publish at least one episode, fix artwork dimensions/transparency, and re-validate the RSS URL in Apple Podcasts Connect."
+    },
+    {
+      "symptom": "YouTube Studio will not let you submit an RSS feed",
+      "check": "Check YouTube Studio > Settings > Channel > Feature Eligibility for Advanced Features and check regional availability.",
+      "recovery": "Complete Advanced Features verification (phone, ID, or channel history) and confirm your RSS feed contains <itunes:email>."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Spotify for Creators Portal",
+      "url": "https://creators.spotify.com"
+    },
+    {
+      "title": "Spotify for Creators: Video Podcast Specifications",
+      "url": "https://support.spotify.com/us/creators/article/video-specs"
+    },
+    {
+      "title": "Apple Podcasts: RSS Feed Requirements",
+      "url": "https://podcasters.apple.com/support/rss-feed-requirements"
+    },
+    {
+      "title": "Apple Podcasts: Artwork Requirements",
+      "url": "https://podcasters.apple.com/support/artwork"
+    },
+    {
+      "title": "YouTube Help: Deliver Podcasts Using an RSS Feed",
+      "url": "https://support.google.com/youtube/answer/13019340"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official Spotify for Creators, Apple Podcasts Connect, and YouTube Studio documentation as of December 2026. Regional availability and eligibility rules can change; verify on the linked official pages.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Prepare your show art and verify your distribution checklist",
+      "checklist": [
+        "Created square 1:1 show artwork (3000 x 3000 px preferred, RGB, 72 dpi, JPEG or PNG, no transparency)",
+        "Verified your video master matches Spotify specs (16:9 H.264 MP4, 1 video + 1 stereo AAC track of identical length)",
+        "Located and enabled your public RSS feed URL and <itunes:email> tag on Spotify for Creators",
+        "Confirmed at least 1 published episode exists before submitting the RSS URL to Apple Podcasts Connect",
+        "Chose either direct MP4 upload (video podcast) or RSS ingestion (audio-only) in YouTube Studio"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PD-05"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "PC-02",
+  "course_id": "PC",
+  "title": "Pick the right video encoder: NVENC, Quick Sync, AMF, or x264",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All encoders covered here are built into OBS Studio and your existing PC hardware."
+  },
+  "prerequisites": [
+    "PC-01"
+  ],
+  "objectives": [
+    "Explain the difference between dedicated hardware encoder silicon and CPU software encoding (x264).",
+    "Choose the best OBS Studio encoder for an NVIDIA, Intel, or AMD Windows PC.",
+    "Configure Constant Bitrate (CBR) settings for live streaming and quality-based rate control (CQP, ICQ, or CRF) for local recording.",
+    "Run the OBS Auto-Configuration Wizard to establish a safe baseline before fine-tuning."
+  ],
+  "glossary": [
+    {
+      "term": "Video encoder",
+      "meaning": "Hardware or software that compresses raw video frames into a smaller stream or file."
+    },
+    {
+      "term": "Hardware encoder",
+      "meaning": "A dedicated silicon block on your GPU or integrated graphics (NVENC, Quick Sync, or AMF) that compresses video with minimal CPU load."
+    },
+    {
+      "term": "x264",
+      "meaning": "A software video encoder that runs on your main CPU instead of dedicated graphics hardware."
+    },
+    {
+      "term": "CBR (Constant Bitrate)",
+      "meaning": "A rate control mode that keeps data output steady every second, required by live streaming servers."
+    },
+    {
+      "term": "CQP / CRF / ICQ",
+      "meaning": "Quality-based rate controls for local recording that spend more data during fast motion and less on still scenes."
+    },
+    {
+      "term": "Keyframe interval",
+      "meaning": "How often the encoder inserts a complete reference frame, set to 2 seconds for standard live streaming."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using x264 software encoding on a single-PC gaming setup when a hardware encoder is available.",
+      "remedy": "Switch to NVENC, Intel Quick Sync, or AMD AMF so video compression stays off your main CPU."
+    },
+    {
+      "problem": "Using CBR (Constant Bitrate) for local recordings.",
+      "remedy": "Use a quality-based rate control (CQP for NVENC or AMF, ICQ for Quick Sync, or CRF for x264) so recordings look crisp without wasting disk space on static scenes."
+    },
+    {
+      "problem": "Pushing NVENC to P7 and Full Resolution Two Passes on a heavily loaded GPU.",
+      "remedy": "Drop the preset to P5 or P4 and switch Multipass to Single Pass if you see encoding lag."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "OBS Studio shows Encoding overloaded while streaming on x264.",
+      "check": "Open Settings, Output, and see if your encoder is set to x264 with a slow CPU preset.",
+      "recovery": "Switch to your GPU hardware encoder (NVENC, Quick Sync, or AMF), or set x264 CPU Usage Preset back to veryfast."
+    },
+    {
+      "symptom": "Intel Quick Sync does not appear in the OBS encoder list on an Intel PC.",
+      "check": "Verify your Intel Core CPU has integrated graphics enabled and active in Windows.",
+      "recovery": "Enable the integrated GPU in system settings or use your discrete GPU hardware encoder instead."
+    },
+    {
+      "symptom": "AMD AMF recordings show blocky compression artifacts.",
+      "check": "Check your AMD Adrenalin driver version and verify your CQP level is between 16 and 23.",
+      "recovery": "Update AMD Adrenalin drivers to the latest stable release and test a lower CQP value such as 18."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Project: Hardware Encoding Guide",
+      "url": "https://obsproject.com/wiki/Hardware-Encoding"
+    },
+    {
+      "title": "NVIDIA: Official NVENC OBS Guide",
+      "url": "https://www.nvidia.com/en-us/geforce/news/nvidia-nvenc-obs-guide/"
+    },
+    {
+      "title": "OBS Project: Encoding Performance Troubleshooting",
+      "url": "https://obsproject.com/wiki/Encoding-Performance-Troubleshooting"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official OBS Project and NVIDIA NVENC documentation as of December 2026; exact menu labels and available encoders vary by GPU generation and OBS version.",
+  "tasks": [
+    {
+      "id": "configure-obs-encoder",
+      "title": "Configure streaming and recording encoders in OBS Studio",
+      "checklist": [
+        "Opened OBS Studio and checked Tools, Auto-Configuration Wizard for a baseline",
+        "Opened Settings, Output and switched Output Mode to Advanced",
+        "Selected the recommended hardware encoder for your GPU (NVENC, Quick Sync, or AMF) on the Streaming tab",
+        "Set Streaming Rate Control to CBR and Keyframe Interval to 2 seconds",
+        "Set Recording Rate Control to CQP, ICQ, or CRF with a quality level between 16 and 23",
+        "Recorded a 30-second test clip with fast motion and verified smooth playback"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PC-03"
+}

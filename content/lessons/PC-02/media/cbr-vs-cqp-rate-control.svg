@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Rate Control: Live Streaming (CBR) vs. Recording (CQP / ICQ / CRF)</text>
+  <text x="400" y="62" fill="#a5b5ca" font-size="16" text-anchor="middle">Match the rate control to where the video is going</text>
+
+  <!-- Left panel: Live Streaming CBR -->
+  <rect x="28" y="86" width="356" height="334" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="206" y="118" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">Live Streaming: CBR</text>
+  <text x="206" y="142" fill="#a5b5ca" font-size="16" text-anchor="middle">Constant Bitrate (flat data line)</text>
+
+  <!-- Flat line graph -->
+  <rect x="52" y="160" width="308" height="96" rx="6" fill="#101925"/>
+  <line x1="72" y1="208" x2="340" y2="208" stroke="#39baff" stroke-width="4"/>
+  <text x="206" y="192" fill="#70e6ff" font-size="16" text-anchor="middle">Steady kbps every second</text>
+  <text x="112" y="242" fill="#a5b5ca" font-size="16" text-anchor="middle">Still scene</text>
+  <text x="288" y="242" fill="#a5b5ca" font-size="16" text-anchor="middle">Fast action</text>
+
+  <text x="52" y="286" fill="#edf3fc" font-size="16">- Required by streaming servers</text>
+  <text x="52" y="314" fill="#edf3fc" font-size="16">- Keyframe Interval: 2 seconds</text>
+  <text x="52" y="342" fill="#edf3fc" font-size="16">- NVENC: P5-P7, High Quality</text>
+  <text x="52" y="370" fill="#edf3fc" font-size="16">- NVENC: Two Passes (or Single)</text>
+  <text x="52" y="398" fill="#edf3fc" font-size="16">- x264: veryfast preset</text>
+
+  <!-- Right panel: Local Recording CQP/ICQ/CRF -->
+  <rect x="416" y="86" width="356" height="334" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="594" y="118" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">Local Recording: CQP / ICQ / CRF</text>
+  <text x="594" y="142" fill="#a5b5ca" font-size="16" text-anchor="middle">Quality-based (adapts to motion)</text>
+
+  <!-- Variable line graph -->
+  <rect x="440" y="160" width="308" height="96" rx="6" fill="#101925"/>
+  <polyline points="460,226 530,224 580,220 620,176 680,178 728,216" fill="none" stroke="#8bdfbd" stroke-width="4"/>
+  <text x="510" y="206" fill="#a5b5ca" font-size="16" text-anchor="middle">Low data</text>
+  <text x="655" y="206" fill="#8bdfbd" font-size="16" text-anchor="middle">More data</text>
+  <text x="500" y="242" fill="#a5b5ca" font-size="16" text-anchor="middle">Still scene</text>
+  <text x="676" y="242" fill="#a5b5ca" font-size="16" text-anchor="middle">Fast action</text>
+
+  <text x="440" y="286" fill="#edf3fc" font-size="16">- NVENC &amp; AMF: CQP (16-23)</text>
+  <text x="440" y="314" fill="#edf3fc" font-size="16">- Quick Sync: ICQ (16-23, TU4)</text>
+  <text x="440" y="342" fill="#edf3fc" font-size="16">- x264: CRF (16-23, veryfast)</text>
+  <text x="440" y="370" fill="#8bdfbd" font-size="16">- Lower number = sharper / larger</text>
+  <text x="440" y="398" fill="#e6c78a" font-size="16">- Avoid CBR for local recording</text>
+</svg>

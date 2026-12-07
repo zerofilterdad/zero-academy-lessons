@@ -1,0 +1,95 @@
+{
+  "id": "GD-01",
+  "course_id": "GD",
+  "title": "Use contrast, repetition, alignment, and proximity",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Any free design editor (Canva Free, Photopea, GIMP, Inkscape, or Figma Free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. You can practice these layout rules in any free design app or slide editor."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Apply contrast, repetition, alignment, and proximity to fix a cluttered graphic.",
+    "Build a clear reading order with a primary focal point, secondary context, and tertiary detail.",
+    "Use the 3-second thumbnail test at 160 to 200 pixels wide to check hierarchy.",
+    "Leave 25% to 40% whitespace so your main subject stands out."
+  ],
+  "glossary": [
+    {
+      "term": "C.R.A.P.",
+      "meaning": "A four-part layout checklist: Contrast, Repetition, Alignment, and Proximity."
+    },
+    {
+      "term": "Visual hierarchy",
+      "meaning": "The order in which a viewer's eye scans a layout from most important to least important."
+    },
+    {
+      "term": "Whitespace",
+      "meaning": "Empty breathing room around elements that separates groups and frames the focal point."
+    },
+    {
+      "term": "Scrim",
+      "meaning": "A dark or semi-transparent layer placed behind text so letters stay readable over a photo."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Center-aligning multi-line text blocks, schedules, or info panels.",
+      "remedy": "Switch to strong left alignment so every line shares one clean invisible edge."
+    },
+    {
+      "problem": "Making two different elements only slightly different, such as 14pt and 16pt text.",
+      "remedy": "Make headlines 2x to 3x larger than subheads and pair bold weights with regular weights."
+    },
+    {
+      "problem": "Filling every corner with stickers, logos, and text boxes.",
+      "remedy": "Keep 25% to 40% of the canvas open as whitespace and group related items into 3 to 5 visual units."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Viewers do not know where to look first on your thumbnail or banner.",
+      "check": "Shrink the canvas to 160 to 200 pixels wide and count how many things fight for attention.",
+      "recovery": "Make one focal point much larger or brighter, and shrink or remove competing elements."
+    },
+    {
+      "symptom": "A stream schedule or info panel looks messy even though the text is neat.",
+      "check": "Count how many times your eye stops across the layout and check if text is center-aligned.",
+      "recovery": "Group related lines tightly with proximity and snap all text blocks to one left alignment line."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Google Fonts Knowledge",
+      "url": "https://fonts.google.com/knowledge"
+    },
+    {
+      "title": "W3C Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Robin Williams' published C.R.A.P. framework and general design craft guidance; individual tool menus were not tested hands-on.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Fix one cluttered thumbnail or banner with C.R.A.P.",
+      "checklist": [
+        "Grouped related text into 3 to 5 clear visual units using proximity",
+        "Aligned every text block and graphic to a shared left or right edge",
+        "Repeated at least one visual motif such as font weight, accent line, or corner style",
+        "Made the main headline 2x to 3x larger than supporting text for clear contrast",
+        "Left 25% to 40% of the canvas open as whitespace",
+        "Passed the 3-second test when shrunk to 160 to 200 pixels wide"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "GD-02"
+}

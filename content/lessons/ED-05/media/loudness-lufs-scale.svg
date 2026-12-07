@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Fairlight Loudness Scale (Creator Guideline)</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Aim near -14 LUFS integrated with true peaks at -1 dBTP or lower</text>
+
+  <!-- Scale Bar -->
+  <rect x="60" y="150" width="210" height="72" rx="8" fill="#182738" stroke="#70e6ff" stroke-width="2.5"/>
+  <text x="165" y="182" fill="#70e6ff" font-size="18" font-weight="700" text-anchor="middle">-24 LUFS</text>
+  <text x="165" y="207" fill="#edf3fc" font-size="16" text-anchor="middle">Too quiet</text>
+
+  <rect x="285" y="140" width="230" height="92" rx="10" fill="#17382f" stroke="#8bdfbd" stroke-width="3.5"/>
+  <text x="400" y="178" fill="#8bdfbd" font-size="20" font-weight="700" text-anchor="middle">-14 LUFS</text>
+  <text x="400" y="206" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">YouTube-friendly guideline</text>
+
+  <rect x="530" y="150" width="210" height="72" rx="8" fill="#3b1f26" stroke="#ff8a8a" stroke-width="2.5"/>
+  <text x="635" y="182" fill="#ff8a8a" font-size="18" font-weight="700" text-anchor="middle">-9 LUFS &amp; up</text>
+  <text x="635" y="207" fill="#edf3fc" font-size="16" text-anchor="middle">Squashed / turned down</text>
+
+  <!-- True Peak Ceiling Callout -->
+  <rect x="130" y="275" width="540" height="70" rx="10" fill="#182738" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="305" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">True Peak Ceiling: -1 dBTP or lower (never hit red 0 dB)</text>
+  <text x="400" y="331" fill="#a5b5ca" font-size="16" text-anchor="middle">Music bed sits roughly -20 to -30 dB below voice; duck music when speaking</text>
+
+  <text x="400" y="395" fill="#a5b5ca" font-size="16" text-anchor="middle">Note: -14 LUFS is a community convention, not an official YouTube spec.</text>
+</svg>

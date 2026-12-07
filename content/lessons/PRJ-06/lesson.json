@@ -1,0 +1,107 @@
+{
+  "id": "PRJ-06",
+  "course_id": "PRJ",
+  "title": "Read stack traces and debug like a pro",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Runs offline with built-in debugging challenges."
+  },
+  "prerequisites": [
+    "PRJ-05"
+  ],
+  "objectives": [
+    "Read Python tracebacks bottom-up and JavaScript stack traces top-down to locate the crashing line.",
+    "Distinguish the six most common error types: SyntaxError, TypeError, NameError/ReferenceError, KeyError, ValueError, and ZeroDivisionError.",
+    "Apply the four-step binary-search debugging loop instead of guessing.",
+    "Diagnose and fix realistic multi-bug Python creator scripts using traceback clues."
+  ],
+  "glossary": [
+    {
+      "term": "Traceback / Stack trace",
+      "meaning": "The call history printed when code crashes, showing the error type, message, and line numbers."
+    },
+    {
+      "term": "Binary-search debugging",
+      "meaning": "Checking the state halfway through a pipeline to cut the bug search space in half each step."
+    },
+    {
+      "term": "Regression test",
+      "meaning": "A saved test case for a bug you fixed so the same crash cannot silently return later."
+    },
+    {
+      "term": "Silent bug",
+      "meaning": "A mistake that does not crash the program but produces wrong output, such as 10 / 0 returning Infinity in JavaScript."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Reading a Python traceback from the top line and missing the actual error at the bottom.",
+      "remedy": "Start at the bottom line of a Python traceback for the error type and message, then read upward to the first frame in your own code."
+    },
+    {
+      "problem": "Randomly changing three lines at once when a script crashes before a stream.",
+      "remedy": "Reproduce with the smallest failing input, read the error line, bisect the pipeline, and fix one root cause at a time."
+    },
+    {
+      "problem": "Assuming JavaScript throws an error on division by zero like Python does.",
+      "remedy": "Remember that Python raises ZeroDivisionError while JavaScript silently produces Infinity or NaN, so guard denominators in both languages."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your fix cleared KeyError, but the next test now fails with ValueError.",
+      "check": "Read the new traceback from the bottom: each test can expose a second bug further down in the function.",
+      "recovery": "Fix one traceback at a time and re-run tests after each change until every edge case passes."
+    },
+    {
+      "symptom": "No crash occurs, yet the test still fails with the wrong answer.",
+      "check": "Compare the Got value and Expected value in the test output to spot logic bugs like wrong sort order or missing rounding.",
+      "recovery": "Bisect the function by checking intermediate values right before the return statement."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python 3 Docs: Errors and Exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+    },
+    {
+      "title": "Python 3 Docs: Built-in Exceptions",
+      "url": "https://docs.python.org/3/library/exceptions.html"
+    },
+    {
+      "title": "Python 3 Docs: traceback module",
+      "url": "https://docs.python.org/3/library/traceback.html"
+    },
+    {
+      "title": "MDN Web Docs: Error.prototype.stack",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/stack"
+    },
+    {
+      "title": "MDN Web Docs: TypeError",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Error semantics verified against Python 3 and MDN official docs; fix-the-bug challenges verified with apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Diagnose and repair three buggy creator scripts",
+      "checklist": [
+        "Compare Python bottom-up tracebacks with JavaScript top-down stack traces.",
+        "Fix all three bugs in summarize_stream (KeyError, ValueError, ZeroDivisionError).",
+        "Fix all three bugs in clean_chat_batch (TypeError, NameError, truncation logic).",
+        "Fix all three bugs in top_clip_report (TypeError, ZeroDivisionError, sort order)."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

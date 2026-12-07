@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Chat Command &amp; Cooldown Decision Flow</text>
+  <text x="400" y="72" text-anchor="middle" fill="#a5b5ca" font-size="16">Only update cooldown Maps when a command actually executes</text>
+
+  <!-- Step 1 -->
+  <rect x="35" y="120" width="150" height="90" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="110" y="156" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">1. Parse</text>
+  <text x="110" y="186" text-anchor="middle" fill="#edf3fc" font-size="16">parseCommand</text>
+
+  <line x1="185" y1="165" x2="215" y2="165" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="213,158 225,165 213,172" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="225" y="120" width="150" height="90" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="300" y="156" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="bold">2. Mod Bypass?</text>
+  <text x="300" y="186" text-anchor="middle" fill="#edf3fc" font-size="16">mod / broadcaster</text>
+
+  <line x1="375" y1="165" x2="405" y2="165" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="403,158 415,165 403,172" fill="#e6c78a"/>
+
+  <!-- Step 3 -->
+  <rect x="415" y="120" width="165" height="90" rx="12" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="497" y="156" text-anchor="middle" fill="#ff8a8a" font-size="17" font-weight="bold">3. Check Maps</text>
+  <text x="497" y="186" text-anchor="middle" fill="#edf3fc" font-size="16">Global, then User</text>
+
+  <line x1="580" y1="165" x2="610" y2="165" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="608,158 620,165 608,172" fill="#8bdfbd"/>
+
+  <!-- Step 4 -->
+  <rect x="620" y="120" width="145" height="90" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="692" y="156" text-anchor="middle" fill="#8bdfbd" font-size="17" font-weight="bold">4. Run &amp; Save</text>
+  <text x="692" y="186" text-anchor="middle" fill="#edf3fc" font-size="16">Store nowMs</text>
+
+  <!-- Rejection boxes below -->
+  <line x1="110" y1="210" x2="110" y2="275" stroke="#ff8a8a" stroke-width="2"/>
+  <rect x="35" y="275" width="195" height="115" rx="10" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="132" y="308" text-anchor="middle" fill="#ff8a8a" font-size="16" font-weight="bold">Not a Command</text>
+  <text x="132" y="338" text-anchor="middle" fill="#edf3fc" font-size="16">NOT_A_COMMAND</text>
+  <text x="132" y="366" text-anchor="middle" fill="#a5b5ca" font-size="16">UNKNOWN_COMMAND</text>
+
+  <line x1="497" y1="210" x2="497" y2="275" stroke="#ff8a8a" stroke-width="2"/>
+  <rect x="370" y="275" width="260" height="115" rx="10" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="500" y="308" text-anchor="middle" fill="#ff8a8a" font-size="16" font-weight="bold">Cooldown Active</text>
+  <text x="500" y="338" text-anchor="middle" fill="#edf3fc" font-size="16">Return retryAfterMs</text>
+  <text x="500" y="366" text-anchor="middle" fill="#a5b5ca" font-size="16">Do NOT update Maps</text>
+</svg>

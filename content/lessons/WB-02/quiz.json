@@ -1,0 +1,67 @@
+{
+  "lesson_id": "WB-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does the First Rule of ARIA tell you to do?",
+      "options": [
+        "Add ARIA attributes to every paragraph on the page",
+        "Use native HTML elements like button and nav before reaching for generic divs with ARIA",
+        "Replace all HTML tags with div and span elements",
+        "Hide headings from screen readers"
+      ],
+      "correct_index": 1,
+      "explanation": "Native HTML elements provide built-in keyboard focus, activation, and screen-reader semantics automatically."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How should you mark a purely decorative image so screen readers skip it?",
+      "options": [
+        "Leave out the alt attribute completely",
+        "Write alt=\"image\"",
+        "Use an empty alt attribute: alt=\"\"",
+        "Wrap the image in a main tag"
+      ],
+      "correct_index": 2,
+      "explanation": "An empty alt=\"\" tells screen readers the image is decorative and safe to skip."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To group related radio buttons or checkboxes with a shared caption, wrap them in a ____ element with a legend.",
+      "answers": [
+        "fieldset",
+        "<fieldset>"
+      ],
+      "explanation": "A fieldset with a legend groups related controls and announces the group label to assistive technology."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "When a page has two nav landmarks (such as primary and footer navigation), what should you add?",
+      "options": [
+        "An aria-label on each nav so users can tell them apart",
+        "Two separate main elements",
+        "A second h1 heading inside each nav",
+        "A submit button inside each nav"
+      ],
+      "correct_index": 0,
+      "explanation": "Adding aria-label=\"Primary\" and aria-label=\"Footer\" distinguishes multiple nav landmarks for screen-reader users."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When should you use an anchor tag (<a href>) instead of a <button>?",
+      "options": [
+        "When submitting a contact form",
+        "When triggering an in-page toggle action",
+        "When grouping radio buttons",
+        "When navigating to another URL or page section"
+      ],
+      "correct_index": 3,
+      "explanation": "Links navigate to destinations, while buttons trigger actions or submit forms."
+    }
+  ]
+}

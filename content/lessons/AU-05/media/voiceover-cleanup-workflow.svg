@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Free Voiceover Cleanup Workflow (Audacity &amp; Fairlight Free)</text>
+
+  <!-- Prep banner -->
+  <rect x="40" y="65" width="720" height="52" rx="10" fill="#162233" stroke="#70e6ff" stroke-width="2"/>
+  <text x="400" y="97" text-anchor="middle" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Prep: Record 48 kHz, 24-bit WAV + 5–10 sec Silent Room Tone first</text>
+
+  <!-- Row 1: Steps 1 -> 2 -> 3 -->
+  <rect x="40" y="138" width="215" height="108" rx="10" fill="#162233" stroke="#39baff" stroke-width="2"/>
+  <text x="58" y="168" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">1. Noise Reduction</text>
+  <text x="58" y="196" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Learn 2–5s room tone.</text>
+  <text x="58" y="220" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Apply gently.</text>
+
+  <line x1="255" y1="192" x2="283" y2="192" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="283,186 295,192 283,198" fill="#70e6ff"/>
+
+  <rect x="295" y="138" width="215" height="108" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="313" y="168" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">2. EQ Cleanup</text>
+  <text x="313" y="196" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">High-Pass ~80 Hz.</text>
+  <text x="313" y="220" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Trim boxy lows.</text>
+
+  <line x1="510" y1="192" x2="538" y2="192" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="538,186 550,192 538,198" fill="#70e6ff"/>
+
+  <rect x="550" y="138" width="210" height="108" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="568" y="168" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">3. De-Esser (Opt.)</text>
+  <text x="568" y="196" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Fairlight FX Free or</text>
+  <text x="568" y="220" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">VST3 in Audacity.</text>
+
+  <!-- Row 2: Steps 4 -> 5 -> 6 -->
+  <rect x="40" y="268" width="215" height="108" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="298" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">4. Compressor</text>
+  <text x="58" y="326" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Even out quiet and</text>
+  <text x="58" y="350" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">loud spoken phrases.</text>
+
+  <line x1="255" y1="322" x2="283" y2="322" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="283,316 295,322 283,328" fill="#70e6ff"/>
+
+  <rect x="295" y="268" width="215" height="108" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="313" y="298" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">5. Loudness Norm.</text>
+  <text x="313" y="326" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">-16 LUFS (podcast)</text>
+  <text x="313" y="350" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">-14 LUFS (YouTube)</text>
+
+  <line x1="510" y1="322" x2="538" y2="322" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="538,316 550,322 538,328" fill="#70e6ff"/>
+
+  <rect x="550" y="268" width="210" height="108" rx="10" fill="#162233" stroke="#ff8a8a" stroke-width="2.5"/>
+  <text x="568" y="298" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">6. Final Limiter</text>
+  <text x="568" y="326" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Ceiling -1.0 to -1.5 dB</text>
+  <text x="568" y="350" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">before MP3/AAC export.</text>
+
+  <!-- Free vs Paid note -->
+  <text x="400" y="418" text-anchor="middle" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Note: Resolve AI Voice Isolation is Studio-only (paid). Use Manual / Learn Noise Reduction in Free.</text>
+</svg>

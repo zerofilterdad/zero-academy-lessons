@@ -1,0 +1,91 @@
+{
+  "id": "PY-09",
+  "course_id": "PY",
+  "title": "Level 9: Errors with raise, try, and except",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-08"
+  ],
+  "objectives": [
+    "Catch specific Python exceptions with try and except blocks.",
+    "Compare Python's try/except/else/finally and raise with JavaScript's try/catch/finally and throw.",
+    "Raise ValueError with a clear message when input fails validation.",
+    "Avoid bare except clauses that hide unrelated bugs."
+  ],
+  "glossary": [
+    {
+      "term": "Exception",
+      "meaning": "An error object raised when something goes wrong at runtime, such as ZeroDivisionError or ValueError."
+    },
+    {
+      "term": "try / except",
+      "meaning": "Python's error-handling block that runs code in try and handles matching exceptions in except."
+    },
+    {
+      "term": "raise",
+      "meaning": "The Python keyword that triggers an exception intentionally, replacing JavaScript's throw."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing catch or throw from JavaScript.",
+      "remedy": "Use except instead of catch and raise instead of throw in Python."
+    },
+    {
+      "problem": "Writing a bare except: with no exception type.",
+      "remedy": "Always name the specific exception you expect, such as except ValueError: or except ZeroDivisionError:."
+    },
+    {
+      "problem": "Forgetting to strip whitespace before checking whether a title is empty or too long.",
+      "remedy": "Call clean = title.strip() first, then validate clean and return clean."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "validate_title fails with a message mismatch on the throws test.",
+      "check": "Compare the exact text inside ValueError(\"...\") with the challenge prompt.",
+      "recovery": "Use \"Title cannot be empty\" for empty titles and \"Title is too long\" for titles over 140 characters."
+    },
+    {
+      "symptom": "parse_bits(\" 42 \") returns 0 instead of 42.",
+      "check": "Check whether you rejected spaces before calling int(text).",
+      "recovery": "Python's int(\" 42 \") already ignores surrounding spaces and returns 42."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Errors and Exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+    },
+    {
+      "title": "Python Tutorial Index",
+      "url": "https://docs.python.org/3/tutorial/index.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 9 Python challenges",
+      "checklist": [
+        "Trace the try/except/else/finally flow in the diagram.",
+        "Pass safe_ratio(a, b) by catching ZeroDivisionError.",
+        "Pass parse_bits(text) by catching ValueError.",
+        "Pass validate_title(title) by raising ValueError with exact messages."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-10"
+}

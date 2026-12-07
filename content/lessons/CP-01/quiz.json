@@ -1,0 +1,68 @@
+{
+  "lesson_id": "CP-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What C++ language standard does MSVC (cl) default to if you omit the /std flag?",
+      "options": [
+        "C++20",
+        "C++14",
+        "C++23",
+        "C++11"
+      ],
+      "correct_index": 1,
+      "explanation": "MSVC defaults to /std:c++14, which is why beginners should pass /std:c++20."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Predict the output of:\nstd::cout << 7 / 2 << ' ' << -7 / 2 << '\\n';",
+      "options": [
+        "3 -3",
+        "3.5 -3.5",
+        "3 -4",
+        "3.5 -4"
+      ],
+      "correct_index": 0,
+      "explanation": "C++ integer division truncates toward zero, so 7 / 2 is 3 and -7 / 2 is -3."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which function runs first in every standard C++ program?",
+      "answers": [
+        "main",
+        "main()",
+        "int main()"
+      ],
+      "explanation": "Every standard C++ program begins execution in main()."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Predict what std::cout << (3 > 2); prints by default (without std::boolalpha):",
+      "options": [
+        "true",
+        "True",
+        "1",
+        "Compile error"
+      ],
+      "correct_index": 2,
+      "explanation": "By default, std::cout prints true as 1 and false as 0 unless you enable std::boolalpha."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "You installed Visual Studio Community with Desktop development with C++, but typing cl prints 'cl' is not recognized. What is the fix?",
+      "options": [
+        "Reinstall Windows",
+        "Switch to Python",
+        "Add /std:c++20 before cl",
+        "Open the Developer Command Prompt for VS shortcut instead of a plain terminal"
+      ],
+      "correct_index": 3,
+      "explanation": "The Developer Command Prompt for VS configures the environment paths needed for cl and the linker."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Which Video Encoder Should You Pick in OBS Studio?</text>
+  <text x="400" y="62" fill="#a5b5ca" font-size="16" text-anchor="middle">Use dedicated hardware silicon on single-PC setups whenever possible</text>
+
+  <!-- Card 1: NVIDIA NVENC -->
+  <rect x="28" y="88" width="360" height="156" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="48" y="118" fill="#8bdfbd" font-size="18" font-weight="700">1. NVIDIA NVENC</text>
+  <text x="48" y="144" fill="#edf3fc" font-size="16">Runs on: Dedicated NVIDIA GPU silicon</text>
+  <text x="48" y="168" fill="#a5b5ca" font-size="16">RTX 20+ rivals or beats x264 medium</text>
+  <text x="48" y="192" fill="#a5b5ca" font-size="16">RTX 40+ adds hardware AV1 encoding</text>
+  <text x="48" y="222" fill="#70e6ff" font-size="16" font-weight="700">Best for: Modern NVIDIA GPU PCs</text>
+
+  <!-- Card 2: Intel Quick Sync -->
+  <rect x="412" y="88" width="360" height="156" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="432" y="118" fill="#39baff" font-size="18" font-weight="700">2. Intel Quick Sync (QSV)</text>
+  <text x="432" y="144" fill="#edf3fc" font-size="16">Runs on: Intel integrated GPU (iGPU)</text>
+  <text x="432" y="168" fill="#a5b5ca" font-size="16">Haswell 4xxx+ recommended; Arc/Ultra AV1</text>
+  <text x="432" y="192" fill="#a5b5ca" font-size="16">Requires active Intel iGPU in Windows</text>
+  <text x="432" y="222" fill="#70e6ff" font-size="16" font-weight="700">Best for: No discrete GPU or iGPU offload</text>
+
+  <!-- Card 3: AMD AMF -->
+  <rect x="28" y="266" width="360" height="156" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="48" y="296" fill="#e6c78a" font-size="18" font-weight="700">3. AMD AMF</text>
+  <text x="48" y="322" fill="#edf3fc" font-size="16">Runs on: Dedicated AMD GPU block</text>
+  <text x="48" y="346" fill="#a5b5ca" font-size="16">Keep AMD Adrenalin drivers updated</text>
+  <text x="48" y="370" fill="#a5b5ca" font-size="16">Quality &amp; AV1 vary by RDNA generation</text>
+  <text x="48" y="400" fill="#70e6ff" font-size="16" font-weight="700">Best for: Discrete AMD Radeon PCs</text>
+
+  <!-- Card 4: x264 -->
+  <rect x="412" y="266" width="360" height="156" rx="10" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="432" y="296" fill="#ff8a8a" font-size="18" font-weight="700">4. x264 (Software)</text>
+  <text x="432" y="322" fill="#edf3fc" font-size="16">Runs on: Main system CPU</text>
+  <text x="432" y="346" fill="#a5b5ca" font-size="16">Heavy CPU load on single-PC games</text>
+  <text x="432" y="370" fill="#a5b5ca" font-size="16">Start at veryfast preset if used</text>
+  <text x="432" y="400" fill="#ff8a8a" font-size="16" font-weight="700">Best for: Dedicated dual-PC stream rig</text>
+</svg>

@@ -1,0 +1,105 @@
+{
+  "id": "CM-03",
+  "course_id": "CM",
+  "title": "Configure AutoMod and safety settings",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Discord app (Windows or web) (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Discord Verification Levels, Explicit Media Content Filter, AutoMod, Raid Protection, and Time Out are all free."
+  },
+  "prerequisites": [
+    "CM-02"
+  ],
+  "objectives": [
+    "Choose the right Discord Verification Level and Explicit Media Content Filter.",
+    "Build AutoMod keyword, spam, and mention-spam rules on desktop.",
+    "Use wildcard patterns and alert channels without alerting public chat.",
+    "Configure Raid Protection alerts and know the steps to take during a raid.",
+    "Apply and remove Discord Time Out safely."
+  ],
+  "glossary": [
+    {
+      "term": "AutoMod",
+      "meaning": "Discord's built-in automatic filter that blocks messages, alerts mods, or times out members."
+    },
+    {
+      "term": "Wildcard",
+      "meaning": "An asterisk (*) used in Custom Keyword rules to match words starting with, ending with, or containing a pattern."
+    },
+    {
+      "term": "Raid",
+      "meaning": "A large number of users or bots joining a server at once with disruptive or malicious intent."
+    },
+    {
+      "term": "Time Out",
+      "meaning": "A temporary, reversible pause that stops a member from messaging, reacting, or joining voice or video calls."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Testing AutoMod from your own owner or admin account.",
+      "remedy": "Members with Administrator or Manage Server are always exempt from AutoMod, so test rules with an alt account."
+    },
+    {
+      "problem": "Sending AutoMod or Raid Protection alerts to a public channel.",
+      "remedy": "Always route alerts to a private STAFF channel such as #mod-log."
+    },
+    {
+      "problem": "Expecting English-only filters to catch other languages.",
+      "remedy": "Add Custom Keyword rules for non-English terms, because Commonly Flagged Words and Block Spam Content are English-only."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You cannot find AutoMod rule editing on your phone.",
+      "check": "Check which device you are using.",
+      "recovery": "Open Discord on desktop. Creating and editing AutoMod rules only works on desktop and requires Manage Server or Administrator."
+    },
+    {
+      "symptom": "AutoMod did not block a test word you typed.",
+      "check": "Check whether your account has Manage Server or Administrator, or whether the channel is on the exempt list.",
+      "recovery": "Test the word from a plain alt account in a non-exempt channel like #general."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Discord Help: AutoMod FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/4421269296535"
+    },
+    {
+      "title": "Discord Help: Verification Levels",
+      "url": "https://support.discord.com/hc/en-us/articles/216679607"
+    },
+    {
+      "title": "Discord Help: How to Protect Your Server from Raids 101",
+      "url": "https://support.discord.com/hc/en-us/articles/10989121220631"
+    },
+    {
+      "title": "Discord Help: Time Out FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/4413305239191"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Discord Help Center articles checked on 2026-12-06. Exact Time Out duration choices and the Medium verification timer wording should be verified in your own desktop client.",
+  "tasks": [
+    {
+      "id": "automod-setup",
+      "title": "Configure safety settings and test AutoMod",
+      "checklist": [
+        "Set Verification Level to Low and Explicit Media Content Filter to High",
+        "Routed Raid Protection alerts to #mod-log",
+        "Turned on Commonly Flagged Words, Block Spam Content, and Block Mention Spam",
+        "Created a Custom Keyword rule with prefix, suffix, and anywhere wildcards",
+        "Tested at least one blocked word from an alt account and saw the alert in #mod-log"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CM-04"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "MN-01",
+  "course_id": "MN",
+  "title": "Map your income streams",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer or phone",
+  "software": [
+    "Any spreadsheet or notes app"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Fan-funding and commerce platforms take fees only when you make a sale or receive a payout."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Group creator income into four clear buckets: platform pay, fan pay, commerce, and brand pay.",
+    "Compare Patreon and Ko-fi platform fees as of December 2026 using worked math.",
+    "Estimate affiliate and print-on-demand payouts using clearly labelled placeholder rates.",
+    "Calculate your gap to the nearest platform monetization threshold."
+  ],
+  "glossary": [
+    {
+      "term": "Platform pay",
+      "meaning": "Money paid directly by a video or streaming platform, such as ad revenue shares, subscriptions, or creator pools."
+    },
+    {
+      "term": "Fan pay",
+      "meaning": "Direct support from viewers through memberships, tips, donations, Patreon, or Ko-fi."
+    },
+    {
+      "term": "Affiliate link",
+      "meaning": "A tracked product link that pays you a commission when a viewer buys through it."
+    },
+    {
+      "term": "Print-on-demand",
+      "meaning": "A merch model where a supplier prints and ships each item only after a buyer orders it."
+    },
+    {
+      "term": "Platform fee",
+      "meaning": "The percentage a service keeps from your sales or support before payment processing fees."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Waiting for ad revenue before setting up any other income stream.",
+      "remedy": "Start with zero-cost streams like fan tips, digital products, or affiliate links while you grow toward platform thresholds."
+    },
+    {
+      "problem": "Forgetting payment processing fees on top of platform fees.",
+      "remedy": "Always check both the platform fee and the payment processor fee (such as PayPal or Stripe) before pricing."
+    },
+    {
+      "problem": "Treating example commission or merch margins as guaranteed market rates.",
+      "remedy": "Check your specific affiliate program or print-on-demand provider for real fees and rates."
+    },
+    {
+      "problem": "Posting affiliate links without a clear disclosure.",
+      "remedy": "Add a plain disclosure right next to the link stating that you earn a commission if someone buys."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your actual payout is lower than your rough estimate.",
+      "check": "Review the platform payout statement for platform fees, payment processing fees, refunds, or currency conversion.",
+      "recovery": "Record both gross sales and fees in your ledger so future estimates use your real net rate."
+    },
+    {
+      "symptom": "You are unsure which fee plan applies to your Patreon or Ko-fi page.",
+      "check": "Check the date you published your Patreon page or your current Ko-fi plan settings.",
+      "recovery": "Verify current terms on the official Patreon Help or Ko-fi page before changing your pricing."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Patreon Help: Standard platform fee for new creators",
+      "url": "https://support.patreon.com/hc/en-us/articles/36426991446797"
+    },
+    {
+      "title": "Patreon Help: Creator fees overview",
+      "url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees"
+    },
+    {
+      "title": "Ko-fi: Patreon alternative and fees",
+      "url": "https://more.ko-fi.com/patreon-alternative"
+    },
+    {
+      "title": "YouTube Help: YPP overview and eligibility",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on official Patreon, Ko-fi, and YouTube help pages checked on 2026-12-06; Ko-fi Gold pricing and exact Patreon processing rates were not verified directly and may change.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Map your current and next income streams",
+      "checklist": [
+        "List every income stream you could turn on today for $0",
+        "Group each stream into platform pay, fan pay, commerce, or brand pay",
+        "Run the Patreon vs Ko-fi fee math using your own target supporter count",
+        "Pick the one platform threshold you are closest to and calculate your gap in weeks",
+        "Note the February 1, 2027 YouTube rule change if you are aiming for YPP"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "MN-02"
+}

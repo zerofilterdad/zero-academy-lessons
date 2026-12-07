@@ -1,0 +1,67 @@
+{
+  "lesson_id": "BZ-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "When are you allowed to use the ® symbol on a product?",
+      "options": [
+        "As soon as you buy the .com domain",
+        "As soon as you file a state LLC",
+        "Only after federal USPTO registration, and only for the registered goods or services",
+        "Anytime you want, without filing"
+      ],
+      "correct_index": 2,
+      "explanation": "Per the USPTO, ® may be used only for a federally registered mark and only with the goods or services listed in the registration."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "As of December 2026, the USPTO base trademark application fee is $____ per class.",
+      "answers": [
+        "350",
+        "350.00"
+      ],
+      "explanation": "The USPTO base application fee is $350 per class (with extra surcharges for missing info or free-form identifications)."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Under Texas Tax Code §151.010, does delivering a taxable item electronically change whether it is taxable?",
+      "options": [
+        "No, electronic delivery does not change its tax status",
+        "Yes, electronic delivery makes every item tax-free",
+        "Yes, electronic items are taxed only in December",
+        "No, because Texas has no sales tax"
+      ],
+      "correct_index": 0,
+      "explanation": "Under Texas Tax Code §151.010, delivering a taxable item electronically instead of on physical media does not change its tax status."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Do you need federal USPTO registration to have any trademark rights at all?",
+      "options": [
+        "Yes, you have zero rights without filing",
+        "No, using a mark creates limited geographic rights, while federal registration gives nationwide rights",
+        "Yes, unless you register a DBA in Delaware",
+        "No, buying a social media handle gives nationwide trademark rights"
+      ],
+      "correct_index": 1,
+      "explanation": "Per the USPTO, rights come from use in business (geographically limited), while federal registration gives nationwide rights."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which two steps in the 5-step brand clearance funnel carry legal weight?",
+      "options": [
+        "Domain availability and social handles",
+        "Social handles and county DBA only",
+        "Domain availability and email address",
+        "State Secretary of State search and USPTO trademark search"
+      ],
+      "correct_index": 3,
+      "explanation": "Only the state SOS business search and the USPTO trademark search carry legal weight; an available domain or handle does not clear a name legally."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "CL-06",
+  "course_id": "CL",
+  "title": "Style and export captions in free tools",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Zero Academy Captions Lab (built in)",
+    "CapCut Desktop (free)",
+    "DaVinci Resolve (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Auto-captions work in CapCut; DaVinci Resolve free supports manual subtitle tracks and SRT import (AI Create Subtitles from Audio is Studio-only)."
+  },
+  "prerequisites": [
+    "CL-05"
+  ],
+  "objectives": [
+    "Compare standard 2-line, karaoke highlight, and word-by-word pop caption styles for accessibility.",
+    "Use speaker colors, lowercase [bracket] labels, and single-keyword emphasis without hurting readability.",
+    "Create and style captions in CapCut Desktop and DaVinci Resolve (free).",
+    "Read and write small SRT and WebVTT caption files, including speaker and karaoke tags."
+  ],
+  "glossary": [
+    {
+      "term": "Karaoke highlight",
+      "meaning": "A caption style that keeps the whole phrase visible while highlighting each spoken word in time."
+    },
+    {
+      "term": "Word-by-word pop",
+      "meaning": "A high-motion open-caption style that flashes one or two words at a time."
+    },
+    {
+      "term": "SRT",
+      "meaning": "SubRip Text: a widely used plain-text subtitle format with numbered cues and comma millisecond timestamps."
+    },
+    {
+      "term": "WebVTT",
+      "meaning": "Web Video Text Tracks: a W3C standard caption format starting with WEBVTT and using full-stop timestamps."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using color alone to tell two speakers apart.",
+      "remedy": "Always pair speaker colors with lowercase [bracket] names, dashes, or consistent screen position."
+    },
+    {
+      "problem": "Putting emoji inside closed caption files (SRT or VTT).",
+      "remedy": "Keep emoji out of closed captions because screen readers may read them aloud or players may render empty boxes."
+    },
+    {
+      "problem": "Copying SRT comma timestamps directly into a WebVTT file.",
+      "remedy": "Replace commas with full stops (00:00:01.000) and start every WebVTT file with the WEBVTT header line."
+    },
+    {
+      "problem": "Looking for Create Subtitles from Audio in DaVinci Resolve free.",
+      "remedy": "Create Subtitles from Audio is Studio-only; in Resolve free, add a subtitle track manually or import an SRT file."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A WebVTT file fails to load in a web video player.",
+      "check": "Verify the file starts with WEBVTT followed by a blank line, uses UTF-8 encoding, and uses full stops (.) before 3 millisecond digits.",
+      "recovery": "Add the WEBVTT header, convert all timestamp commas to periods, and confirm cue start times never decrease."
+    },
+    {
+      "symptom": "Highlighted karaoke words are hard to read against the video.",
+      "check": "Test the highlight color against the caption box or brightest background pixels.",
+      "recovery": "Choose a highlight color that still passes 4.5:1 WCAG AA contrast against the dark backing box."
+    }
+  ],
+  "refs": [
+    {
+      "title": "W3C WebVTT: The Web Video Text Tracks Format",
+      "url": "https://www.w3.org/TR/webvtt1/"
+    },
+    {
+      "title": "CapCut Help: Batch Edit Auto-Captions",
+      "url": "https://www.capcut.com/help/batch-edit-to-recognize-subtitle"
+    },
+    {
+      "title": "CapCut: How to Animate Text and Captions",
+      "url": "https://www.capcut.com/resource/how-to-animate-text-and-captions"
+    },
+    {
+      "title": "Netflix English (USA) Timed Text Style Guide",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977"
+    },
+    {
+      "title": "UT Austin Wiki: Subtitles in DaVinci Resolve",
+      "url": "https://cloud.wikis.utexas.edu/wiki/spaces/comm/pages/33425449"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "WebVTT syntax, Netflix SDH rules, CapCut auto-caption workflow, and Resolve Studio-only AI subtitle limits are verified from primary specs and tool docs. Exact CapCut style label names and Resolve free subtitle menus vary by version and were not tested hands-on.",
+  "tasks": [
+    {
+      "id": "style-and-export",
+      "title": "Test caption styles and write a valid WebVTT cue",
+      "checklist": [
+        "Open the Captions Lab below and compare standard 2-line, karaoke highlight, and word-by-word pop",
+        "Verify the highlight color still passes 4.5:1 contrast against the backing box",
+        "Write a 3-cue SRT snippet in Notepad with comma millisecond timestamps",
+        "Convert it to WebVTT with the WEBVTT header, full-stop timestamps, and a <v Name> speaker tag",
+        "Watch a captioned test clip on mute to confirm every word is readable"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null,
+  "lab": {
+    "type": "captions",
+    "sample": "[crowd cheering] Three seconds left - watch this final play!"
+  }
+}

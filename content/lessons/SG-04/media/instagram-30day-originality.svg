@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Instagram Rolling 30-Day Originality Check</text>
+  <text x="400" y="64" fill="#a5b5ca" font-size="16" text-anchor="middle">Applies to Reels, photos, and carousels (April 30, 2026 rule)</text>
+
+  <!-- 30-day tile strip (10 x 3 grid) -->
+  <rect x="40" y="92" width="440" height="206" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="260" y="122" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">Last 30 Days of Posts (Example Audit)</text>
+
+  <!-- Row 1 -->
+  <rect x="60" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="77" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="100" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="117" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="140" y="140" width="34" height="34" rx="6" fill="#1e3550" stroke="#70e6ff" stroke-width="2"/>
+  <text x="157" y="163" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">R</text>
+  <rect x="180" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="197" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="220" y="140" width="34" height="34" rx="6" fill="#2b1b22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="237" y="163" fill="#ff8a8a" font-size="16" font-weight="700" text-anchor="middle">U</text>
+  <rect x="260" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="277" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="300" y="140" width="34" height="34" rx="6" fill="#1e3550" stroke="#70e6ff" stroke-width="2"/>
+  <text x="317" y="163" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">R</text>
+  <rect x="340" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="357" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="380" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="397" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="420" y="140" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="437" y="163" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+
+  <!-- Row 2 -->
+  <rect x="60" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="77" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="100" y="184" width="34" height="34" rx="6" fill="#1e3550" stroke="#70e6ff" stroke-width="2"/>
+  <text x="117" y="207" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">R</text>
+  <rect x="140" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="157" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="180" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="197" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="220" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="237" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="260" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="277" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="300" y="184" width="34" height="34" rx="6" fill="#2b1b22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="317" y="207" fill="#ff8a8a" font-size="16" font-weight="700" text-anchor="middle">U</text>
+  <rect x="340" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="357" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+  <rect x="380" y="184" width="34" height="34" rx="6" fill="#1e3550" stroke="#70e6ff" stroke-width="2"/>
+  <text x="397" y="207" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">R</text>
+  <rect x="420" y="184" width="34" height="34" rx="6" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="437" y="207" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">O</text>
+
+  <!-- Legend -->
+  <text x="60" y="254" fill="#8bdfbd" font-size="16" font-weight="600">O = Original</text>
+  <text x="190" y="254" fill="#70e6ff" font-size="16" font-weight="600">R = Value Remix</text>
+  <text x="352" y="254" fill="#ff8a8a" font-size="16" font-weight="600">U = Repost</text>
+  <text x="260" y="284" fill="#a5b5ca" font-size="16" text-anchor="middle">Keep O + R high across every rolling 30 days</text>
+
+  <!-- Arrow to Status Gauge -->
+  <line x1="480" y1="195" x2="520" y2="195" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="528,195 516,187 516,203" fill="#70e6ff"/>
+
+  <!-- Status Gauge -->
+  <rect x="530" y="92" width="230" height="206" rx="12" fill="#1a2a3e" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="645" y="124" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="middle">Account Status</text>
+
+  <rect x="550" y="144" width="190" height="54" rx="8" fill="#1b3530" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="645" y="177" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">Recommendable</text>
+
+  <rect x="550" y="216" width="190" height="58" rx="8" fill="#2b1b22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="645" y="241" fill="#ff8a8a" font-size="16" font-weight="700" text-anchor="middle">Not Recommendable</text>
+  <text x="645" y="264" fill="#a5b5ca" font-size="16" text-anchor="middle">(Followers still see)</text>
+
+  <!-- Bottom recovery bar -->
+  <rect x="40" y="328" width="720" height="82" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="360" fill="#e6c78a" font-size="17" font-weight="700" text-anchor="middle">Recovery Path: Profile &gt; Settings &gt; Account Status</text>
+  <text x="400" y="390" fill="#edf3fc" font-size="16" text-anchor="middle">Remove flagged posts or appeal, then post original work for 30 days</text>
+</svg>

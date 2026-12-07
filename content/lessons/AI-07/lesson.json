@@ -1,0 +1,108 @@
+{
+  "id": "AI-07",
+  "course_id": "AI",
+  "title": "Use AI with your second brain responsibly",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer or any computer with a web browser",
+  "software": [
+    "Your local Markdown vault (Obsidian or any text editor)",
+    "Any free AI chat tool (ChatGPT, Claude, or Gemini)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Handoff notes, privacy checks, and platform disclosure labels cost nothing."
+  },
+  "prerequisites": [
+    "AI-06"
+  ],
+  "objectives": [
+    "Share selected notes with an AI safely while keeping secrets and private data out of cloud tools.",
+    "Write a single handoff note so you can switch cleanly between different AI tools without repeating context.",
+    "Explain MCP basics: host, client, server, tools, resources, prompts, and local versus remote servers.",
+    "Apply US Copyright Office Part 2 guidance (from published summaries) and platform AI disclosure rules on YouTube, TikTok, and Meta."
+  ],
+  "glossary": [
+    {
+      "term": "Handoff note",
+      "meaning": "A short summary file of goal, current state, decisions, open questions, and next steps used to move work between AI tools."
+    },
+    {
+      "term": "MCP (Model Context Protocol)",
+      "meaning": "An open-source standard, often compared to a USB-C port for AI, that connects AI apps to external data sources and tools."
+    },
+    {
+      "term": "MCP Host, Client, Server",
+      "meaning": "The Host is the AI app, each Client holds one connection, and each Server provides tools, resources, or prompts."
+    },
+    {
+      "term": "C2PA Content Credentials",
+      "meaning": "Technical metadata attached to media files that platforms such as TikTok can use to detect and label AI-generated content."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Pasting or connecting an entire vault that still contains passwords, sponsor contracts, or clipped web pages with hidden text.",
+      "remedy": "Keep secrets out of your vault, search locally first, and send only the specific notes needed for the question."
+    },
+    {
+      "problem": "Assuming that writing a detailed prompt makes you the copyright owner of raw AI-generated output.",
+      "remedy": "Build your channel around real human authorship (your footage, edits, writing, and creative arrangement) and keep records of your work."
+    },
+    {
+      "problem": "Skipping platform AI disclosure labels on realistic altered video or audio.",
+      "remedy": "If a viewer could mistake it for a real event or real person speaking, disclose it on every platform."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Switching from one AI chatbot to another forces you to re-explain your whole project.",
+      "check": "Check whether you have an up-to-date handoff note in your project folder.",
+      "recovery": "Maintain one handoff note with goal, current state, dated decisions, next 3 steps, and a do-not-touch list, and paste it at the start of any new chat."
+    },
+    {
+      "symptom": "You are unsure whether a video needs YouTube's AI disclosure setting.",
+      "check": "Ask whether the clip could make a viewer think a real person said something they did not, or that a real event happened differently.",
+      "recovery": "When realistic footage or audio was made or meaningfully altered with AI, set AI use to Yes in YouTube Studio under Attributes; check the official YouTube Help page for edge cases."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Model Context Protocol: Introduction",
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro"
+    },
+    {
+      "title": "U.S. Copyright Office: Copyright and Artificial Intelligence",
+      "url": "https://www.copyright.gov/ai/"
+    },
+    {
+      "title": "YouTube Help: Disclosing use of altered or synthetic content",
+      "url": "https://support.google.com/youtube/answer/14328491"
+    },
+    {
+      "title": "TikTok Support: AI-generated content",
+      "url": "https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content"
+    },
+    {
+      "title": "Meta Help: AI-generated content labels",
+      "url": "https://www.meta.com/help/artificial-intelligence/1783222608822690/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "MCP architecture and platform disclosure rules come from official vendor pages checked on 2026-12-06. US Copyright Office Part 2 conclusions are summarized from law-firm and trade summaries rather than reading the PDF directly; check copyright.gov/ai for the official text.",
+  "tasks": [
+    {
+      "id": "handoff-and-disclosure",
+      "title": "Write one AI handoff note and run a disclosure check",
+      "checklist": [
+        "Created a handoff note with Goal, Current state, Decisions, Open questions, Next 3 steps, Files/links, and Do-not-touch list",
+        "Checked the note to confirm zero passwords, API keys, or other people's private data are inside",
+        "Wrapped two sample notes in <document> and <source> tags with your question at the end",
+        "Tested one real or planned video against the YouTube, TikTok, and Meta disclosure rules"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

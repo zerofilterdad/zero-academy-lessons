@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Cardioid Pickup Pattern &amp; Close-Mic Placement</text>
+
+  <!-- Left panel: Cardioid Polar Pattern -->
+  <rect x="30" y="65" width="360" height="355" rx="12" fill="#162233" stroke="#2a3d55" stroke-width="2"/>
+  <text x="50" y="98" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="600">Top-Down: Cardioid Pattern</text>
+
+  <!-- Guide circles -->
+  <circle cx="210" cy="245" r="105" fill="none" stroke="#2a3d55" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <line x1="210" y1="125" x2="210" y2="365" stroke="#2a3d55" stroke-width="1.5"/>
+  <line x1="90" y1="245" x2="330" y2="245" stroke="#2a3d55" stroke-width="1.5"/>
+
+  <!-- Cardioid heart shape pointing up (0 deg) -->
+  <path d="M 210 265 C 165 305, 115 260, 125 205 C 135 155, 185 135, 210 135 C 235 135, 285 155, 295 205 C 305 260, 255 305, 210 265 Z" fill="#39baff" fill-opacity="0.22" stroke="#39baff" stroke-width="3"/>
+
+  <!-- Mic center -->
+  <circle cx="210" cy="245" r="22" fill="#edf3fc"/>
+  <text x="210" y="251" text-anchor="middle" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">MIC</text>
+
+  <!-- 0 deg label -->
+  <text x="210" y="122" text-anchor="middle" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">0° Front: Voice (Max Pickup)</text>
+  <!-- 180 deg label -->
+  <text x="210" y="388" text-anchor="middle" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">180° Rear Null: Point at PC Fan</text>
+  <text x="210" y="355" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Max Rejection</text>
+
+  <!-- Right panel: Side View Spacing -->
+  <rect x="410" y="65" width="360" height="355" rx="12" fill="#162233" stroke="#2a3d55" stroke-width="2"/>
+  <text x="430" y="98" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="600">Side View: Distance &amp; Pop Filter</text>
+
+  <!-- Speaker head -->
+  <circle cx="475" cy="215" r="32" fill="#2a3d55" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="475" y="221" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600">Voice</text>
+
+  <!-- Pop filter -->
+  <line x1="575" y1="165" x2="575" y2="265" stroke="#e6c78a" stroke-width="5" stroke-linecap="round"/>
+  <text x="575" y="150" text-anchor="middle" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600">Pop Filter</text>
+
+  <!-- Microphone -->
+  <rect x="665" y="190" width="44" height="50" rx="12" fill="#39baff" stroke="#edf3fc" stroke-width="2"/>
+  <rect x="681" y="240" width="12" height="45" fill="#a5b5ca"/>
+  <text x="687" y="176" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600">Mic</text>
+
+  <!-- Distance arrows -->
+  <line x1="510" y1="295" x2="570" y2="295" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="540" y="320" text-anchor="middle" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16">2–3 in</text>
+
+  <line x1="580" y1="295" x2="660" y2="295" stroke="#e6c78a" stroke-width="2.5"/>
+  <text x="620" y="320" text-anchor="middle" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">2–4 in</text>
+
+  <!-- Summary notes -->
+  <text x="430" y="362" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Total distance: 2–6 in (5–15 cm)</text>
+  <text x="430" y="390" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">No pop filter? Angle mic 30°–45°.</text>
+</svg>

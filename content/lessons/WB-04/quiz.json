@@ -1,0 +1,67 @@
+{
+  "lesson_id": "WB-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "When is CSS Grid a better choice than Flexbox?",
+      "options": [
+        "When you need to control both rows and columns in two dimensions",
+        "When you only want to align three links in a single row",
+        "When you want to change font color contrast",
+        "When you want to remove HTML landmark elements"
+      ],
+      "correct_index": 0,
+      "explanation": "CSS Grid is two-dimensional (rows and columns together), while Flexbox is one-dimensional (a single row or column)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "In Flexbox, which property aligns items along the main axis?",
+      "options": [
+        "align-items",
+        "justify-content",
+        "grid-template-areas",
+        "box-sizing"
+      ],
+      "correct_index": 1,
+      "explanation": "justify-content controls main-axis alignment, while align-items controls the perpendicular cross axis."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In CSS Grid, the ____ unit distributes remaining free space proportionally across columns or rows.",
+      "answers": [
+        "fr",
+        "fr unit"
+      ],
+      "explanation": "The fr (fraction) unit divides leftover container space proportionally, such as 1fr 2fr."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why does the intrinsic responsive grid pattern use min(100%, 16rem) inside minmax()?",
+      "options": [
+        "To force the grid to stay at four columns forever",
+        "To disable the gap property on desktop",
+        "To prevent horizontal overflow on very narrow screens under 256px",
+        "To switch CSS Grid into Flexbox mode"
+      ],
+      "correct_index": 2,
+      "explanation": "Using min(100%, 16rem) ensures the minimum column width never exceeds the container width on narrow screens."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which three properties are combined inside the Flexbox flex shorthand?",
+      "options": [
+        "flex-direction, flex-wrap, and gap",
+        "justify-content, align-items, and align-self",
+        "grid-template-columns, row-gap, and column-gap",
+        "flex-grow, flex-shrink, and flex-basis"
+      ],
+      "correct_index": 3,
+      "explanation": "The flex shorthand sets flex-grow, flex-shrink, and flex-basis on an individual flex item."
+    }
+  ]
+}

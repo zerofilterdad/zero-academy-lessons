@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CS-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "How many active copyright strikes within 90 days put a YouTube channel at risk of termination?",
+      "options": [
+        "1 strike",
+        "2 strikes",
+        "3 strikes",
+        "5 strikes"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube channels with 3 active copyright strikes within 90 days are subject to termination."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How long does a YouTube Content ID claimant have to respond after you submit a dispute?",
+      "options": [
+        "7 days",
+        "14 days",
+        "30 days",
+        "90 days"
+      ],
+      "correct_index": 2,
+      "explanation": "A Content ID claimant has 30 days to respond to a dispute (and 7 days to respond to an appeal)."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Does deleting a video after receiving a YouTube copyright strike remove the strike?",
+      "options": [
+        "No, except during the 7-day window of a scheduled removal",
+        "Yes, immediately",
+        "Yes, after 7 days",
+        "Yes, if the video had fewer than 1,000 views"
+      ],
+      "correct_index": 0,
+      "explanation": "Deleting a struck video does not remove a copyright strike unless it is deleted during a 7-day scheduled-removal window."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "For a YouTube copyright strike to expire after 90 days, you must have fewer than 3 strikes and complete ____.",
+      "answers": [
+        "Copyright School",
+        "copyright school"
+      ],
+      "explanation": "YouTube requires creators to complete Copyright School (4 questions, completed once) for a strike to expire after 90 days."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which statement about music on Twitch is accurate?",
+      "options": [
+        "A paid music streaming subscription lets you play any song on stream",
+        "Soundtrack by Twitch is still the official built-in music player",
+        "Buying a CD grants broadcast rights on Twitch",
+        "A personal subscription or CD typically does not grant stream rights, and Soundtrack by Twitch closed in July 2023"
+      ],
+      "correct_index": 3,
+      "explanation": "Personal music subscriptions and CDs cover private listening, not public streaming on Twitch, and Soundtrack by Twitch shut down in July 2023."
+    }
+  ]
+}

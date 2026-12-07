@@ -1,0 +1,67 @@
+{
+  "lesson_id": "ED-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the maximum free export resolution and frame rate in DaVinci Resolve 21?",
+      "options": [
+        "1080p at 30 fps",
+        "UHD 3840x2160 at 60 fps",
+        "8K at 60 fps",
+        "4K at 120 fps"
+      ],
+      "correct_index": 1,
+      "explanation": "DaVinci Resolve free caps exports at UHD 3840x2160 and 60 fps with no watermark."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which of these editors is Mac-only?",
+      "options": [
+        "DaVinci Resolve",
+        "Shotcut",
+        "Final Cut Pro",
+        "Adobe Premiere Pro"
+      ],
+      "correct_index": 2,
+      "explanation": "Final Cut Pro runs only on Mac."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which editor is subscription-only with no one-time purchase option?",
+      "options": [
+        "Adobe Premiere Pro",
+        "DaVinci Resolve Studio",
+        "Shotcut",
+        "Kdenlive"
+      ],
+      "correct_index": 0,
+      "explanation": "Premiere Pro is subscription-only, whereas Resolve Studio is a one-time purchase and Shotcut and Kdenlive are free open-source tools."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Under CapCut's US Terms of Service (updated 15 April 2026), who owns your uploaded content?",
+      "options": [
+        "TikTok USDS Joint Venture LLC takes full ownership",
+        "Your content enters the public domain",
+        "CapCut owns the video and you keep only the audio",
+        "You keep ownership, but grant a broad perpetual, worldwide, sublicensable license"
+      ],
+      "correct_index": 3,
+      "explanation": "The US terms state you keep ownership of your content while granting a broad perpetual, worldwide, sublicensable, royalty-free license."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Two free, open-source video editors with no watermark mentioned in this lesson are ____ and Kdenlive.",
+      "answers": [
+        "Shotcut",
+        "shotcut"
+      ],
+      "explanation": "Shotcut and Kdenlive are both free, open-source editors that run on Windows, Mac, and Linux."
+    }
+  ]
+}

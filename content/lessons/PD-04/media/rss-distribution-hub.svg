@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Podcast RSS Distribution Architecture ($0)</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Upload once to a free host, then route RSS to directories without duplicating YouTube video</text>
+
+  <!-- Host Box -->
+  <rect x="40" y="128" width="210" height="190" rx="12" fill="#172435" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="58" y="160" fill="#8bdfbd" font-size="17" font-weight="700">Spotify for Creators</text>
+  <text x="58" y="186" fill="#edf3fc" font-size="16">$0 Unlimited Hosting</text>
+  <text x="58" y="216" fill="#a5b5ca" font-size="16">Upload MP4 (video)</text>
+  <text x="58" y="240" fill="#a5b5ca" font-size="16">or MP3 / M4A / WAV</text>
+  <text x="58" y="274" fill="#e6c78a" font-size="16">Generates public</text>
+  <text x="58" y="298" fill="#e6c78a" font-size="16">RSS 2.0 XML Feed</text>
+
+  <!-- RSS Hub -->
+  <rect x="300" y="148" width="185" height="150" rx="12" fill="#142234" stroke="#39baff" stroke-width="2.5"/>
+  <text x="318" y="180" fill="#39baff" font-size="17" font-weight="700">RSS 2.0 XML</text>
+  <text x="318" y="208" fill="#edf3fc" font-size="16">&lt;itunes:image&gt;</text>
+  <text x="318" y="232" fill="#edf3fc" font-size="16">&lt;itunes:email&gt;</text>
+  <text x="318" y="256" fill="#edf3fc" font-size="16">&lt;enclosure&gt; audio</text>
+  <text x="318" y="280" fill="#edf3fc" font-size="16">Permanent &lt;guid&gt;</text>
+
+  <!-- Arrow Host to RSS -->
+  <line x1="250" y1="223" x2="295" y2="223" stroke="#8bdfbd" stroke-width="2.5"/>
+  <polygon points="300,223 290,217 290,229" fill="#8bdfbd"/>
+
+  <!-- Destination 1: Apple -->
+  <rect x="535" y="96" width="225" height="76" rx="10" fill="#172435" stroke="#70e6ff" stroke-width="2"/>
+  <text x="553" y="124" fill="#70e6ff" font-size="17" font-weight="700">Apple Podcasts</text>
+  <text x="553" y="148" fill="#edf3fc" font-size="16">Audio RSS + 1400-3000px</text>
+  <text x="553" y="166" fill="#a5b5ca" font-size="16">RGB art (no transparency)</text>
+
+  <!-- Destination 2: Other Apps -->
+  <rect x="535" y="188" width="225" height="72" rx="10" fill="#172435" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="553" y="216" fill="#8bdfbd" font-size="17" font-weight="700">Podcast Apps</text>
+  <text x="553" y="242" fill="#a5b5ca" font-size="16">Pocket Casts, Overcast, etc.</text>
+
+  <!-- Destination 3: YouTube -->
+  <rect x="535" y="276" width="225" height="92" rx="10" fill="#172435" stroke="#e6c78a" stroke-width="2"/>
+  <text x="553" y="304" fill="#e6c78a" font-size="17" font-weight="700">YouTube Podcasts</text>
+  <text x="553" y="328" fill="#edf3fc" font-size="16">Audio-only: RSS ingest</text>
+  <text x="553" y="352" fill="#ff8a8a" font-size="16">Video: upload MP4 directly</text>
+
+  <!-- Arrows RSS to Destinations -->
+  <line x1="485" y1="185" x2="530" y2="138" stroke="#70e6ff" stroke-width="2.5"/>
+  <polygon points="535,133 524,136 532,144" fill="#70e6ff"/>
+
+  <line x1="485" y1="223" x2="530" y2="223" stroke="#8bdfbd" stroke-width="2.5"/>
+  <polygon points="535,223 525,217 525,229" fill="#8bdfbd"/>
+
+  <line x1="485" y1="265" x2="530" y2="310" stroke="#e6c78a" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <polygon points="535,315 532,304 524,312" fill="#e6c78a"/>
+
+  <!-- Footer -->
+  <rect x="40" y="390" width="720" height="40" rx="8" fill="#172435" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="58" y="416" fill="#edf3fc" font-size="16">Warning: Never connect YouTube RSS to a playlist where you already upload full MP4 videos.</text>
+</svg>

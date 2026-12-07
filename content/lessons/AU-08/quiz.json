@@ -1,0 +1,68 @@
+{
+  "lesson_id": "AU-08",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why must you NEVER use a 3-prong-to-2-prong AC 'cheater plug' to fix a 60 Hz or 50 Hz ground loop hum?",
+      "options": [
+        "It lowers your sample rate to 44.1 kHz",
+        "Defeating AC electrical safety grounding creates a serious shock hazard",
+        "It turns on +48V phantom power automatically",
+        "It adds 150 ms of video latency"
+      ],
+      "correct_index": 1,
+      "explanation": "Never defeat AC safety earth grounding. Use the same power strip where safe, balanced XLR/TRS cables, or an inline audio ground-loop isolator."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "If you rotate a dynamic microphone 90 degrees and the buzz changes volume or disappears, what is the likely cause?",
+      "options": [
+        "Sample rate mismatch between Windows and OBS",
+        "Electromagnetic interference (EMI/RFI) from a nearby magnetic field",
+        "Variable Frame Rate recording",
+        "A limiter ceiling set to -1.0 dB"
+      ],
+      "correct_index": 1,
+      "explanation": "According to Shure's diagnostic test, if rotating a dynamic mic 90 degrees changes the hum, its voice coil is picking up an external magnetic field (EMI/RFI)."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To help prevent progressive audio-video sync drift, lock Windows Sound Settings, your interface driver, and OBS Studio to the same sample rate of ____ kHz.",
+      "answers": [
+        "48",
+        "48 kHz",
+        "48kHz"
+      ],
+      "explanation": "Locking every device and OBS to 48 kHz prevents sample-rate mismatch drift in video workflows."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "If your microphone audio arrives slightly BEFORE your hands meet on camera in an OBS recording, how should you adjust Sync Offset (ms) in Advanced Audio Properties?",
+      "options": [
+        "Enter a positive millisecond value to delay the audio",
+        "Enter a negative millisecond value to advance the audio",
+        "Turn off the Limiter filter",
+        "Only adjust your headphone monitoring volume"
+      ],
+      "correct_index": 0,
+      "explanation": "A positive Sync Offset (ms) value delays the fast microphone audio so it lines up with slower camera or capture-card video."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you verify OBS Sync Offset by playing back a recorded clap test instead of listening to local Audio Monitoring?",
+      "options": [
+        "Audio Monitoring mutes all microphones",
+        "OBS Sync Offset affects recordings and streams, not local Audio Monitoring",
+        "Sync Offset only works on MP3 files",
+        "Local Audio Monitoring only runs at 60 Hz"
+      ],
+      "correct_index": 1,
+      "explanation": "OBS Sync Offset applies to your recording and stream output, not to local Audio Monitoring."
+    }
+  ]
+}

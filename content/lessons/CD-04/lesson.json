@@ -1,0 +1,131 @@
+{
+  "id": "CD-04",
+  "course_id": "CD",
+  "title": "Polish your camera in OBS",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer or Mac",
+  "software": [
+    "OBS Studio (free)",
+    "Optional: NVIDIA Broadcast (free, requires NVIDIA RTX 2060 or better)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. OBS filters are built in. NVIDIA Broadcast is free if you already own a supported RTX GPU."
+  },
+  "prerequisites": [
+    "CD-03"
+  ],
+  "objectives": [
+    "Adjust webcam exposure and color gently with OBS Studio's Color Correction filter.",
+    "Configure OBS Studio's Chroma Key filter starting from its documented default values.",
+    "Load a .cube or .png lookup table with the Apply LUT filter and control its strength with Amount.",
+    "Check whether your PC meets the hardware requirements for NVIDIA Broadcast or if a green screen is better."
+  ],
+  "glossary": [
+    {
+      "term": "Effect Filters",
+      "meaning": "The section in OBS Studio's source Filters menu where visual filters like Color Correction, Chroma Key, and Apply LUT live."
+    },
+    {
+      "term": "Chroma Key",
+      "meaning": "An OBS filter that removes a solid background color such as green or blue so your game or scene shows behind you."
+    },
+    {
+      "term": "Spill Reduction",
+      "meaning": "The Chroma Key slider that removes green color tint reflecting onto your hair or shoulders."
+    },
+    {
+      "term": "LUT (Lookup Table)",
+      "meaning": "A small .cube or .png color file that shifts a camera's colors and contrast into a consistent look."
+    },
+    {
+      "term": "NVIDIA Broadcast",
+      "meaning": "NVIDIA's free app for RTX GPUs that offers AI background blur, replacement, removal, and Eye Contact."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using heavy OBS filters to rescue a dark or unevenly lit room.",
+      "remedy": "Fix your physical lighting first. Filters polish a good image; they cannot create detail that the camera never captured."
+    },
+    {
+      "problem": "Cranking Chroma Key Similarity too high.",
+      "remedy": "Lower Similarity until your face and clothes stop turning transparent, then raise it just enough to hide the background."
+    },
+    {
+      "problem": "Leaving Apply LUT Amount at 1.0 with an aggressive film LUT.",
+      "remedy": "Lower the Amount slider (between 0.0 and 1.0) until skin tones still look natural."
+    },
+    {
+      "problem": "Wearing green clothing in front of a green screen.",
+      "remedy": "Wear a color that contrasts with your backdrop, or switch to a blue backdrop if you want to wear green."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A green halo or glow appears around your hair when using Chroma Key.",
+      "check": "Check your Key Color Spill Reduction slider and how close you are sitting to the green screen.",
+      "recovery": "Raise Key Color Spill Reduction from the default 100 in small steps, and sit slightly farther forward from the screen if space allows."
+    },
+    {
+      "symptom": "Parts of your shirt or face turn semi-transparent in Chroma Key.",
+      "check": "Check whether Similarity is set too high or your clothing matches the key color.",
+      "recovery": "Lower Similarity below 400 until your edges look solid, then fine-tune Smoothness."
+    },
+    {
+      "symptom": "Your Apply LUT filter looks washed out or oversaturated.",
+      "check": "Check the Amount slider and whether your webcam exposure is already clipped.",
+      "recovery": "Turn the LUT off briefly, balance exposure in Color Correction first, then turn Apply LUT back on and lower Amount."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Knowledge Base: Filters Guide",
+      "url": "https://obsproject.com/kb/filters-guide"
+    },
+    {
+      "title": "OBS Knowledge Base: Chroma Key Filter",
+      "url": "https://obsproject.com/kb/chroma-key-filter"
+    },
+    {
+      "title": "OBS Knowledge Base: Apply LUT Filter",
+      "url": "https://obsproject.com/kb/apply-lut-filter"
+    },
+    {
+      "title": "NVIDIA Broadcast App Requirements",
+      "url": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "OBS filter names, Chroma Key defaults, Apply LUT settings, and NVIDIA Broadcast GPU requirements are based on official OBS Knowledge Base and NVIDIA pages checked December 2026; green screen lighting tips are general practice and OBS menu layout may shift slightly across versions.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build a subtle LUT in the lab and test it in OBS",
+      "checklist": [
+        "Opened the LUT lab below and created a gentle look with natural skin tones",
+        "Exported the .cube file from the lab",
+        "Right-clicked your Video Capture Device in OBS Studio and opened Filters",
+        "Added Color Correction for minor brightness and contrast touch-ups",
+        "Added Apply LUT under Effect Filters, loaded your .cube file, and tuned Amount below 1.0"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/obs-filter-chain.svg"
+    },
+    {
+      "type": "image",
+      "src": "media/chroma-key-tuning.svg"
+    }
+  ],
+  "lab": {
+    "type": "lut",
+    "intro": "Make a gentle look for your webcam and export it for OBS's Apply LUT filter."
+  },
+  "next_lesson": "CD-05"
+}

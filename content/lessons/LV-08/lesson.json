@@ -1,0 +1,108 @@
+{
+  "id": "LV-08",
+  "course_id": "LV",
+  "title": "Separate attention science from folklore and stay ethical",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Any plain text editor for rewriting clickbait titles (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Understanding real research and platform ethics costs nothing."
+  },
+  "prerequisites": [
+    "LV-07"
+  ],
+  "objectives": [
+    "Distinguish well-supported psychology findings from creator folklore and debunked myths.",
+    "Explain why the 8-second goldfish attention span and the Zeigarnik memory boost should not be taught as fact.",
+    "Apply curiosity gaps, peak-end thinking, and healthy parasocial boundaries responsibly.",
+    "Follow YouTube's malicious clickbait policy and avoid manipulative tactics such as gift baiting."
+  ],
+  "glossary": [
+    {
+      "term": "Information gap",
+      "meaning": "George Loewenstein's 1994 model of curiosity as a feeling of deprivation when you notice a gap between what you know and what you want to know."
+    },
+    {
+      "term": "Peak-end rule",
+      "meaning": "The finding by Kahneman and colleagues (1993) that people judge an experience mostly by its strongest moment and its ending, rather than its total length."
+    },
+    {
+      "term": "Parasocial interaction",
+      "meaning": "A one-sided sense of familiarity or face-to-face relationship a viewer feels with a media performer, described by Horton and Wohl in 1956."
+    },
+    {
+      "term": "Malicious clickbait",
+      "meaning": "YouTube's term for titles, thumbnails, or descriptions designed to mislead viewers by promising something the video does not deliver."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Repeating the '8-second goldfish attention span' myth to justify frantic, exhausting editing.",
+      "remedy": "Remember that attention depends on the task and interest, not a fixed 8-second clock."
+    },
+    {
+      "problem": "Opening curiosity gaps in titles and hooks without ever closing them.",
+      "remedy": "Pay off every promise honestly so you keep viewer trust and avoid YouTube's deceptive-metadata penalties."
+    },
+    {
+      "problem": "Pressuring viewers to buy gifts or pretending to be a private close friend to earn money.",
+      "remedy": "Keep clear boundaries, use virtual Channel Points for playful predictions, and never pressure viewers to spend real money."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You are unsure if your video title crosses the line into malicious clickbait.",
+      "check": "Compare the promise in your title and thumbnail against what actually appears in the video.",
+      "recovery": "Rewrite the title so it creates genuine curiosity while delivering the exact payoff shown in your footage."
+    },
+    {
+      "symptom": "A viewer treats you like a personal best friend and expects private emotional support.",
+      "check": "Review how you talk about personal details, DMs, and channel boundaries.",
+      "recovery": "Stay warm in public chat, keep private location and personal details off stream, and politely explain that you do not do private DMs for emotional support."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Spam, Deceptive Practices and Scams",
+      "url": "https://support.google.com/youtube/answer/2801973"
+    },
+    {
+      "title": "Golman & Loewenstein: Information Gaps (CMU)",
+      "url": "https://www.cmu.edu/dietrich/sds/docs/golman/Information%20Gaps--Golman%20and%20Loewenstein.pdf"
+    },
+    {
+      "title": "Ghibellini & Meier (2025): Zeigarnik vs Ovsiankina Meta-Analysis (RePEc)",
+      "url": "https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html"
+    },
+    {
+      "title": "Fredrickson & Kahneman (1993): Duration Neglect and Peak-End Rule",
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/fredr-kahneman-jpsp1993.pdf"
+    },
+    {
+      "title": "Fast Company: The 8-Second Attention Span Myth",
+      "url": "https://www.fastcompany.com/91023619/8-second-attention-span-is-bs-this-is-why"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on peer-reviewed psychology literature, academic summaries, and YouTube Help as of December 2026. Unverified secondary effect sizes from the 2025 meta-analysis and unretrieved TikTok LIVE Monetization Guidelines text are excluded; check TikTok's current official guidelines before running LIVE monetization.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Audit claims and rewrite clickbait honestly",
+      "checklist": [
+        "Sort the 8 claims in the Try it exercise into Solid, Mixed/Lab-Only, or Myth/Folklore",
+        "Rewrite 5 exaggerated clickbait titles into curious-but-honest titles",
+        "Check each rewritten title against what a real video could honestly deliver",
+        "Write down 3 personal boundary rules you will keep on stream (such as no sharing your city or private DMs)",
+        "Review YouTube's Spam, deceptive practices and scams help page before publishing your next upload"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

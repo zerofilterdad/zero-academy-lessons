@@ -1,0 +1,68 @@
+{
+  "lesson_id": "AN-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which appearance counts as a YouTube Impression?",
+      "options": [
+        "A video link embedded on a personal blog",
+        "A thumbnail shown on YouTube for 0.5 seconds while scrolling fast",
+        "A thumbnail shown on YouTube for more than 1 second with at least 50% visible",
+        "A video card clicked inside another video"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube counts an impression only when the thumbnail is shown on YouTube for more than 1 second and at least 50% of it is visible on screen."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why does CTR often drop after a video's first day?",
+      "options": [
+        "YouTube widens impressions to colder, broader audiences beyond core subscribers",
+        "YouTube stops counting clicks from mobile viewers",
+        "The thumbnail quality gets compressed after 24 hours",
+        "Returning viewers are removed from CTR calculations"
+      ],
+      "correct_index": 0,
+      "explanation": "Early impressions go mostly to loyal viewers who click at high rates. As YouTube tests the video with wider Home and Suggested audiences, impressions rise and CTR naturally drops."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To count as an impression, at least ____% of the thumbnail must be visible on screen for more than 1 second.",
+      "answers": [
+        "50",
+        "50%",
+        "50 percent"
+      ],
+      "explanation": "YouTube's counting rule requires more than 1 second on screen and at least 50% thumbnail visibility."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "A 20-minute video has 40% APV, and a 4-minute video has 65% APV. Which video held viewers for more total minutes per view?",
+      "options": [
+        "The 4-minute video, because 65% is higher than 40%",
+        "Both videos held viewers for the exact same time",
+        "Neither can be compared because APV is unrelated to time",
+        "The 20-minute video, because 40% of 20 minutes is 8:00 AVD vs 2:36 AVD"
+      ],
+      "correct_index": 3,
+      "explanation": "Always read AVD and APV together. 40% of 20 minutes equals 8:00 AVD, which is much longer than 65% of 4 minutes (2:36 AVD)."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "How should you judge whether your video's CTR is healthy?",
+      "options": [
+        "Check if it beats a universal 10% rule",
+        "Compare it to your own channel baseline for the same traffic source once impressions are high enough",
+        "Check it as soon as the video reaches 50 impressions",
+        "Compare your Home CTR directly against your Search CTR"
+      ],
+      "correct_index": 1,
+      "explanation": "There is no universal good CTR. Compare against your own channel history for similar traffic sources, and avoid trusting CTR on fewer than 500 impressions."
+    }
+  ]
+}

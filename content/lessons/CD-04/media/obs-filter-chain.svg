@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">OBS Camera Polish Workflow</text>
+  <text x="400" y="72" fill="#a5b5ca" font-size="16" text-anchor="middle">Fix lighting first, then apply gentle Effect Filters to your Video Capture Device</text>
+
+  <!-- Box 1: Room Lighting -->
+  <rect x="35" y="135" width="160" height="170" rx="12" fill="#2d2922" stroke="#e6c78a" stroke-width="2.5"/>
+  <text x="115" y="170" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">1. Real Light</text>
+  <text x="115" y="206" fill="#edf3fc" font-size="16" text-anchor="middle">Soft key light,</text>
+  <text x="115" y="230" fill="#edf3fc" font-size="16" text-anchor="middle">one Kelvin,</text>
+  <text x="115" y="254" fill="#edf3fc" font-size="16" text-anchor="middle">locked camera.</text>
+  <text x="115" y="286" fill="#e6c78a" font-size="16" font-weight="600" text-anchor="middle">Do this first!</text>
+
+  <!-- Arrow 1 -->
+  <line x1="202" y1="220" x2="224" y2="220" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="224,212 236,220 224,228" fill="#70e6ff"/>
+
+  <!-- Box 2: Color Correction -->
+  <rect x="240" y="135" width="160" height="170" rx="12" fill="#182538" stroke="#39baff" stroke-width="2"/>
+  <text x="320" y="166" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">2. Color</text>
+  <text x="320" y="188" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">Correction</text>
+  <text x="320" y="220" fill="#edf3fc" font-size="16" text-anchor="middle">Small tweaks:</text>
+  <text x="320" y="244" fill="#a5b5ca" font-size="16" text-anchor="middle">Gamma, Contrast,</text>
+  <text x="320" y="268" fill="#a5b5ca" font-size="16" text-anchor="middle">Brightness, Sat.</text>
+
+  <!-- Arrow 2 -->
+  <line x1="406" y1="220" x2="428" y2="220" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="428,212 440,220 428,228" fill="#70e6ff"/>
+
+  <!-- Box 3: Chroma Key -->
+  <rect x="444" y="135" width="150" height="170" rx="12" fill="#14302b" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="519" y="166" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">3. Chroma Key</text>
+  <text x="519" y="190" fill="#a5b5ca" font-size="16" text-anchor="middle">(Optional)</text>
+  <text x="519" y="224" fill="#edf3fc" font-size="16" text-anchor="middle">Green screen</text>
+  <text x="519" y="248" fill="#edf3fc" font-size="16" text-anchor="middle">removal &amp;</text>
+  <text x="519" y="272" fill="#edf3fc" font-size="16" text-anchor="middle">spill cleanup.</text>
+
+  <!-- Arrow 3 -->
+  <line x1="600" y1="220" x2="622" y2="220" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="622,212 634,220 622,228" fill="#70e6ff"/>
+
+  <!-- Box 4: Apply LUT -->
+  <rect x="638" y="135" width="132" height="170" rx="12" fill="#182538" stroke="#70e6ff" stroke-width="2"/>
+  <text x="704" y="170" fill="#70e6ff" font-size="18" font-weight="700" text-anchor="middle">4. Apply LUT</text>
+  <text x="704" y="206" fill="#edf3fc" font-size="16" text-anchor="middle">.cube / .png</text>
+  <text x="704" y="234" fill="#a5b5ca" font-size="16" text-anchor="middle">Amount:</text>
+  <text x="704" y="258" fill="#edf3fc" font-size="16" text-anchor="middle">0.0 to 1.0</text>
+  <text x="704" y="286" fill="#8bdfbd" font-size="16" text-anchor="middle">Keep subtle</text>
+
+  <!-- Footer bar -->
+  <rect x="35" y="344" width="735" height="68" rx="10" fill="#182538" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="402" y="372" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Path in OBS: Right-click Video Capture Device &gt; Filters &gt; + under Effect Filters</text>
+  <text x="402" y="398" fill="#a5b5ca" font-size="16" text-anchor="middle">No green screen? NVIDIA Broadcast AI blur/removal requires RTX 2060 or better (8 GB RAM).</text>
+</svg>

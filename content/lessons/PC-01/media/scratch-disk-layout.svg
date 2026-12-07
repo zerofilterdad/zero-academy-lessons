@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Creator Storage Layout: Workspace vs. Cache vs. Backup</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Keep temporary cache fast and separate from real backups</text>
+
+  <!-- Box 1: Active NVMe -->
+  <rect x="36" y="105" width="224" height="240" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="148" y="138" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">1. Internal NVMe</text>
+  <text x="148" y="162" fill="#a5b5ca" font-size="16" text-anchor="middle">Fast Active Work</text>
+  <line x1="56" y1="178" x2="240" y2="178" stroke="#283c54" stroke-width="1.5"/>
+  <text x="56" y="208" fill="#edf3fc" font-size="16">- Windows &amp; apps</text>
+  <text x="56" y="236" fill="#edf3fc" font-size="16">- Active raw clips</text>
+  <text x="56" y="264" fill="#edf3fc" font-size="16">- Project files</text>
+  <text x="56" y="302" fill="#8bdfbd" font-size="16">Keep 15-20% free</text>
+  <text x="56" y="326" fill="#a5b5ca" font-size="16">(2nd NVMe helps 4K)</text>
+
+  <!-- Box 2: Scratch / Cache -->
+  <rect x="288" y="105" width="224" height="240" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="138" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">2. Scratch / Cache</text>
+  <text x="400" y="162" fill="#a5b5ca" font-size="16" text-anchor="middle">Temporary Only</text>
+  <line x1="308" y1="178" x2="492" y2="178" stroke="#283c54" stroke-width="1.5"/>
+  <text x="308" y="208" fill="#edf3fc" font-size="16">- Render cache</text>
+  <text x="308" y="236" fill="#edf3fc" font-size="16">- Proxy files</text>
+  <text x="308" y="264" fill="#edf3fc" font-size="16">- Constant rewrites</text>
+  <text x="308" y="302" fill="#ff8a8a" font-size="16">NEVER a backup</text>
+  <text x="308" y="326" fill="#ff8a8a" font-size="16">Skip cloud sync</text>
+
+  <!-- Box 3: Backup -->
+  <rect x="540" y="105" width="224" height="240" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="652" y="138" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">3. Real Backups</text>
+  <text x="652" y="162" fill="#a5b5ca" font-size="16" text-anchor="middle">Safe Long-Term</text>
+  <line x1="560" y1="178" x2="744" y2="178" stroke="#283c54" stroke-width="1.5"/>
+  <text x="560" y="208" fill="#edf3fc" font-size="16">- External USB HDD</text>
+  <text x="560" y="236" fill="#edf3fc" font-size="16">- Offsite cloud copy</text>
+  <text x="560" y="264" fill="#edf3fc" font-size="16">- Projects &amp; exports</text>
+  <text x="560" y="302" fill="#70e6ff" font-size="16">Back up OBS scenes</text>
+  <text x="560" y="326" fill="#a5b5ca" font-size="16">Test restores</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="36" y="370" width="728" height="48" rx="8" fill="#1b2a3e"/>
+  <text x="400" y="400" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Rule: Edit on fast NVMe, delete old cache after export, and back up originals separately.</text>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PY-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "Which built-in Python function returns the number of items in a list?",
+      "answers": [
+        "len",
+        "len()"
+      ],
+      "explanation": "Python uses len(items) instead of JavaScript's items.length."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does scores.sort() return in Python?",
+      "options": [
+        "A new sorted copy of scores",
+        "The highest number in scores",
+        "None (it sorts scores in place)",
+        "True if the list was already sorted"
+      ],
+      "correct_index": 2,
+      "explanation": "list.sort() modifies the list in place and returns None; use sorted(scores) to get a new sorted list."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "If nums = [10, 20, 30, 40], what does nums[-1] return?",
+      "options": [
+        "40",
+        "10",
+        "IndexError",
+        "None"
+      ],
+      "correct_index": 0,
+      "explanation": "Negative index -1 accesses the last item in a Python list."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does [2][:3] evaluate to in Python?",
+      "options": [
+        "IndexError",
+        "[2]",
+        "[2, None, None]",
+        "[]"
+      ],
+      "correct_index": 1,
+      "explanation": "List slicing safely stops at the end of the list without raising an error, so [2][:3] returns [2]."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you check if not lengths: before calling max(lengths)?",
+      "options": [
+        "max() only accepts strings",
+        "max() sorts the list in place",
+        "max([]) returns 0 instead of None",
+        "max([]) raises a ValueError on an empty list"
+      ],
+      "correct_index": 3,
+      "explanation": "Calling max() on an empty list raises a ValueError, so checking if not lengths: lets you return None safely."
+    }
+  ]
+}

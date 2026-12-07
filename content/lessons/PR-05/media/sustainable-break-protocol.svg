@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">4-Step Sustainable Break Protocol</text>
+  <text x="40" y="76" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Rest with a clear plan instead of crashing from exhaustion</text>
+
+  <rect x="40" y="106" width="168" height="175" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="56" y="138" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">1. Set Window</text>
+  <text x="56" y="172" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Pick 1-2 weeks</text>
+  <text x="56" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">with clear</text>
+  <text x="56" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">return date.</text>
+
+  <rect x="224" y="106" width="168" height="175" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="240" y="138" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">2. Short Note</text>
+  <text x="240" y="172" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Post 2 lines</text>
+  <text x="240" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">for viewers.</text>
+  <text x="240" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">No long guilt.</text>
+
+  <rect x="408" y="106" width="168" height="175" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="424" y="138" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">3. Mute Alerts</text>
+  <text x="424" y="172" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Silence Studio</text>
+  <text x="424" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">analytics and</text>
+  <text x="424" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">comments.</text>
+
+  <rect x="592" y="106" width="168" height="175" rx="10" fill="#13262d" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="608" y="138" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">4. Fun Return</text>
+  <text x="608" y="172" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Come back with</text>
+  <text x="608" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">a topic you</text>
+  <text x="608" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">genuinely like.</text>
+
+  <rect x="40" y="308" width="720" height="114" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="64" y="340" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Everyday Non-Clinical Boundaries</text>
+  <text x="64" y="370" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">- Track input metrics you control, not hourly view swings</text>
+  <text x="64" y="398" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">- 15-min daily comment window + keep one hobby 100% off camera</text>
+</svg>

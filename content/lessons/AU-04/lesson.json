@@ -1,0 +1,114 @@
+{
+  "id": "AU-04",
+  "course_id": "AU",
+  "title": "Smooth your voice with compression and a limiter",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)",
+    "Audacity (free)",
+    "DaVinci Resolve Free (Fairlight)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free built-in Compressor and Limiter filters only."
+  },
+  "prerequisites": [
+    "AU-03"
+  ],
+  "objectives": [
+    "Explain what Threshold, Ratio, Attack, Release, and Make-Up Gain do on a compressor.",
+    "Dial in beginner-friendly vocal compression settings without crushing natural energy.",
+    "Place a brick-wall limiter last in your chain with safe headroom below 0 dBFS.",
+    "Order your six live voice filters from noise cleanup through final limiting."
+  ],
+  "glossary": [
+    {
+      "term": "Compressor",
+      "meaning": "An automatic volume control that turns down sudden loud spikes so quiet and loud speech stay closer together."
+    },
+    {
+      "term": "Threshold",
+      "meaning": "The volume level (in dB) where a compressor or limiter starts turning the signal down."
+    },
+    {
+      "term": "Ratio",
+      "meaning": "How strongly a compressor turns down volume above the threshold, such as 3:1 (3 dB over becomes 1 dB over)."
+    },
+    {
+      "term": "Attack and Release",
+      "meaning": "How fast a compressor reacts when audio crosses the threshold (Attack) and how fast it lets go (Release)."
+    },
+    {
+      "term": "Make-up gain",
+      "meaning": "Output volume boost after compression that brings your smoothed average voice back up."
+    },
+    {
+      "term": "Limiter",
+      "meaning": "A brick-wall safety ceiling placed last in the chain so audio never crosses your maximum level and clips at 0 dBFS."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Putting the Limiter at the top of the filter list instead of the bottom.",
+      "remedy": "Always place the Limiter last so EQ boosts or compressor make-up gain cannot push your audio past 0 dBFS."
+    },
+    {
+      "problem": "Setting the Limiter ceiling to 0.0 dB.",
+      "remedy": "Leave headroom at -1.0 to -2.0 dB (or -2 to -6 dB in live OBS safety chains) to protect against inter-sample peaks and AAC/MP3/Opus encoding."
+    },
+    {
+      "problem": "Using an extreme ratio like 10:1 and cranking make-up gain.",
+      "remedy": "Start gently around 3:1 so loud peaks are controlled without pulling up loud room noise between words."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Room hiss gets much louder every time I pause between sentences.",
+      "check": "Check your compressor make-up gain and verify whether Noise Suppression is placed before the Compressor.",
+      "recovery": "Put Noise Suppression and your Gate/Expander before the Compressor, and lower Make-Up Gain slightly."
+    },
+    {
+      "symptom": "My loud laughs still clip red in OBS even though I added a Compressor.",
+      "check": "Check whether a Limiter is placed after the Compressor at the very bottom of the filter list.",
+      "recovery": "Add a Limiter as the final filter with a ceiling between -1.0 dB and -2.0 dB (or -2 to -6 dB for live safety)."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Studio Knowledge Base: Compressor Filter",
+      "url": "https://obsproject.com/kb/compressor-filter"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Limiter Filter",
+      "url": "https://obsproject.com/kb/limiter-filter"
+    },
+    {
+      "title": "Audacity Official Support",
+      "url": "https://support.audacityteam.org/"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Fairlight Training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from OBS Studio, Audacity, and Blackmagic Design documentation plus widely used vocal compression and signal-chain guidelines. Exact threshold values depend on your speaking volume and preamp gain.",
+  "tasks": [
+    {
+      "id": "compress-and-limit",
+      "title": "Set up a full six-step voice filter chain",
+      "checklist": [
+        "Ordered my filters as Noise Suppression, Gate/Expander, EQ, optional De-Esser, Compressor, and Limiter last",
+        "Set Compressor starting values near -18 to -20 dB threshold, 3:1 ratio, 2 to 6 ms attack, and 60 to 120 ms release",
+        "Adjusted Output / Make-Up Gain so normal speech stays clear and steady",
+        "Placed a Limiter last with its ceiling between -1.0 and -2.0 dB (or -2 to -6 dB for live OBS safety)",
+        "Tested a quiet whisper and a loud laugh and confirmed zero clipping at 0 dBFS"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-05"
+}

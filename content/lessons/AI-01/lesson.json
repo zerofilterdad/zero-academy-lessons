@@ -1,0 +1,126 @@
+{
+  "id": "AI-01",
+  "course_id": "AI",
+  "title": "Prompting basics: write clear work orders",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer or phone with a web browser",
+  "software": [
+    "Any free AI chat tool (ChatGPT, Claude, or Gemini)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Every step works in the free tier of major AI chatbots."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Explain why a clear prompt works like a work order for a new assistant.",
+    "Include role, context, task, constraints, format, examples, and success criteria in a prompt.",
+    "Write prompts that are specific about what you want and concise in wording.",
+    "Test a prompt against a written checklist instead of guessing whether the result is good."
+  ],
+  "glossary": [
+    {
+      "term": "Prompt",
+      "meaning": "The instructions, context, and examples you give an AI model to get a result."
+    },
+    {
+      "term": "Role prompting",
+      "meaning": "Telling the AI what job or perspective to adopt, such as a YouTube packaging editor."
+    },
+    {
+      "term": "Success criteria",
+      "meaning": "A short, checkable list of rules that decide whether an AI answer is good enough."
+    },
+    {
+      "term": "Developer message",
+      "meaning": "High-priority instructions in an AI API that take precedence over normal user messages."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing a vague one-line request like 'give me a title' and hoping the AI reads your mind.",
+      "remedy": "Add your audience, goal, character limit, tone, and output format."
+    },
+    {
+      "problem": "Adding long filler sentences that repeat the same request without adding real detail.",
+      "remedy": "Make every sentence add a constraint, a reason, an example, or a format rule."
+    },
+    {
+      "problem": "Giving strict rules without explaining why they matter.",
+      "remedy": "State the reason behind a rule so the model can apply it cleanly to edge cases."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The AI gives a generic answer that could fit any channel.",
+      "check": "Look for missing role, audience, or context in your prompt.",
+      "recovery": "Add one sentence naming your audience and one sentence explaining the video topic."
+    },
+    {
+      "symptom": "The AI ignores your formatting request and writes a long paragraph.",
+      "check": "Check whether you named the exact format (numbered list, bullets, word count).",
+      "recovery": "Add a clear format line at the end and include one short example of the shape you want."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Anthropic: Prompt engineering overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+    },
+    {
+      "title": "Anthropic: Claude prompting best practices",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    },
+    {
+      "title": "OpenAI: Prompt engineering guide",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+    },
+    {
+      "title": "Google: Gemini prompting strategies",
+      "url": "https://aistudio.google.com/docs/prompting-strategies"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from Anthropic, OpenAI, and Google official prompting guides checked on 2026-12-06. Chat interfaces and model behaviors change over time, so test prompts in your chosen tool.",
+  "tasks": [
+    {
+      "id": "prompt-rebuild",
+      "title": "Rebuild a vague prompt into a clear work order",
+      "checklist": [
+        "Wrote a 5-item success checklist before running the prompt",
+        "Added a specific role and target audience",
+        "Included context and at least one reason behind a rule",
+        "Set clear constraints and an exact output format",
+        "Ran both the vague and rebuilt prompts and compared them against the checklist"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AI-02",
+  "lab": {
+    "type": "prompt",
+    "start": "write a youtube title",
+    "examples": [
+      {
+        "title": "YouTube title",
+        "bad": "Give me a title for my video.",
+        "good": "You are a YouTube packaging editor for gaming. Write 5 titles under 60 characters for my Valheim boss-fight video. Audience: casual co-op players. Honest, no all-caps. Format: numbered list, one-line reason each. Example style: <example>We Fought the Swamp Boss With Zero Armor</example>",
+        "why": "Names the role, exact count, length limit, audience, tone, format, and a style example."
+      },
+      {
+        "title": "TikTok caption",
+        "bad": "Write a TikTok caption.",
+        "good": "Write 3 TikTok captions under 150 characters for a clip where my character falls off a cliff. Audience 16-24. Include 1 question to drive comments and max 3 hashtags. Success = funny, under limit, question included.",
+        "why": "Sets character limits, audience, comment goal, hashtag cap, and checkable success criteria."
+      },
+      {
+        "title": "Thumbnail brief",
+        "bad": "Thumbnail ideas.",
+        "good": "Give 4 thumbnail concepts for my 'first 100 days' video. For each: focal object, facial expression, max 3-word text, background color. Must read clearly at phone size. Example of my style: <example>Shocked face left, glowing sword right, text 'DAY 1?'</example>",
+        "why": "Defines exact fields for every idea, a phone-size constraint, and a clear style example."
+      }
+    ]
+  }
+}

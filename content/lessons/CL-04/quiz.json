@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CL-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In OBS Studio's Apply LUT filter, what does setting Amount to 0.0 do?",
+      "options": [
+        "Applies the LUT at full strength",
+        "Turns the LUT completely off",
+        "Converts the .cube file into a 512x512 PNG",
+        "Deletes the LUT file from disk"
+      ],
+      "correct_index": 1,
+      "explanation": "In OBS Apply LUT, Amount ranges from 0.0 (off) to 1.0 (full strength, default 1.0)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Where do you load a creative look LUT in Adobe Premiere Pro?",
+      "options": [
+        "Lumetri Color > Creative > Look > Browse",
+        "Lumetri Color > Basic Correction > Input LUT",
+        "File > Export > Media",
+        "Audio Track Mixer"
+      ],
+      "correct_index": 0,
+      "explanation": "Basic Correction > Input LUT is for technical log conversion; Creative > Look is for creative looks."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which version of CapCut supports importing custom .cube LUT files?",
+      "options": [
+        "CapCut Online (web) only",
+        "Neither version supports .cube files",
+        "CapCut Desktop (not CapCut Online web)",
+        "Only if you rename a .png file to .cube"
+      ],
+      "correct_index": 2,
+      "explanation": "CapCut Desktop imports .cube and .3dl via Adjustment > LUT > Import; CapCut Online cannot import custom LUTs."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "In DaVinci Resolve (free), where do you open the folder to install external .cube LUTs?",
+      "options": [
+        "Deliver > Render Settings",
+        "Edit > Inspector > Audio",
+        "Media Pool > New Bin",
+        "Project Settings > Color Management > Open LUT Folder"
+      ],
+      "correct_index": 3,
+      "explanation": "Copy external .cube files into the folder opened by Project Settings > Color Management > Open LUT Folder."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "In OBS Studio, the Apply LUT filter is found under ____ Filters and has two settings: Path and Amount.",
+      "answers": [
+        "Effect",
+        "effect"
+      ],
+      "explanation": "Apply LUT is listed under Effect Filters in OBS Studio."
+    }
+  ]
+}

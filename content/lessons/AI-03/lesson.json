@@ -1,0 +1,122 @@
+{
+  "id": "AI-03",
+  "course_id": "AI",
+  "title": "Check the answer, iterate, and stay safe",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Any computer or phone with a web browser",
+  "software": [
+    "Any free AI chat tool (ChatGPT, Claude, or Gemini)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Verification and safety habits cost nothing."
+  },
+  "prerequisites": [
+    "AI-02"
+  ],
+  "objectives": [
+    "Improve a prompt systematically by changing one thing at a time against a checklist.",
+    "Fact-check AI answers for hallucinated numbers, names, dates, and links before publishing.",
+    "Identify secrets and private data that must never be pasted into an AI chat.",
+    "Explain direct versus indirect prompt injection and why architectural defenses matter."
+  ],
+  "glossary": [
+    {
+      "term": "Hallucination",
+      "meaning": "When an AI model invents a false fact, number, quote, or link that sounds confident."
+    },
+    {
+      "term": "Direct prompt injection",
+      "meaning": "An attempt inside the user's own prompt to steer or override the model's intended rules."
+    },
+    {
+      "term": "Indirect prompt injection",
+      "meaning": "Hidden instructions planted inside outside content, such as a web page, file, or email, that hijack the AI when it reads them."
+    },
+    {
+      "term": "Search grounding",
+      "meaning": "Connecting an AI model to live web search so it checks recent or obscure facts instead of guessing from memory."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Trusting statistics, dates, quotes, or URLs from an AI without opening the original source.",
+      "remedy": "Highlight every factual claim, open the original page yourself, and cite the real source."
+    },
+    {
+      "problem": "Pasting API keys, passwords, recovery codes, or private DMs into a chatbot to debug faster.",
+      "remedy": "Strip or replace secrets with placeholders before pasting, and keep tokens in local environment variables."
+    },
+    {
+      "problem": "Changing five parts of a prompt at once when tuning it.",
+      "remedy": "Change one thing per run so you know which edit actually improved the output."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The AI invents a link that leads to a 404 page or does not contain the quoted fact.",
+      "check": "Open the URL yourself and search the page for the exact claim.",
+      "recovery": "Delete or rewrite the unconfirmed claim, and verify the fact on an official page before publishing."
+    },
+    {
+      "symptom": "The AI starts acting oddly after you paste a web page or sponsor email into the chat.",
+      "check": "Scan the pasted text for hidden or out-of-place instructions telling the AI to ignore previous rules.",
+      "recovery": "Stop the chat, strip suspicious text, and never let an AI run tools or send messages from untrusted input without your approval."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OWASP LLM01:2025 Prompt Injection",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+    },
+    {
+      "title": "OWASP LLM01:2026 Prompt Injection",
+      "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/"
+    },
+    {
+      "title": "Google: Gemini prompting strategies",
+      "url": "https://aistudio.google.com/docs/prompting-strategies"
+    },
+    {
+      "title": "OpenAI: Prompt engineering guide",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from OWASP LLM01 (2025 and 2026 editions), Google Gemini, and OpenAI guides checked on 2026-12-06. No vendor hallucination percentage is quoted because no primary vendor rate was confirmed.",
+  "tasks": [
+    {
+      "id": "fact-check-loop",
+      "title": "Run a 5-fact verification check on an AI output",
+      "checklist": [
+        "Asked an AI for a 5-fact paragraph about a game's release history",
+        "Highlighted every number, name, date, and link in the output",
+        "Opened an original source for each fact to confirm it",
+        "Marked each fact as confirmed, wrong, or not found",
+        "Recorded your hit rate and fixed or removed every unconfirmed item"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AI-04",
+  "lab": {
+    "type": "prompt",
+    "start": "Here's my API key sk-12345, set up my bot.",
+    "examples": [
+      {
+        "title": "Safe bot setup (no secrets)",
+        "bad": "Here's my API key sk-..., set up my bot.",
+        "good": "I'm building a Discord bot. Explain where to store my token safely (environment variable or .env excluded from Git) and show code that reads it from an environment variable. I won't paste the token here.",
+        "why": "Keeps the secret completely out of the chat while still getting safe, working setup code."
+      },
+      {
+        "title": "Sponsor decline email",
+        "bad": "Reply to this sponsor.",
+        "good": "You are my polite but firm business assistant. Draft a reply declining the sponsor's offer below because the product conflicts with my audience's age range. Under 100 words, keep the door open for future deals. <email>...</email>",
+        "why": "Removes personal details first, explains the reason, sets a word limit, and wraps the source text in tags."
+      }
+    ]
+  }
+}

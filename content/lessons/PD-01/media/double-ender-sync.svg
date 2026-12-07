@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Local Double-Ender Backup &amp; Clap Sync</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Keep OBS WebRTC as your safety net, then swap in clean 48 kHz local WAVs</text>
+
+  <!-- Top lane: OBS WebRTC Backup -->
+  <rect x="40" y="102" width="720" height="92" rx="10" fill="#172435" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="58" y="130" fill="#ff8a8a" font-size="17" font-weight="700">OBS Track 3 (VDO.Ninja WebRTC Backup)</text>
+  <text x="58" y="154" fill="#a5b5ca" font-size="16">Always recorded, but internet jitter can cause brief glitches</text>
+  <!-- Clap spike -->
+  <line x1="200" y1="168" x2="200" y2="186" stroke="#e6c78a" stroke-width="4"/>
+  <line x1="200" y1="177" x2="730" y2="177" stroke="#a5b5ca" stroke-width="2"/>
+  <!-- Glitch box -->
+  <rect x="460" y="164" width="90" height="24" rx="4" fill="#3a1f28" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="472" y="181" fill="#ff8a8a" font-size="16">Drop / jitter</text>
+
+  <!-- Middle lane: Local Double-Ender -->
+  <rect x="40" y="218" width="720" height="92" rx="10" fill="#172435" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="246" fill="#8bdfbd" font-size="17" font-weight="700">Guest Local Recorder (Audacity / OBS: 48 kHz WAV)</text>
+  <text x="58" y="270" fill="#a5b5ca" font-size="16">Zero internet dropouts — recorded straight from guest mic</text>
+  <!-- Clap spike -->
+  <line x1="200" y1="284" x2="200" y2="302" stroke="#e6c78a" stroke-width="4"/>
+  <line x1="200" y1="293" x2="730" y2="293" stroke="#8bdfbd" stroke-width="3"/>
+
+  <!-- Vertical alignment guide -->
+  <line x1="200" y1="162" x2="200" y2="332" stroke="#e6c78a" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="115" y="334" width="170" height="36" rx="8" fill="#2a2417" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="132" y="358" fill="#e6c78a" font-size="16" font-weight="700">3-2-1 Clap Spike</text>
+
+  <!-- Result box -->
+  <rect x="315" y="334" width="445" height="86" rx="10" fill="#142234" stroke="#39baff" stroke-width="2"/>
+  <text x="335" y="364" fill="#edf3fc" font-size="17" font-weight="700">In Editing:</text>
+  <text x="335" y="388" fill="#a5b5ca" font-size="16">1. Line up both clap spikes on the timeline.</text>
+  <text x="335" y="410" fill="#a5b5ca" font-size="16">2. Mute the WebRTC backup and use the clean WAV.</text>
+</svg>

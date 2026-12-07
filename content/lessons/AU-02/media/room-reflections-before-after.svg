@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Room Echo: Bare Room vs. $0–$50 Soft Surfaces</text>
+
+  <!-- Left Panel: Untreated Room -->
+  <rect x="30" y="68" width="355" height="350" rx="12" fill="#162233" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="50" y="100" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Before: Bare Hard Room</text>
+
+  <!-- Bare walls -->
+  <rect x="60" y="120" width="295" height="205" fill="#101925" stroke="#a5b5ca" stroke-width="3"/>
+  <text x="207" y="142" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Bare Drywall / Window</text>
+
+  <!-- Far mic and speaker -->
+  <circle cx="120" cy="230" r="22" fill="#2a3d55" stroke="#edf3fc" stroke-width="2"/>
+  <text x="120" y="236" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">You</text>
+
+  <rect x="275" y="216" width="24" height="28" rx="6" fill="#39baff"/>
+  <text x="287" y="264" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Far Mic</text>
+
+  <!-- Direct wave (short) & Bounce waves (red dashed) -->
+  <line x1="145" y1="230" x2="270" y2="230" stroke="#8bdfbd" stroke-width="2"/>
+  <polyline points="135,212 205,123 280,214" fill="none" stroke="#ff8a8a" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <polyline points="135,248 210,322 280,246" fill="none" stroke="#ff8a8a" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <polyline points="102,218 63,185 275,222" fill="none" stroke="#ff8a8a" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <text x="50" y="358" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Hard walls &amp; bare desk bounce sound</text>
+  <text x="50" y="384" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Result: Hollow, boxy echo.</text>
+
+  <!-- Right Panel: Treated Room -->
+  <rect x="415" y="68" width="355" height="350" rx="12" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="435" y="100" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">After: $0–$50 Soft Surfaces</text>
+
+  <!-- Soft room box -->
+  <rect x="445" y="120" width="295" height="205" fill="#101925" stroke="#2a3d55" stroke-width="2"/>
+
+  <!-- Moving blanket / curtain left & top -->
+  <rect x="447" y="140" width="14" height="165" rx="4" fill="#e6c78a"/>
+  <rect x="475" y="122" width="235" height="14" rx="4" fill="#70e6ff"/>
+  <!-- Desk mat / rug bottom -->
+  <rect x="475" y="309" width="235" height="14" rx="4" fill="#8bdfbd"/>
+
+  <text x="592" y="156" text-anchor="middle" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Curtains / Moving Blanket</text>
+  <text x="592" y="302" text-anchor="middle" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Desk Mat / Towel + Rug</text>
+
+  <!-- Speaker & Close mic -->
+  <circle cx="525" cy="228" r="22" fill="#2a3d55" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="525" y="234" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">You</text>
+
+  <rect x="592" y="214" width="24" height="28" rx="6" fill="#39baff"/>
+  <text x="646" y="234" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">2–6 in</text>
+
+  <!-- Strong direct arrow -->
+  <line x1="550" y1="228" x2="588" y2="228" stroke="#8bdfbd" stroke-width="4"/>
+
+  <text x="435" y="358" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Blanket behind you + close mic</text>
+  <text x="435" y="384" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Result: Dry, clear direct voice.</text>
+</svg>

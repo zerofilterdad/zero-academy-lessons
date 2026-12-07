@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SG-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Does adding subtitles or a border to someone else's Reel make it original on Instagram?",
+      "options": [
+        "Yes, subtitles always count as a material edit",
+        "Yes, if you also add your own watermark",
+        "No, adding only a border, watermark, subtitles, or credit caption does not make a repost original",
+        "Only if the Reel is under 60 seconds"
+      ],
+      "correct_index": 2,
+      "explanation": "Instagram's April 30, 2026 policy states that borders, watermarks, subtitles, and credit captions do not make a repost original."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "An Instagram account regains recommendation eligibility when a significant share of its posts are original over a rolling ____ days.",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "explanation": "Instagram evaluates recovery over a rolling 30-day period."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "If an account loses recommendation eligibility on Instagram, can its existing followers still see its posts?",
+      "options": [
+        "Yes, followers still see its posts, but Instagram stops recommending it to new people",
+        "No, the account is deleted immediately",
+        "No, followers cannot see any posts for 30 days",
+        "Only through Direct Messages"
+      ],
+      "correct_index": 0,
+      "explanation": "Losing recommendation eligibility removes the account from discovery surfaces, while existing followers still see its posts."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "According to Instagram's April 30, 2026 blog post, what share of US recommendations come from original posts?",
+      "options": [
+        "25%",
+        "50%",
+        "95%",
+        "75%"
+      ],
+      "correct_index": 3,
+      "explanation": "Instagram's official blog reports that 75% of US recommendations now come from original posts."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where in Instagram Settings do you check reach limits, remove flagged posts, or appeal?",
+      "options": [
+        "Saved Posts",
+        "Account Status",
+        "Close Friends",
+        "Archive"
+      ],
+      "correct_index": 1,
+      "explanation": "Go to Profile > Settings > Account Status to view reach limits, remove flagged posts, or submit an appeal."
+    }
+  ]
+}

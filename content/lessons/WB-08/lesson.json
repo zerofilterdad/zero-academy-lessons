@@ -1,0 +1,115 @@
+{
+  "id": "WB-08",
+  "course_id": "WB",
+  "title": "Publish a free creator site on GitHub Pages or Cloudflare",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Git for Windows",
+    "Free GitHub account",
+    "Optional: free Cloudflare account (Pages or Workers Static Assets)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free hosting tiers ($0/month as of December 2026) on GitHub Pages, Cloudflare Pages, and Cloudflare Workers Static Assets. Custom domains are optional."
+  },
+  "prerequisites": [
+    "WB-07"
+  ],
+  "objectives": [
+    "Compare GitHub Pages, Cloudflare Pages, and Cloudflare Workers Static Assets on $0/month limits and policies.",
+    "Publish a static HTML and CSS site on GitHub Pages using branch deployment or GitHub Actions.",
+    "Configure an optional custom domain and Enforce HTTPS safely on GitHub Pages.",
+    "Deploy a GitHub repository to Cloudflare Pages or Workers Static Assets for unlimited static bandwidth and PR previews.",
+    "Recognize fast-changing vendor limits and where to verify live documentation before shipping."
+  ],
+  "glossary": [
+    {
+      "term": "GitHub Pages",
+      "meaning": "Free static website hosting built directly into public GitHub repositories."
+    },
+    {
+      "term": "Cloudflare Workers Static Assets",
+      "meaning": "Cloudflare's recommended $0/month static and full-stack hosting path for new projects alongside Workers Builds."
+    },
+    {
+      "term": "Preview deployment",
+      "meaning": "An automatic temporary URL generated for each branch or Pull Request so you can test changes before merging to main."
+    },
+    {
+      "term": "Apex domain",
+      "meaning": "The root domain name without a subdomain prefix, such as example.com instead of www.example.com."
+    },
+    {
+      "term": "Wrangler CLI",
+      "meaning": "Cloudflare's command-line tool for deploying Pages or Workers Static Assets from your terminal."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Hosting a commercial store or SaaS product on GitHub Pages.",
+      "remedy": "GitHub Pages restricts commercial business and e-commerce hosting; use Cloudflare Pages or Workers Static Assets when you need commercial-friendly terms."
+    },
+    {
+      "problem": "Pointing DNS records to GitHub Pages before adding your custom domain in Settings -> Pages.",
+      "remedy": "Always enter your custom domain in GitHub Settings -> Pages first to prevent domain takeover, and never manually commit a CNAME file when using GitHub Actions."
+    },
+    {
+      "problem": "Creating a Cloudflare Pages project with Direct Upload and expecting to switch it to Git integration later.",
+      "remedy": "Choose Git integration at project creation if you want automatic deploys and PR previews, because Cloudflare Pages projects cannot switch between Git integration and Direct Upload later."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your GitHub Pages URL shows a 404 Not Found page after enabling Pages.",
+      "check": "Confirm index.html sits directly at the repository root (or the folder you selected) and wait a couple of minutes for the first deploy.",
+      "recovery": "Rename your home page to lowercase index.html at the root and verify Settings -> Pages shows a green live URL."
+    },
+    {
+      "symptom": "Cloudflare asks for a build command for your plain HTML and CSS site.",
+      "check": "Plain static HTML and CSS sites do not require a bundler or build step.",
+      "recovery": "Leave the build command blank and set the asset directory to . (a single dot) for root files."
+    }
+  ],
+  "refs": [
+    {
+      "title": "GitHub Docs: Quickstart for GitHub Pages",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/quickstart-for-github-pages"
+    },
+    {
+      "title": "GitHub Docs: GitHub Pages limits",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+    },
+    {
+      "title": "GitHub Docs: Managing a custom domain for your GitHub Pages site",
+      "url": "https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site"
+    },
+    {
+      "title": "Cloudflare Docs: Cloudflare Pages Get Started",
+      "url": "https://developers.cloudflare.com/pages/get-started/"
+    },
+    {
+      "title": "Cloudflare Docs: Workers Static Assets",
+      "url": "https://developers.cloudflare.com/workers/static-assets/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts, quotas, and deploy flows are based on official GitHub Docs and Cloudflare Docs as of December 2026. Hosting quotas and dashboard labels can change without long notice; always verify the live official limits pages.",
+  "tasks": [
+    {
+      "id": "publish-creator-site",
+      "title": "Publish your static creator site live at $0/month",
+      "checklist": [
+        "Confirmed index.html sits at the root of your GitHub repository",
+        "Published the site via GitHub Pages (Settings -> Pages) or Cloudflare (Workers & Pages)",
+        "Opened the live HTTPS URL in a browser and tested it on both desktop and mobile widths",
+        "Checked that all CSS styles, images, and links load with 200 OK status in DevTools",
+        "Verified the live official limits page for your chosen host"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

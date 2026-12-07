@@ -1,0 +1,66 @@
+{
+  "lesson_id": "CL-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which channel changes fastest in the data table of a 3D .cube file?",
+      "options": [
+        "Blue",
+        "Green",
+        "Red",
+        "All three change at the exact same speed"
+      ],
+      "correct_index": 2,
+      "explanation": "Per the Adobe Cube LUT Specification 1.0, Red changes fastest and Blue changes slowest (r + N*g + N*N*b)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How many RGB data lines does a standard 33-point 3D LUT contain?",
+      "options": [
+        "35,937",
+        "33",
+        "99",
+        "1,089"
+      ],
+      "correct_index": 0,
+      "explanation": "A 3D LUT has N cubed lines, and 33 x 33 x 33 = 35,937."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Why can a 3D LUT do split-toning and targeted hue shifts while a 1D LUT cannot?",
+      "options": [
+        "A 3D LUT includes film grain and face tracking",
+        "A 3D LUT maps all three RGB channels together in a cube grid, while a 1D LUT uses three independent curves",
+        "A 1D LUT only works on black-and-white video",
+        "A 3D LUT uses CRLF line endings"
+      ],
+      "correct_index": 1,
+      "explanation": "1D LUTs treat R, G, and B separately; 3D LUTs map full RGB combinations."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "For a standard 0-to-1 .cube file that works cleanly across Resolve and other apps, what is the safest choice for DOMAIN_MIN/MAX and INPUT_RANGE?",
+      "options": [
+        "Include both DOMAIN_MIN and INPUT_RANGE on the same line",
+        "Set DOMAIN_MIN to 1 1 1 and DOMAIN_MAX to 0 0 0",
+        "Put the keywords at the very bottom after the data",
+        "Omit both keywords because the defaults already equal 0 to 1"
+      ],
+      "correct_index": 3,
+      "explanation": "Omitting both avoids the Adobe vs Resolve keyword conflict because the spec defaults are already 0 0 0 to 1 1 1."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "In the Adobe Cube LUT Specification 1.0, the valid range for LUT_3D_SIZE is 2 to ____.",
+      "answers": [
+        "256"
+      ],
+      "explanation": "LUT_3D_SIZE accepts N from 2 to 256 (while LUT_1D_SIZE accepts 2 to 65536)."
+    }
+  ]
+}

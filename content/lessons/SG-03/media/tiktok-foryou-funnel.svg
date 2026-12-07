@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">How TikTok For You Discovery Scales</text>
+  <text x="400" y="64" fill="#a5b5ca" font-size="16" text-anchor="middle">Based on TikTok's official June 2020 explainer (follower count is not a direct factor)</text>
+
+  <!-- Funnel stages on left -->
+  <rect x="40" y="96" width="420" height="68" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="250" y="124" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">1. New Original Video</text>
+  <text x="250" y="149" fill="#edf3fc" font-size="16" text-anchor="middle">Checked for spam and duplicates first</text>
+
+  <line x1="250" y1="164" x2="250" y2="192" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="250,198 242,186 258,186" fill="#70e6ff"/>
+
+  <rect x="70" y="200" width="360" height="72" rx="10" fill="#1a2a3e" stroke="#70e6ff" stroke-width="2.5"/>
+  <text x="250" y="229" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">2. Small Test Audience</text>
+  <text x="250" y="255" fill="#edf3fc" font-size="16" text-anchor="middle">Did viewers watch fully, share, comment?</text>
+
+  <line x1="250" y1="272" x2="250" y2="300" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="250,306 242,294 258,294" fill="#8bdfbd"/>
+
+  <rect x="100" y="308" width="300" height="72" rx="10" fill="#1b3530" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="250" y="337" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">3. Larger For You Waves</text>
+  <text x="250" y="363" fill="#edf3fc" font-size="16" text-anchor="middle">Strong completion pushes wider reach</text>
+
+  <!-- Right side box: Signal Weights -->
+  <rect x="495" y="96" width="270" height="284" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="630" y="130" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">Three Signal Groups</text>
+
+  <text x="515" y="168" fill="#8bdfbd" font-size="17" font-weight="700">High weight:</text>
+  <text x="515" y="192" fill="#edf3fc" font-size="16">User interactions</text>
+  <text x="515" y="214" fill="#a5b5ca" font-size="16">(completion, likes, shares)</text>
+
+  <text x="515" y="252" fill="#70e6ff" font-size="17" font-weight="700">Context:</text>
+  <text x="515" y="276" fill="#edf3fc" font-size="16">Video info</text>
+  <text x="515" y="298" fill="#a5b5ca" font-size="16">(captions, sounds, tags)</text>
+
+  <text x="515" y="336" fill="#ff8a8a" font-size="17" font-weight="700">Low weight:</text>
+  <text x="515" y="360" fill="#edf3fc" font-size="16">Device, country, language</text>
+
+  <!-- Footer -->
+  <text x="400" y="422" fill="#a5b5ca" font-size="16" text-anchor="middle">No duplicates or artificial traffic: focus on the first 3 seconds</text>
+</svg>

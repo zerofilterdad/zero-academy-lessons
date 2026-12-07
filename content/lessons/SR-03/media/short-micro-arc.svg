@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="middle">45-Second Short Micro-Arc (75 to 110 Words)</text>
+  <text x="400" y="68" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">One clear idea, zero warm-up, visual resets on key beats</text>
+
+  <!-- Timeline Bar -->
+  <rect x="40" y="102" width="130" height="36" rx="6" fill="#39baff"/>
+  <text x="105" y="126" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="middle">0-3s Hook</text>
+
+  <rect x="178" y="102" width="284" height="36" rx="6" fill="#e6c78a"/>
+  <text x="320" y="126" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="middle">3-20s Context &amp; Complication</text>
+
+  <rect x="470" y="102" width="290" height="36" rx="6" fill="#8bdfbd"/>
+  <text x="615" y="126" fill="#101925" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="middle">20-45s Payoff &amp; Clean End</text>
+
+  <!-- Detail Cards -->
+  <rect x="40" y="156" width="225" height="170" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="152" y="186" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">First-Frame Hook</text>
+  <text x="152" y="218" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Motion or end result</text>
+  <text x="152" y="246" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Under 10 spoken words</text>
+  <text x="152" y="274" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">No Hey guys greeting</text>
+  <text x="152" y="306" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Beats swipe-away</text>
+
+  <rect x="287" y="156" width="226" height="170" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="186" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Single Progression</text>
+  <text x="400" y="218" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">One clear idea only</text>
+  <text x="400" y="246" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Show tension or mistake</text>
+  <text x="400" y="274" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Cutaway, zoom, or prop</text>
+  <text x="400" y="306" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Trim dead air</text>
+
+  <rect x="535" y="156" width="225" height="170" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="647" y="186" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Payoff &amp; Exit</text>
+  <text x="647" y="218" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Deliver the reveal</text>
+  <text x="647" y="246" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Stop cleanly right away</text>
+  <text x="647" y="274" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Optional natural loop</text>
+  <text x="647" y="306" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">No slow outro</text>
+
+  <!-- Optional Loop Arrow -->
+  <path d="M 647 334 C 647 390 152 390 152 334" fill="none" stroke="#70e6ff" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <polygon points="145,342 152,328 159,342" fill="#70e6ff"/>
+  <rect x="275" y="366" width="250" height="32" rx="6" fill="#101925" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="400" y="388" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Optional Seamless Loop</text>
+</svg>

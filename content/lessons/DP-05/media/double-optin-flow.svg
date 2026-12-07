@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Single Opt-In vs. Double Opt-In (Recommended)</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">One extra click blocks bots, prevents typos, and records clear consent</text>
+
+  <!-- Top lane: Single Opt-In -->
+  <text x="40" y="114" fill="#ff8a8a" font-size="18" font-weight="700">Single Opt-In (Higher Risk)</text>
+  <rect x="40" y="128" width="200" height="72" rx="10" fill="#162436" stroke="#a5b5ca" stroke-width="2"/>
+  <text x="58" y="160" fill="#edf3fc" font-size="16">1. Submits form</text>
+  <text x="58" y="184" fill="#a5b5ca" font-size="16">(Email only)</text>
+
+  <line x1="240" y1="164" x2="296" y2="164" stroke="#ff8a8a" stroke-width="3"/>
+  <polygon points="296,157 308,164 296,171" fill="#ff8a8a"/>
+
+  <rect x="308" y="128" width="452" height="72" rx="10" fill="#162436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="326" y="160" fill="#ff8a8a" font-size="16" font-weight="700">Added immediately to your list</text>
+  <text x="326" y="184" fill="#a5b5ca" font-size="16">Risk: typos, bots, spam traps, and higher bounce rates</text>
+
+  <!-- Bottom lane: Double Opt-In -->
+  <text x="40" y="252" fill="#8bdfbd" font-size="18" font-weight="700">Double Opt-In (Recommended Default)</text>
+  <rect x="40" y="266" width="190" height="96" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="56" y="302" fill="#edf3fc" font-size="16" font-weight="700">1. Submits form</text>
+  <text x="56" y="330" fill="#a5b5ca" font-size="16">Email + clear</text>
+  <text x="56" y="350" fill="#a5b5ca" font-size="16">expectations</text>
+
+  <line x1="230" y1="314" x2="272" y2="314" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="272,307 284,314 272,321" fill="#70e6ff"/>
+
+  <rect x="284" y="266" width="212" height="96" rx="10" fill="#162436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="300" y="302" fill="#70e6ff" font-size="16" font-weight="700">2. Clicks confirm link</text>
+  <text x="300" y="330" fill="#edf3fc" font-size="16">Proves real inbox</text>
+  <text x="300" y="350" fill="#a5b5ca" font-size="16">and blocks bots</text>
+
+  <line x1="496" y1="314" x2="538" y2="314" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="538,307 550,314 538,321" fill="#8bdfbd"/>
+
+  <rect x="550" y="266" width="210" height="96" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="566" y="302" fill="#8bdfbd" font-size="16" font-weight="700">3. Joined &amp; logged</text>
+  <text x="566" y="330" fill="#edf3fc" font-size="16">Deliver lead magnet</text>
+  <text x="566" y="350" fill="#a5b5ca" font-size="16">Consent timestamped</text>
+
+  <text x="40" y="410" fill="#e6c78a" font-size="16">Result: Cleaner list, stronger inbox placement, and verifiable GDPR/PECR consent.</text>
+</svg>

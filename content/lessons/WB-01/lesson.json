@@ -1,0 +1,107 @@
+{
+  "id": "WB-01",
+  "course_id": "WB",
+  "title": "How the web works: domains, DNS, HTTPS, and browsers",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Any modern web browser (Chrome, Edge, or Firefox)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A custom domain costs around $10/year as of December 2026 if you buy one later, but it is optional for this track."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Explain the roles of a client browser and a web server.",
+    "Trace a page load through DNS, HTTPS, HTTP status codes, and browser rendering.",
+    "Describe what HTML, CSS, and JavaScript each do on a web page.",
+    "Tell the difference between a domain name and web hosting.",
+    "Inspect live HTTP requests and status codes in the browser Network tab."
+  ],
+  "glossary": [
+    {
+      "term": "Client",
+      "meaning": "Your device and web browser that ask a server for web pages."
+    },
+    {
+      "term": "Server",
+      "meaning": "A remote computer that stores website files and sends them when asked."
+    },
+    {
+      "term": "DNS",
+      "meaning": "Domain Name System, the address book that turns a domain name like example.com into an IP address."
+    },
+    {
+      "term": "HTTPS",
+      "meaning": "HTTP with TLS encryption so data in transit cannot be read or changed."
+    },
+    {
+      "term": "DOM",
+      "meaning": "Document Object Model, the tree of HTML elements the browser builds in memory."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Thinking a domain name includes web hosting.",
+      "remedy": "Remember that a domain is only the address; hosting is the server where your files live, and static hosting can be $0/month."
+    },
+    {
+      "problem": "Assuming the whole page arrives in one single file.",
+      "remedy": "Check the Network tab: the browser downloads the HTML first, then makes separate requests for CSS, images, and scripts."
+    },
+    {
+      "problem": "Ignoring HTTP status codes when something breaks.",
+      "remedy": "Read the status code in DevTools: 200 means success, 404 means the file path is missing, and 500 means a server error."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The Network tab is empty when you open DevTools.",
+      "check": "DevTools only records traffic while it is open.",
+      "recovery": "Press Ctrl + R or click Reload with the Network tab open to capture the requests."
+    },
+    {
+      "symptom": "A CSS file or image shows status 404 in the Network tab.",
+      "check": "Compare the requested file path with the actual file name and folder.",
+      "recovery": "Fix the path or spelling in your HTML and reload the page."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: How the Web works",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works"
+    },
+    {
+      "title": "MDN: An overview of HTTP",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+    },
+    {
+      "title": "MDN: Learn web development",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn"
+    },
+    {
+      "title": "MDN: Curriculum Overview",
+      "url": "https://developer.mozilla.org/en-US/docs/MDN/Curriculum"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on MDN Web Docs as of December 2026. Browser DevTools labels can shift slightly between Chrome, Edge, and Firefox updates.",
+  "tasks": [
+    {
+      "id": "inspect-network",
+      "title": "Inspect a real page load in DevTools",
+      "checklist": [
+        "Opened a simple web page in Chrome, Edge, or Firefox",
+        "Opened DevTools with F12 and selected the Network tab",
+        "Reloaded the page with Ctrl + R to record all requests",
+        "Found the first HTML request and confirmed its status code (such as 200)",
+        "Identified at least one CSS or image request that loaded after the HTML"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-02"
+}

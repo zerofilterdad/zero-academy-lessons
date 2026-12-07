@@ -1,0 +1,68 @@
+{
+  "lesson_id": "PY-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which Python line correctly inserts the variable game into a string using an f-string?",
+      "options": [
+        "`Playing ${game}`",
+        "f\"Playing {game}\"",
+        "\"Playing {game}\"",
+        "f\"Playing ${game}\""
+      ],
+      "correct_index": 1,
+      "explanation": "Python f-strings start with f before the quote and place the variable inside { } with no dollar sign."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "How many spaces per indentation level does PEP 8 recommend?",
+      "answers": [
+        "4",
+        "four",
+        "4 spaces"
+      ],
+      "explanation": "PEP 8 recommends 4 spaces per indentation level."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What replaces curly braces { } to mark a function body in Python?",
+      "options": [
+        "A semicolon and parentheses",
+        "The keyword begin and end",
+        "A colon and an indented block",
+        "Square brackets [ ]"
+      ],
+      "correct_index": 2,
+      "explanation": "Python ends the def line with a colon and groups the function body using indentation."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What happens if you call input() inside the in-app Python runner?",
+      "options": [
+        "It is not available because the code runs inside an isolated worker",
+        "It opens a Windows command prompt",
+        "It automatically returns an empty string",
+        "It downloads Python 3.15"
+      ],
+      "correct_index": 0,
+      "explanation": "Pyodide runs in an isolated worker where input() is not available; pass values through function parameters instead."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which naming style does PEP 8 recommend for Python functions and variables?",
+      "options": [
+        "camelCase",
+        "kebab-case",
+        "UPPER_CASE",
+        "snake_case"
+      ],
+      "correct_index": 3,
+      "explanation": "PEP 8 recommends snake_case for functions and variables, such as stream_title."
+    }
+  ]
+}

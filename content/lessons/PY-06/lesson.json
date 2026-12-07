@@ -1,0 +1,95 @@
+{
+  "id": "PY-06",
+  "course_id": "PY",
+  "title": "Level 6: Dictionaries",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-05"
+  ],
+  "objectives": [
+    "Store and look up key-value pairs in Python dictionaries (dicts).",
+    "Avoid KeyError crashes by using dict.get(key, default) instead of bracket lookup.",
+    "Count occurrences cleanly using counts[word] = counts.get(word, 0) + 1.",
+    "Iterate over keys and values together with dict.items()."
+  ],
+  "glossary": [
+    {
+      "term": "Dictionary (dict)",
+      "meaning": "A collection of key-value pairs written with curly braces, such as {\"Mon\": \"Minecraft\"}."
+    },
+    {
+      "term": "KeyError",
+      "meaning": "The exception Python raises when you read d[key] for a key that is not in the dictionary."
+    },
+    {
+      "term": ".get(key, default)",
+      "meaning": "A safe dictionary method that returns the value for key, or default if the key is missing."
+    },
+    {
+      "term": ".items()",
+      "meaning": "A dictionary method that yields (key, value) pairs so you can loop over both at once."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using schedule[day] for a missing key and expecting None or undefined.",
+      "remedy": "Use schedule.get(day, \"Off day\") so missing keys return a default instead of raising KeyError."
+    },
+    {
+      "problem": "Using dot notation like schedule.Mon like in JavaScript.",
+      "remedy": "Python dicts require bracket notation schedule[\"Mon\"] or schedule.get(\"Mon\"), not dot access."
+    },
+    {
+      "problem": "Forgetting to check for an empty dict before finding the top chatter.",
+      "remedy": "Check if not counts: return None first."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "KeyError when counting emotes or looking up a schedule day.",
+      "check": "Look for d[key] on a key that has not been added yet.",
+      "recovery": "Replace d[key] with d.get(key, 0) when counting or d.get(day, \"Off day\") when looking up."
+    },
+    {
+      "symptom": "Looping with for x in counts: gives only the keys, not the counts.",
+      "check": "Check whether you called .items() on the dict.",
+      "recovery": "Write for name, count in counts.items(): to receive both key and value."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Data Structures (Dictionaries)",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    },
+    {
+      "title": "Python Docs: Mapping Types (dict)",
+      "url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 6 Python challenges",
+      "checklist": [
+        "Compare bracket lookup vs. .get() in the diagram.",
+        "Pass count_emotes(words) using a dictionary counter.",
+        "Pass top_chatter(counts) including the empty-dict None case.",
+        "Pass schedule_lookup(schedule, day) using .get()."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-07"
+}

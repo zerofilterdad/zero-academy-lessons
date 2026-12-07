@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">How YouTube Evaluates Videos for Recommendations</text>
+  <text x="40" y="76" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Three viewer-response signals work together to widen or slow distribution</text>
+
+  <rect x="40" y="125" width="215" height="220" rx="12" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="64" y="164" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">1. Appeal</text>
+  <text x="64" y="200" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Do viewers click</text>
+  <text x="64" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">when shown the</text>
+  <text x="64" y="248" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">thumbnail, or scroll</text>
+  <text x="64" y="272" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">past and dismiss?</text>
+  <text x="64" y="318" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Lever: Packaging</text>
+
+  <polygon points="266,235 288,220 288,250" fill="#70e6ff"/>
+
+  <rect x="294" y="125" width="215" height="220" rx="12" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="318" y="164" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">2. Engagement</text>
+  <text x="318" y="200" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Do viewers stay and</text>
+  <text x="318" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">watch for a real</text>
+  <text x="318" y="248" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">duration, or leave</text>
+  <text x="318" y="272" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">in the first 30s?</text>
+  <text x="318" y="318" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Lever: Hook &amp; pacing</text>
+
+  <polygon points="520,235 542,220 542,250" fill="#8bdfbd"/>
+
+  <rect x="548" y="125" width="215" height="220" rx="12" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="572" y="164" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">3. Satisfaction</text>
+  <text x="572" y="200" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Do viewers like,</text>
+  <text x="572" y="224" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">share, rate surveys</text>
+  <text x="572" y="248" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">high, and return to</text>
+  <text x="572" y="272" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">the channel later?</text>
+  <text x="572" y="318" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Lever: Value delivered</text>
+
+  <rect x="40" y="375" width="723" height="44" rx="8" fill="#182436"/>
+  <text x="60" y="403" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Each video is evaluated on its own viewer response — taking a break does not trigger a penalty.</text>
+</svg>

@@ -1,0 +1,104 @@
+{
+  "id": "ED-05",
+  "course_id": "ED",
+  "title": "Clean up audio in DaVinci Resolve Fairlight",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows or Mac computer",
+  "software": [
+    "DaVinci Resolve 21 (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Uses Fairlight's free Normalize, EQ, and Dynamics tools instead of Studio-only Voice Isolation."
+  },
+  "prerequisites": [
+    "ED-04"
+  ],
+  "objectives": [
+    "Normalize voice clips and read the Fairlight loudness meter in LUFS without clipping.",
+    "Distinguish the -14 LUFS creator guideline from official YouTube encoding specs.",
+    "Reduce room noise and even out voice levels using Fairlight's free EQ and Dynamics tools.",
+    "Keep background music clear of dialogue using lower levels and music ducking."
+  ],
+  "glossary": [
+    {
+      "term": "LUFS",
+      "meaning": "Loudness Units relative to Full Scale, a measure of how loud audio sounds to human ears over time."
+    },
+    {
+      "term": "True peak (dBTP)",
+      "meaning": "The highest peak level of a digital audio signal; keeping it at -1 dBTP or lower helps prevent distortion."
+    },
+    {
+      "term": "Clipping",
+      "meaning": "Harsh distortion caused when audio hits or exceeds 0 dB (red on the meter)."
+    },
+    {
+      "term": "Music ducking",
+      "meaning": "Automatically lowering the background music volume whenever someone speaks."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Letting audio meters hit red (clipping) and distort the voice.",
+      "remedy": "Keep true peaks at -1 dBTP or lower and lower clip gain or bus faders whenever the meter turns red."
+    },
+    {
+      "problem": "Mixing background music nearly as loud as the speaker.",
+      "remedy": "Keep music about -20 to -30 dB below the voice and use ducking so speech always stays clear."
+    },
+    {
+      "problem": "Assuming -14 LUFS is a strict official YouTube requirement.",
+      "remedy": "Treat -14 LUFS as a helpful creator guideline, not a published YouTube rule."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Voice Isolation is locked or asks you to upgrade to Studio.",
+      "check": "Confirm whether you are running DaVinci Resolve Free.",
+      "recovery": "Voice Isolation is confirmed Studio-only. Use Fairlight's free Dynamics Expander/Gate and EQ instead to reduce room hum between words."
+    },
+    {
+      "symptom": "Normalize Audio Levels menu options look different from third-party tutorials.",
+      "check": "Check your Resolve 21.x version and open the Help menu or official manual.",
+      "recovery": "Use Sample Peak around -3 dBFS or a loudness mode if shown, then verify the final integrated loudness on the Fairlight Loudness meter."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Studio (confirms Voice Isolation is Studio-only)",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+    },
+    {
+      "title": "YouTube Help: Recommended upload encoding settings (no published loudness rule)",
+      "url": "https://support.google.com/youtube/answer/1722171"
+    },
+    {
+      "title": "Hollyland: Normalize audio in DaVinci Resolve",
+      "url": "https://www.hollyland.com/blog/tips/normalize-audio-in-davinci-resolve"
+    },
+    {
+      "title": "DaVinci Resolve Club: Audio levels and LUFS",
+      "url": "https://davinciresolveclub.com/davinci-resolve-audio-levels-lufs/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Voice Isolation being Studio-only and the absence of an official YouTube loudness spec are verified from official pages. Fairlight menu paths and sidechain ducking steps come from third-party guides and general software knowledge; if Resolve 21.x labels differ, check the Help menu or official manual.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Level and clean a 1-minute voice clip in Fairlight",
+      "checklist": [
+        "Record or import a 1-minute spoken clip onto a Resolve timeline.",
+        "Run Clip > Normalize Audio Levels on the voice clip.",
+        "Open the Fairlight Loudness meter and play through a full spoken section.",
+        "Adjust the main bus so integrated loudness reads near -14 LUFS with no peaks above -1 dBTP.",
+        "Add Fairlight Dynamics (Compressor and Expander) and verify there is no red clipping."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-06"
+}

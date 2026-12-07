@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Weighted vs Unweighted Channel CTR</text>
+  <text x="400" y="72" text-anchor="middle" fill="#a5b5ca" font-size="16">Never average per-video percentages when volumes differ</text>
+
+  <!-- Video inputs -->
+  <rect x="55" y="100" width="320" height="105" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="215" y="132" text-anchor="middle" fill="#70e6ff" font-size="18" font-weight="bold">Video A (Small Reach)</text>
+  <text x="215" y="162" text-anchor="middle" fill="#edf3fc" font-size="16">10 clicks / 100 impressions</text>
+  <text x="215" y="188" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="bold">CTR = 10.0%</text>
+
+  <rect x="425" y="100" width="320" height="105" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="585" y="132" text-anchor="middle" fill="#70e6ff" font-size="18" font-weight="bold">Video B (Large Reach)</text>
+  <text x="585" y="162" text-anchor="middle" fill="#edf3fc" font-size="16">200 clicks / 10,000 impressions</text>
+  <text x="585" y="188" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="bold">CTR = 2.0%</text>
+
+  <!-- Wrong box -->
+  <rect x="55" y="240" width="320" height="165" rx="12" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="215" y="276" text-anchor="middle" fill="#ff8a8a" font-size="19" font-weight="bold">Wrong: Average of CTRs</text>
+  <text x="215" y="314" text-anchor="middle" fill="#edf3fc" font-size="17">(10.0% + 2.0%) / 2</text>
+  <text x="215" y="352" text-anchor="middle" fill="#ff8a8a" font-size="24" font-weight="bold">= 6.0%</text>
+  <text x="215" y="384" text-anchor="middle" fill="#a5b5ca" font-size="16">Overweights tiny Video A</text>
+
+  <!-- Right box -->
+  <rect x="425" y="240" width="320" height="165" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="585" y="276" text-anchor="middle" fill="#8bdfbd" font-size="19" font-weight="bold">Right: Weighted Total</text>
+  <text x="585" y="314" text-anchor="middle" fill="#edf3fc" font-size="17">(210 / 10,100) * 100</text>
+  <text x="585" y="352" text-anchor="middle" fill="#8bdfbd" font-size="24" font-weight="bold">= 2.08%</text>
+  <text x="585" y="384" text-anchor="middle" fill="#a5b5ca" font-size="16">Matches true click rate</text>
+</svg>

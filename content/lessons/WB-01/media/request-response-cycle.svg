@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Web request and response cycle">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700" text-anchor="middle">How a Browser Loads a Web Page</text>
+  <text x="400" y="68" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">From typing a URL to painting pixels on screen</text>
+
+  <!-- Browser box -->
+  <rect x="40" y="135" width="180" height="175" rx="12" fill="#18273a" stroke="#39baff" stroke-width="2"/>
+  <text x="130" y="170" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Client</text>
+  <text x="130" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Your Browser</text>
+  <text x="130" y="232" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">1. Parse HTML</text>
+  <text x="130" y="256" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">2. Fetch CSS/JS</text>
+  <text x="130" y="280" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">3. Paint page</text>
+
+  <!-- DNS box -->
+  <rect x="310" y="100" width="180" height="90" rx="12" fill="#18273a" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="135" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="19" font-weight="700" text-anchor="middle">1. DNS Lookup</text>
+  <text x="400" y="162" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Name to IP address</text>
+
+  <!-- Server box -->
+  <rect x="580" y="135" width="180" height="175" rx="12" fill="#18273a" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="670" y="170" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Server</text>
+  <text x="670" y="198" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Website Host</text>
+  <text x="670" y="232" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">index.html</text>
+  <text x="670" y="256" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">styles.css</text>
+  <text x="670" y="280" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">images + scripts</text>
+
+  <!-- Arrows -->
+  <line x1="220" y1="160" x2="305" y2="145" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="308,144 295,139 297,153" fill="#e6c78a"/>
+
+  <line x1="220" y1="228" x2="572" y2="228" stroke="#39baff" stroke-width="3"/>
+  <polygon points="578,228 564,221 564,235" fill="#39baff"/>
+  <text x="400" y="218" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">2. HTTPS Request: GET /index.html (TLS)</text>
+
+  <line x1="580" y1="282" x2="228" y2="282" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="222,282 236,275 236,289" fill="#8bdfbd"/>
+  <text x="400" y="308" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">3. HTTP Response: 200 OK + HTML packets</text>
+
+  <!-- Footer legend -->
+  <rect x="40" y="355" width="720" height="62" rx="10" fill="#152233" stroke="#2c4159" stroke-width="1.5"/>
+  <text x="400" y="382" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Common Status Codes: 200 OK | 301/302 Redirect | 404 Not Found | 500 Server Error</text>
+  <text x="400" y="405" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Check these live in DevTools (F12) -> Network tab</text>
+</svg>

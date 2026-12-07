@@ -1,0 +1,110 @@
+{
+  "id": "DP-07",
+  "course_id": "DP",
+  "title": "Set up SPF, DKIM, DMARC, and follow email laws",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "A web browser",
+    "Your Email Service Provider (MailerLite, Buttondown, or Kit) and your domain registrar's DNS settings",
+    "Google Postmaster Tools (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "SPF, DKIM, DMARC DNS records and Google Postmaster Tools are free. If you do not already own a custom domain, registering one typically costs about $10 to $12/year as of December 2026."
+  },
+  "prerequisites": [
+    "DP-06"
+  ],
+  "objectives": [
+    "Explain why a custom sending domain is required instead of a free @gmail.com or @yahoo.com From address.",
+    "Configure SPF, DKIM, and DMARC (p=none minimum) DNS records using your ESP's authentication wizard.",
+    "Meet Google and Yahoo sender requirements for authentication, one-click unsubscribe, 2-day opt-out, and spam rate below 0.1%.",
+    "Follow the 7 US CAN-SPAM rules and understand EU/UK GDPR and PECR consent pillars for international subscribers."
+  ],
+  "glossary": [
+    {
+      "term": "SPF (Sender Policy Framework)",
+      "meaning": "A DNS TXT record listing which mail servers are authorized to send email on behalf of your domain."
+    },
+    {
+      "term": "DKIM (DomainKeys Identified Mail)",
+      "meaning": "A cryptographic digital signature added to email headers and verified through DNS to prove the email came from your domain unaltered."
+    },
+    {
+      "term": "DMARC",
+      "meaning": "A DNS TXT record (_dmarc.example.com) that checks domain alignment and tells inbox providers whether to allow (p=none), quarantine, or reject failing mail."
+    },
+    {
+      "term": "CMRA (Commercial Mail-Receiving Agency)",
+      "meaning": "A Postal Service-registered private mailbox service you can legally use instead of your home street address in commercial emails."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Sending newsletters from a free @gmail.com or @yahoo.com address through an ESP.",
+      "remedy": "Authenticate a custom domain (such as news@example.com) in your ESP so SPF, DKIM, and DMARC align properly."
+    },
+    {
+      "problem": "Putting your personal home street address in your email footer.",
+      "remedy": "Use a USPS PO Box or a registered CMRA virtual mailbox to satisfy CAN-SPAM's physical postal address rule while protecting your privacy."
+    },
+    {
+      "problem": "Using pre-ticked newsletter consent checkboxes on download or checkout forms.",
+      "remedy": "Use an unticked checkbox or clear standalone opt-in with double opt-in so consent is freely given, specific, informed, and unambiguous."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your ESP says your SPF, DKIM, or DMARC DNS records are not verified yet.",
+      "check": "Compare the exact record type (TXT or CNAME), host name (such as _dmarc), and value pasted into your domain registrar's DNS panel.",
+      "recovery": "Fix any extra domain duplication (for example, pasting _dmarc.example.com when the registrar already appends example.com), save, wait for DNS propagation, and re-verify."
+    },
+    {
+      "symptom": "Gmail or Yahoo routes your newsletters to the Spam folder or delays delivery.",
+      "check": "Verify that SPF, DKIM, and DMARC pass alignment, one-click unsubscribe headers are enabled by your ESP, and your spam rate is under 0.1% in Google Postmaster Tools.",
+      "recovery": "Enable double opt-in, prune cold subscribers who have not opened in 90 to 180 days, and confirm your custom domain passes all three DNS checks."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Google Email Sender Guidelines (Official)",
+      "url": "https://support.google.com/mail/answer/81126"
+    },
+    {
+      "title": "Yahoo Sender Best Practices (Official)",
+      "url": "https://senders.yahooinc.com/best-practices/"
+    },
+    {
+      "title": "FTC: CAN-SPAM Act Compliance Guide for Business (Official)",
+      "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
+    },
+    {
+      "title": "European Commission: Data Protection and GDPR (Official)",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection_en"
+    },
+    {
+      "title": "UK ICO: Electronic Mail Marketing (PECR and UK GDPR)",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Deliverability thresholds, authentication rules, CAN-SPAM requirements, and GDPR/PECR principles were verified from official Google, Yahoo, FTC, EU, and UK ICO documentation as of December 2026. This is educational information, not legal advice; laws and DNS interfaces can change.",
+  "tasks": [
+    {
+      "id": "authenticate-and-comply",
+      "title": "Audit your sending domain, DNS authentication, and legal compliance",
+      "checklist": [
+        "Set a custom sending domain (not @gmail.com or @yahoo.com) in your ESP",
+        "Added and verified SPF, DKIM, and DMARC (p=none minimum) DNS records",
+        "Confirmed your ESP includes RFC 8058 one-click unsubscribe headers plus a visible body unsubscribe link",
+        "Added a valid physical postal address (USPS PO Box or registered CMRA, not your home address) to your email footer",
+        "Checked your opt-in forms for clear, informed, non-pre-ticked consent and bookmarked Google Postmaster Tools"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

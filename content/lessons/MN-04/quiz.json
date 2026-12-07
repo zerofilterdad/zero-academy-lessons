@@ -1,0 +1,66 @@
+{
+  "lesson_id": "MN-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "A brand sends you a free microphone with no cash payment. Do you need to disclose it when you review or show it?",
+      "options": [
+        "No, disclosure is only for cash payments",
+        "Yes, free or discounted products are a material connection",
+        "Only if the mic costs more than $500",
+        "Only if you put the brand's logo in your thumbnail"
+      ],
+      "correct_index": 1,
+      "explanation": "FTC Disclosures 101 states that free or discounted products create a material connection and must be disclosed."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "If you tick YouTube's Paid Promotion checkbox, does that satisfy FTC disclosure rules on its own?",
+      "options": [
+        "Yes, the checkbox replaces all other disclosures",
+        "Yes, for videos shorter than 10 minutes",
+        "No, the FTC says not to rely on platform tools alone; you should also say and show it in the video",
+        "Only if you also put #sp at the bottom of the description"
+      ],
+      "correct_index": 2,
+      "explanation": "Both the FTC and YouTube state that creators remain responsible for following the law and should not rely on platform toggles alone."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The FTC finalized its updated Endorsement Guides on June 29, ____.",
+      "answers": [
+        "2023"
+      ],
+      "explanation": "The FTC finalized the revised Endorsement Guides on June 29, 2023, its first update in 14 years."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do for an FTC disclosure during a sponsored livestream?",
+      "options": [
+        "Repeat the disclosure periodically so viewers who join later hear it, along with an overlay or chat command",
+        "Say it quietly once before going live",
+        "Put #collab in your offline bio only",
+        "Wait until the stream ends and put it in the VOD comments"
+      ],
+      "correct_index": 0,
+      "explanation": "FTC Disclosures 101 says livestream disclosures should be repeated from time to time so late-joining viewers see or hear them."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which disclosure wording is clearest under FTC guidance?",
+      "options": [
+        "#sp",
+        "#collab",
+        "Thanks!",
+        "#ad or Sponsored by [Brand]"
+      ],
+      "correct_index": 3,
+      "explanation": "FTC guidance recommends plain words like 'Ad', '#ad', or 'Sponsored' and warns against vague terms like 'sp', 'spon', 'collab', or a lone 'thanks'."
+    }
+  ]
+}

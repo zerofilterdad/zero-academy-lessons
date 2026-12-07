@@ -1,0 +1,114 @@
+{
+  "id": "WB-05",
+  "course_id": "WB",
+  "title": "Make sites work on phones and debug with DevTools",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Chrome, Microsoft Edge, or Firefox (with built-in DevTools)",
+    "Any text or code editor"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Responsive Design Mode and DevTools are built into Chrome, Edge, and Firefox."
+  },
+  "prerequisites": [
+    "WB-04"
+  ],
+  "objectives": [
+    "Add the required viewport meta tag so mobile browsers scale pages properly.",
+    "Write mobile-first CSS using min-width media queries and fluid media rules.",
+    "Simulate phones, tablets, slow networks, and screen rotation with DevTools Device Mode.",
+    "Inspect live CSS rules, box models, color contrast, and emulated media features in Chrome and Edge DevTools.",
+    "Debug CSS Grid and Flexbox overlays using Firefox DevTools inspectors."
+  ],
+  "glossary": [
+    {
+      "term": "Viewport meta tag",
+      "meaning": "An HTML meta tag in head that tells mobile browsers to match the page width to the device screen width."
+    },
+    {
+      "term": "Mobile-first CSS",
+      "meaning": "Writing single-column small-screen styles first, then layering wider layouts inside min-width media queries."
+    },
+    {
+      "term": "Media query",
+      "meaning": "A CSS rule such as @media (min-width: 48rem) that applies styles only when a screen or preference matches."
+    },
+    {
+      "term": "Device Mode",
+      "meaning": "The DevTools viewport simulator (Ctrl + Shift + M) for testing phone sizes, touch input, and throttling."
+    },
+    {
+      "term": "DPR",
+      "meaning": "Device Pixel Ratio, the ratio between physical screen pixels and CSS pixels on high-density displays."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Forgetting the viewport meta tag in index.html.",
+      "remedy": "Always include <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> inside <head>."
+    },
+    {
+      "problem": "Letting large images overflow narrow phone containers.",
+      "remedy": "Add img, picture, svg { max-width: 100%; height: auto; display: block; } to your base stylesheet."
+    },
+    {
+      "problem": "Assuming DevTools edits are saved to your disk automatically.",
+      "remedy": "Copy working CSS changes from DevTools back into your styles.css file before reloading."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your page looks tiny and zoomed out when tested in mobile Device Mode.",
+      "check": "Inspect the <head> of index.html for the viewport meta tag.",
+      "recovery": "Add <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> and reload."
+    },
+    {
+      "symptom": "A horizontal scrollbar appears at 360px width.",
+      "check": "Use DevTools Elements panel to hover over elements and look for fixed widths or images wider than 100%.",
+      "recovery": "Apply max-width: 100% to media and replace fixed pixel widths with flexible rem, %, or fr units."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: Responsive design",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Css_layout/Responsive_design"
+    },
+    {
+      "title": "Chrome DevTools: Simulate mobile devices with Device Mode",
+      "url": "https://developer.chrome.com/docs/devtools/device-mode/"
+    },
+    {
+      "title": "Microsoft Edge DevTools: Emulate mobile devices",
+      "url": "https://learn.microsoft.com/microsoft-edge/devtools-guide-chromium/device-mode/"
+    },
+    {
+      "title": "Firefox DevTools: Responsive Design Mode",
+      "url": "https://firefox-source-docs.mozilla.org/devtools-user/responsive_design_mode/"
+    },
+    {
+      "title": "Firefox DevTools: CSS Grid Inspector",
+      "url": "https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/how_to/examine_grid_layouts/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on MDN, Chrome, Microsoft Edge, and Firefox DevTools documentation as of December 2026. Toolbar icon locations can shift slightly across browser releases.",
+  "tasks": [
+    {
+      "id": "mobile-devtools-check",
+      "title": "Make your profile page mobile-first and audit it in DevTools",
+      "checklist": [
+        "Added <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> inside <head>",
+        "Added fluid media CSS (max-width: 100%; height: auto; display: block;) for images and SVGs",
+        "Wrote base mobile styles first and enhanced wide screens with @media (min-width: 48rem)",
+        "Opened DevTools (F12) and toggled Device Mode (Ctrl + Shift + M) to test phone and tablet widths",
+        "Inspected at least one element's Box Model, contrast ratio, and Flexbox or Grid overlay in DevTools"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-06"
+}

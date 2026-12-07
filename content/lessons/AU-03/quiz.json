@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AU-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does a High-Pass Filter (HPF) set at 70 to 100 Hz remove from a voice recording?",
+      "options": [
+        "Harsh S and Sh sibilance",
+        "Low sub-bass rumble like air conditioning, footsteps, and desk bumps",
+        "High-pitched keyboard clicks",
+        "Room echo from drywall"
+      ],
+      "correct_index": 1,
+      "explanation": "A High-Pass Filter at 70 to 100 Hz cuts sub-bass rumble where human speech carries no useful vocal clarity."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which filter is best for removing steady PC fan noise even while you are actively speaking?",
+      "options": [
+        "Noise Gate",
+        "De-Esser",
+        "Noise Suppression",
+        "High-Pass Filter only"
+      ],
+      "correct_index": 2,
+      "explanation": "Noise Suppression works continuously to reduce steady background hiss and fan noise while you speak, whereas a Noise Gate only mutes during pauses."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A smoother alternative to a Noise Gate that gradually turns down quiet background noise by a ratio like 2:1 or 3:1 is called an ____.",
+      "answers": [
+        "expander",
+        "Expander"
+      ],
+      "explanation": "An Expander gradually lowers quiet audio below the threshold instead of abruptly cutting to total silence."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which frequency range typically contains harsh S, Sh, and T sibilance?",
+      "options": [
+        "70 to 100 Hz",
+        "150 to 300 Hz",
+        "5 to 8 kHz",
+        "20 to 40 Hz"
+      ],
+      "correct_index": 2,
+      "explanation": "Sibilance typically lives in the 5 to 8 kHz range, which is the band a de-esser targets."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "How can you add free de-essing inside OBS Studio?",
+      "options": [
+        "Use a free VST2 plugin such as TDR Nova or ReaPlugs through the VST 2.x Plug-in filter",
+        "Enable the built-in OBS De-Esser filter",
+        "Switch Noise Suppression from RNNoise to Speex",
+        "Boost 5 to 8 kHz on the 3-Band Equalizer"
+      ],
+      "correct_index": 0,
+      "explanation": "OBS Studio does not include a built-in de-esser, so you load a free VST2 plugin like TDR Nova or ReaPlugs via the VST 2.x Plug-in filter."
+    }
+  ]
+}

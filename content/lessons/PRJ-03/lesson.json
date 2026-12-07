@@ -1,0 +1,95 @@
+{
+  "id": "PRJ-03",
+  "course_id": "PRJ",
+  "title": "Build a safe video filename and folder organizer",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Uses only the Python standard library offline."
+  },
+  "prerequisites": [
+    "PRJ-02"
+  ],
+  "objectives": [
+    "Identify Windows forbidden filename characters, ASCII control characters, and reserved device names.",
+    "Write a Windows-safe filename sanitizer that preserves extensions and enforces a maximum length.",
+    "Avoid common reserved-name bugs like missing CON.mp4 or falsely flagging Console_Review.mp4.",
+    "Build normalized, forward-slash video archive folder paths from a date, game title, and clip name."
+  ],
+  "glossary": [
+    {
+      "term": "Reserved device name",
+      "meaning": "A legacy Windows name such as CON, PRN, AUX, NUL, COM1 to COM9, or LPT1 to LPT9 that cannot be used as a file or folder stem."
+    },
+    {
+      "term": "Control character",
+      "meaning": "A non-printable ASCII character with code 0 through 31, such as newline or null, that is illegal in Windows filenames."
+    },
+    {
+      "term": "MAX_PATH",
+      "meaning": "The traditional 260-character Windows file path length limit when long-path support is not turned on."
+    },
+    {
+      "term": "File stem",
+      "meaning": "The part of a filename before its extension, such as video in video.mp4."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Checking the full filename con.mp4 against the reserved list instead of the stem before the first dot.",
+      "remedy": "Split on the first dot and uppercase the base stem so con.mp4 and NUL.tar.gz are both caught."
+    },
+    {
+      "problem": "Using startswith('CON') to detect reserved names.",
+      "remedy": "Use exact membership testing in a set so valid names like Console_Review.mp4 are never altered."
+    },
+    {
+      "problem": "Forgetting to strip trailing dots or spaces after truncating a filename to max_length.",
+      "remedy": "Always strip trailing spaces and periods again after slicing the stem to the length limit."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "sanitize_filename turns Console_Review.mp4 into _Console_Review.mp4.",
+      "check": "Look at how you test reserved names: did you use startswith or substring matching?",
+      "recovery": "Extract base = stem.split('.')[0].strip(' .').upper() and check base in RESERVED_NAMES."
+    },
+    {
+      "symptom": "Truncating a long filename leaves a dot right before .mp4, like my.video..mp4.",
+      "check": "Check the lines right after you slice stem[:max_stem].",
+      "recovery": "Call stem = stem[:max_stem].rstrip(' .') before joining stem + ext."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Microsoft Learn: Naming Files, Paths, and Namespaces",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file"
+    },
+    {
+      "title": "Microsoft Learn: Maximum Path Length Limitation",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file#maximum-path-length-limitation"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Windows filename and path rules verified against Microsoft Learn docs; Python challenges verified with apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and verify the filename sanitizer and path planner",
+      "checklist": [
+        "Review Windows forbidden characters, reserved device names, and MAX_PATH limits.",
+        "Pass the is_reserved_name challenge including extension and substring edge cases.",
+        "Pass the sanitize_filename challenge with truncation and trailing-dot cleanup.",
+        "Pass the plan_video_path challenge to generate organized archive paths."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PRJ-04"
+}

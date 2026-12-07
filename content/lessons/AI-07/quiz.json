@@ -1,0 +1,68 @@
+{
+  "lesson_id": "AI-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In MCP architecture, what are the three main primitives that an MCP server can offer?",
+      "options": [
+        "Triggers, schedules, and folders",
+        "Tools, resources, and prompts",
+        "Passwords, tokens, and cookies",
+        "Titles, thumbnails, and captions"
+      ],
+      "correct_index": 1,
+      "explanation": "MCP servers expose tools (actions), resources (context data), and prompts (interaction templates)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "According to published summaries of the U.S. Copyright Office Part 2 report (January 29, 2025), do prompts alone make you the author of AI output under current technology?",
+      "options": [
+        "Yes, if the prompt is over 100 words",
+        "Yes, if you revise the prompt at least five times",
+        "No; prompts alone do not give enough human control for authorship",
+        "Yes, whenever you use a paid AI plan"
+      ],
+      "correct_index": 2,
+      "explanation": "Summaries of Part 2 state that prompts alone do not confer authorship under current technology, even after repeated revisions."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Meta applies an '____' label to content that carries AI signals.",
+      "answers": [
+        "AI info",
+        "ai info",
+        "AI Info"
+      ],
+      "explanation": "Meta's Help page states that content with AI signals receives an 'AI info' label."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "As of December 2026, where in YouTube Studio do you disclose realistic AI-altered content during upload?",
+      "options": [
+        "The 'AI use' field in the Attributes section",
+        "The channel banner settings page",
+        "The live chat moderation panel",
+        "The billing and payouts menu"
+      ],
+      "correct_index": 0,
+      "explanation": "During upload in YouTube Studio, creators open the Attributes section and set 'AI use' to Yes or No."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which of these uses is listed as exempt from YouTube's AI disclosure requirement as of December 2026?",
+      "options": [
+        "Making a real person appear to say something they never said",
+        "Altering footage of a real news event to look different",
+        "Using AI to help write your script or brainstorm video ideas",
+        "Posting realistic AI music as the main focus of the video"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube Help lists using AI for ideas, scripts, thumbnails, and minor aesthetic edits as exempt from disclosure."
+    }
+  ]
+}

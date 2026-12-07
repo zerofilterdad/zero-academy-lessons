@@ -1,0 +1,105 @@
+{
+  "id": "DP-03",
+  "course_id": "DP",
+  "title": "Package your digital product, license, and refund policy",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Windows File Explorer (built-in ZIP tool)",
+    "A plain text editor or PDF writer (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Packaging files and writing clear policies costs $0."
+  },
+  "prerequisites": [
+    "DP-02"
+  ],
+  "objectives": [
+    "Export digital assets cleanly for overlays, LUTs, templates, and PDFs.",
+    "Organize a neat ZIP package with a README, asset folder, and license file.",
+    "Write a plain-English license separating personal use, commercial use, and prohibited uses.",
+    "Write a clear refund and support policy that prevents chargebacks."
+  ],
+  "glossary": [
+    {
+      "term": "ZIP archive",
+      "meaning": "A single compressed folder (.zip) that bundles all your product files together for easy downloading."
+    },
+    {
+      "term": "License",
+      "meaning": "The plain-English rules explaining how a buyer is allowed to use your digital files."
+    },
+    {
+      "term": "Chargeback",
+      "meaning": "A payment dispute filed by a buyer through their bank or card issuer, which can cost the seller dispute fees and hurt account standing."
+    },
+    {
+      "term": "Rec.709 vs. Log",
+      "meaning": "Two different video color spaces; LUTs must match the color space the buyer's footage was recorded in."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Sharing a Notion or Google Sheets template with public Edit permission.",
+      "remedy": "Always set template links to View or Duplicate only so buyers cannot overwrite your master copy."
+    },
+    {
+      "problem": "Hiding your refund policy or leaving out a support email address.",
+      "remedy": "Place your refund policy right above or next to the buy button and include a real support email so buyers contact you instead of filing a chargeback."
+    },
+    {
+      "problem": "Uploading a ZIP file without testing the download and unzip flow yourself.",
+      "remedy": "Download and unzip the exact package on a clean device or browser before launching."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Buyers email saying a LUT looks broken or overly contrasty.",
+      "check": "Check whether your README states the intended color space (Rec.709 vs. Log).",
+      "recovery": "Add the exact color space and before/after reference stills to your README and send updated files from your local versioned master folder."
+    },
+    {
+      "symptom": "A buyer accidentally edits your shared template master file.",
+      "check": "Inspect the share link permissions in Notion, Google Sheets, or Canva.",
+      "recovery": "Restore the previous version, switch the link to View or Duplicate only, and update the link inside your product PDF."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Payhip Help Center (Official)",
+      "url": "https://help.payhip.com/"
+    },
+    {
+      "title": "Gumroad Help Center: Fees and Merchant of Record",
+      "url": "https://gumroad.com/help/article/66-gumroads-fees"
+    },
+    {
+      "title": "Stripe US Pricing (Official)",
+      "url": "https://stripe.com/pricing"
+    },
+    {
+      "title": "PayPal US Merchant Fees (Official)",
+      "url": "https://www.paypal.com/us/webapps/mpp/merchant-fees"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on documented creator packaging, licensing, and payment dispute practices as of December 2026. Legal enforceability of license and refund terms varies by jurisdiction and was not reviewed by an attorney.",
+  "tasks": [
+    {
+      "id": "package-product",
+      "title": "Build a clean, tested ZIP package with license and refund terms",
+      "checklist": [
+        "Organized files into 01_Start_Here_README.pdf, 02_Files/, and 03_License.txt",
+        "Checked format details (resolutions, .cube color space, View/Duplicate links, or mobile-friendly PDF)",
+        "Wrote clear Personal, Commercial, and Prohibited rules in 03_License.txt",
+        "Drafted a plain-English refund policy with a support email address",
+        "Saved a versioned local master folder and tested unzipping the ZIP cleanly"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "DP-04"
+}

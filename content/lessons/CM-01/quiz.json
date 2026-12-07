@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CM-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which two channels must exist before you can enable Community on a Discord server?",
+      "options": [
+        "#general and #clips",
+        "A rules channel and a Community Updates or Moderators channel",
+        "#announcements and #welcome",
+        "A voice channel and a Stage channel"
+      ],
+      "correct_index": 1,
+      "explanation": "Discord requires a rules or guidelines channel and a Community Updates/Moderators channel to enable Community."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does Discord recommend instead of the legacy Welcome Screen?",
+      "options": [
+        "Server Boosts",
+        "A pinned message in #general",
+        "Community Onboarding",
+        "Paid Server Subscriptions"
+      ],
+      "correct_index": 2,
+      "explanation": "The Welcome Screen is legacy and can no longer be edited. Discord recommends Community Onboarding."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A Discord ____ Channel lets other servers click Follow to receive your published updates.",
+      "answers": [
+        "Announcement",
+        "announcement"
+      ],
+      "explanation": "Announcement Channels are unlocked by Community mode and can be followed by other servers."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you keep Rules Screening rules short?",
+      "options": [
+        "Discord deletes rules longer than 20 words",
+        "Every extra step during joining can lower join completion",
+        "Rules Screening only works on mobile",
+        "Short rules disable AutoMod"
+      ],
+      "correct_index": 1,
+      "explanation": "Rules Screening adds a step before new members can chat, so long rules create extra friction."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Do you need paid Server Boosts to run a small creator Discord server?",
+      "options": [
+        "No, Server Boosts are optional paid upgrades and a small server works fine without them",
+        "Yes, Community mode requires at least one boost",
+        "Yes, Announcement Channels require boosts",
+        "Yes, Onboarding only works on boosted servers"
+      ],
+      "correct_index": 0,
+      "explanation": "Community mode, Onboarding, and Announcement Channels are all free. Server Boosts are optional."
+    }
+  ]
+}

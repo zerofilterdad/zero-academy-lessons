@@ -1,0 +1,102 @@
+{
+  "id": "AI-05",
+  "course_id": "AI",
+  "title": "Build your first automation on Windows",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows 10 or Windows 11 computer",
+  "software": [
+    "Windows Task Scheduler (built into Windows)",
+    "Notepad (built into Windows)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free and fully offline. Uses only tools already built into Windows."
+  },
+  "prerequisites": [
+    "AI-04"
+  ],
+  "objectives": [
+    "Write a small, non-destructive Windows batch script that creates a dated daily notes file.",
+    "Schedule the script in Windows Task Scheduler with a daily trigger.",
+    "Test a scheduled task manually and confirm success using Last Run Result (0x0).",
+    "Recover safely if a file path, folder name, or scheduled run fails."
+  ],
+  "glossary": [
+    {
+      "term": "Windows Task Scheduler",
+      "meaning": "A built-in Windows tool that runs programs or scripts automatically on a schedule or system event."
+    },
+    {
+      "term": "Batch file (.bat)",
+      "meaning": "A plain text file containing Windows command-line steps that run in order when opened."
+    },
+    {
+      "term": "Last Run Result",
+      "meaning": "The status code Task Scheduler shows after a task runs; 0x0 means the task completed without an error."
+    },
+    {
+      "term": "robocopy",
+      "meaning": "A built-in Windows command for reliably copying folders and files for local backups."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Saving the script in Notepad as make_daily_note.bat.txt instead of a real .bat file.",
+      "remedy": "Set Save as type to All Files (*.*) in Notepad and turn on file name extensions in File Explorer."
+    },
+    {
+      "problem": "Writing a script that overwrites today's notes file if it runs twice in one day.",
+      "remedy": "Check 'if not exist' before creating the file so existing notes are never wiped out."
+    },
+    {
+      "problem": "Waiting until tomorrow to find out whether the scheduled task works.",
+      "remedy": "Right-click the task in Task Scheduler and click Run right away, then check the folder and Last Run Result."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Last Run Result is not 0x0 after clicking Run.",
+      "check": "Open the task Properties, check the Actions tab path, and verify the script runs when double-clicked.",
+      "recovery": "Wrap any folder path containing spaces in double quotes, or move the script to a simple path like C:\\CreatorAutomation\\."
+    },
+    {
+      "symptom": "Double-clicking the .bat file opens Notepad instead of running the script.",
+      "check": "Turn on File name extensions in File Explorer and look for a hidden .txt ending.",
+      "recovery": "Rename the file to remove .txt so it ends cleanly in .bat."
+    },
+    {
+      "symptom": "The task did not run at the scheduled time overnight.",
+      "check": "Check whether your computer was turned off or asleep at the trigger time.",
+      "recovery": "Open the task Properties, go to Settings, and enable 'Run task as soon as possible after a scheduled start is missed'."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Microsoft: Power Automate availability in Windows 11",
+      "url": "https://learn.microsoft.com/en-us/power-platform-release-plan/2021wave2/power-automate/power-automate-availability-windows"
+    },
+    {
+      "title": "Microsoft: Power Automate desktop premium features",
+      "url": "https://learn.microsoft.com/en-au/power-automate/desktop-flows/premium-features"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "This Windows Task Scheduler walkthrough is a lesson design written for Zero Academy and has not yet been tested hands-on across every Windows 11 build. Exact button labels may vary slightly by Windows version; recovery steps are included for each stage.",
+  "tasks": [
+    {
+      "id": "windows-daily-note-task",
+      "title": "Schedule and test a daily notes script on Windows",
+      "checklist": [
+        "Created a simple folder with no spaces, such as C:\\CreatorAutomation",
+        "Saved make_daily_note.bat with the non-destructive 'if not exist' guard",
+        "Tested the script manually and confirmed a dated .md file appeared",
+        "Created a daily task in Windows Task Scheduler pointing to the script",
+        "Ran the task manually in Task Scheduler and confirmed Last Run Result is 0x0"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AI-06"
+}

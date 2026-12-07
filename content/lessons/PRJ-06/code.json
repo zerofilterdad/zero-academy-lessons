@@ -1,0 +1,153 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "fix-stream-summary",
+      "title": "Fix 3 bugs in summarize_stream",
+      "prompt": "The starter `summarize_stream(events)` has 3 bugs (`KeyError`, `ValueError`, and `ZeroDivisionError`). Fix it so:\n- Missing `\"tag\"` defaults to `\"general\"`.\n- Non-numeric or blank `\"duration\"` (like `\"\"` or `\"N/A\"`) defaults to `0`.\n- Empty `events` returns `{\"count\": 0, \"total_sec\": 0, \"avg_sec\": 0.0, \"tags\": {}}`.\n- Otherwise `avg_sec` is `round(total_sec / len(events), 1)` and `tags` maps each tag to its count.",
+      "starter": "def summarize_stream(events):\n    total_sec = 0\n    tags = {}\n    for ev in events:\n        tag = ev[\"tag\"]\n        tags[tag] = tags.get(tag, 0) + 1\n        total_sec += int(ev[\"duration\"])\n    avg_sec = round(total_sec / len(events), 1)\n    return {\"count\": len(events), \"total_sec\": total_sec, \"avg_sec\": avg_sec, \"tags\": tags}\n",
+      "hint": "Use ev.get('tag', 'general'), wrap int(ev.get('duration', 0)) in try/except (ValueError, TypeError) defaulting to 0, and guard len(events) == 0 before dividing.",
+      "function": "summarize_stream",
+      "tests": [
+        {
+          "label": "Handles missing tag and blank duration",
+          "args": [
+            [
+              {
+                "tag": "clutch",
+                "duration": "30"
+              },
+              {
+                "duration": ""
+              },
+              {
+                "tag": "clutch",
+                "duration": "N/A"
+              },
+              {
+                "tag": "funny",
+                "duration": 15
+              }
+            ]
+          ],
+          "expect": {
+            "count": 4,
+            "total_sec": 45,
+            "avg_sec": 11.2,
+            "tags": {
+              "clutch": 2,
+              "general": 1,
+              "funny": 1
+            }
+          }
+        },
+        {
+          "label": "Empty events list does not crash",
+          "args": [
+            []
+          ],
+          "expect": {
+            "count": 0,
+            "total_sec": 0,
+            "avg_sec": 0.0,
+            "tags": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "fix-chat-cleaner",
+      "title": "Fix 3 bugs in clean_chat_batch",
+      "prompt": "The starter `clean_chat_batch(messages, max_len=20)` has 3 bugs (`TypeError`, `NameError`, and wrong truncation). Fix it so it skips any message dict whose `\"text\"` is missing, not a string, or blank after `.strip()`, trims whitespace, truncates each kept string to `max_len` characters, and returns the list of cleaned strings.",
+      "starter": "def clean_chat_batch(messages, max_len=20):\n    cleaned_messages = []\n    for msg in messages:\n        text = msg[\"text\"].strip()\n        if text:\n            cleaned_msges.append(text[:max_len - 1])\n    return cleaned_messages\n",
+      "hint": "Use raw = msg.get('text'), check isinstance(raw, str), fix the typo cleaned_msges -> cleaned_messages, and slice text[:max_len] instead of max_len - 1.",
+      "function": "clean_chat_batch",
+      "tests": [
+        {
+          "label": "Skips missing/None text and truncates to exact max_len",
+          "args": [
+            [
+              {
+                "user": "PixelPanda",
+                "text": "  GG everyone!  "
+              },
+              {
+                "user": "NightOwl",
+                "text": null
+              },
+              {
+                "user": "ModKai"
+              },
+              {
+                "user": "Coder1",
+                "text": "   "
+              },
+              {
+                "user": "Gamer2",
+                "text": "1234567890"
+              }
+            ],
+            6
+          ],
+          "expect": [
+            "GG eve",
+            "123456"
+          ]
+        },
+        {
+          "label": "Empty list returns empty list",
+          "args": [
+            [],
+            10
+          ],
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "fix-clip-scores",
+      "title": "Fix 3 bugs in top_clip_report",
+      "prompt": "The starter `top_clip_report(clips)` has 3 bugs (`TypeError` on string views, `ZeroDivisionError` on empty input, and wrong sort order). Each item in `clips` is `{\"title\": str, \"views\": int or numeric str}`. Fix it so:\n- Empty `clips` returns `{\"total_views\": 0, \"avg_views\": 0.0, \"top_title\": None}`.\n- String views are converted with `int()`.\n- `avg_views` is `round(total_views / len(clips), 1)`.\n- `top_title` is the title of the clip with the highest views.",
+      "starter": "def top_clip_report(clips):\n    total = 0\n    for c in clips:\n        total += c[\"views\"]\n    ranked = sorted(clips, key=lambda c: int(c[\"views\"]))\n    return {\n        \"total_views\": total,\n        \"avg_views\": round(total / len(clips), 1),\n        \"top_title\": ranked[0][\"title\"]\n    }\n",
+      "hint": "Return the zeroed dict immediately if not clips, convert c['views'] with int() when summing total, and sort with reverse=True so the highest view count is at ranked[0].",
+      "function": "top_clip_report",
+      "tests": [
+        {
+          "label": "Handles string views and picks highest-view clip",
+          "args": [
+            [
+              {
+                "title": "Intro Fail",
+                "views": "120"
+              },
+              {
+                "title": "Final Boss Clutch",
+                "views": "850"
+              },
+              {
+                "title": "Mic Check",
+                "views": 30
+              }
+            ]
+          ],
+          "expect": {
+            "total_views": 1000,
+            "avg_views": 333.3,
+            "top_title": "Final Boss Clutch"
+          }
+        },
+        {
+          "label": "Empty clips list returns safe zeroed report",
+          "args": [
+            []
+          ],
+          "expect": {
+            "total_views": 0,
+            "avg_views": 0.0,
+            "top_title": null
+          }
+        }
+      ]
+    }
+  ]
+}

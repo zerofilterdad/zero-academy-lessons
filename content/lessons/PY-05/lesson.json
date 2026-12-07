@@ -1,0 +1,91 @@
+{
+  "id": "PY-05",
+  "course_id": "PY",
+  "title": "Level 5: Lists",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-04"
+  ],
+  "objectives": [
+    "Inspect list length with len() and read items with positive or negative indexes.",
+    "Slice lists cleanly with start:stop syntax without mutating the original list.",
+    "Sort lists safely with sorted(..., reverse=True) instead of relying on list.sort()'s None return.",
+    "Guard against empty lists before calling max() or indexing."
+  ],
+  "glossary": [
+    {
+      "term": "Slice",
+      "meaning": "A sub-list created with items[start:stop], including start and excluding stop."
+    },
+    {
+      "term": "sorted()",
+      "meaning": "A built-in function that returns a brand-new sorted list without modifying the original."
+    },
+    {
+      "term": "Membership test (in)",
+      "meaning": "Checking whether a value appears inside a list using x in items or x not in items."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing items.length instead of len(items).",
+      "remedy": "Always call the built-in function len(items) to get a list's length in Python."
+    },
+    {
+      "problem": "Returning scores.sort() expecting a sorted list.",
+      "remedy": "list.sort() modifies the list in place and returns None; use sorted(scores, reverse=True) to get a new sorted list."
+    },
+    {
+      "problem": "Calling max([]) on an empty list.",
+      "remedy": "Check if not lengths: return None first so max() is only called when at least one item exists."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "top_three returns None instead of a list of numbers.",
+      "check": "See if you wrote return scores.sort() instead of sorted(scores).",
+      "recovery": "Use sorted(scores, reverse=True)[:3] to return a new list of up to 3 highest values."
+    },
+    {
+      "symptom": "ValueError: max() iterable argument is empty.",
+      "check": "Check what your function does when passed [].",
+      "recovery": "Add if not lengths: return None at the top of longest_clip."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Informal Introduction (Lists)",
+      "url": "https://docs.python.org/3/tutorial/introduction.html"
+    },
+    {
+      "title": "Python Tutorial: Data Structures (More on Lists)",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 5 Python challenges",
+      "checklist": [
+        "Review positive/negative indexing and list slicing in the diagram.",
+        "Pass top_three(scores) using sorted() and slicing.",
+        "Pass remove_banned(chat, banned) while preserving message order.",
+        "Pass longest_clip(lengths) including the empty-list None case."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-06"
+}

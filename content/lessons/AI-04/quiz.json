@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AI-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, how many tasks per month and how many steps per Classic Zap does Zapier Free include?",
+      "options": [
+        "1,000 tasks per month and unlimited steps",
+        "100 tasks per month and two steps only (1 trigger plus 1 action)",
+        "500 tasks per month and five steps",
+        "Unlimited tasks per month with hourly polling"
+      ],
+      "correct_index": 1,
+      "explanation": "As of December 2026, Zapier Free includes 100 tasks per month and limits Classic Zaps to two steps (1 trigger plus 1 action)."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "As of December 2026, Make's Free plan gives ____ credits per month.",
+      "answers": [
+        "1,000",
+        "1000"
+      ],
+      "explanation": "Make's Free plan provides 1,000 credits per month and 1 MB of data storage."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How often does IFTTT Free poll for new data as of December 2026?",
+      "options": [
+        "Every 1 minute",
+        "Every 5 minutes",
+        "Every 15 minutes",
+        "Every hour"
+      ],
+      "correct_index": 3,
+      "explanation": "IFTTT Free polls hourly; faster polling intervals require paid plans."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What kind of license does n8n Community edition use?",
+      "options": [
+        "Sustainable Use License, which is fair-code rather than OSI open source",
+        "MIT open source license with no commercial limits",
+        "Public domain with no license",
+        "A mandatory monthly subscription license"
+      ],
+      "correct_index": 0,
+      "explanation": "n8n uses the fair-code Sustainable Use License, which allows free self-hosting with limits mainly on offering n8n commercially to others."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where should an AI-generated stream recap draft go before it is posted publicly?",
+      "options": [
+        "Directly onto YouTube and X without review",
+        "Into a private review spot where a human approves and edits it first",
+        "Into a public Git repository",
+        "Straight to every follower via automated DMs"
+      ],
+      "correct_index": 1,
+      "explanation": "A human-in-the-loop gate sends AI drafts to a private review spot so you can verify facts and block prompt injection before publishing."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "MN-05",
+  "course_id": "MN",
+  "title": "Taxes for creators (US)",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer or phone",
+  "software": [
+    "Calculator or spreadsheet",
+    "Web browser"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free IRS publications, forms, and calculators are available on irs.gov."
+  },
+  "prerequisites": [
+    "MN-04"
+  ],
+  "objectives": [
+    "Tell the difference between a hobby and a business using the IRS factors.",
+    "Explain why creator income is taxable even without a Form 1099-K or 1099-NEC, and state the 2026 reporting thresholds.",
+    "Calculate self-employment tax at 15.3% (12.4% Social Security + 2.9% Medicare) and apply the $400 Schedule SE filing bar.",
+    "Apply the quarterly estimated tax due dates, the $1,000 threshold, safe harbor rules, and the simplified home office deduction."
+  ],
+  "glossary": [
+    {
+      "term": "Schedule C",
+      "meaning": "The IRS tax form sole proprietors use to report business income and deductible business expenses."
+    },
+    {
+      "term": "Self-employment (SE) tax",
+      "meaning": "The 15.3% tax (12.4% Social Security plus 2.9% Medicare) owed by self-employed people with $400 or more in net SE earnings."
+    },
+    {
+      "term": "Safe harbor",
+      "meaning": "Paying at least the smaller of 90% of this year's tax or 100% of last year's tax to generally avoid an underpayment penalty."
+    },
+    {
+      "term": "Form 1099-K",
+      "meaning": "An information form sent by payment platforms when gross payments exceed $20,000 and 200 transactions."
+    },
+    {
+      "term": "Form W-9",
+      "meaning": "A tax form you give a verified payer with your name and Taxpayer Identification Number so they can issue a 1099."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Thinking 'no 1099 form means I owe no tax'.",
+      "remedy": "Report all creator income from your own records whether or not you receive a 1099-K or 1099-NEC."
+    },
+    {
+      "problem": "Skipping quarterly estimated tax payments when you expect to owe $1,000 or more.",
+      "remedy": "Use Form 1040-ES and pay by April 15, June 15, September 15, and January 15 (next business day if weekend/holiday)."
+    },
+    {
+      "problem": "Claiming a home office deduction for a spare bedroom that also hosts guests.",
+      "remedy": "Only claim a space used regularly and exclusively for your creator business."
+    },
+    {
+      "problem": "Sending a Form W-9 with your SSN to an unverified sponsorship email.",
+      "remedy": "Verify the brand through its official website first and send W-9s only through trusted systems."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your creator income arrived unevenly during the year (for example, mostly in Q4).",
+      "check": "Check whether equal quarterly payments would overpay early quarters.",
+      "recovery": "Review IRS Form 2210, which checks for underpayment penalties and can lower them when income is uneven."
+    },
+    {
+      "symptom": "You are unsure whether your channel counts as a hobby or a business.",
+      "check": "Review the IRS FS-2022-38 factors, especially whether you keep complete books and make changes to earn a profit.",
+      "recovery": "Keep a clean ledger and separate receipts, and consult a licensed tax professional for your specific return."
+    }
+  ],
+  "refs": [
+    {
+      "title": "IRS: Self-employment tax (Social Security and Medicare)",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+    },
+    {
+      "title": "IRS: Estimated taxes",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+    },
+    {
+      "title": "IRS: Estimated tax due dates FAQ",
+      "url": "https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2"
+    },
+    {
+      "title": "IRS IR-2025-107: FAQs on Form 1099-K threshold ($20,000 and 200 transactions)",
+      "url": "https://irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000"
+    },
+    {
+      "title": "IRS: Simplified option for home office deduction",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Federal tax rates, due dates, 1099-K rules, hobby factors, and simplified home office rules come from IRS pages checked 2026-12-06. The $2,000 1099-NEC/MISC threshold starting in 2026 comes from secondary legal/university sources and should be confirmed in the 2026 IRS instructions; state income and sales taxes are not covered.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Run a personal tax readiness check",
+      "checklist": [
+        "Put the four estimated tax due dates (Apr 15, Jun 15, Sep 15, Jan 15) on your calendar",
+        "Test the 1099-K rule on three scenarios ($18k/250, $25k/150, $25k/250) and confirm income is taxable in all three",
+        "Calculate SE tax on a sample $10,000 net SE earnings amount (15.3% = $1,530; half deductible = $765)",
+        "Calculate the safe harbor quarterly payment using last year's tax vs 90% of expected this year's tax",
+        "Measure any dedicated, exclusive-use workspace to test the simplified home office rule ($5/sq ft up to 300 sq ft)"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "MN-06"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "LV-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "YouTube Studio's official Intro metric measures the percentage of viewers still watching after the first ____ seconds.",
+      "answers": [
+        "30",
+        "thirty"
+      ],
+      "explanation": "YouTube officially defines Intro as the share of viewers still watching after the first 30 seconds."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the truth about the popular '3-second rule' for video hooks?",
+      "options": [
+        "It is an official YouTube algorithm requirement",
+        "It is practitioner folklore; YouTube publishes no single official 3-second cutoff",
+        "YouTube deletes videos if nobody clicks like in 3 seconds",
+        "It is proven by a 2025 peer-reviewed study"
+      ],
+      "correct_index": 1,
+      "explanation": "Third-party blogs give conflicting windows (3, 5, 8, 10, 15 seconds), and YouTube has no official 3-second rule."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which set lists the four hook methods highlighted on YouTube's official creator blog?",
+      "options": [
+        "Logo bumper, sponsor read, subscribe plea, and apology",
+        "Long backstory, silent title card, outro preview, and disclaimer",
+        "Open with a question, brand with energy, preview the content, and cold start",
+        "Clickbait title, hidden payoff, loud music, and fast cuts"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube's creator blog highlights opening with a question, branding with energy, previewing the content, and using a cold start."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does a strong Intro score in YouTube Studio suggest?",
+      "options": [
+        "Your opening matched the promise made by your title and thumbnail",
+        "Your video had a 15-second animated logo",
+        "Viewers watched only the end screen",
+        "Your video had no spoken audio"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube Help notes that a high Intro value suggests the opening matched the title and thumbnail."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which opening line is the strongest example of a payoff preview hook?",
+      "options": [
+        "Hey guys, welcome back to my channel, make sure to subscribe!",
+        "Before we get into today's video, let me tell you about my week.",
+        "Wait until the end, I promise something crazy happens (even though nothing does).",
+        "Show the finished result on screen and say: 'Here is how we built this in 10 minutes.'"
+      ],
+      "correct_index": 3,
+      "explanation": "Showing the finished result and stating what the video covers confirms the viewer's click immediately and honestly."
+    }
+  ]
+}

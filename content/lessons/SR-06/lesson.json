@@ -1,0 +1,114 @@
+{
+  "id": "SR-06",
+  "course_id": "SR",
+  "title": "Plan B-roll, screen recordings, and visual changes",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Any computer or phone",
+  "software": [
+    "Any text editor, spreadsheet, or notebook",
+    "OBS Studio or any free screen recorder"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A text document or spreadsheet and a free screen recorder are enough."
+  },
+  "prerequisites": [
+    "SR-05"
+  ],
+  "objectives": [
+    "Plan spoken audio and visuals side by side using a two-column AV script.",
+    "Distinguish A-roll from B-roll and plan wide, medium, and close-up shot variety.",
+    "Prepare clean, legible screen captures before pressing record.",
+    "Use purposeful visual pattern interrupts that improve clarity instead of adding noise."
+  ],
+  "glossary": [
+    {
+      "term": "Two-column AV script",
+      "meaning": "A script layout that pairs spoken audio cues in one column with exact planned visuals in the adjacent column."
+    },
+    {
+      "term": "A-roll",
+      "meaning": "Your primary footage, such as talking-head explanation or live commentary."
+    },
+    {
+      "term": "B-roll",
+      "meaning": "Supplemental footage such as close-ups, hands at work, establishing shots, or screen captures that illustrates narration and hides jump cuts."
+    },
+    {
+      "term": "Visual pattern interrupt",
+      "meaning": "A planned visual change—like a cutaway, slight 4K punch-in, graphic, or screen capture—that resets viewer attention while serving clarity."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Filming all A-roll first and realizing in editing that you have no B-roll to show what you described.",
+      "remedy": "Write visuals alongside your narration in a two-column AV script and film from a grouped shot list."
+    },
+    {
+      "problem": "Recording raw ultrawide 4K screen captures with tiny text that phone viewers cannot read.",
+      "remedy": "Set a clean 1080p capture or scaled UI and record both wide workflow views and zoomed-in clicks."
+    },
+    {
+      "problem": "Adding random memes, chaotic zooms, and nonstop sound effects to cover weak pacing.",
+      "remedy": "Use pattern interrupts only when they support clarity or story rhythm."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Capturing B-roll takes forever because you keep moving lights and cameras back and forth.",
+      "check": "See if you are filming B-roll in script order instead of grouping by setup.",
+      "recovery": "Extract a B-roll shot list grouped by location or setup so you capture all desk close-ups in one pass."
+    },
+    {
+      "symptom": "Desktop pop-ups or messy tabs ruin an otherwise great screen recording.",
+      "check": "Check whether notifications were silenced and tabs were pre-opened before recording.",
+      "recovery": "Run a 60-second screen prep pass: hide desktop clutter, silence notifications, and open only the needed tabs."
+    },
+    {
+      "symptom": "Your video feels tiring even though something flashes on screen every two seconds.",
+      "check": "Review each cutaway or graphic and ask whether it explains the spoken line.",
+      "recovery": "Cut decorative effects and keep only visuals that clarify the point or mark a real story beat."
+    }
+  ],
+  "refs": [
+    {
+      "title": "StudioBinder: Ultimate AV Script Template",
+      "url": "https://www.studiobinder.com/blog/av-script-template/"
+    },
+    {
+      "title": "StudioBinder: What is B-Roll (A-Roll vs. B-Roll)",
+      "url": "https://www.studiobinder.com/blog/what-is-b-roll/"
+    },
+    {
+      "title": "StudioBinder: B-Roll Shot List Template and Guide",
+      "url": "https://www.studiobinder.com/blog/b-roll-shot-list-template/"
+    },
+    {
+      "title": "Wistia: Creating a Visual Story with B-Roll",
+      "url": "https://wistia.com/blog/b-roll"
+    },
+    {
+      "title": "TechSmith Support: Screen Capture and Editing Workflows",
+      "url": "https://support.techsmith.com/hc/en-us/articles/38439537950221-Camtasia-Pro-vs-Descript"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Grounded in filmmaking and instructional video production guides from StudioBinder, Wistia, and TechSmith verified in December 2026. These are craft practices rather than platform rules.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build a two-column mini-script and grouped shot list",
+      "checklist": [
+        "Formatted a 60 to 90 second script segment into paired Audio and Visual lines",
+        "Planned visual changes so no talking-head stretch runs flat for too long",
+        "Included at least one wide, medium, or close-up B-roll shot or screen capture",
+        "Extracted a 5-item B-roll and screen capture checklist grouped by setup",
+        "Prepped your screen (clutter hidden, notifications off, readable scaling) before capturing"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SR-07"
+}

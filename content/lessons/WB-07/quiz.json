@@ -1,0 +1,67 @@
+{
+  "lesson_id": "WB-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which command creates and switches to a new feature branch named feat/contact-form?",
+      "options": [
+        "git switch -c feat/contact-form",
+        "git init feat/contact-form",
+        "git rm --cached feat/contact-form",
+        "git pull feat/contact-form"
+      ],
+      "correct_index": 0,
+      "explanation": "git switch -c <branch-name> creates a new branch and switches to it in one step."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "A file was already committed before you added it to .gitignore. Which command stops Git from tracking it while keeping your local copy?",
+      "options": [
+        "git log --oneline",
+        "git rm --cached <file>",
+        "git add .gitignore",
+        "git reset --hard"
+      ],
+      "correct_index": 1,
+      "explanation": ".gitignore only applies to untracked files, so git rm --cached <file> is needed to untrack an already-committed file."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "If an API key is accidentally pushed to a public repository, your first step is to ____ or rotate the key at the provider.",
+      "answers": [
+        "revoke",
+        "Revoke"
+      ],
+      "explanation": "Treat any publicly pushed secret as immediately compromised and revoke/rotate it at the provider first."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does GitHub push protection do on free public repositories when you try to push a commit containing a recognized API key?",
+      "options": [
+        "It encrypts the key and publishes it anyway",
+        "It silently deletes your entire repository",
+        "It blocks the push at the command line and tells you the exact file and commit containing the secret",
+        "It moves the secret into styles.css"
+      ],
+      "correct_index": 2,
+      "explanation": "GitHub push protection is enabled by default on free public repos and blocks pushes containing recognized secrets."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you never hardcode private API keys inside client-side HTML or JavaScript?",
+      "options": [
+        "Browsers refuse to load JavaScript files with uppercase letters",
+        "Git cannot store text longer than 20 characters",
+        "HTML files cannot be pushed to GitHub",
+        "Anything in static client-side HTML or JavaScript is publicly readable by anyone in browser DevTools"
+      ],
+      "correct_index": 3,
+      "explanation": "Static frontend files are downloaded directly to every visitor's browser and can be inspected in DevTools."
+    }
+  ]
+}

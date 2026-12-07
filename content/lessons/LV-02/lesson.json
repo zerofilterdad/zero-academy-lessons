@@ -1,0 +1,174 @@
+{
+  "id": "LV-02",
+  "course_id": "LV",
+  "title": "Keep talking when chat is quiet",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio or any free screen recorder",
+    "A sticky note or plain text file for talking prompts"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. You can practice offline with a local recording."
+  },
+  "prerequisites": [
+    "LV-01"
+  ],
+  "objectives": [
+    "Narrate your actions with the what, why, next pattern when nobody is typing.",
+    "Speak to future VOD viewers, clips, and quiet lurkers instead of waiting on chat.",
+    "Prepare a five-topic prompt note before going live to prevent dead air.",
+    "Avoid habits that make quiet streams awkward, such as apologizing for low viewer counts."
+  ],
+  "glossary": [
+    {
+      "term": "Dead air",
+      "meaning": "Long stretches of silence on a broadcast where nothing is being said."
+    },
+    {
+      "term": "VOD",
+      "meaning": "Video on Demand, the saved replay of a past livestream that viewers can watch later."
+    },
+    {
+      "term": "Lurker",
+      "meaning": "A real viewer who watches or listens to your stream without typing in chat."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Going completely silent whenever you concentrate on a hard moment.",
+      "remedy": "Narrate your thought process out loud in short phrases so viewers feel the tension with you."
+    },
+    {
+      "problem": "Apologizing for a low viewer count or begging people to type.",
+      "remedy": "Hide the viewer count and treat the room as if a friend is sitting on the couch watching."
+    },
+    {
+      "problem": "Expecting chat to carry the show.",
+      "remedy": "Bring your own topics and commentary; treat chat as a bonus conversation, not the fuel."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your mind goes blank five minutes into a quiet stream.",
+      "check": "Look at whether you prepared any fallback topics before going live.",
+      "recovery": "Glance at your five-topic sticky note and pick a subject you could talk about for hours, such as a favorite show, meal, or recent lesson learned."
+    },
+    {
+      "symptom": "Talking alone feels awkward and self-conscious.",
+      "check": "Check if you are watching your live viewer count.",
+      "recovery": "Hide the viewer count and practice five-minute offline recordings until narrating feels automatic."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Creator Camp: Growing Your Community",
+      "url": "https://www.twitch.tv/creatorcamp/level1/growing-your-community"
+    },
+    {
+      "title": "Twitch Creator Camp: Engaging Viewers",
+      "url": "https://www.twitch.tv/creatorcamp/en/level1/establish-your-brand/engaging-viewers"
+    },
+    {
+      "title": "FrostyTools: Overcoming Dead Air and Silent Chat",
+      "url": "https://frostytools.com/blog/what-to-do-when-nobodys-talking-overcoming-dead-air-and-silent-chat/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Combines Twitch Creator Camp guidance with practitioner advice on narrating to quiet chat as of December 2026. The 10-second silence practice target is a teaching choice, not a researched platform benchmark.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Record a five-minute zero-chat narration drill",
+      "checklist": [
+        "Write a sticky note with 5 topics you could talk about easily",
+        "Record 5 minutes of gameplay or a task locally with no chat open",
+        "Narrate using the what, why, next pattern throughout",
+        "Play back the recording and count any silences longer than 10 seconds",
+        "Repeat the drill if you had 3 or more long silences"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-03",
+  "lab": {
+    "type": "chat",
+    "title": "Handling a slow or quiet chat room",
+    "intro": "Even on a slow night, a single message can spark momentum. Practice warm, low-pressure replies that keep your narration flowing.",
+    "messages": [
+      {
+        "user": "CloudyDay",
+        "text": "lurking while I work",
+        "good": "Appreciate the lurk, CloudyDay. Good luck with work today!",
+        "bad": "Come on, type more!",
+        "tip": "Thank lurkers once without pressuring them to keep typing."
+      },
+      {
+        "user": "SableWing",
+        "text": "are you sad? you seem quiet",
+        "good": "Just concentrating, SableWing, thanks for checking. Let me narrate what I am trying here.",
+        "bad": "Yeah, nobody is talking and my viewer count is awful.",
+        "tip": "Stay upbeat, avoid complaining about slow chat, and restart your narration."
+      },
+      {
+        "user": "PebbleDash",
+        "text": "is this live or a rerun?",
+        "good": "Live right now, PebbleDash! Say hi again and I will wave.",
+        "bad": "Confused silence for thirty seconds.",
+        "tip": "Answer quickly and playfully so a quiet viewer knows you are really there."
+      },
+      {
+        "user": "AcornBit",
+        "text": "LOL",
+        "good": "What part got you, AcornBit, the fall or my scream?",
+        "bad": "Stay silent because it was only one word.",
+        "tip": "Turn a short reaction into an easy open question."
+      },
+      {
+        "user": "MistyPine",
+        "text": "brb",
+        "good": "See you soon, MistyPine!",
+        "bad": "Say nothing.",
+        "tip": "A two-second acknowledgment feels warm and tells them they are noticed."
+      },
+      {
+        "user": "MistyPine",
+        "text": "back",
+        "good": "Welcome back, MistyPine, you missed a terrible jump.",
+        "bad": "Ignore it.",
+        "tip": "Give a one-line recap so they can jump right back into the stream."
+      },
+      {
+        "user": "CopperJay",
+        "text": "what game is this",
+        "good": "Hey CopperJay, it is Hollow Forest. I am stuck on a puzzle in chapter 3.",
+        "bad": "Read the title.",
+        "tip": "Treat every rare message on a slow stream as a gift."
+      },
+      {
+        "user": "Toadstool",
+        "text": "I'm new to streaming too, any tips?",
+        "good": "Talk even when chat is empty, Toadstool, that is my best one. What do you stream?",
+        "bad": "Not really.",
+        "tip": "Share one practical tip and ask an open question back."
+      },
+      {
+        "user": "EchoRiver",
+        "text": "your mic is crackling",
+        "good": "Good catch, EchoRiver. Checking my cable right now, thank you.",
+        "bad": "Ignore technical feedback.",
+        "tip": "Fix audio problems fast; quiet viewers leave silently when sound hurts."
+      },
+      {
+        "user": "HazelNut",
+        "text": "ok I gotta go, gn",
+        "good": "Night HazelNut, thanks for hanging out. Catch you next stream!",
+        "bad": "Oh no, now nobody is left.",
+        "tip": "Never guilt-trip a viewer for leaving; send them off warmly."
+      }
+    ]
+  }
+}

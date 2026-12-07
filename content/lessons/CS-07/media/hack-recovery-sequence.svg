@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Hacked Channel Recovery Order</text>
+
+  <!-- Step 1 -->
+  <rect x="34" y="92" width="166" height="190" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="117" y="124" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">1. Email First</text>
+  <text x="117" y="156" fill="#edf3fc" font-size="16" text-anchor="middle">Recover Google</text>
+  <text x="117" y="180" fill="#edf3fc" font-size="16" text-anchor="middle">or primary email</text>
+  <text x="117" y="204" fill="#a5b5ca" font-size="16" text-anchor="middle">Change password</text>
+  <text x="117" y="228" fill="#a5b5ca" font-size="16" text-anchor="middle">Security Checkup</text>
+
+  <line x1="200" y1="187" x2="224" y2="187" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="218,181 228,187 218,193" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="228" y="92" width="166" height="190" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="311" y="124" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">2. Official Help</text>
+  <text x="311" y="156" fill="#edf3fc" font-size="16" text-anchor="middle">YouTube: within</text>
+  <text x="311" y="180" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">9 months</text>
+  <text x="311" y="208" fill="#edf3fc" font-size="16" text-anchor="middle">Twitch: Account</text>
+  <text x="311" y="232" fill="#a5b5ca" font-size="16" text-anchor="middle">Recovery Tool</text>
+
+  <line x1="394" y1="187" x2="418" y2="187" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="412,181 422,187 412,193" fill="#70e6ff"/>
+
+  <!-- Step 3 -->
+  <rect x="422" y="92" width="166" height="190" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="505" y="124" fill="#e6c78a" font-size="17" font-weight="700" text-anchor="middle">3. Clean Up</text>
+  <text x="505" y="156" fill="#edf3fc" font-size="16" text-anchor="middle">Delete rogue</text>
+  <text x="505" y="180" fill="#edf3fc" font-size="16" text-anchor="middle">uploads/streams</text>
+  <text x="505" y="208" fill="#e6c78a" font-size="16" text-anchor="middle">Reset stream key</text>
+  <text x="505" y="232" fill="#a5b5ca" font-size="16" text-anchor="middle">Remove bad links</text>
+
+  <line x1="588" y1="187" x2="612" y2="187" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="606,181 616,187 606,193" fill="#70e6ff"/>
+
+  <!-- Step 4 -->
+  <rect x="616" y="92" width="150" height="190" rx="10" fill="#162436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="691" y="124" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">4. Lock Down</text>
+  <text x="691" y="156" fill="#edf3fc" font-size="16" text-anchor="middle">Use Channel</text>
+  <text x="691" y="180" fill="#edf3fc" font-size="16" text-anchor="middle">Permissions</text>
+  <text x="691" y="208" fill="#a5b5ca" font-size="16" text-anchor="middle">Never share</text>
+  <text x="691" y="232" fill="#a5b5ca" font-size="16" text-anchor="middle">owner password</text>
+
+  <!-- Warning bar -->
+  <rect x="34" y="322" width="732" height="90" rx="10" fill="#2a1a22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="400" y="356" fill="#ff8a8a" font-size="18" font-weight="700" text-anchor="middle">Avoid Paid "Recovery Services" on Social Media</text>
+  <text x="400" y="388" fill="#edf3fc" font-size="16" text-anchor="middle">Use only official Google, YouTube (@TeamYouTube / assistant), and Twitch recovery tools.</text>
+</svg>

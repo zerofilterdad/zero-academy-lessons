@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">The 3-2-1-1-0 Backup Rule for Creators</text>
+  <text x="400" y="62" fill="#a5b5ca" font-size="16" text-anchor="middle">Protect projects and OBS scenes against drive failure and ransomware</text>
+
+  <!-- 5 Pillars -->
+  <rect x="24" y="88" width="140" height="148" rx="8" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="94" y="132" fill="#39baff" font-size="34" font-weight="700" text-anchor="middle">3</text>
+  <text x="94" y="164" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">Copies</text>
+  <text x="94" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">1 working +</text>
+  <text x="94" y="210" fill="#a5b5ca" font-size="16" text-anchor="middle">2 backups</text>
+
+  <rect x="177" y="88" width="140" height="148" rx="8" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="247" y="132" fill="#70e6ff" font-size="34" font-weight="700" text-anchor="middle">2</text>
+  <text x="247" y="164" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">Media Types</text>
+  <text x="247" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">NVMe SSD +</text>
+  <text x="247" y="210" fill="#a5b5ca" font-size="16" text-anchor="middle">USB HDD/DAS</text>
+
+  <rect x="330" y="88" width="140" height="148" rx="8" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="400" y="132" fill="#8bdfbd" font-size="34" font-weight="700" text-anchor="middle">1</text>
+  <text x="400" y="164" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">Offsite</text>
+  <text x="400" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">Cloud or</text>
+  <text x="400" y="210" fill="#a5b5ca" font-size="16" text-anchor="middle">other location</text>
+
+  <rect x="483" y="88" width="140" height="148" rx="8" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="553" y="132" fill="#e6c78a" font-size="34" font-weight="700" text-anchor="middle">1</text>
+  <text x="553" y="164" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">Offline</text>
+  <text x="553" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">Unplugged</text>
+  <text x="553" y="210" fill="#a5b5ca" font-size="16" text-anchor="middle">archive drive</text>
+
+  <rect x="636" y="88" width="140" height="148" rx="8" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="706" y="132" fill="#8bdfbd" font-size="34" font-weight="700" text-anchor="middle">0</text>
+  <text x="706" y="164" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">Errors</text>
+  <text x="706" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">Test restore</text>
+  <text x="706" y="210" fill="#a5b5ca" font-size="16" text-anchor="middle">occasionally</text>
+
+  <!-- Bottom Include vs Exclude -->
+  <rect x="24" y="260" width="370" height="162" rx="8" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="44" y="290" fill="#8bdfbd" font-size="17" font-weight="700">ALWAYS Back Up</text>
+  <text x="44" y="318" fill="#edf3fc" font-size="16">- Project databases &amp; edit files</text>
+  <text x="44" y="344" fill="#edf3fc" font-size="16">- Raw camera &amp; audio assets</text>
+  <text x="44" y="370" fill="#edf3fc" font-size="16">- OBS Profile &amp; Scene exports</text>
+  <text x="44" y="396" fill="#edf3fc" font-size="16">- Final exported videos</text>
+
+  <rect x="406" y="260" width="370" height="162" rx="8" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="426" y="290" fill="#ff8a8a" font-size="17" font-weight="700">EXCLUDE from Cloud Sync</text>
+  <text x="426" y="318" fill="#edf3fc" font-size="16">- DaVinci Resolve CacheClip</text>
+  <text x="426" y="344" fill="#edf3fc" font-size="16">- Temporary proxy media folders</text>
+  <text x="426" y="370" fill="#edf3fc" font-size="16">- NVMe scratch directories</text>
+  <text x="426" y="396" fill="#a5b5ca" font-size="16">(Safe to rebuild; wastes space)</text>
+</svg>

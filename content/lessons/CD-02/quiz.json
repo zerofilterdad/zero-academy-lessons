@@ -1,0 +1,69 @@
+{
+  "lesson_id": "CD-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Where should you place your camera lens relative to your face for a natural speaking angle?",
+      "options": [
+        "Flat on the desk looking up at your chin",
+        "At eye level",
+        "High near the ceiling looking steeply down",
+        "Far off to the side monitor"
+      ],
+      "correct_index": 1,
+      "explanation": "Placing the lens at eye level gives viewers a natural, across-the-table perspective."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "In common studio practice, using a 3x3 rule-of-thirds grid places your eyes near the ____ horizontal third line.",
+      "answers": [
+        "upper",
+        "top",
+        "upper third",
+        "top third"
+      ],
+      "explanation": "Placing your eyes near the upper horizontal third line keeps headroom balanced and frames your shoulders naturally."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What is headroom in video framing?",
+      "options": [
+        "The distance from your chair to the back wall",
+        "The brightness of the light above your desk",
+        "The audio volume limit before clipping",
+        "The empty space between the top of your head and the top edge of the frame"
+      ],
+      "correct_index": 3,
+      "explanation": "Headroom is the gap between the top of your head and the top border of the frame."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why is it helpful to sit forward from the wall behind you when room space allows?",
+      "options": [
+        "It adds visual depth and helps separate you from the background",
+        "It raises your camera frame rate to 60 fps",
+        "It unlocks clean HDMI automatically",
+        "It removes the need to lock white balance"
+      ],
+      "correct_index": 0,
+      "explanation": "Space between you and the wall creates depth and keeps harsh shadows off the wall directly behind your head."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is a simple free way to fix a low laptop webcam angle?",
+      "options": [
+        "Turn off all room lights",
+        "Switch to portrait orientation",
+        "Raise the laptop on sturdy books or a solid box until the lens is at eye level",
+        "Sit further away from the desk"
+      ],
+      "correct_index": 2,
+      "explanation": "Raising the laptop on sturdy books or a box brings the built-in webcam up to eye level at zero cost."
+    }
+  ]
+}

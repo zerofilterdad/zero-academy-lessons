@@ -1,0 +1,111 @@
+{
+  "id": "CS-01",
+  "course_id": "CS",
+  "title": "Understand copyright basics and fair use",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Web browser",
+    "Notepad or a notebook"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All referenced resources are free official pages."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Tell the difference between works copyright protects and things it does not protect.",
+    "Explain the four fair use factors used under U.S. copyright law.",
+    "Explain why giving credit, owning a copy, or not monetizing does not make a use fair.",
+    "Describe what the U.S. Copyright Office 2025 report says about AI prompts and human edits."
+  ],
+  "glossary": [
+    {
+      "term": "Copyright",
+      "meaning": "Legal protection for original creative works such as songs, videos, photos, software, and writing."
+    },
+    {
+      "term": "Fair use",
+      "meaning": "A case-by-case legal defense under U.S. law weighed across four factors, with no fixed safe length."
+    },
+    {
+      "term": "Transformative use",
+      "meaning": "Using a work in a way that adds something new with a further purpose or different character instead of replacing the original."
+    },
+    {
+      "term": "Trademark",
+      "meaning": "Legal protection for brand names, titles, slogans, and logos, separate from copyright."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Thinking a clip under 10 or 30 seconds is always safe.",
+      "remedy": "Remember there is no fixed safe length or percentage. Evaluate all four fair use factors."
+    },
+    {
+      "problem": "Assuming credit in the description protects you from a claim.",
+      "remedy": "Credit prevents plagiarism, not copyright infringement. Get permission or use licensed media."
+    },
+    {
+      "problem": "Believing a non-monetized channel can use any song or clip.",
+      "remedy": "Not monetizing is not a valid dispute reason on YouTube. Treat non-monetized uploads with the same care."
+    },
+    {
+      "problem": "Assuming a detailed AI prompt gives you copyright over the output.",
+      "remedy": "Keep track of your own human edits, script, voiceover, and arrangement, because prompts alone do not establish authorship with current tools."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You are unsure if a reaction clip leans toward fair use.",
+      "check": "Score the clip on all four factors: purpose, nature, amount, and market effect.",
+      "recovery": "Shorten the clip, add stronger commentary that critiques the clip directly, or replace it with licensed media."
+    },
+    {
+      "symptom": "You want to use a clip from a song or movie you bought.",
+      "check": "Check whether you have a broadcast or reuse license, not just a personal copy.",
+      "recovery": "Do not use the clip without permission; swap in a track from a creator-safe library."
+    }
+  ],
+  "refs": [
+    {
+      "title": "U.S. Copyright Office FAQ: What Does Copyright Protect?",
+      "url": "https://www.copyright.gov/help/faq/faq-protect.html"
+    },
+    {
+      "title": "U.S. Copyright Office: Fair Use Index",
+      "url": "https://www.copyright.gov/fair-use/"
+    },
+    {
+      "title": "YouTube Help: Dispute a Content ID claim",
+      "url": "https://support.google.com/youtube/answer/2797454"
+    },
+    {
+      "title": "U.S. Copyright Office: Copyright and Artificial Intelligence",
+      "url": "https://www.copyright.gov/ai/"
+    },
+    {
+      "title": "U.S. Copyright Office NewsNet 1060 (Part 2 Report)",
+      "url": "https://copyright.gov/newsnet/2025/1060.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are drawn from U.S. Copyright Office pages and YouTube Help as of December 2026. Fair use is decided case by case by courts, so check official pages and consult a lawyer for legal advice.",
+  "tasks": [
+    {
+      "id": "scorecard",
+      "title": "Complete a Four-Factor Scorecard",
+      "checklist": [
+        "Scored at least 4 creator clip scenarios across all four fair use factors",
+        "Identified which scenarios lean toward fair use and which lean against it",
+        "Wrote one concrete fix to lower copyright risk for a risky scenario",
+        "Verified that none of your reasons rely on giving credit or not monetizing",
+        "Saved your scorecard notes locally for future uploads"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CS-02"
+}

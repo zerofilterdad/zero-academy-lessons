@@ -1,0 +1,69 @@
+{
+  "lesson_id": "CS-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which Creative Commons element bans edits and adaptations?",
+      "options": [
+        "BY",
+        "SA",
+        "NC",
+        "ND"
+      ],
+      "correct_index": 3,
+      "explanation": "ND stands for NoDerivatives, which means you may not share edits or adaptations of the work."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which three Creative Commons licenses allow commercial use?",
+      "options": [
+        "CC BY, CC BY-SA, and CC BY-ND",
+        "CC BY-NC, CC BY-NC-SA, and CC BY-NC-ND",
+        "Only CC BY",
+        "All six Creative Commons licenses"
+      ],
+      "correct_index": 0,
+      "explanation": "Commercial use is allowed under CC BY, CC BY-SA, and CC BY-ND, and not allowed under any NC (NonCommercial) license."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Every one of the six Creative Commons licenses includes the ____ element, which means you must credit the creator.",
+      "answers": [
+        "BY",
+        "by",
+        "Attribution",
+        "attribution"
+      ],
+      "explanation": "All six Creative Commons licenses require attribution (BY)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Where must you credit the artist when using a Creative Commons track from the YouTube Audio Library?",
+      "options": [
+        "Only in a pinned comment",
+        "In the video description",
+        "Nowhere, Audio Library tracks never need credit",
+        "Only inside your private notes"
+      ],
+      "correct_index": 1,
+      "explanation": "YouTube Help states that Creative Commons tracks from the Audio Library must credit the artist in the video description."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Under Microsoft's Game Content Usage Rules, which of the following is NOT allowed?",
+      "options": [
+        "Posting gameplay on YouTube or Twitch with ad-revenue partner programs",
+        "Accepting optional viewer donations",
+        "Putting your gameplay video behind a paid subscription or paywall",
+        "Including the required Microsoft copyright and non-endorsement notice"
+      ],
+      "correct_index": 2,
+      "explanation": "Microsoft allows ad-revenue programs and optional donations, but bans selling content or placing it behind a paywall or subscription (and Minecraft has separate rules)."
+    }
+  ]
+}

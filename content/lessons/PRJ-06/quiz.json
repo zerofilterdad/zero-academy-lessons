@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PRJ-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In which direction should you read a Python traceback vs a JavaScript stack trace?",
+      "options": [
+        "Both Python and JavaScript are read strictly top-down",
+        "Python tracebacks are read bottom-up, while JavaScript stack traces are read top-down",
+        "Python tracebacks are read top-down, while JavaScript stack traces are read bottom-up",
+        "Both Python and JavaScript place the error type in the middle of the trace"
+      ],
+      "correct_index": 1,
+      "explanation": "Python prints 'Traceback (most recent call last):' with the error at the bottom, whereas JavaScript prints the error type and crashing frame at the top."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Which Python exception is raised when you look up a missing dictionary key with event['tag']?",
+      "answers": [
+        "KeyError",
+        "a KeyError"
+      ],
+      "explanation": "Accessing a nonexistent dictionary key with brackets raises KeyError; use event.get('tag', 'general') for optional keys."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What happens in JavaScript when your code evaluates 10 / 0?",
+      "options": [
+        "It does not throw an error; it silently evaluates to Infinity",
+        "It raises ZeroDivisionError",
+        "It raises a SyntaxError before the code runs",
+        "It automatically returns 0"
+      ],
+      "correct_index": 0,
+      "explanation": "Unlike Python's ZeroDivisionError, JavaScript returns Infinity (or NaN for 0 / 0), which can cause silent bugs if denominators are not guarded."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "In binary-search debugging, if the data halfway through your pipeline is already wrong, where should you look next?",
+      "options": [
+        "Only in the output formatting stage at the very end",
+        "Nowhere; restart the computer",
+        "In the first half of the pipeline before the midpoint",
+        "In the second half of the pipeline after the midpoint"
+      ],
+      "correct_index": 2,
+      "explanation": "If the value is already broken at the midpoint, the defect happened earlier, so you eliminate the second half and bisect the first half."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which exception does Python raise when int('N/A') fails on a broken CSV cell?",
+      "options": [
+        "SyntaxError",
+        "KeyError",
+        "NameError",
+        "ValueError"
+      ],
+      "correct_index": 3,
+      "explanation": "int() expects a string (right type) containing digits, so passing 'N/A' raises ValueError."
+    }
+  ]
+}

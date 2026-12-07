@@ -1,0 +1,69 @@
+{
+  "lesson_id": "ED-08",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the official desktop and web menu path to create auto captions in CapCut?",
+      "options": [
+        "File > Export > Subtitles",
+        "Speed > Curve > Captions",
+        "Captions > Auto Captions",
+        "Audio > Voice Isolation"
+      ],
+      "correct_index": 2,
+      "explanation": "CapCut's official Help Center lists Captions > Auto Captions, then selecting the spoken language and clicking Generate."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "If Auto Captions fail on CapCut Web, which browsers does CapCut's Help Center recommend trying?",
+      "options": [
+        "Chrome or Edge",
+        "Internet Explorer only",
+        "Any browser in offline mode",
+        "Text-only terminal browsers"
+      ],
+      "correct_index": 0,
+      "explanation": "CapCut's Help Center advises checking your internet connection, restarting or updating the app, or using Chrome or Edge on web."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How many keyframes do you need at minimum to animate a smooth zoom on a clip?",
+      "options": [
+        "One keyframe at the start",
+        "At least two keyframes (start value and end value)",
+        "Ten keyframes per second",
+        "Zero keyframes"
+      ],
+      "correct_index": 1,
+      "explanation": "Animation requires at least two keyframes: one marking the starting value and a second marking the new value later on the clip."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which CapCut menu lets you apply a speed ramp preset such as Montage or Hero?",
+      "options": [
+        "Text > Add text",
+        "Captions > Bilingual",
+        "Export > Bitrate",
+        "Speed > Curve"
+      ],
+      "correct_index": 3,
+      "explanation": "Speed > Curve provides speed ramp presets like Montage and Hero, while Speed > Normal sets a flat speed like 2x."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "To animate Scale or Position in CapCut, click the ____ icon next to the property at two points on the clip.",
+      "answers": [
+        "diamond",
+        "Diamond",
+        "keyframe",
+        "Keyframe"
+      ],
+      "explanation": "The diamond icon adds a keyframe at the current playhead position."
+    }
+  ]
+}

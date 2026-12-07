@@ -1,0 +1,257 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "parse-timestamp",
+      "title": "Parse a timestamp into seconds",
+      "prompt": "Write `parse_timestamp(ts)` that accepts `\"MM:SS\"` or `\"HH:MM:SS\"` (including single-digit hours or minutes like `\"0:45\"` or `\"1:02:05\"`) and returns total integer seconds. Raise `ValueError(\"Invalid timestamp\")` for non-numeric parts, wrong part count, negative values, or minutes/seconds `>= 60`.",
+      "starter": "def parse_timestamp(ts):\n    pass\n",
+      "hint": "Split ts.strip() on ':'. Check len(parts) is 2 or 3, convert each part with int(), verify minutes and seconds are 0..59 and hours >= 0, then return hours * 3600 + minutes * 60 + seconds.",
+      "function": "parse_timestamp",
+      "tests": [
+        {
+          "args": [
+            "00:00"
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            "0:45"
+          ],
+          "expect": 45
+        },
+        {
+          "args": [
+            "02:30"
+          ],
+          "expect": 150
+        },
+        {
+          "args": [
+            "1:05:09"
+          ],
+          "expect": 3909
+        },
+        {
+          "args": [
+            "01:75"
+          ],
+          "throws": "Invalid timestamp"
+        },
+        {
+          "args": [
+            "00:-5"
+          ],
+          "throws": "Invalid timestamp"
+        },
+        {
+          "args": [
+            "abc"
+          ],
+          "throws": "Invalid timestamp"
+        }
+      ]
+    },
+    {
+      "id": "format-timestamp",
+      "title": "Format seconds into a clock label",
+      "prompt": "Write `format_timestamp(total_seconds, force_hours=False)`. Raise `ValueError(\"Seconds cannot be negative\")` if `total_seconds < 0`. Return `\"MM:SS\"` when `total_seconds < 3600` and `force_hours` is `False`; otherwise return `\"HH:MM:SS\"` with zero-padded two-digit segments.",
+      "starter": "def format_timestamp(total_seconds, force_hours=False):\n    pass\n",
+      "hint": "Use // and % to split total_seconds into hours, minutes, and seconds, then format with f\"{m:02d}:{s:02d}\" or f\"{h:02d}:{m:02d}:{s:02d}\".",
+      "function": "format_timestamp",
+      "tests": [
+        {
+          "args": [
+            0
+          ],
+          "expect": "00:00"
+        },
+        {
+          "args": [
+            65
+          ],
+          "expect": "01:05"
+        },
+        {
+          "args": [
+            65,
+            true
+          ],
+          "expect": "00:01:05"
+        },
+        {
+          "args": [
+            3909
+          ],
+          "expect": "01:05:09"
+        },
+        {
+          "args": [
+            -1
+          ],
+          "throws": "Seconds cannot be negative"
+        }
+      ]
+    },
+    {
+      "id": "build-youtube-chapters",
+      "title": "Validate and build YouTube chapters",
+      "prompt": "Write `build_youtube_chapters(markers, video_duration=None)`. `markers` is a list of `[timestamp_str, label]` pairs. Strip whitespace from labels (skip empty labels), sort ascending by parsed seconds, and format every line as `\"HH:MM:SS Label\"` if any chapter or `video_duration` is `>= 3600`, else `\"MM:SS Label\"`. Check rules and collect exact error messages in order:\n- Fewer than 3 chapters: `\"Need at least 3 chapters\"`\n- First chapter not at 0s (when non-empty): `\"First chapter must start at 00:00\"`\n- Any gap between consecutive chapters `< 10` seconds (report once): `\"Each chapter must be at least 10 seconds\"`\n- If `video_duration` is given and `video_duration - last_sec < 10`: `\"Final chapter must be at least 10 seconds\"`\nReturn `{\"valid\": bool, \"errors\": list, \"text\": str}`.",
+      "starter": "def build_youtube_chapters(markers, video_duration=None):\n    pass\n",
+      "hint": "Write helper functions parse_timestamp and format_timestamp inside your code. Sort parsed (sec, label) tuples by sec, run the four rule checks, then join formatted lines with '\\n'.",
+      "function": "build_youtube_chapters",
+      "tests": [
+        {
+          "label": "Unsorted valid 3-chapter list",
+          "args": [
+            [
+              [
+                "02:30",
+                "Boss Fight"
+              ],
+              [
+                "00:00",
+                " Intro "
+              ],
+              [
+                "0:45",
+                "Loadout"
+              ]
+            ]
+          ],
+          "expect": {
+            "valid": true,
+            "errors": [],
+            "text": "00:00 Intro\n00:45 Loadout\n02:30 Boss Fight"
+          }
+        },
+        {
+          "label": "Missing 00:00 start",
+          "args": [
+            [
+              [
+                "00:10",
+                "Intro"
+              ],
+              [
+                "01:00",
+                "Part 2"
+              ],
+              [
+                "02:00",
+                "Part 3"
+              ]
+            ]
+          ],
+          "expect": {
+            "valid": false,
+            "errors": [
+              "First chapter must start at 00:00"
+            ],
+            "text": "00:10 Intro\n01:00 Part 2\n02:00 Part 3"
+          }
+        },
+        {
+          "label": "Fewer than 3 chapters",
+          "args": [
+            [
+              [
+                "00:00",
+                "Intro"
+              ],
+              [
+                "01:00",
+                "Outro"
+              ]
+            ]
+          ],
+          "expect": {
+            "valid": false,
+            "errors": [
+              "Need at least 3 chapters"
+            ],
+            "text": "00:00 Intro\n01:00 Outro"
+          }
+        },
+        {
+          "label": "Gap shorter than 10 seconds",
+          "args": [
+            [
+              [
+                "00:00",
+                "Intro"
+              ],
+              [
+                "00:09",
+                "Too fast"
+              ],
+              [
+                "01:00",
+                "Main"
+              ]
+            ]
+          ],
+          "expect": {
+            "valid": false,
+            "errors": [
+              "Each chapter must be at least 10 seconds"
+            ],
+            "text": "00:00 Intro\n00:09 Too fast\n01:00 Main"
+          }
+        },
+        {
+          "label": "Long VOD uses HH:MM:SS for every line",
+          "args": [
+            [
+              [
+                "00:00",
+                "Intro"
+              ],
+              [
+                "30:00",
+                "Mid"
+              ],
+              [
+                "1:05:03",
+                "Finale"
+              ]
+            ]
+          ],
+          "expect": {
+            "valid": true,
+            "errors": [],
+            "text": "00:00:00 Intro\n00:30:00 Mid\n01:05:03 Finale"
+          }
+        },
+        {
+          "label": "Final chapter shorter than 10s before video end",
+          "args": [
+            [
+              [
+                "00:00",
+                "Intro"
+              ],
+              [
+                "01:00",
+                "Mid"
+              ],
+              [
+                "02:00",
+                "End"
+              ]
+            ],
+            125
+          ],
+          "expect": {
+            "valid": false,
+            "errors": [
+              "Final chapter must be at least 10 seconds"
+            ],
+            "text": "00:00 Intro\n01:00 Mid\n02:00 End"
+          }
+        }
+      ]
+    }
+  ]
+}

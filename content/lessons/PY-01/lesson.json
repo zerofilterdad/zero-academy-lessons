@@ -1,0 +1,103 @@
+{
+  "id": "PY-01",
+  "course_id": "PY",
+  "title": "Level 1: Print, strings, and f-strings",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "LANG-01"
+  ],
+  "objectives": [
+    "Print text to the output panel using print() without semicolons.",
+    "Build formatted text with Python f-strings and compare them with JavaScript template literals.",
+    "Write a basic Python function using def and 4-space indentation.",
+    "Explain why Python runs in the Academy without a separate install and why input() is not used here."
+  ],
+  "glossary": [
+    {
+      "term": "f-string",
+      "meaning": "A formatted string literal starting with f before the quotes that puts values inside { }."
+    },
+    {
+      "term": "Indentation",
+      "meaning": "Leading spaces at the start of a line that tell Python which lines belong inside a block."
+    },
+    {
+      "term": "Pyodide",
+      "meaning": "The regular CPython interpreter compiled to WebAssembly so real Python runs inside the app offline."
+    },
+    {
+      "term": "PEP 8",
+      "meaning": "Python's official style guide, which recommends 4 spaces per indent level and snake_case names."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Forgetting the f before the opening quote in an f-string.",
+      "remedy": "Write f\"Welcome, {name}!\" so Python replaces {name} instead of printing literal braces."
+    },
+    {
+      "problem": "Using console.log() or curly braces { } for function bodies out of JavaScript habit.",
+      "remedy": "Use print() for output and a colon plus 4-space indentation for function bodies."
+    },
+    {
+      "problem": "Calling input() inside a challenge.",
+      "remedy": "Use the values passed into your function parameters because input() is not available in the in-app runner."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Python raises SyntaxError or IndentationError when you run tests.",
+      "check": "Look for a missing colon at the end of def, or mixed tabs and spaces.",
+      "recovery": "End the def line with a colon and indent the body by exactly 4 spaces."
+    },
+    {
+      "symptom": "Your output shows {name} literally instead of the viewer's name.",
+      "check": "Look just before the opening quote mark of the string.",
+      "recovery": "Add the letter f directly before the opening quote with no space between them."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Informal Introduction",
+      "url": "https://docs.python.org/3/tutorial/introduction.html"
+    },
+    {
+      "title": "Python Tutorial: Input and Output (f-strings)",
+      "url": "https://docs.python.org/3/tutorial/inputoutput.html"
+    },
+    {
+      "title": "PEP 8: Style Guide for Python Code",
+      "url": "https://peps.python.org/pep-0008/"
+    },
+    {
+      "title": "Pyodide Changelog",
+      "url": "https://pyodide.org/en/stable/project/changelog.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 1 Python challenges",
+      "checklist": [
+        "Compare the JavaScript and Python print and f-string examples.",
+        "Pass the Live banner output challenge using print() and an f-string.",
+        "Pass the Welcome message challenge with greet(name).",
+        "Pass the Stream title challenge with stream_title(game, day)."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-02"
+}

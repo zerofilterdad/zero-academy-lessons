@@ -1,0 +1,136 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "top-three",
+      "title": "Top three scores",
+      "prompt": "Write `top_three(scores)` that returns a list of the 3 highest scores in descending order. If there are fewer than 3 scores, return all of them in descending order.",
+      "starter": "def top_three(scores):\n    pass\n",
+      "hint": "return sorted(scores, reverse=True)[:3]",
+      "function": "top_three",
+      "tests": [
+        {
+          "args": [
+            [
+              5,
+              1,
+              9,
+              7,
+              3
+            ]
+          ],
+          "expect": [
+            9,
+            7,
+            5
+          ]
+        },
+        {
+          "args": [
+            [
+              2
+            ]
+          ],
+          "expect": [
+            2
+          ]
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "remove-banned",
+      "title": "Remove banned messages",
+      "prompt": "Write `remove_banned(chat, banned)` that returns a new list containing every message in `chat` that is not in `banned`, keeping the original order.",
+      "starter": "def remove_banned(chat, banned):\n    pass\n",
+      "hint": "Build a new list and append each msg from chat when msg not in banned.",
+      "function": "remove_banned",
+      "tests": [
+        {
+          "args": [
+            [
+              "hi",
+              "spam",
+              "gg"
+            ],
+            [
+              "spam"
+            ]
+          ],
+          "expect": [
+            "hi",
+            "gg"
+          ]
+        },
+        {
+          "args": [
+            [
+              "a",
+              "b",
+              "c"
+            ],
+            [
+              "x"
+            ]
+          ],
+          "expect": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "args": [
+            [
+              "spam",
+              "spam"
+            ],
+            [
+              "spam"
+            ]
+          ],
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "longest-clip",
+      "title": "Longest clip",
+      "prompt": "Write `longest_clip(lengths)` that returns the longest clip length in `lengths`, or `None` if the list is empty.",
+      "starter": "def longest_clip(lengths):\n    pass\n",
+      "hint": "If not lengths, return None. Otherwise return max(lengths).",
+      "function": "longest_clip",
+      "tests": [
+        {
+          "args": [
+            [
+              30,
+              95,
+              12
+            ]
+          ],
+          "expect": 95
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": null
+        },
+        {
+          "args": [
+            [
+              45
+            ]
+          ],
+          "expect": 45
+        }
+      ]
+    }
+  ]
+}

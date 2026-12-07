@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Truthiness: Python vs. JavaScript</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Empty collections are False in Python but True in JavaScript</text>
+
+  <!-- Falsy in Python -->
+  <rect x="40" y="98" width="340" height="312" rx="12" fill="#172436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="210" y="132" fill="#ff8a8a" font-size="20" font-weight="700" text-anchor="middle">False in Python</text>
+  <text x="70" y="172" fill="#edf3fc" font-size="17">False, None</text>
+  <text x="70" y="206" fill="#edf3fc" font-size="17">0, 0.0</text>
+  <text x="70" y="240" fill="#edf3fc" font-size="17">""  (empty string)</text>
+  <text x="70" y="276" fill="#e6c78a" font-size="18" font-weight="700">[]  (empty list)  &lt;- JS: true!</text>
+  <text x="70" y="312" fill="#e6c78a" font-size="18" font-weight="700">{}  (empty dict)  &lt;- JS: true!</text>
+  <text x="70" y="366" fill="#a5b5ca" font-size="16">Tip: "if items:" checks non-empty</text>
+
+  <!-- Truthy in Python -->
+  <rect x="420" y="98" width="340" height="312" rx="12" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="590" y="132" fill="#8bdfbd" font-size="20" font-weight="700" text-anchor="middle">True in Python</text>
+  <text x="450" y="172" fill="#edf3fc" font-size="17">True</text>
+  <text x="450" y="206" fill="#edf3fc" font-size="17">Any non-zero number (1, -5)</text>
+  <text x="450" y="240" fill="#edf3fc" font-size="17">Any non-empty string ("gg")</text>
+  <text x="450" y="276" fill="#edf3fc" font-size="17">Any non-empty list ([0])</text>
+  <text x="450" y="312" fill="#edf3fc" font-size="17">Any non-empty dict ({"a": 1})</text>
+  <text x="450" y="366" fill="#a5b5ca" font-size="16">Boolean words: and, or, not</text>
+</svg>

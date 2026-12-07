@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="600" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">9:16 Safe Area (1080 × 1920 Vertical Frame)</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Approximate, community-measured margins · Official organic pixel limits are not published</text>
+
+  <!-- Phone frame: scaled 1080x1920 -> 270x480 at x=70, y=90 (scale 0.25) -->
+  <rect x="70" y="90" width="270" height="480" rx="18" fill="#162233" stroke="#39baff" stroke-width="2.5"/>
+
+  <!-- Top danger zone ~14% (67px scaled) -->
+  <rect x="72" y="92" width="266" height="67" rx="14" fill="#ff8a8a" fill-opacity="0.22"/>
+  <text x="122" y="132" fill="#ff8a8a" font-size="16" font-weight="700">Top UI (~14%)</text>
+
+  <!-- Right buttons danger zone -->
+  <rect x="302" y="250" width="36" height="160" rx="6" fill="#ff8a8a" fill-opacity="0.28"/>
+  <circle cx="320" cy="276" r="10" fill="#ff8a8a" fill-opacity="0.6"/>
+  <circle cx="320" cy="316" r="10" fill="#ff8a8a" fill-opacity="0.6"/>
+  <circle cx="320" cy="356" r="10" fill="#ff8a8a" fill-opacity="0.6"/>
+  <circle cx="320" cy="396" r="10" fill="#ff8a8a" fill-opacity="0.6"/>
+
+  <!-- Bottom danger zone ~35% (168px scaled) -->
+  <rect x="72" y="400" width="266" height="168" rx="14" fill="#ff8a8a" fill-opacity="0.22"/>
+  <text x="108" y="476" fill="#ff8a8a" font-size="16" font-weight="700">Bottom UI (~35%)</text>
+  <text x="104" y="502" fill="#a5b5ca" font-size="16">Name, caption, nav</text>
+
+  <!-- Conservative safe box: x 65..940 -> +16..235 (w 219), y 300..1250 -> +75..312 (h 237) -->
+  <rect x="86" y="165" width="214" height="232" rx="8" fill="#8bdfbd" fill-opacity="0.12" stroke="#8bdfbd" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="125" y="196" fill="#8bdfbd" font-size="16" font-weight="700">Safe Central Box</text>
+
+  <!-- Lower-third caption sweet spot: y 1050..1250 -> +262..312 (y 352..402) -->
+  <rect x="94" y="335" width="198" height="54" rx="6" fill="#101925" fill-opacity="0.88" stroke="#70e6ff" stroke-width="2"/>
+  <text x="112" y="368" fill="#edf3fc" font-size="16" font-weight="600">Caption sweet spot</text>
+
+  <!-- Right side explanation cards -->
+  <rect x="385" y="95" width="375" height="150" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="405" y="128" fill="#e6c78a" font-size="18" font-weight="700">Meta Reels Ad Margins (Reference)</text>
+  <text x="405" y="160" fill="#edf3fc" font-size="16">Top: 14% (~269 px)</text>
+  <text x="405" y="188" fill="#edf3fc" font-size="16">Bottom: 35% (~672 px)</text>
+  <text x="405" y="216" fill="#edf3fc" font-size="16">Sides: 6% (~65 px)</text>
+
+  <rect x="385" y="268" width="375" height="160" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="405" y="300" fill="#8bdfbd" font-size="18" font-weight="700">Conservative Caption Box</text>
+  <text x="405" y="332" fill="#edf3fc" font-size="16">x: ~65 to 940 px (clears right icons)</text>
+  <text x="405" y="360" fill="#edf3fc" font-size="16">y: ~300 to 1250 px</text>
+  <text x="405" y="392" fill="#70e6ff" font-size="16" font-weight="600">Lower-third sweet spot: y 1050–1250</text>
+
+  <rect x="385" y="450" width="375" height="118" rx="10" fill="#162233" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="405" y="482" fill="#ff8a8a" font-size="18" font-weight="700">Always Verify on Your Phone</text>
+  <text x="405" y="514" fill="#edf3fc" font-size="16">TikTok, Reels, and Shorts move UI</text>
+  <text x="405" y="540" fill="#a5b5ca" font-size="16">buttons over time. Preview a draft first.</text>
+</svg>

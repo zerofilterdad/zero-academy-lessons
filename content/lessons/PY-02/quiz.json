@@ -1,0 +1,66 @@
+{
+  "lesson_id": "PY-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What value and type does 10 / 2 produce in Python?",
+      "options": [
+        "5 (int)",
+        "5.0 (float)",
+        "\"5\" (str)",
+        "It raises an error"
+      ],
+      "correct_index": 1,
+      "explanation": "In Python, single-slash division / always returns a float, so 10 / 2 produces 5.0."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does -7 // 2 evaluate to in Python?",
+      "options": [
+        "-3.5",
+        "-3",
+        "-4",
+        "4"
+      ],
+      "correct_index": 2,
+      "explanation": "Floor division // rounds down toward negative infinity, so -7 // 2 is -4."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "What value does a Python function return if it has no return statement?",
+      "answers": [
+        "None"
+      ],
+      "explanation": "A Python function without a return statement automatically returns None."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does 17 // 3 evaluate to in Python?",
+      "options": [
+        "5",
+        "6",
+        "5.66",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "Floor division 17 // 3 gives the whole-number quotient 5 (with a remainder of 2)."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In an f-string, what does f\"{mins:02d}\" do when mins is 5?",
+      "options": [
+        "Rounds 5 to 2 decimal places",
+        "Multiplies 5 by 2",
+        "Raises a ValueError",
+        "Formats 5 as \"05\" with a leading zero"
+      ],
+      "correct_index": 3,
+      "explanation": ":02d pads an integer with leading zeros so it is at least two digits wide."
+    }
+  ]
+}

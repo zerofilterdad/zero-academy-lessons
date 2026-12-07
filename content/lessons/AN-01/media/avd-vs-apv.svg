@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">Read AVD and APV Together</text>
+  <text x="40" y="76" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">A lower percentage on a longer video can still hold viewers for much more time</text>
+
+  <rect x="40" y="110" width="720" height="135" rx="12" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="64" y="144" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700">20-Minute Video — 40% APV</text>
+  <rect x="64" y="164" width="600" height="32" rx="6" fill="#101925"/>
+  <rect x="64" y="164" width="240" height="32" rx="6" fill="#39baff"/>
+  <text x="320" y="186" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">8:00 Average View Duration</text>
+  <text x="64" y="226" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Full length: 20:00</text>
+
+  <rect x="40" y="270" width="720" height="135" rx="12" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="64" y="304" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700">4-Minute Video — 65% APV</text>
+  <rect x="64" y="324" width="120" height="32" rx="6" fill="#101925"/>
+  <rect x="64" y="324" width="78" height="32" rx="6" fill="#8bdfbd"/>
+  <text x="204" y="346" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">2:36 Average View Duration</text>
+  <text x="64" y="386" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Full length: 4:00 (higher %, shorter total watch time)</text>
+</svg>

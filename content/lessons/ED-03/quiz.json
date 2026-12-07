@@ -1,0 +1,67 @@
+{
+  "lesson_id": "ED-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "On which DaVinci Resolve page do you export your finished video?",
+      "options": [
+        "Media",
+        "Fairlight",
+        "Deliver",
+        "Fusion"
+      ],
+      "correct_index": 2,
+      "explanation": "The Deliver page handles full video export settings and the render queue."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why should you set your Timeline frame rate in Project Settings before creating a timeline?",
+      "options": [
+        "Resolve locks the project timeline frame rate once a timeline exists",
+        "Resolve refuses to import MP4 files otherwise",
+        "It unlocks 8K export in the free version",
+        "Proxies only work at 24 fps"
+      ],
+      "correct_index": 0,
+      "explanation": "In Resolve, the project timeline frame rate cannot be changed after a timeline has been created."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What happens to your video quality when you edit with Proxy Media?",
+      "options": [
+        "Your final export is permanently lower resolution",
+        "Proxies make editing smooth, and the final export still uses the original files",
+        "Proxies add a watermark to the free version",
+        "Proxies convert stereo audio to mono"
+      ],
+      "correct_index": 1,
+      "explanation": "Proxies are lightweight copies used during editing; Resolve switches back to the originals when exporting."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How much RAM does the DaVinci Resolve 21 Windows readme list as the minimum (without Fusion)?",
+      "options": [
+        "4 GB RAM",
+        "8 GB RAM",
+        "64 GB RAM",
+        "16 GB RAM"
+      ],
+      "correct_index": 3,
+      "explanation": "The Resolve 21 Windows readme lists 16 GB RAM minimum (and 32 GB RAM if you use Fusion)."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "The audio mixing page in DaVinci Resolve is called ____.",
+      "answers": [
+        "Fairlight",
+        "fairlight"
+      ],
+      "explanation": "Fairlight is Resolve's dedicated audio mixing and loudness page."
+    }
+  ]
+}

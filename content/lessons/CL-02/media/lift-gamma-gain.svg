@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">How Lift, Gamma, and Gain Bend the Tone Curve</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Neutral diagonal = unchanged · Horizontal = input brightness · Vertical = output brightness</text>
+
+  <!-- Card 1: Lift -->
+  <rect x="40" y="100" width="225" height="310" rx="10" fill="#162233" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="132" fill="#39baff" font-size="18" font-weight="700">Lift (Shadows)</text>
+  <rect x="65" y="150" width="175" height="175" fill="#101925" stroke="#2c3e55"/>
+  <line x1="65" y1="325" x2="240" y2="150" stroke="#a5b5ca" stroke-dasharray="5 5" stroke-width="2"/>
+  <line x1="65" y1="280" x2="240" y2="150" stroke="#39baff" stroke-width="4"/>
+  <circle cx="65" cy="280" r="6" fill="#39baff"/>
+  <text x="60" y="358" fill="#edf3fc" font-size="16">Moves dark end up</text>
+  <text x="60" y="382" fill="#a5b5ca" font-size="16">or down. Neutral = 0.</text>
+
+  <!-- Card 2: Gamma -->
+  <rect x="288" y="100" width="225" height="310" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="308" y="132" fill="#8bdfbd" font-size="18" font-weight="700">Gamma (Midtones)</text>
+  <rect x="313" y="150" width="175" height="175" fill="#101925" stroke="#2c3e55"/>
+  <line x1="313" y1="325" x2="488" y2="150" stroke="#a5b5ca" stroke-dasharray="5 5" stroke-width="2"/>
+  <path d="M 313 325 Q 375 190 488 150" fill="none" stroke="#8bdfbd" stroke-width="4"/>
+  <circle cx="385" cy="212" r="6" fill="#8bdfbd"/>
+  <text x="308" y="358" fill="#edf3fc" font-size="16">Bends the middle.</text>
+  <text x="308" y="382" fill="#a5b5ca" font-size="16">Neutral = 1.</text>
+
+  <!-- Card 3: Gain -->
+  <rect x="536" y="100" width="225" height="310" rx="10" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="556" y="132" fill="#e6c78a" font-size="18" font-weight="700">Gain (Highlights)</text>
+  <rect x="561" y="150" width="175" height="175" fill="#101925" stroke="#2c3e55"/>
+  <line x1="561" y1="325" x2="736" y2="150" stroke="#a5b5ca" stroke-dasharray="5 5" stroke-width="2"/>
+  <line x1="561" y1="325" x2="736" y2="195" stroke="#e6c78a" stroke-width="4"/>
+  <circle cx="736" cy="195" r="6" fill="#e6c78a"/>
+  <text x="556" y="358" fill="#edf3fc" font-size="16">Moves bright end up</text>
+  <text x="556" y="382" fill="#a5b5ca" font-size="16">or down. Neutral = 1.</text>
+</svg>

@@ -1,0 +1,66 @@
+{
+  "lesson_id": "CL-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which punctuation mark separates seconds from milliseconds in a WebVTT timestamp?",
+      "options": [
+        "A comma (,)",
+        "A semicolon (;)",
+        "A full stop (.)",
+        "A forward slash (/)"
+      ],
+      "correct_index": 2,
+      "explanation": "SRT uses a comma before milliseconds, whereas WebVTT requires a full stop (for example, 00:00:01.000)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Does the free version of DaVinci Resolve include Timeline > AI Tools > Create Subtitles from Audio?",
+      "options": [
+        "No, that AI feature is Studio-only; free users add subtitles manually or import an SRT",
+        "Yes, it is unlimited in the free version",
+        "Only if you install CapCut Desktop first",
+        "Only for WebVTT files"
+      ],
+      "correct_index": 0,
+      "explanation": "Create Subtitles from Audio is a DaVinci Resolve Studio feature; free users create subtitle tracks manually or import SRT files."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Why is karaoke highlight generally more readable than word-by-word pop?",
+      "options": [
+        "Karaoke highlight removes all punctuation",
+        "Karaoke highlight keeps the whole phrase visible on screen while highlighting each spoken word",
+        "Karaoke highlight does not need contrast checks",
+        "Word-by-word pop only works in SRT files"
+      ],
+      "correct_index": 1,
+      "explanation": "Keeping whole phrases visible lets viewers read ahead naturally without chasing flashing single words."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "If you assign different colors to two speakers in captions, what else should you include?",
+      "options": [
+        "Nothing else, color alone is always enough",
+        "Emoji before every word",
+        "ALL CAPS for the second speaker",
+        "Speaker labels such as lowercase [brackets], dashes, or consistent position"
+      ],
+      "correct_index": 3,
+      "explanation": "Never rely on color alone to identify speakers; pair color with [Name] labels, dashes, or consistent placement."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Every valid WebVTT file must start with the header line ____ followed by a blank line.",
+      "answers": [
+        "WEBVTT"
+      ],
+      "explanation": "Per the W3C WebVTT specification, the file begins with WEBVTT and a blank line."
+    }
+  ]
+}

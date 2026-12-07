@@ -1,0 +1,109 @@
+{
+  "id": "PC-01",
+  "course_id": "PC",
+  "title": "Understand what slows down a creator PC",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Windows Task Manager",
+    "OBS Studio (free)",
+    "DaVinci Resolve (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Checking your PC components and storage layout costs nothing."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Identify the five main PC parts that affect streaming and video editing: CPU, GPU, RAM, VRAM, and storage.",
+    "Explain why a PC can stream smoothly in OBS Studio and still lag in DaVinci Resolve.",
+    "Match common lag symptoms to the exact PC component causing the bottleneck.",
+    "Separate active media, temporary cache, and real backups so drives do not slow down or lose work."
+  ],
+  "glossary": [
+    {
+      "term": "Bottleneck",
+      "meaning": "The single slowest part in your PC that holds back the rest of your system during a task."
+    },
+    {
+      "term": "CPU",
+      "meaning": "The Central Processing Unit, your PC's main processor for apps, games, audio filters, and software video tasks."
+    },
+    {
+      "term": "GPU",
+      "meaning": "The Graphics Processing Unit, which draws scenes, runs color grading and effects, and includes dedicated video encoder hardware."
+    },
+    {
+      "term": "VRAM",
+      "meaning": "Video RAM built into your graphics card to hold active video frames, game textures, and editing effects."
+    },
+    {
+      "term": "System RAM",
+      "meaning": "Short-term working memory your PC uses for Windows, open apps, timelines, and Fusion caches."
+    },
+    {
+      "term": "Scratch disk",
+      "meaning": "Fast SSD or NVMe storage used for temporary editing cache and active project files, never for backups."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Assuming a fast gaming PC will automatically edit 4K video without lag.",
+      "remedy": "Check your RAM, VRAM, and storage speed against editing workloads, because DaVinci Resolve stresses memory and decoding differently than games."
+    },
+    {
+      "problem": "Treating a fast cache or scratch drive as a backup drive.",
+      "remedy": "Keep temporary render cache separate from real backups and exclude cache folders from cloud sync."
+    },
+    {
+      "problem": "Guessing which part to upgrade without checking system usage first.",
+      "remedy": "Open Windows Task Manager during a real stream or edit to see which component actually hits 90 to 100 percent."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "DaVinci Resolve shows a GPU Memory Full error during 4K grading or Fusion work.",
+      "check": "Look at Dedicated GPU Memory (VRAM) in Task Manager while the timeline is open.",
+      "recovery": "Lower timeline resolution while editing, simplify heavy temporal noise reduction or Fusion nodes, and close other GPU-heavy apps."
+    },
+    {
+      "symptom": "OBS Studio reports Frames missed due to rendering lag while a game is open.",
+      "check": "Check GPU 3D usage in Task Manager to see if the game is using 100 percent of the graphics card.",
+      "recovery": "Cap your in-game frame rate or lower graphics settings so the GPU has headroom left to composite OBS scenes."
+    },
+    {
+      "symptom": "Windows feels sluggish when switching between OBS, browser tabs, and DaVinci Resolve.",
+      "check": "Check Memory usage in Task Manager to see if System RAM is nearly full and paging to disk.",
+      "recovery": "Close unused browser tabs and background apps, and plan for 32 GB of RAM if you edit in Fusion or multitask heavily."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Support and Documentation Hub",
+      "url": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
+    },
+    {
+      "title": "OBS Project: Encoding Performance Troubleshooting",
+      "url": "https://obsproject.com/wiki/Encoding-Performance-Troubleshooting"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official Blackmagic Design documentation and OBS Project troubleshooting guides as of December 2026; exact Task Manager labels and performance numbers vary by Windows version and hardware.",
+  "tasks": [
+    {
+      "id": "audit-pc",
+      "title": "Audit your creator PC parts in Task Manager",
+      "checklist": [
+        "Opened Windows Task Manager and switched to the Performance tab",
+        "Wrote down your CPU model, total System RAM, and GPU model",
+        "Checked your Dedicated GPU Memory (VRAM) amount in the GPU panel",
+        "Identified whether your main drive is an NVMe SSD, SATA SSD, or HDD",
+        "Ran a 2-minute test in OBS or DaVinci Resolve and noted which part peaked highest"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PC-02"
+}

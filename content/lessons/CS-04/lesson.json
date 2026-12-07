@@ -1,0 +1,110 @@
+{
+  "id": "CS-04",
+  "course_id": "CS",
+  "title": "Lock down your creator accounts",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Web browser",
+    "A free password manager",
+    "An authenticator app or passkey"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Built-in browser/phone passkeys, free password managers, and authenticator apps cost $0."
+  },
+  "prerequisites": [
+    "CS-03"
+  ],
+  "objectives": [
+    "Use long, unique passwords stored in a password manager, starting with your primary email.",
+    "Rank multi-factor authentication (MFA) methods from strongest to weakest using CISA guidance.",
+    "Store recovery backup codes safely offline without exposing them to your email account.",
+    "Protect your stream key and reset it immediately if it leaks."
+  ],
+  "glossary": [
+    {
+      "term": "Multi-factor authentication (MFA)",
+      "meaning": "Requiring a second proof of identity (such as a passkey, security key, or authenticator code) in addition to your password."
+    },
+    {
+      "term": "Phishing-resistant MFA",
+      "meaning": "MFA such as FIDO security keys or passkeys that binds your login to the real website so fake login pages cannot steal it."
+    },
+    {
+      "term": "Password manager",
+      "meaning": "An app that creates and stores a different long, random password for every account so you do not reuse passwords."
+    },
+    {
+      "term": "Stream key",
+      "meaning": "A secret code that lets OBS or Streamlabs broadcast directly to your channel; anyone who gets it can go live on your channel."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Reusing your email password on YouTube, Twitch, or Discord.",
+      "remedy": "Give every account its own long, random password in a password manager, and lock down your email account first."
+    },
+    {
+      "problem": "Using SMS text codes when a passkey or authenticator app is available.",
+      "remedy": "Upgrade to phishing-resistant MFA (passkeys or FIDO security keys) first, or an authenticator app where passkeys are not offered."
+    },
+    {
+      "problem": "Saving backup codes inside the same email inbox they protect.",
+      "remedy": "Print your backup codes or store them offline in a secure place separate from that account."
+    },
+    {
+      "problem": "Opening OBS Settings -> Stream while screen-sharing or streaming.",
+      "remedy": "Keep your stream key hidden off-camera, never paste it into chat or Discord, and reset it right away if it flashes on screen."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You accidentally showed your Twitch stream key on stream.",
+      "check": "Assume anyone watching captured the key, even if it was visible for one second.",
+      "recovery": "Open Twitch Creator Dashboard -> Settings -> Stream -> Primary Stream Key -> Reset, then paste the new key into OBS or Streamlabs."
+    },
+    {
+      "symptom": "You lost your phone with your authenticator app.",
+      "check": "Locate the offline backup codes you saved when setting up 2FA.",
+      "recovery": "Sign in with a backup code, remove the lost device, and set up MFA on your replacement device."
+    }
+  ],
+  "refs": [
+    {
+      "title": "CISA: More than a Password (MFA)",
+      "url": "https://www.cisa.gov/MFA"
+    },
+    {
+      "title": "CISA Fact Sheet: Implementing Phishing-Resistant MFA",
+      "url": "https://cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf"
+    },
+    {
+      "title": "CISA: Require Strong Passwords",
+      "url": "https://www.cisa.gov/require-strong-passwords-government"
+    },
+    {
+      "title": "Google TAG: Phishing Campaign Targets YouTube Creators",
+      "url": "https://blog.google/threat-analysis-group/phishing-campaign-targets-youtube-creators-cookie-theft-malware/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on CISA guidance, Google TAG reporting, and secondary Twitch stream-key guides as of December 2026. Platform security menu names and Twitch's current 2FA options can change; verify inside each platform's security settings.",
+  "tasks": [
+    {
+      "id": "security-hour",
+      "title": "Complete a 5-account Security Hour audit",
+      "checklist": [
+        "Audited 5 core accounts (email, Google/YouTube, Twitch, Discord, and one social account) on paper or an offline note",
+        "Confirmed every one of the 5 accounts has a unique password in a password manager",
+        "Upgraded at least one account to a passkey, security key, or authenticator app",
+        "Saved recovery backup codes offline (not inside the same email account)",
+        "Verified your recovery email and phone number are current"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CS-05"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PC-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why is a hardware encoder (NVENC, Quick Sync, or AMF) the recommended default for most single-PC creators?",
+      "options": [
+        "It requires an expensive monthly subscription",
+        "It runs on a dedicated silicon block with minimal impact on CPU usage and game frame rates",
+        "It disables your graphics card during streams",
+        "It only works at 720p resolution"
+      ],
+      "correct_index": 1,
+      "explanation": "Hardware encoders use dedicated silicon on the GPU or Intel iGPU, keeping heavy video compression off the main CPU."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which NVIDIA GPU generation introduced hardware AV1 encoding alongside NVENC?",
+      "options": [
+        "GTX 750 Ti",
+        "GTX 900-series",
+        "RTX 20-series (Turing)",
+        "RTX 40-series and newer"
+      ],
+      "correct_index": 3,
+      "explanation": "Turing (RTX 20-series) and newer match or exceed x264 medium quality, while RTX 40-series and newer add hardware AV1 encoding."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "For live streaming in OBS Studio, set Rate Control to ____ and Keyframe Interval to 2 seconds.",
+      "answers": [
+        "CBR",
+        "Constant Bitrate"
+      ],
+      "explanation": "Streaming ingest servers require Constant Bitrate (CBR) and a 2-second keyframe interval for stable delivery."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "In OBS Studio local recording with NVENC or AMD AMF, what happens when you lower the CQP level from 23 toward 16?",
+      "options": [
+        "Video quality increases and file size gets larger",
+        "Video quality decreases and file size gets smaller",
+        "OBS automatically switches to x264",
+        "Streaming bitrate doubles"
+      ],
+      "correct_index": 0,
+      "explanation": "In CQP (and CRF or ICQ), a lower number produces higher visual quality and larger recorded files."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What built-in OBS Studio tool can beginners run to benchmark their PC and apply safe starting encoder settings?",
+      "options": [
+        "Scene Collection Importer",
+        "Virtual Camera Wizard",
+        "Tools, Auto-Configuration Wizard",
+        "Remux Recordings"
+      ],
+      "correct_index": 2,
+      "explanation": "Tools, Auto-Configuration Wizard benchmarks your hardware and sets a safe baseline automatically."
+    }
+  ]
+}

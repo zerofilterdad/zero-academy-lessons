@@ -1,0 +1,105 @@
+{
+  "id": "GD-05",
+  "course_id": "GD",
+  "title": "Design overlays, emotes, and badges that read at tiny sizes",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Inkscape, Figma Starter (Free), Photopea, or GIMP 3.0+",
+    "OBS Studio (for testing overlays)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Export transparent PNGs from Inkscape, Figma Free, Photopea, or GIMP instead of Canva Free."
+  },
+  "prerequisites": [
+    "GD-04"
+  ],
+  "objectives": [
+    "Export static emotes, animated emotes, and subscriber badges that meet Twitch's exact pixel, format, and file-size specs.",
+    "Design clear silhouettes that stay readable at 28x28px for emotes and 18x18px for subscriber badges.",
+    "Test transparent stream assets on both dark mode (#18181B) and light mode (#FFFFFF) chat backgrounds.",
+    "Build clean stream overlays and short alerts that protect gameplay HUD areas."
+  ],
+  "glossary": [
+    {
+      "term": "Auto-Resize",
+      "meaning": "Twitch's upload mode that takes one square emote between 112x112px and 4096x4096px and creates the 28px, 56px, and 112px sizes for you."
+    },
+    {
+      "term": "Silhouette",
+      "meaning": "The solid outer shape of an icon or character, which makes an emote recognizable at tiny sizes."
+    },
+    {
+      "term": "HUD (Heads-Up Display)",
+      "meaning": "In-game interface elements such as minimaps, health bars, ammo counters, and subtitles that overlays should not block."
+    },
+    {
+      "term": "Photosensitivity limit",
+      "meaning": "Twitch's safety rule that animated emotes must not flash or flicker more than 3 times in a 1-second period."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Drawing tiny eyelashes, thin 1px lines, or long sentences on an emote while zoomed in at 1000x1000px.",
+      "remedy": "Keep a 1:1 preview open at 28x28px, use thick outlines, fill 85% to 95% of the square, and limit text to 1 to 4 bold letters."
+    },
+    {
+      "problem": "Putting text inside an 18x18px subscriber badge.",
+      "remedy": "Use a single bold icon or geometric shape for badges because text turns unreadable at 18x18px."
+    },
+    {
+      "problem": "Covering 35% of the stream screen with giant neon frames that hide game HUD elements.",
+      "remedy": "Use a thin 2px to 4px webcam border, keep alerts to 3 to 5 seconds, and check your main games' HUD zones first."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Twitch rejects your subscriber badge upload.",
+      "check": "Confirm you uploaded all three exact PNG sizes (18x18px, 36x36px, and 72x72px), each transparent and under 25 KB.",
+      "recovery": "Subscriber badges do not support Auto-Resize; export all three exact square sizes and compress any file over 25 KB."
+    },
+    {
+      "symptom": "Dark outlines on your emote vanish in Twitch dark mode chat.",
+      "check": "Preview the transparent PNG over both #18181B (dark mode) and #FFFFFF (light mode).",
+      "recovery": "Add a subtle mid-tone or contrasting outer stroke around the silhouette so it stands out on both themes."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Help: Emote Formatting and Upload Requirements",
+      "url": "https://help.twitch.tv/s/article/emote-formatting-requirements"
+    },
+    {
+      "title": "Twitch Help: Animated Emotes",
+      "url": "https://help.twitch.tv/s/article/animated-emotes"
+    },
+    {
+      "title": "Twitch Help: Subscriber Badge Guide",
+      "url": "https://help.twitch.tv/s/article/subscriber-badge-guide"
+    },
+    {
+      "title": "Twitch Safety Center: Emote Guidelines",
+      "url": "https://safety.twitch.tv/s/article/Emote-Guidelines"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Technical upload limits verified from official Twitch Help and Safety Center pages; miniaturization and minimalist overlay practices are design craft guidance.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Design and verify one emote or badge plus a clean overlay check",
+      "checklist": [
+        "Exported a 1:1 square transparent PNG meeting Twitch's exact dimension and file-size rules",
+        "Filled 85% to 95% of the square canvas with a strong silhouette",
+        "Tested the graphic at actual chat size (28x28px for emotes or 18x18px for badges)",
+        "Previewed the transparent PNG over both dark (#18181B) and light (#FFFFFF) backgrounds",
+        "Checked your stream webcam border and alert box against your main game's HUD layout"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "GD-06"
+}

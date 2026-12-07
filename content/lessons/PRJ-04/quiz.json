@@ -1,0 +1,68 @@
+{
+  "lesson_id": "PRJ-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why is JavaScript Map safer than a plain object {} for storing cooldowns keyed by arbitrary usernames?",
+      "options": [
+        "Map automatically deletes keys after 5 seconds",
+        "Map has no Object.prototype collisions with names like constructor or __proto__",
+        "Plain objects cannot store numbers as values",
+        "Map converts every username to uppercase automatically"
+      ],
+      "correct_index": 1,
+      "explanation": "Plain objects inherit properties from Object.prototype, whereas Map safely stores arbitrary dynamic keys without prototype collisions."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Which JavaScript built-in collection should you use instead of {} for dynamic user and command keys?",
+      "answers": [
+        "Map",
+        "new Map()",
+        "a Map"
+      ],
+      "explanation": "Map is the built-in key-value collection designed for dynamic keys without prototype pollution."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What bug happens if you check a previous timestamp with if (lastUsed) when a command first ran at nowMs = 0?",
+      "options": [
+        "0 is falsy in JavaScript, so the check skips the cooldown as if the command never ran",
+        "JavaScript throws a RangeError on 0",
+        "The cooldown becomes infinite",
+        "Map.get() returns null instead of 0"
+      ],
+      "correct_index": 0,
+      "explanation": "Because 0 is falsy, you must check lastUsed !== undefined && lastUsed !== null (or Map.has()) instead of if (lastUsed)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should parseCommand strip leading / and . characters from user arguments?",
+      "options": [
+        "To make every word lowercase",
+        "To shorten messages to 10 characters",
+        "To prevent chat slash-command injection such as /ban or /timeout",
+        "Because JavaScript strings cannot contain slashes"
+      ],
+      "correct_index": 2,
+      "explanation": "Stripping leading / and . characters stops viewers from tricking a bot into executing Twitch or IRC slash commands."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "A command has a 5000 ms global cooldown and ran at nowMs = 1000. What should happen when another viewer triggers it at nowMs = 6000?",
+      "options": [
+        "It is blocked with retryAfterMs = 1000",
+        "It throws a TypeError",
+        "It is blocked with retryAfterMs = 0",
+        "It is allowed because 6000 - 1000 equals 5000 and the cooldown has expired"
+      ],
+      "correct_index": 3,
+      "explanation": "A cooldown blocks only when elapsed < cooldownMs; at the exact boundary elapsed === cooldownMs, the command is allowed."
+    }
+  ]
+}

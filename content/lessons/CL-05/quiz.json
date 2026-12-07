@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CL-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the maximum number of characters per line in the Netflix English Timed Text Style Guide?",
+      "options": [
+        "24",
+        "42",
+        "80",
+        "120"
+      ],
+      "correct_index": 1,
+      "explanation": "Netflix specifies a maximum of 42 characters per line and at most 2 lines."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What minimum contrast ratio does WCAG 2.2 Level AA require for normal text?",
+      "options": [
+        "2.0:1",
+        "3.0:1",
+        "4.5:1",
+        "15.0:1"
+      ],
+      "correct_index": 2,
+      "explanation": "WCAG 2.2 SC 1.4.3 (Level AA) requires at least 4.5:1 for normal text and 3:1 for large text."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How long should a caption stay on screen according to the DCMP Captioning Key?",
+      "options": [
+        "Between 40 frames and 6 seconds",
+        "Between 5 frames and 1 second",
+        "At least 10 seconds per caption",
+        "Exactly 12 frames"
+      ],
+      "correct_index": 0,
+      "explanation": "DCMP sets caption duration between 40 frames minimum and 6 seconds maximum."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Can viewers turn off open captions?",
+      "options": [
+        "Yes, in every video player settings menu",
+        "Only on desktop browsers",
+        "Only if they download an SRT file",
+        "No, open captions are burned into the video and always stay on"
+      ],
+      "correct_index": 3,
+      "explanation": "Closed captions can be toggled on or off; open captions are permanently burned into the video."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Netflix's target reading speed for adult content is ____ characters per second (cps).",
+      "answers": [
+        "20",
+        "20 cps"
+      ],
+      "explanation": "Netflix targets 20 cps for adult content and 17 cps for kids content."
+    }
+  ]
+}

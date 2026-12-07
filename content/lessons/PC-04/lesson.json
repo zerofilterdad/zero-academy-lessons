@@ -1,0 +1,121 @@
+{
+  "id": "PC-04",
+  "course_id": "PC",
+  "title": "Diagnose dropped frames with the OBS Stats dock",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. The OBS Stats dock and official OBS Log Analyzer are built into OBS Studio at no cost."
+  },
+  "prerequisites": [
+    "PC-03"
+  ],
+  "objectives": [
+    "Explain why wired Ethernet provides steadier live streams than Wi-Fi even when speed tests look fast.",
+    "Calculate safe streaming bitrates using the 1.5x upload headroom rule of thumb and official Twitch and YouTube guidelines.",
+    "Read the OBS Stats dock to tell apart rendering lag, encoding lag, and network dropped frames.",
+    "Upload a session log to the official OBS Log Analyzer to pinpoint hardware or connection bottlenecks."
+  ],
+  "glossary": [
+    {
+      "term": "OBS Stats dock",
+      "meaning": "A built-in OBS panel (View, Docks, Stats) that separates GPU rendering lag, encoder lag, and network dropped frames."
+    },
+    {
+      "term": "Rendering lag",
+      "meaning": "Frames missed because your GPU is maxed out at 100 percent and cannot composite OBS scenes in time."
+    },
+    {
+      "term": "Encoding lag",
+      "meaning": "Frames skipped (Encoding overloaded) because your CPU or GPU encoder cannot compress video fast enough."
+    },
+    {
+      "term": "Dropped frames (Network)",
+      "meaning": "Frames lost during a live stream because your internet upload, router, or ingest server cannot sustain your bitrate."
+    },
+    {
+      "term": "Upload headroom",
+      "meaning": "Extra unused internet upload speed (30 to 50 percent buffer) left above your total stream bitrate to absorb spikes and background traffic."
+    },
+    {
+      "term": "Dynamic Bitrate",
+      "meaning": "An OBS network option (Settings, Advanced, Network) that automatically lowers bitrate during congestion instead of dropping frames."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Lowering video bitrate when the OBS Stats dock actually shows rendering lag or encoding lag.",
+      "remedy": "Check which counter is rising first; lowering bitrate fixes network dropped frames, not a maxed-out GPU or overloaded encoder."
+    },
+    {
+      "problem": "Streaming over Wi-Fi because a speed test showed high upload speed.",
+      "remedy": "Plug into wired Ethernet (Cat5e or Cat6) to eliminate Wi-Fi interference, half-duplex delays, and micro-jitter."
+    },
+    {
+      "problem": "Forgetting to add all outbound bitrates together when multistreaming directly from OBS.",
+      "remedy": "Add every active stream's video and audio bitrate together before multiplying by 1.5 to check your required upload speed."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Frames missed due to rendering lag climbs above 0 percent while streaming or recording.",
+      "check": "Watch GPU usage while your game is running to see if it stays at 100 percent.",
+      "recovery": "Cap in-game FPS or enable V-Sync, lower in-game graphics, run OBS as Administrator, disable HAGS in Windows, or simplify heavy OBS scenes."
+    },
+    {
+      "symptom": "Skipped frames due to encoding lag rises or OBS warns Encoding overloaded.",
+      "check": "Check Settings, Output to see if you are on x264 or a heavy GPU preset like NVENC P7.",
+      "recovery": "Switch to a hardware encoder (NVENC, Quick Sync, or AMF), lower the preset (such as NVENC P4 and Single Pass, or x264 veryfast), or reduce output resolution or FPS."
+    },
+    {
+      "symptom": "Dropped frames (Network) climbs while live streaming.",
+      "check": "Confirm you are on wired Ethernet and verify your upload speed has at least 1.5x headroom above your total bitrate.",
+      "recovery": "Switch from Wi-Fi to wired Ethernet, lower bitrate in 500 kbps steps, enable Dynamic Bitrate in Settings, Advanced, Network, or choose a closer ingest server."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Project: Dropped Frames and General Connection Issues",
+      "url": "https://obsproject.com/wiki/Dropped-Frames-and-General-Connection-Issues"
+    },
+    {
+      "title": "OBS Project: Encoding Performance Troubleshooting",
+      "url": "https://obsproject.com/wiki/Encoding-Performance-Troubleshooting"
+    },
+    {
+      "title": "OBS Project: Official Log Analyzer",
+      "url": "https://obsproject.com/analyzer/"
+    },
+    {
+      "title": "Twitch: Broadcasting Guidelines",
+      "url": "https://help.twitch.tv/s/article/broadcasting-guidelines"
+    },
+    {
+      "title": "YouTube Help: Choose Live Encoder Settings, Bitrates, and Resolutions",
+      "url": "https://support.google.com/youtube/answer/2853702"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official OBS Project, Twitch, and YouTube documentation as of December 2026; platform bitrate ceilings evolve over time, so verify current limits on the official linked pages.",
+  "tasks": [
+    {
+      "id": "obs-stats-triage",
+      "title": "Set up the OBS Stats dock and verify your upload headroom",
+      "checklist": [
+        "Opened View, Docks, Stats in OBS Studio and docked the panel where you can see it",
+        "Verified whether your streaming PC is connected via wired Ethernet (Cat5e or Cat6) instead of Wi-Fi",
+        "Calculated your required upload speed using (Video Bitrate + Audio Bitrate) x 1.5",
+        "Ran a 2-minute local recording test under real game or scene load and confirmed Rendering Lag and Encoding Lag stayed near 0 percent",
+        "Checked Help, Log Files to see how to upload a log to the official OBS Log Analyzer"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PC-05"
+}

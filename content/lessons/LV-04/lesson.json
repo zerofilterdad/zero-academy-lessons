@@ -1,0 +1,102 @@
+{
+  "id": "LV-04",
+  "course_id": "LV",
+  "title": "Plan a simple run of show",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Any plain text editor or notepad (free)",
+    "Optional: Google Calendar or Twitch Schedule"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A simple text file or sticky note is all you need."
+  },
+  "prerequisites": [
+    "LV-03"
+  ],
+  "objectives": [
+    "Use a run of show to eliminate awkward 'what do I do next?' pauses.",
+    "Put your welcome, stream goal, and calls to action in the first 15 and last 15 minutes.",
+    "Plan recurring segments, interactive transitions, and short bathroom breaks.",
+    "Fill in a reusable 90-minute run-of-show template before going live."
+  ],
+  "glossary": [
+    {
+      "term": "Run of show",
+      "meaning": "A short timeline written before a stream that lists what happens in each block of time."
+    },
+    {
+      "term": "Call to action (CTA)",
+      "meaning": "A brief spoken or chat reminder asking viewers to follow, turn on notifications, or check your schedule."
+    },
+    {
+      "term": "Recurring segment",
+      "meaning": "A repeatable stream feature that happens on a regular schedule, such as a weekly community challenge or viewer review."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Going live with zero plan and hoping inspiration hits.",
+      "remedy": "Write four short segment bullets before you hit Start Streaming so you always know your next move."
+    },
+    {
+      "problem": "Following your plan so rigidly that you ignore chat when a great conversation starts.",
+      "remedy": "Treat the run of show as a safety net, not a prison. Let a fun chat moment breathe, then return to your next segment."
+    },
+    {
+      "problem": "Ending abruptly with 'okay, bye' and cutting the feed.",
+      "remedy": "Use the last 15 minutes to recap what happened, share your next stream day, thank viewers, and send a raid."
+    },
+    {
+      "problem": "Vanishing silently for a bathroom or water break.",
+      "remedy": "Announce a two-minute break, switch to a 'Be Right Back' scene, and give chat a poll or question to answer while you step away."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You run out of planned content 30 minutes early.",
+      "check": "Look at whether you have a fallback segment or interactive closer ready.",
+      "recovery": "Run a quick poll to pick a short bonus activity, or move smoothly into your 15-minute recap and raid rather than dragging out tired dead air."
+    },
+    {
+      "symptom": "Viewers do not know when you will stream again.",
+      "check": "Check whether you state your schedule out loud and display it on your channel page.",
+      "recovery": "Set a regular schedule (even just a few hours a week), post it using Twitch's schedule display or a Google Calendar link, and mention it in the first and last 15 minutes."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Creator Camp: Engaging Viewers",
+      "url": "https://www.twitch.tv/creatorcamp/en/level1/establish-your-brand/engaging-viewers"
+    },
+    {
+      "title": "Fourthwall: TikTok LIVE Ideas",
+      "url": "https://fourthwall.com/blog/tiktok-live-ideas"
+    },
+    {
+      "title": "FrostyTools: Overcoming Dead Air and Silent Chat",
+      "url": "https://frostytools.com/blog/what-to-do-when-nobodys-talking-overcoming-dead-air-and-silent-chat/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "First/last 15-minute engagement focus, regular schedule, and recurring segments come from Twitch Creator Camp as of December 2026. The 90-minute segment lengths and break structure are a practical teaching template, not platform-researched numbers.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Draft your next 90-minute run of show",
+      "checklist": [
+        "Copy the 90-minute template from this lesson into a text file",
+        "Write your opening goal and first-15-minute call to action",
+        "Plan 4 distinct segments including at least 1 recurring segment idea",
+        "Place 2 interactive moments (poll, prediction, or Q&A) at segment changes",
+        "Schedule a planned 2-minute bathroom and water break",
+        "Write your closing recap, next stream date, and a backup raid target"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-05"
+}

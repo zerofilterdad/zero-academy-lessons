@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Twitch Monetization Ladder (as of December 2026)</text>
+  <text x="400" y="64" fill="#a5b5ca" font-size="16" text-anchor="middle">Confirm live eligibility inside Twitch Creator Dashboard</text>
+
+  <!-- Step 1: Any Streamer -->
+  <rect x="30" y="290" width="172" height="122" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="116" y="318" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">1. Any Streamer</text>
+  <text x="116" y="346" fill="#edf3fc" font-size="16" text-anchor="middle">Subs, Bits, emotes,</text>
+  <text x="116" y="368" fill="#edf3fc" font-size="16" text-anchor="middle">Channel Points on</text>
+  <text x="116" y="396" fill="#ff8a8a" font-size="16" font-weight="600" text-anchor="middle">No cash payout yet</text>
+
+  <!-- Step 2: Affiliate -->
+  <rect x="218" y="220" width="176" height="192" rx="10" fill="#1a2a3e" stroke="#70e6ff" stroke-width="2.5"/>
+  <text x="306" y="250" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">2. Affiliate</text>
+  <text x="306" y="280" fill="#edf3fc" font-size="16" text-anchor="middle">25 followers</text>
+  <text x="306" y="304" fill="#edf3fc" font-size="16" text-anchor="middle">4 hrs, 4 stream days</text>
+  <text x="306" y="328" fill="#edf3fc" font-size="16" text-anchor="middle">3+ avg viewers</text>
+  <text x="306" y="352" fill="#edf3fc" font-size="16" text-anchor="middle">on 4 different days</text>
+  <text x="306" y="390" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">$50 auto payout</text>
+
+  <!-- Step 3: Partner -->
+  <rect x="410" y="150" width="176" height="262" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="498" y="182" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">3. Partner</text>
+  <text x="498" y="218" fill="#edf3fc" font-size="16" text-anchor="middle">Path to Partner</text>
+  <text x="498" y="244" fill="#edf3fc" font-size="16" text-anchor="middle">+ Application</text>
+  <text x="498" y="282" fill="#e6c78a" font-size="16" font-weight="600" text-anchor="middle">Review required</text>
+  <text x="498" y="308" fill="#a5b5ca" font-size="16" text-anchor="middle">(Not guaranteed)</text>
+  <text x="498" y="390" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">$50 auto payout</text>
+
+  <!-- Step 4: Partner Plus -->
+  <rect x="602" y="92" width="168" height="320" rx="10" fill="#1b3530" stroke="#e6c78a" stroke-width="2.5"/>
+  <text x="686" y="124" fill="#e6c78a" font-size="17" font-weight="700" text-anchor="middle">4. Partner Plus</text>
+  <text x="686" y="164" fill="#edf3fc" font-size="16" text-anchor="middle">Reported 70/30</text>
+  <text x="686" y="188" fill="#edf3fc" font-size="16" text-anchor="middle">revenue split</text>
+  <text x="686" y="232" fill="#a5b5ca" font-size="16" text-anchor="middle">Check Twitch</text>
+  <text x="686" y="256" fill="#a5b5ca" font-size="16" text-anchor="middle">dashboard for</text>
+  <text x="686" y="280" fill="#a5b5ca" font-size="16" text-anchor="middle">current terms</text>
+</svg>

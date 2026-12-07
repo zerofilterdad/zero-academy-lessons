@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="600" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">YouTube: Content ID Claim vs. Copyright Strike</text>
+
+  <!-- Left column: Content ID Claim -->
+  <rect x="36" y="72" width="346" height="492" rx="12" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="209" y="106" fill="#39baff" font-size="20" font-weight="700" text-anchor="middle">Content ID Claim</text>
+  <text x="209" y="132" fill="#a5b5ca" font-size="16" text-anchor="middle">Automated match against reference file</text>
+
+  <rect x="56" y="154" width="306" height="90" rx="8" fill="#1b2b40" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="209" y="182" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">Possible Owner Actions</text>
+  <text x="209" y="208" fill="#a5b5ca" font-size="16" text-anchor="middle">Block, monetize, or track views</text>
+  <text x="209" y="232" fill="#8bdfbd" font-size="16" text-anchor="middle">Usually NO strike on your channel</text>
+
+  <line x1="209" y1="244" x2="209" y2="274" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="203,268 215,268 209,278" fill="#70e6ff"/>
+
+  <rect x="56" y="280" width="306" height="114" rx="8" fill="#1b2b40" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="209" y="308" fill="#edf3fc" font-size="17" font-weight="700" text-anchor="middle">If You Dispute (Valid Reason Only)</text>
+  <text x="209" y="334" fill="#a5b5ca" font-size="16" text-anchor="middle">Claimant has 30 days to respond</text>
+  <text x="209" y="358" fill="#a5b5ca" font-size="16" text-anchor="middle">Appeal response window: 7 days</text>
+  <text x="209" y="382" fill="#e6c78a" font-size="16" text-anchor="middle">Cannot cancel once submitted</text>
+
+  <line x1="209" y1="394" x2="209" y2="424" stroke="#e6c78a" stroke-width="2"/>
+  <polygon points="203,418 215,418 209,428" fill="#e6c78a"/>
+
+  <rect x="56" y="430" width="306" height="112" rx="8" fill="#232028" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="209" y="458" fill="#e6c78a" font-size="17" font-weight="700" text-anchor="middle">Safer Options If No License</text>
+  <text x="209" y="486" fill="#edf3fc" font-size="16" text-anchor="middle">Trim segment, mute/swap song,</text>
+  <text x="209" y="510" fill="#edf3fc" font-size="16" text-anchor="middle">or accept the claim.</text>
+  <text x="209" y="534" fill="#ff8a8a" font-size="16" text-anchor="middle">Bad disputes can trigger a strike!</text>
+
+  <!-- Right column: Copyright Strike -->
+  <rect x="418" y="72" width="346" height="492" rx="12" fill="#162436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="591" y="106" fill="#ff8a8a" font-size="20" font-weight="700" text-anchor="middle">Copyright Strike</text>
+  <text x="591" y="132" fill="#a5b5ca" font-size="16" text-anchor="middle">Valid legal takedown request</text>
+
+  <rect x="438" y="154" width="306" height="104" rx="8" fill="#2a1a22" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="591" y="182" fill="#ff8a8a" font-size="17" font-weight="700" text-anchor="middle">Channel Impact</text>
+  <text x="591" y="208" fill="#edf3fc" font-size="16" text-anchor="middle">3 strikes in 90 days = termination</text>
+  <text x="591" y="232" fill="#edf3fc" font-size="16" text-anchor="middle">Live strike = 7-day block (2nd: 14d)</text>
+  <text x="591" y="252" fill="#a5b5ca" font-size="16" text-anchor="middle">Notice from no-reply@youtube.com</text>
+
+  <line x1="591" y1="258" x2="591" y2="288" stroke="#ff8a8a" stroke-width="2"/>
+  <polygon points="585,282 597,282 591,292" fill="#ff8a8a"/>
+
+  <rect x="438" y="294" width="306" height="132" rx="8" fill="#1b2b40" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="591" y="322" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">3 Ways to Resolve</text>
+  <text x="454" y="350" fill="#edf3fc" font-size="16">1. Wait 90 days + Copyright School</text>
+  <text x="454" y="378" fill="#edf3fc" font-size="16">2. Ask claimant for a retraction</text>
+  <text x="454" y="406" fill="#edf3fc" font-size="16">3. File valid counter notification</text>
+
+  <rect x="438" y="446" width="306" height="96" rx="8" fill="#2a1a22" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="591" y="476" fill="#ff8a8a" font-size="17" font-weight="700" text-anchor="middle">Do NOT Just Delete</text>
+  <text x="591" y="502" fill="#edf3fc" font-size="16" text-anchor="middle">Deleting does not remove a strike</text>
+  <text x="591" y="526" fill="#a5b5ca" font-size="16" text-anchor="middle">(except 7-day scheduled removal)</text>
+</svg>

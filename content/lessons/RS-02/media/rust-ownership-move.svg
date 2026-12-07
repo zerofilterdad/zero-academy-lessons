@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Rust Ownership: Move, Clone, and Borrow</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Every value has one owner at a time</text>
+
+  <!-- Move -->
+  <rect x="36" y="96" width="348" height="150" rx="12" fill="#172436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="210" y="130" fill="#ff8a8a" font-size="19" font-weight="700" text-anchor="middle">Move: let c = b;</text>
+  <text x="60" y="166" fill="#a5b5ca" font-size="16">b (invalid after move)</text>
+  <text x="60" y="196" fill="#edf3fc" font-size="16">c now owns "live"</text>
+  <text x="60" y="228" fill="#ff8a8a" font-size="16">Using b -&gt; compile error!</text>
+
+  <!-- Clone -->
+  <rect x="416" y="96" width="348" height="150" rx="12" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="590" y="130" fill="#8bdfbd" font-size="19" font-weight="700" text-anchor="middle">Clone: let b = a.clone();</text>
+  <text x="440" y="166" fill="#edf3fc" font-size="16">a owns copy 1 ("live")</text>
+  <text x="440" y="196" fill="#edf3fc" font-size="16">b owns copy 2 ("live")</text>
+  <text x="440" y="228" fill="#8bdfbd" font-size="16">Both stay valid (deep copy)</text>
+
+  <!-- Immutable borrow -->
+  <rect x="36" y="268" width="348" height="145" rx="12" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="210" y="302" fill="#39baff" font-size="19" font-weight="700" text-anchor="middle">Read borrow: &amp;a</text>
+  <text x="60" y="338" fill="#edf3fc" font-size="16">Many &amp; readers allowed at once</text>
+  <text x="60" y="368" fill="#a5b5ca" font-size="16">a keeps ownership</text>
+  <text x="60" y="396" fill="#70e6ff" font-size="16">Cannot mutate through &amp;a</text>
+
+  <!-- Mutable borrow -->
+  <rect x="416" y="268" width="348" height="145" rx="12" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="590" y="302" fill="#e6c78a" font-size="19" font-weight="700" text-anchor="middle">Edit borrow: &amp;mut a</text>
+  <text x="440" y="338" fill="#edf3fc" font-size="16">Only ONE &amp;mut at a time</text>
+  <text x="440" y="368" fill="#a5b5ca" font-size="16">No other &amp; or &amp;mut active</text>
+  <text x="440" y="396" fill="#e6c78a" font-size="16">Prevents data races</text>
+</svg>

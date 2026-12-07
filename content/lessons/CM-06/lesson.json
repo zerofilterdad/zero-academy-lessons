@@ -1,0 +1,110 @@
+{
+  "id": "CM-06",
+  "course_id": "CM",
+  "title": "Grow and care for your community",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Discord app (Windows or web) (free)",
+    "Web browser (free)",
+    "OBS Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Raids, Stream Together, Shared Chat, YouTube Collaborations, and Discord Community tools are free."
+  },
+  "prerequisites": [
+    "CM-05"
+  ],
+  "objectives": [
+    "Build a stream-to-Discord loop with simple monthly events and member recognition.",
+    "Use Twitch raids, Raid Browser filters, incoming raid controls, and raid etiquette.",
+    "Plan a Twitch Stream Together or Shared Chat collab and credit YouTube collaborators.",
+    "Track community health with Discord Server Insights and spot early warning signs."
+  ],
+  "glossary": [
+    {
+      "term": "Stream Together",
+      "meaning": "Twitch's built-in collaboration tool (formerly Guest Star) for sharing Audio/Video, Shared Chat, or both."
+    },
+    {
+      "term": "Shared Chat",
+      "meaning": "A Twitch collaboration feature that merges participating chats, combines view counts as Shared Viewership, and supports Shield Mode."
+    },
+    {
+      "term": "Raid Browser",
+      "meaning": "A desktop Twitch tool (/raidbrowser) with filters like Similar Size and Raided You to pick channels to raid."
+    },
+    {
+      "term": "Server Insights",
+      "meaning": "A Discord Community feature that shows whether your server is active, if members are talking, and what retention looks like."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Raiding random channels you have never watched.",
+      "remedy": "Use the Raid Browser Similar Size and Same Category filters and raid creators whose vibe matches your community."
+    },
+    {
+      "problem": "Starting a Stream Together call without testing audio or agreeing on Shared Chat moderation.",
+      "remedy": "Test browser sources and OBS Virtual Camera beforehand, and decide whose mods will run Shield Mode if needed."
+    },
+    {
+      "problem": "Watching only total Discord member count while ignoring activity.",
+      "remedy": "Check Server Insights and count how many distinct people talk each week, plus watch for onboarding friction or rising AutoMod alerts."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your non-Affiliate guest cannot join a Twitch Stream Together call.",
+      "check": "Check whether the guest's Twitch account has a verified phone number.",
+      "recovery": "Have the guest verify their phone number in Twitch settings; Twitch requires a verified phone for non-Affiliate and non-Partner guests."
+    },
+    {
+      "symptom": "Your camera shows a black screen in Stream Together because OBS is already using it.",
+      "check": "Check if OBS Studio is currently capturing your webcam.",
+      "recovery": "Turn on OBS Virtual Camera and select it as your camera source inside the Stream Together browser window."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Help: How to Use Raids",
+      "url": "https://help.twitch.tv/s/article/how-to-use-raids"
+    },
+    {
+      "title": "Twitch Help: Stream Together",
+      "url": "https://help.twitch.tv/s/article/stream-together"
+    },
+    {
+      "title": "YouTube Help: Invite collaborators to your video",
+      "url": "https://support.google.com/youtube/answer/16554898"
+    },
+    {
+      "title": "Discord Help: Enabling Your Community Server",
+      "url": "https://support.discord.com/hc/en-us/articles/360047132851"
+    },
+    {
+      "title": "Twitch Help: Shared Chat",
+      "url": "https://help.twitch.tv/s/article/shared-chat"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Twitch Help, YouTube Help, and Discord Help Center pages checked on 2026-12-06. Monthly health-check items and warning signs are practical community guidance rather than official platform benchmarks.",
+  "tasks": [
+    {
+      "id": "community-plan",
+      "title": "Plan your monthly community loop and raid list",
+      "checklist": [
+        "Planned 2 low-effort monthly events (such as a game night in voice and a watch party)",
+        "Drafted your announcement post and checked your Onboarding question for event fans",
+        "Used the Twitch Raid Browser (Similar Size + Same Category) to list 5 channels to watch and raid",
+        "Wrote a short thank-you script for when another creator raids you",
+        "Created a monthly 6-item community health check template"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

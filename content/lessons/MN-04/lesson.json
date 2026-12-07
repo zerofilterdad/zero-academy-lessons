@@ -1,0 +1,109 @@
+{
+  "id": "MN-04",
+  "course_id": "MN",
+  "title": "Disclose ads the FTC way",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer or phone",
+  "software": [
+    "YouTube Studio",
+    "Twitch Stream Manager (optional)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. FTC disclosure rules and platform branded-content toggles cost nothing."
+  },
+  "prerequisites": [
+    "MN-03"
+  ],
+  "objectives": [
+    "Identify every material connection that requires an FTC disclosure, including free products and family ties.",
+    "Write clear, hard-to-miss disclosures for short video, long video, captions, livestreams, and affiliate links.",
+    "Turn on YouTube's Paid Promotion checkbox and Twitch's Branded Content tool without relying on them alone.",
+    "Explain the key additions from the FTC's June 29, 2023 Endorsement Guides update."
+  ],
+  "glossary": [
+    {
+      "term": "Material connection",
+      "meaning": "Any financial, employment, personal, or family tie with a brand, including free or discounted products."
+    },
+    {
+      "term": "FTC (Federal Trade Commission)",
+      "meaning": "The US agency that enforces truth-in-advertising and endorsement disclosure rules."
+    },
+    {
+      "term": "Branded content tool",
+      "meaning": "A platform checkbox, such as YouTube's Paid Promotion setting or Twitch's Branded Content toggle, that adds an on-screen label."
+    },
+    {
+      "term": "Endorsement",
+      "meaning": "Any message, review, tag, like, or pin that viewers are likely to believe reflects your opinion of a product or brand."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Putting #ad only in a profile bio, at the very end of a caption, or buried inside 20 hashtags.",
+      "remedy": "Place a clear disclosure right at the start of the post, before any 'more' cutoff."
+    },
+    {
+      "problem": "Using vague abbreviations like #sp, #spon, #collab, or a lone 'thanks'.",
+      "remedy": "Use plain words viewers instantly understand: 'Ad', '#ad', 'Sponsored', or 'Thanks to [brand] for the free product'."
+    },
+    {
+      "problem": "Relying only on YouTube's or Twitch's branded-content checkbox.",
+      "remedy": "Use the platform tool AND add your own spoken and on-screen disclosure."
+    },
+    {
+      "problem": "Skipping disclosure because you only received a free product and no cash.",
+      "remedy": "Disclose free or discounted products clearly, because they are a material connection."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You forgot to turn on YouTube's paid promotion checkbox during upload.",
+      "check": "Open YouTube Studio, go to Content, and select the uploaded video.",
+      "recovery": "Tick the branded content box on the existing video and add a clear text disclosure at the top of the description."
+    },
+    {
+      "symptom": "New viewers keep joining your sponsored livestream mid-broadcast.",
+      "check": "Check whether your disclosure only ran once at the start of the stream.",
+      "recovery": "Repeat your spoken disclosure periodically during the stream and keep a clear overlay or chat command visible."
+    }
+  ],
+  "refs": [
+    {
+      "title": "FTC: Disclosures 101 for Social Media Influencers",
+      "url": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+    },
+    {
+      "title": "YouTube Help: Paid product placements and endorsements",
+      "url": "https://support.google.com/youtube/answer/154235?hl=en"
+    },
+    {
+      "title": "Kirkland & Ellis: FTC updates Endorsement Guides (June 29, 2023)",
+      "url": "https://kirkland.com/publications/kirkland-alert/2023/07/federal-trade-commission-releases-first-updates-to-endorsement-guides-in-14-years"
+    },
+    {
+      "title": "Lindsey Gamble: Twitch Branded Content disclosure tool",
+      "url": "https://www.lindseygamble.com/blog/twitch-branded-content-disclosure-tool"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Core disclosure rules come from FTC Disclosures 101 (Nov 2019) and YouTube Help checked 2026-12-06; June 29, 2023 Endorsement Guides update details come from law-firm summaries, and Twitch's current written branded-content guideline page was not verified after its June 2023 rewrite.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Rewrite five weak disclosures into FTC-clear ones",
+      "checklist": [
+        "Rewrite '#sp #collab' into a plain, upfront caption disclosure",
+        "Rewrite 'Link in bio' for an affiliate link into a clear disclosure next to the link",
+        "Rewrite a bio-only disclosure into a spoken and on-screen video disclosure",
+        "Write a repeatable livestream disclosure line plus a short chat command",
+        "Locate the Paid Promotion checkbox in YouTube Studio or Branded Content box in Twitch Stream Manager"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "MN-05"
+}

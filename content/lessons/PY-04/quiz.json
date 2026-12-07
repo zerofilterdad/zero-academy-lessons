@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PY-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which numbers does range(5) produce in Python?",
+      "options": [
+        "1, 2, 3, 4, 5",
+        "0, 1, 2, 3, 4",
+        "0, 1, 2, 3, 4, 5",
+        "5, 4, 3, 2, 1"
+      ],
+      "correct_index": 1,
+      "explanation": "range(5) starts at 0 and excludes the stop value 5, giving 0, 1, 2, 3, 4."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does range(0, 10, 3) produce?",
+      "options": [
+        "0, 3, 6, 9",
+        "0, 3, 6, 9, 10",
+        "3, 6, 9",
+        "0, 1, 2, 3"
+      ],
+      "correct_index": 0,
+      "explanation": "Starting at 0 and stepping by 3 up to (not including) 10 gives 0, 3, 6, 9."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which built-in Python function gives you both the index and value while looping over a list?",
+      "answers": [
+        "enumerate",
+        "enumerate()"
+      ],
+      "explanation": "enumerate(items) yields (index, value) pairs on each iteration."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How do you count down 3, 2, 1 with range()?",
+      "options": [
+        "range(3, 0)",
+        "range(3, 1, -1)",
+        "range(3, 0, -1)",
+        "range(1, 3, -1)"
+      ],
+      "correct_index": 2,
+      "explanation": "range(3, 0, -1) starts at 3, steps by -1, and stops before 0, giving 3, 2, 1."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In a search loop that returns -1 when no item matches, where should return -1 go?",
+      "options": [
+        "Inside an else branch right inside the for loop",
+        "Before the for loop starts",
+        "Inside the if block",
+        "After the for loop finishes"
+      ],
+      "correct_index": 3,
+      "explanation": "Putting return -1 after the for loop guarantees every item is checked before giving up."
+    }
+  ]
+}

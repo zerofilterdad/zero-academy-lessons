@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="44" fill="#edf3fc" font-size="22" font-weight="700">Validate Before You Build: Loop &amp; Starter Ladder</text>
+  <text x="40" y="70" fill="#a5b5ca" font-size="16">Test demand with a small sample before spending weeks on a full product</text>
+
+  <!-- Top row: 3-step validation loop -->
+  <rect x="40" y="96" width="215" height="104" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="56" y="124" fill="#39baff" font-size="16" font-weight="700">1. Mine Questions</text>
+  <text x="56" y="150" fill="#edf3fc" font-size="16">Comments, chat, DMs</text>
+  <text x="56" y="176" fill="#a5b5ca" font-size="16">Find repeated problems</text>
+
+  <line x1="255" y1="148" x2="292" y2="148" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="292,141 304,148 292,155" fill="#70e6ff"/>
+
+  <rect x="304" y="96" width="215" height="104" rx="10" fill="#162436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="320" y="124" fill="#70e6ff" font-size="16" font-weight="700">2. Free Sample</text>
+  <text x="320" y="150" fill="#edf3fc" font-size="16">Checklist or 2 LUTs</text>
+  <text x="320" y="176" fill="#a5b5ca" font-size="16">Track downloads &amp; replies</text>
+
+  <line x1="519" y1="148" x2="556" y2="148" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="556,141 568,148 556,155" fill="#8bdfbd"/>
+
+  <rect x="568" y="96" width="192" height="104" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="584" y="124" fill="#8bdfbd" font-size="16" font-weight="700">3. One Outcome</text>
+  <text x="584" y="150" fill="#edf3fc" font-size="16">Clear, narrow scope</text>
+  <text x="584" y="176" fill="#a5b5ca" font-size="16">Build $5-$25 pack</text>
+
+  <!-- Bottom section: Starter Price Ladder -->
+  <text x="40" y="244" fill="#edf3fc" font-size="18" font-weight="700">Starter Price Ladder</text>
+
+  <rect x="40" y="264" width="224" height="148" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="56" y="294" fill="#8bdfbd" font-size="18" font-weight="700">$0 Lead Magnet</text>
+  <text x="56" y="324" fill="#edf3fc" font-size="16">1-page checklist</text>
+  <text x="56" y="350" fill="#edf3fc" font-size="16">Starter preset or PDF</text>
+  <text x="56" y="384" fill="#a5b5ca" font-size="16">Tests demand + list</text>
+
+  <rect x="288" y="264" width="224" height="148" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="304" y="294" fill="#39baff" font-size="18" font-weight="700">$5-$19 Micro-Product</text>
+  <text x="304" y="324" fill="#edf3fc" font-size="16">LUT or overlay pack</text>
+  <text x="304" y="350" fill="#edf3fc" font-size="16">Notion / setup template</text>
+  <text x="304" y="384" fill="#a5b5ca" font-size="16">Fast first paid win</text>
+
+  <rect x="536" y="264" width="224" height="148" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="552" y="294" fill="#e6c78a" font-size="18" font-weight="700">$20-$49+ Core Toolkit</text>
+  <text x="552" y="324" fill="#edf3fc" font-size="16">Full overlay + alerts</text>
+  <text x="552" y="350" fill="#edf3fc" font-size="16">Video + source files</text>
+  <text x="552" y="384" fill="#a5b5ca" font-size="16">Complete workflow</text>
+</svg>

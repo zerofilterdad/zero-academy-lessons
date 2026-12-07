@@ -1,0 +1,120 @@
+{
+  "id": "PC-05",
+  "course_id": "PC",
+  "title": "Keep Windows clean, backed up, and ready for recording",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Windows Settings",
+    "NVIDIA App (if using an NVIDIA GPU)",
+    "OBS Studio (free)",
+    "DaVinci Resolve (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free built-in Windows and OBS settings. Optional offsite cloud backup or external archive drives are only needed when you are ready to expand storage."
+  },
+  "prerequisites": [
+    "PC-04"
+  ],
+  "objectives": [
+    "Choose between NVIDIA Studio Drivers and Game Ready Drivers based on stability versus day-one game patches.",
+    "Configure Windows Game Mode and Hardware-Accelerated GPU Scheduling (HAGS) using official OBS troubleshooting guidance.",
+    "Keep Windows Power Mode, Storage Sense, and SSD free space healthy for steady recordings and edits.",
+    "Apply the 3-2-1 (and 3-2-1-1-0) backup rule to protect projects, raw assets, and OBS settings while excluding temporary cache."
+  ],
+  "glossary": [
+    {
+      "term": "NVIDIA Studio Driver",
+      "meaning": "An NVIDIA driver release tested extensively for creative apps like DaVinci Resolve, Premiere Pro, Blender, and OBS Studio."
+    },
+    {
+      "term": "Game Mode",
+      "meaning": "A Windows Gaming setting recommended ON by OBS to stop background Windows Update driver installs and restarts during streams."
+    },
+    {
+      "term": "HAGS (Hardware-Accelerated GPU Scheduling)",
+      "meaning": "A Windows graphics setting that lets the GPU manage VRAM scheduling; OBS recommends turning it OFF when troubleshooting stuttering or capture errors."
+    },
+    {
+      "term": "Storage Sense",
+      "meaning": "A built-in Windows tool that automatically clears temporary files, old update logs, and Recycle Bin clutter."
+    },
+    {
+      "term": "3-2-1-1-0 backup rule",
+      "meaning": "Keep 3 copies of data on 2 media types, 1 offsite, 1 offline (unplugged), and verify 0 restore errors."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Updating GPU drivers 15 minutes before going live or facing an editing deadline.",
+      "remedy": "Update drivers on an off-day when you have time to run a quick OBS and DaVinci Resolve test."
+    },
+    {
+      "problem": "Filling an OS or active NVMe SSD to 95 percent capacity.",
+      "remedy": "Keep at least 15 to 20 percent free space and clear old DaVinci Resolve CacheClip folders after projects finish."
+    },
+    {
+      "problem": "Backing up temporary render cache folders to cloud storage while forgetting OBS scene collections.",
+      "remedy": "Exclude scratch and CacheClip folders from cloud sync, and export your OBS Profiles and Scene Collections into your backup folder."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "OBS Studio suffers GPU starvation, stuttering, NVENC errors, or capture hook failures alongside heavy 3D games.",
+      "check": "Check whether Hardware-Accelerated GPU Scheduling (HAGS) is turned ON in Windows Graphics settings.",
+      "recovery": "Turn HAGS OFF, reboot Windows, and test again with the OBS Stats dock. Only keep HAGS ON if a specific game feature like DLSS Frame Generation requires it and OBS shows zero lag."
+    },
+    {
+      "symptom": "A Windows laptop drops frame rates or renders slowly while streaming or editing.",
+      "check": "Verify the laptop is plugged into wall power and check Settings, System, Power and battery, Power mode.",
+      "recovery": "Plug in the power adapter and switch Power mode to Best performance during live streams or heavy renders."
+    },
+    {
+      "symptom": "Your main SSD suddenly runs out of free space even though you have not saved large new videos.",
+      "check": "Inspect DaVinci Resolve's CacheClip folder and Windows temporary files.",
+      "recovery": "Delete completed project render caches from CacheClip and turn on Windows Storage Sense to clear temporary clutter automatically."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Project: Hardware-Accelerated GPU Scheduling (HAGS)",
+      "url": "https://obsproject.com/wiki/Hardware-Accelerated-GPU-Scheduling-HAGS"
+    },
+    {
+      "title": "NVIDIA: Official Drivers Overview (Studio vs. Game Ready)",
+      "url": "https://www.nvidia.com/en-us/geforce/drivers/"
+    },
+    {
+      "title": "Microsoft Support: Manage Drive Space with Storage Sense",
+      "url": "https://support.microsoft.com/windows/manage-drive-space-with-storage-sense-65d404ba-7c42-43d9-90ec-e3c846e45f84"
+    },
+    {
+      "title": "Microsoft and Xbox Support: Use Game Mode While Gaming on Windows",
+      "url": "https://support.xbox.com/help/games-apps/settings-tab/use-game-mode-gaming-settings"
+    },
+    {
+      "title": "Microsoft Support: Change the Power Mode for Your Windows PC",
+      "url": "https://support.microsoft.com/windows/change-the-power-mode-for-your-windows-pc-c2affdd0-2823-47d2-b4eb-8439fd0b9c93"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official OBS Project, NVIDIA, and Microsoft documentation as of December 2026; Windows Settings paths vary slightly between Windows 10 and Windows 11 builds.",
+  "tasks": [
+    {
+      "id": "windows-hygiene-audit",
+      "title": "Complete a Windows creator tune-up and OBS backup",
+      "checklist": [
+        "Turned Windows Game Mode ON under Settings, Gaming, Game Mode",
+        "Checked Hardware-Accelerated GPU Scheduling (HAGS) and turned it OFF if troubleshooting OBS lag",
+        "Verified Windows Power mode and confirmed at least 15 to 20 percent free space on your active SSD",
+        "Enabled Storage Sense under Settings, System, Storage, Storage Sense",
+        "Exported your OBS Profile and Scene Collection into a safe backup folder"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PC-06"
+}

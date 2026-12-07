@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CD-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What are the documented OBS Studio default values for Chroma Key Similarity and Smoothness?",
+      "options": [
+        "Similarity 400 and Smoothness 80",
+        "Similarity 100 and Smoothness 100",
+        "Similarity 800 and Smoothness 200",
+        "Similarity 50 and Smoothness 10"
+      ],
+      "correct_index": 0,
+      "explanation": "The OBS Knowledge Base lists Chroma Key defaults as Similarity 400, Smoothness 80, and Key Color Spill Reduction 100."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which Chroma Key slider in OBS Studio removes green color fringing around your hair?",
+      "options": [
+        "Gamma",
+        "Opacity",
+        "Key Color Spill Reduction",
+        "Hue Shift"
+      ],
+      "correct_index": 2,
+      "explanation": "Key Color Spill Reduction removes green tint reflected onto edges like hair and shoulders."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "OBS Studio's Apply LUT filter accepts .png files and ____ files.",
+      "answers": [
+        ".cube",
+        "cube"
+      ],
+      "explanation": "The OBS Knowledge Base confirms that Apply LUT accepts both .cube and .png lookup table files."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the minimum GeForce GPU listed by NVIDIA for running NVIDIA Broadcast?",
+      "options": [
+        "GeForce GTX 1060",
+        "GeForce RTX 2060",
+        "GeForce GTX 1660",
+        "Any integrated laptop GPU"
+      ],
+      "correct_index": 1,
+      "explanation": "NVIDIA lists GeForce RTX 2060, Quadro RTX 3000, TITAN RTX, or higher as the minimum GPU for NVIDIA Broadcast."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In OBS Studio's Apply LUT filter, what happens when you set Amount to 0.0?",
+      "options": [
+        "The LUT runs at double strength",
+        "OBS deletes the LUT file",
+        "The camera switches to black and white",
+        "The LUT effect is turned completely off"
+      ],
+      "correct_index": 3,
+      "explanation": "Apply LUT's Amount slider runs from 0.0 (off) to 1.0 (full strength, the default)."
+    }
+  ]
+}

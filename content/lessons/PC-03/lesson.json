@@ -1,0 +1,108 @@
+{
+  "id": "PC-03",
+  "course_id": "PC",
+  "title": "Fix laggy editing timelines, codecs, VFR, and proxies",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "DaVinci Resolve (free)",
+    "HandBrake (free)",
+    "Blackmagic Proxy Generator (bundled free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. HandBrake and DaVinci Resolve Free cost $0. Some Windows PCs may need Microsoft's optional HEVC Video Extensions add-on for 10-bit HEVC files if not pre-installed by the PC maker."
+  },
+  "prerequisites": [
+    "PC-02"
+  ],
+  "objectives": [
+    "Explain why small inter-frame files (H.264, H.265, AV1) lag during timeline scrubbing while larger intra-frame files (DNxHR, ProRes) play smoothly.",
+    "Diagnose Variable Frame Rate (VFR) audio drift and convert VFR clips to Constant Frame Rate (CFR) before editing.",
+    "Identify Windows codec limits in DaVinci Resolve Free versus DaVinci Resolve Studio.",
+    "Build a repeatable DNxHR LB proxy workflow in DaVinci Resolve so timelines scrub smoothly and export at full quality."
+  ],
+  "glossary": [
+    {
+      "term": "Inter-frame codec (Long-GOP)",
+      "meaning": "A codec like H.264, H.265, or AV1 that stores full keyframes periodically and only saves differences between frames, making files small but harder to scrub."
+    },
+    {
+      "term": "Intra-frame codec (All-I)",
+      "meaning": "An editing codec like Avid DNxHR or Apple ProRes that stores every single frame as a complete image for fast, smooth scrubbing."
+    },
+    {
+      "term": "VFR (Variable Frame Rate)",
+      "meaning": "A recording mode common on phones and screen recorders where frame rate speeds up or slows down during the clip, causing audio desync in video editors."
+    },
+    {
+      "term": "CFR (Constant Frame Rate)",
+      "meaning": "A steady, fixed frame rate (such as 29.97 or 60.00 fps) that video editing timelines require for accurate audio and video sync."
+    },
+    {
+      "term": "Proxy media",
+      "meaning": "Lightweight, edit-friendly duplicate clips linked to your camera originals so you can edit smoothly and export from the full-quality originals."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Making proxies from a Variable Frame Rate (VFR) clip without converting it to CFR first.",
+      "remedy": "Transcode suspect phone or screen-recorded clips to Constant Frame Rate (CFR) in HandBrake, FFmpeg, or Shutter Encoder before importing them into DaVinci Resolve."
+    },
+    {
+      "problem": "Assuming smaller H.264 or H.265 files are easier for your PC to edit than larger DNxHR files.",
+      "remedy": "Remember that heavy compression forces your CPU or GPU to unpack groups of frames on the fly; use DNxHR LB proxies for smooth editing."
+    },
+    {
+      "problem": "Expecting proxies to fix VRAM crashes during heavy 4K color grading or Fusion effects.",
+      "remedy": "Use proxies to cut CPU decoding and disk load, and lower timeline resolution or simplify heavy nodes when VRAM is the bottleneck."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Audio slowly drifts out of sync with video on a smartphone or screen recording clip.",
+      "check": "Inspect the clip with MediaInfo to see if Frame Rate Mode is listed as Variable (VFR).",
+      "recovery": "Transcode the clip to Constant Frame Rate (CFR) using HandBrake, FFmpeg, or Shutter Encoder, then re-import the CFR file."
+    },
+    {
+      "symptom": "A 10-bit H.265 (HEVC) camera file shows Media Offline or fails to decode in DaVinci Resolve Free on Windows.",
+      "check": "Check whether the clip is 10-bit 4:2:2 HEVC or whether Microsoft's HEVC Video Extensions are missing on your Windows PC.",
+      "recovery": "Verify HEVC Video Extensions on Windows, transcode the clip to an intra-frame format like DNxHR, or use DaVinci Resolve Studio for native 10-bit 4:2:2 GPU decoding."
+    },
+    {
+      "symptom": "Timeline playback is still choppy after generating proxy media in DaVinci Resolve.",
+      "check": "Open the top Playback menu and check Proxy Handling.",
+      "recovery": "Select Playback, Proxy Handling, Prefer Proxies so Resolve actually plays the proxy files instead of the originals."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Support and Documentation Hub",
+      "url": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
+    },
+    {
+      "title": "OBS Project: Hardware Encoding Guide",
+      "url": "https://obsproject.com/wiki/Hardware-Encoding"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official Blackmagic Design DaVinci Resolve documentation and codec specs as of December 2026; exact menu paths and OEM HEVC codec pre-installation vary by Windows PC and software version.",
+  "tasks": [
+    {
+      "id": "proxy-workflow-test",
+      "title": "Build a DNxHR LB proxy workflow in DaVinci Resolve",
+      "checklist": [
+        "Opened Project Settings, Master Settings, Proxy Generation in DaVinci Resolve",
+        "Set the proxy codec to DNxHR LB",
+        "Imported a compressed H.264 or H.265 test clip into the Media Pool",
+        "Right-clicked the clip and ran Generate Proxy Media",
+        "Enabled Playback, Proxy Handling, Prefer Proxies in the top menu",
+        "Scrubbed forward and backward on the timeline to confirm smooth playback"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PC-04"
+}

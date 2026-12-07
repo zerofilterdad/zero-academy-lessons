@@ -1,0 +1,67 @@
+{
+  "lesson_id": "ED-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which key opens Trim Edit mode on the DaVinci Resolve Edit page?",
+      "options": [
+        "B",
+        "T",
+        "N",
+        "A"
+      ],
+      "correct_index": 1,
+      "explanation": "T activates Trim Edit mode for ripple, roll, slip, and slide adjustments."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the default Ripple Delete shortcut on Windows (per community shortcut guides)?",
+      "options": [
+        "Plain Backspace",
+        "Ctrl+B",
+        "Shift+Backspace",
+        "Alt+N"
+      ],
+      "correct_index": 2,
+      "explanation": "Shift+Backspace performs a ripple delete on Windows (Shift+Delete on Mac), removing the clip and closing the gap."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which two keys pause playback and play forward in Resolve?",
+      "options": [
+        "K and L",
+        "I and O",
+        "A and B",
+        "W and T"
+      ],
+      "correct_index": 0,
+      "explanation": "J plays backward, K pauses, and L plays forward."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Where should you check or verify your exact keyboard shortcuts inside DaVinci Resolve?",
+      "options": [
+        "File > Export Project",
+        "Playback > Proxy Mode",
+        "Deliver > Render Queue",
+        "DaVinci Resolve > Keyboard Customization"
+      ],
+      "correct_index": 3,
+      "explanation": "DaVinci Resolve > Keyboard Customization shows the exact active shortcuts for your version and operating system."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Press the ____ key to toggle timeline Snapping on or off.",
+      "answers": [
+        "N",
+        "n"
+      ],
+      "explanation": "N toggles Snapping so clips and the playhead lock onto edit points."
+    }
+  ]
+}

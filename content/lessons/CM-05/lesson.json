@@ -1,0 +1,183 @@
+{
+  "id": "CM-05",
+  "course_id": "CM",
+  "title": "Moderate live chat on Twitch and YouTube",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Web browser (free)",
+    "Twitch Creator Dashboard (free)",
+    "YouTube Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All Twitch and YouTube live chat moderation tools covered here are built in and free."
+  },
+  "prerequisites": [
+    "CM-04"
+  ],
+  "objectives": [
+    "Set up Twitch moderators, VIPs, AutoMod levels, and chat modes safely.",
+    "Configure and trigger Twitch Shield Mode as a one-command raid defense.",
+    "Use Twitch warnings, timeouts, bans, viewer cards, and Suspicious User Controls.",
+    "Use YouTube Studio's standard and managing moderators, hold levels, chat modes, and ALT/Option quick actions.",
+    "Practice calm moderator responses in the interactive chat lab."
+  ],
+  "glossary": [
+    {
+      "term": "Shield Mode",
+      "meaning": "A Twitch one-command emergency preset that switches on stricter chat modes, verification, AutoMod, and bulk-ban terms during a raid."
+    },
+    {
+      "term": "VIP (Twitch)",
+      "meaning": "A recognized regular with a special badge who bypasses most chat modes and link blocks, but is not a moderator."
+    },
+    {
+      "term": "Managing moderator (YouTube)",
+      "meaning": "A YouTube moderator role with extra permissions, including changing live chat hold levels."
+    },
+    {
+      "term": "Hide user (YouTube)",
+      "meaning": "A silent YouTube action that hides a user's live chat messages and channel comments without notifying them."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Handing out Twitch VIP badges to people you barely know.",
+      "remedy": "Only make trusted regulars VIPs, because VIPs bypass Followers-only, Slow, Emote-only, and link-blocking defenses."
+    },
+    {
+      "problem": "Waiting until a hate raid starts to configure Shield Mode.",
+      "remedy": "Pre-set your Shield Mode rules before going live so you or a mod can trigger /shield in one second."
+    },
+    {
+      "problem": "Trying to turn on YouTube Subscribers-only and Members-only chat at the same time.",
+      "remedy": "Pick one mode at a time; YouTube does not allow both to run together."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You accidentally timed out the wrong viewer on Twitch.",
+      "check": "Check the username in chat.",
+      "recovery": "Run /timeout username 1 to replace the timeout with a 1-second timeout and undo the mistake right away."
+    },
+    {
+      "symptom": "Chat is moving too fast on YouTube desktop to click a spammer's message.",
+      "check": "Hover your mouse over the live chat window.",
+      "recovery": "Hold ALT on Windows (or Option on Mac) to pause chat scrolling and click Delete, Timeout, or Hide user."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Help: How to Manage Harassment in Chat",
+      "url": "https://help.twitch.tv/s/article/how-to-manage-harassment-in-chat"
+    },
+    {
+      "title": "Twitch Help: How to Use AutoMod",
+      "url": "https://help.twitch.tv/s/article/how-to-use-automod"
+    },
+    {
+      "title": "Twitch Help: Getting Started With VIPs",
+      "url": "https://help.twitch.tv/s/article/getting-started-vips"
+    },
+    {
+      "title": "YouTube Help: Moderate live chat",
+      "url": "https://support.google.com/youtube/answer/9826490"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Twitch Help and YouTube Help articles checked on 2026-12-06. Exact dashboard labels can shift between updates, so verify menus in Twitch Creator Dashboard and YouTube Studio before going live.",
+  "tasks": [
+    {
+      "id": "live-chat-prep",
+      "title": "Pre-set your live chat defenses and finish the chat lab",
+      "checklist": [
+        "Checked your Twitch AutoMod level (Level 1 with mods, Level 2 without mods) and Block Hyperlinks",
+        "Pre-set Twitch Shield Mode with Followers-only and No First-Time Chatters",
+        "Checked YouTube Studio Content controls for Basic or Strict live chat hold",
+        "Practiced holding ALT (or Option) in a YouTube chat window",
+        "Completed all 10 messages in the interactive Chat Lab below"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CM-06",
+  "lab": {
+    "type": "chat",
+    "intro": "Practice calm live-chat moderation. Read each message and compare a calm, rule-based action with a reactive mistake.",
+    "messages": [
+      {
+        "user": "PixelPanda",
+        "text": "First time catching you live! What game is this?",
+        "good": "Welcome in, PixelPanda! Glad you are here. We are playing a cozy builder tonight and learning the map.",
+        "bad": "Read the stream title before asking.",
+        "tip": "Normal chat: welcome newcomers warmly. Good mods set a friendly tone."
+      },
+      {
+        "user": "PromoBot99",
+        "text": "BUY CHEAP VIEWERS NOW AT example.com/free-followers !!!",
+        "good": "Delete and /ban PromoBot99 immediately, then add the phrase to blocked terms if bots repeat it.",
+        "bad": "Reply in chat arguing with the bot for two minutes.",
+        "tip": "Spam bots are not real viewers. Ban quietly without giving them screen time."
+      },
+      {
+        "user": "LinkDropper42",
+        "text": "Check out my new clip at example.com/my-channel-promo",
+        "good": "Delete the link and send a calm reminder: Hey LinkDropper42, links and self-promo go in Discord #self-promo, not live chat.",
+        "bad": "Perma-ban without checking if Block Hyperlinks is even turned on.",
+        "tip": "Keep Block Hyperlinks enabled so unauthorized links wait in AutoMod instead of hitting chat."
+      },
+      {
+        "user": "NightOwlGG",
+        "text": "Haha that jump was so close! Nice save!",
+        "good": "Thanks NightOwlGG, my heart stopped on that ledge!",
+        "bad": "Ignore regular chat while obsessing over trolls.",
+        "tip": "Normal chat: reward positive energy so regulars stay active."
+      },
+      {
+        "user": "TiltSniper",
+        "text": "You are trash at this game, uninstall and go away.",
+        "good": "Issue a calm /warn TiltSniper citing the no-harassment rule, or a 10-minute timeout if they keep pushing, and add a viewer-card note.",
+        "bad": "Yell back on mic and let chat pile on them.",
+        "tip": "Do not feed hostility. Follow the escalation ladder and log the action."
+      },
+      {
+        "user": "RaidSpam07",
+        "text": "[20 brand-new accounts flood chat with the same slur]",
+        "good": "Trigger /shield right away, add the spammed phrase under Terms and Phrases to bulk-ban, and report the raid from Review Recent Raids.",
+        "bad": "Try to ban 20 accounts one by one while leaving chat wide open.",
+        "tip": "Pre-set Shield Mode ahead of time so one command stops a hate raid."
+      },
+      {
+        "user": "CozyMoth",
+        "text": "Quick question, are spoilers allowed for the next boss?",
+        "good": "Good catch asking first, CozyMoth! No spoilers tonight, we are playing blind.",
+        "bad": "Timeout CozyMoth for mentioning the word boss.",
+        "tip": "Normal chat: thank viewers who check the rules before posting."
+      },
+      {
+        "user": "MapRunner88",
+        "text": "Follow my channel everyone! I go live in 5 minutes! Follow my channel everyone!",
+        "good": "On YouTube, hold ALT and Timeout or Hide user; on Twitch, delete and /warn or 10-minute timeout for repeat self-promo.",
+        "bad": "Announce their channel name out loud while scolding them.",
+        "tip": "Repeating a spammer's name gives them free promotion. Act quietly."
+      },
+      {
+        "user": "BanEvaderX",
+        "text": "Haha you banned my main 2 minutes ago and I am right back!",
+        "good": "Ban BanEvaderX immediately, report under Chat Ban Evasion with the old username and time, and turn on /followers 10m.",
+        "bad": "Laugh along and let the new account stay to see what happens.",
+        "tip": "Use Suspicious User Controls and brief Followers-only mode to slow down ban evaders."
+      },
+      {
+        "user": "SunnySprout",
+        "text": "Thanks for the cozy stream tonight, heading to bed. See you Friday!",
+        "good": "Goodnight SunnySprout! Thanks for hanging out, see you Friday!",
+        "bad": "Leave goodbye messages unanswered.",
+        "tip": "Normal chat: acknowledging regulars builds loyalty between streams."
+      }
+    ]
+  }
+}

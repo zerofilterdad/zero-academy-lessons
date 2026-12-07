@@ -1,0 +1,67 @@
+{
+  "lesson_id": "ED-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Is AI Voice Isolation included in the free version of DaVinci Resolve 21?",
+      "options": [
+        "Yes, on the Edit page only",
+        "Yes, up to 10 minutes per video",
+        "No, Voice Isolation is Studio-only",
+        "Only on macOS"
+      ],
+      "correct_index": 2,
+      "explanation": "Blackmagic's Studio comparison confirms Voice Isolation is a Studio-only Neural Engine feature."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is true about the -14 LUFS loudness target for YouTube?",
+      "options": [
+        "It is a community creator guideline, not a published official YouTube spec",
+        "YouTube rejects uploads that do not hit exactly -14.0 LUFS",
+        "YouTube boosts quiet videos up to -14 LUFS automatically",
+        "It applies only to vertical Shorts"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube's official encoding page publishes no loudness rule. Guides note YouTube turns down louder audio but does not boost quieter audio."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does music ducking do in an audio mix?",
+      "options": [
+        "Converts stereo music to mono",
+        "Automatically lowers the music volume while someone speaks",
+        "Removes vocals from a song",
+        "Raises the sample rate to 96 kHz"
+      ],
+      "correct_index": 1,
+      "explanation": "Music ducking dips the background music whenever dialogue plays so speech stays clear."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What free Fairlight tools can you use instead of Voice Isolation to reduce room hum and even out speech?",
+      "options": [
+        "Magic Mask and Super Scale",
+        "Speed Warp and Smart Reframe",
+        "Render Queue and Proxy Media",
+        "EQ and Dynamics (Compressor and Expander)"
+      ],
+      "correct_index": 3,
+      "explanation": "Fairlight's free EQ and Dynamics (Compressor and Expander) let you trim rumble, lower room hum between words, and even out volume."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Perceived audio loudness over time is measured in ____.",
+      "answers": [
+        "LUFS",
+        "lufs"
+      ],
+      "explanation": "LUFS stands for Loudness Units relative to Full Scale."
+    }
+  ]
+}

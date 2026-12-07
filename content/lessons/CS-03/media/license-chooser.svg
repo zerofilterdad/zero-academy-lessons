@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="600" fill="#101925"/>
+  <text x="400" y="40" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Creative Commons License Chooser</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">All 6 CC licenses require BY (credit the creator)</text>
+
+  <!-- Commercial Allowed Column -->
+  <rect x="36" y="92" width="350" height="390" rx="12" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="211" y="126" fill="#8bdfbd" font-size="19" font-weight="700" text-anchor="middle">Commercial Use Allowed</text>
+
+  <rect x="56" y="146" width="310" height="92" rx="8" fill="#1b2b40" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="74" y="176" fill="#70e6ff" font-size="18" font-weight="700">CC BY</text>
+  <text x="74" y="202" fill="#edf3fc" font-size="16">Credit + edits allowed.</text>
+  <text x="74" y="224" fill="#a5b5ca" font-size="16">Most flexible CC license.</text>
+
+  <rect x="56" y="254" width="310" height="92" rx="8" fill="#1b2b40" stroke="#39baff" stroke-width="1.5"/>
+  <text x="74" y="284" fill="#39baff" font-size="18" font-weight="700">CC BY-SA</text>
+  <text x="74" y="310" fill="#edf3fc" font-size="16">Credit + edits allowed.</text>
+  <text x="74" y="332" fill="#e6c78a" font-size="16">Must share edits under BY-SA.</text>
+
+  <rect x="56" y="362" width="310" height="96" rx="8" fill="#1b2b40" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="74" y="392" fill="#e6c78a" font-size="18" font-weight="700">CC BY-ND</text>
+  <text x="74" y="418" fill="#edf3fc" font-size="16">Credit required. Commercial OK.</text>
+  <text x="74" y="442" fill="#ff8a8a" font-size="16">NO edits or remixes allowed.</text>
+
+  <!-- NonCommercial Column -->
+  <rect x="414" y="92" width="350" height="390" rx="12" fill="#162436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="589" y="126" fill="#ff8a8a" font-size="19" font-weight="700" text-anchor="middle">NonCommercial Only (NC)</text>
+
+  <rect x="434" y="146" width="310" height="92" rx="8" fill="#2a1a22" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="452" y="176" fill="#ff8a8a" font-size="18" font-weight="700">CC BY-NC</text>
+  <text x="452" y="202" fill="#edf3fc" font-size="16">Credit + edits allowed.</text>
+  <text x="452" y="224" fill="#ff8a8a" font-size="16">Avoid on monetized channels.</text>
+
+  <rect x="434" y="254" width="310" height="92" rx="8" fill="#2a1a22" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="452" y="284" fill="#ff8a8a" font-size="18" font-weight="700">CC BY-NC-SA</text>
+  <text x="452" y="310" fill="#edf3fc" font-size="16">Credit + edits, no money use.</text>
+  <text x="452" y="332" fill="#e6c78a" font-size="16">Share edits under BY-NC-SA.</text>
+
+  <rect x="434" y="362" width="310" height="96" rx="8" fill="#2a1a22" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="452" y="392" fill="#ff8a8a" font-size="18" font-weight="700">CC BY-NC-ND</text>
+  <text x="452" y="418" fill="#edf3fc" font-size="16">Most restrictive CC license.</text>
+  <text x="452" y="442" fill="#ff8a8a" font-size="16">No money use, no edits.</text>
+
+  <!-- Bottom CC0 & Royalty-Free Note -->
+  <rect x="36" y="504" width="728" height="72" rx="10" fill="#1b2b40" stroke="#70e6ff" stroke-width="2"/>
+  <text x="400" y="532" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">CC0 = Public-domain dedication (waives rights as far as law allows)</text>
+  <text x="400" y="558" fill="#a5b5ca" font-size="16" text-anchor="middle">Royalty-free != copyright-free: someone still owns it and conditions can apply.</text>
+</svg>

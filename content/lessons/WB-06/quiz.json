@@ -1,0 +1,67 @@
+{
+  "lesson_id": "WB-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should Windows builders set git config --global core.autocrlf true?",
+      "options": [
+        "It automatically publishes the website to GitHub Pages",
+        "It checks out Windows CRLF line endings locally and commits Unix LF line endings to prevent phantom diffs",
+        "It deletes old commits after 30 days",
+        "It disables the Staging Area"
+      ],
+      "correct_index": 1,
+      "explanation": "core.autocrlf true keeps Windows CRLF locally while storing clean Unix LF line endings in the repository."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which command moves changes from your Working Directory into the Staging Area (Index)?",
+      "options": [
+        "git log",
+        "git init",
+        "git add",
+        "git reset --hard"
+      ],
+      "correct_index": 2,
+      "explanation": "git add stages files into the Staging Area so git commit can record them."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To unstage a file safely while keeping your edits on disk, run git restore --____ <file>.",
+      "answers": [
+        "staged",
+        "--staged"
+      ],
+      "explanation": "git restore --staged <file> removes the file from the Staging Area without overwriting your working copy."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does git reset --soft HEAD~1 do?",
+      "options": [
+        "Undoes the last local commit while keeping your changes staged",
+        "Permanently deletes all uncommitted files on disk",
+        "Deletes the hidden .git folder",
+        "Renames the default branch to master"
+      ],
+      "correct_index": 0,
+      "explanation": "git reset --soft HEAD~1 moves the branch back one commit and keeps your edits safely staged."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which Git command is completely read-only and should be run constantly to check branch, staged, modified, and untracked files?",
+      "options": [
+        "git reset --hard",
+        "git restore",
+        "git commit -m",
+        "git status"
+      ],
+      "correct_index": 3,
+      "explanation": "git status never modifies files and always shows what is staged, modified, or untracked."
+    }
+  ]
+}

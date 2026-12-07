@@ -1,0 +1,91 @@
+{
+  "id": "PY-08",
+  "course_id": "PY",
+  "title": "Level 8: Comprehensions",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-07"
+  ],
+  "objectives": [
+    "Transform and filter lists in one line using Python list comprehensions.",
+    "Compare Python comprehensions with JavaScript .map() and .filter() chains.",
+    "Combine comprehensions with string methods like .split(), .capitalize(), and .join().",
+    "Build dictionaries concisely using dictionary comprehensions."
+  ],
+  "glossary": [
+    {
+      "term": "List comprehension",
+      "meaning": "A compact bracket expression [expr for x in items if cond] that builds a new list."
+    },
+    {
+      "term": "Dict comprehension",
+      "meaning": "A compact brace expression {key: value for x in items} that builds a new dictionary."
+    },
+    {
+      "term": ".split()",
+      "meaning": "Called with no arguments, splits a string on any run of whitespace and ignores leading or trailing spaces."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using range(n) instead of range(n + 1) when n itself should be included.",
+      "remedy": "Remember that range excludes its stop value, so use range(n + 1) to include n."
+    },
+    {
+      "problem": "Cramming nested loops and complex branches into one giant comprehension.",
+      "remedy": "Keep comprehensions short and readable; use a regular for loop whenever a comprehension gets hard to read."
+    },
+    {
+      "problem": "Calling title.split(\" \") on an empty string \"\" and getting [\"\"] instead of [].",
+      "remedy": "Call title.split() with no arguments so \"\" cleanly produces an empty list []."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "even_minutes(6) returns [0, 2, 4] and misses 6.",
+      "check": "Look at the stop value passed to range().",
+      "recovery": "Change range(n) to range(n + 1) so n is included."
+    },
+    {
+      "symptom": "hashtagify returns a list of words instead of a single string starting with #.",
+      "check": "Check whether you joined the list with \"\".join(...) and prefixed \"#\".",
+      "recovery": "Wrap your comprehension in \"#\" + \"\".join([...])."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Data Structures (List Comprehensions)",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    },
+    {
+      "title": "Python Tutorial: Informal Introduction (Strings)",
+      "url": "https://docs.python.org/3/tutorial/introduction.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 8 Python challenges",
+      "checklist": [
+        "Compare JavaScript filter/map with Python list comprehensions in the diagram.",
+        "Pass even_minutes(n) using a filtered list comprehension.",
+        "Pass hashtagify(title) combining .split(), .capitalize(), and \"\".join().",
+        "Pass word_lengths(words) using a dictionary comprehension."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-09"
+}

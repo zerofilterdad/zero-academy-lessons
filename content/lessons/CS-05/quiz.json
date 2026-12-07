@@ -1,0 +1,68 @@
+{
+  "lesson_id": "CS-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why can stolen browser session cookies bypass 2FA in a pass-the-cookie attack?",
+      "options": [
+        "Because 2FA does not work on Windows computers",
+        "Because the stolen cookie belongs to a session that is already signed in",
+        "Because cookies contain your physical security key",
+        "Because browsers disable passwords when cookies are enabled"
+      ],
+      "correct_index": 1,
+      "explanation": "A stolen session cookie acts like an already-approved login session, letting attackers enter without needing your password or 2FA code."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What lure did hack-for-hire attackers commonly use against YouTube creators in the Google TAG report?",
+      "options": [
+        "Fake sponsorship or collaboration offers to advertise software or games",
+        "Free hardware mailed to their home address",
+        "Phone calls from internet providers",
+        "Fake Twitch emotes sent in live chat"
+      ],
+      "correct_index": 0,
+      "explanation": "Google TAG documented fake sponsorship offers for products like VPNs, antivirus, music players, photo editors, and games that delivered info-stealers."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Before opening a suspicious file, Google TAG suggests scanning it with antivirus software or ____.",
+      "answers": [
+        "VirusTotal",
+        "virustotal",
+        "Virus Total"
+      ],
+      "explanation": "Google TAG advises scanning files with antivirus or VirusTotal, turning on Enhanced Safe Browsing, and being cautious with encrypted archives."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Where does the FTC tell U.S. consumers to report phishing scams?",
+      "options": [
+        "Only by replying to the scammer",
+        "Only in a public social media post",
+        "ReportFraud.ftc.gov (and forward phishing emails to reportphishing@apwg.org)",
+        "No reporting option exists for phishing emails"
+      ],
+      "correct_index": 2,
+      "explanation": "The FTC instructs people to report phishing at ReportFraud.ftc.gov and forward scam emails to reportphishing@apwg.org."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which email clue is a major red flag for creator info-stealer malware?",
+      "options": [
+        "A brand asking you to reply with your media kit and attaching no files",
+        "A security alert telling you to open your account settings directly with no login link",
+        "A sender address matching the brand's official domain",
+        "A password-protected ZIP file containing a .scr or .exe 'reviewer build' with a 48-hour deadline"
+      ],
+      "correct_index": 3,
+      "explanation": "Encrypted archives (to evade scans), executable files like .exe or .scr, and artificial urgency are classic creator malware lures."
+    }
+  ]
+}

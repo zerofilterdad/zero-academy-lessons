@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CM-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "The only premade role in every new Discord server is ____.",
+      "answers": [
+        "@everyone",
+        "everyone"
+      ],
+      "explanation": "Every new Discord server starts with @everyone, whose permissions apply to every member."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "In Discord, do channel permissions override server-wide role permissions?",
+      "options": [
+        "No, server permissions always win",
+        "Yes, channel permissions override server permissions",
+        "Only on boosted servers",
+        "Only for the server owner"
+      ],
+      "correct_index": 1,
+      "explanation": "Channel overrides take priority over server-wide role permissions for that specific room."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which permission should you turn off on every non-admin, non-mod role to harden against raids?",
+      "options": [
+        "Read Message History",
+        "Add Reactions",
+        "Mention @everyone, @here, and All Roles",
+        "Connect to Voice"
+      ],
+      "correct_index": 2,
+      "explanation": "Discord's raid protection guide recommends turning off Mention @everyone, @here, and All Roles for all non-staff roles."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why is Manage Webhooks risky to hand out loosely?",
+      "options": [
+        "It lets someone post messages with any custom name and avatar, which can be abused for scam links",
+        "It deletes the server's Announcement Channels",
+        "It disables Community Onboarding",
+        "It raises the server's Verification Level to Highest"
+      ],
+      "correct_index": 0,
+      "explanation": "Webhooks can post with custom names and avatars, making them a common way for attackers to impersonate staff and post malicious links."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What should you click to make a customized channel follow its category permissions again?",
+      "options": [
+        "Disable Community",
+        "Reset Role",
+        "Pause Invites",
+        "Sync Now"
+      ],
+      "correct_index": 3,
+      "explanation": "Edit Channel > Permissions > Sync Now re-syncs a not-synced channel to its parent category."
+    }
+  ]
+}

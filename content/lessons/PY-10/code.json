@@ -1,0 +1,146 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "stream-tracker",
+      "title": "Stream viewer tracker",
+      "prompt": "Implement class `Stream(title)` starting with `self.viewers = 0`, plus `join(self, n)` and `leave(self, n)` methods. `self.viewers` must never drop below `0`. Keep the `simulate_stream` helper at the bottom so the tests can run your class.",
+      "starter": "class Stream:\n    def __init__(self, title):\n        pass\n\n    def join(self, n):\n        pass\n\n    def leave(self, n):\n        pass\n\n\ndef simulate_stream(title, joins, leaves):\n    s = Stream(title)\n    for n in joins:\n        s.join(n)\n    for n in leaves:\n        s.leave(n)\n    return s.viewers\n",
+      "hint": "Set self.title = title and self.viewers = 0 in __init__. In leave(self, n), set self.viewers = max(0, self.viewers - n).",
+      "function": "simulate_stream",
+      "tests": [
+        {
+          "args": [
+            "Speedrun",
+            [
+              5
+            ],
+            [
+              2
+            ]
+          ],
+          "expect": 3
+        },
+        {
+          "args": [
+            "Speedrun",
+            [
+              5
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            "Chill",
+            [
+              10,
+              4
+            ],
+            [
+              3
+            ]
+          ],
+          "expect": 11
+        }
+      ]
+    },
+    {
+      "id": "clip-mean",
+      "title": "Clip average with statistics",
+      "prompt": "Import Python's `statistics` module and write `clip_mean(lengths)` that returns `statistics.mean(lengths)`.",
+      "starter": "def clip_mean(lengths):\n    pass\n",
+      "hint": "Put import statistics at the top, then return statistics.mean(lengths).",
+      "function": "clip_mean",
+      "tests": [
+        {
+          "args": [
+            [
+              30,
+              60,
+              90
+            ]
+          ],
+          "expect": 60
+        },
+        {
+          "args": [
+            [
+              1,
+              2
+            ]
+          ],
+          "expect": 1.5
+        },
+        {
+          "args": [
+            [
+              45
+            ]
+          ],
+          "expect": 45
+        }
+      ]
+    },
+    {
+      "id": "chat-history",
+      "title": "Chat history manager",
+      "prompt": "Implement class `Chat` with `post(self, user, msg)` and `history_for(self, user)` that returns that user's messages in order (or `[]` if they have not posted). Keep the `run_chat` helper at the bottom so the tests can run your class.",
+      "starter": "class Chat:\n    def __init__(self):\n        pass\n\n    def post(self, user, msg):\n        pass\n\n    def history_for(self, user):\n        pass\n\n\ndef run_chat(posts, target_user):\n    c = Chat()\n    for user, msg in posts:\n        c.post(user, msg)\n    return c.history_for(target_user)\n",
+      "hint": "Store self.messages = {} in __init__. In post, create a list for new users and append msg. In history_for, return self.messages.get(user, []).",
+      "function": "run_chat",
+      "tests": [
+        {
+          "args": [
+            [
+              [
+                "ava",
+                "hi"
+              ],
+              [
+                "bo",
+                "yo"
+              ],
+              [
+                "ava",
+                "gg"
+              ]
+            ],
+            "ava"
+          ],
+          "expect": [
+            "hi",
+            "gg"
+          ]
+        },
+        {
+          "args": [
+            [
+              [
+                "ava",
+                "hi"
+              ],
+              [
+                "bo",
+                "yo"
+              ]
+            ],
+            "cy"
+          ],
+          "expect": []
+        },
+        {
+          "args": [
+            [],
+            "ava"
+          ],
+          "expect": []
+        }
+      ]
+    }
+  ]
+}

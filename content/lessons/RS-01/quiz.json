@@ -1,0 +1,66 @@
+{
+  "lesson_id": "RS-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Predict the output of this Rust snippet:\nlet x = 5; let x = x * 2; { let x = x + 1; println!(\"inner {x}\"); } println!(\"outer {x}\");",
+      "options": [
+        "inner 11 then outer 11",
+        "inner 11 then outer 10",
+        "inner 6 then outer 10",
+        "Compile error because x is not mut"
+      ],
+      "correct_index": 1,
+      "explanation": "Shadowing creates a new x = 10 in the outer scope and a temporary x = 11 inside the inner block, which ends at the closing brace."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Predict the output of println!(\"{}\", -7 / 2); in Rust:",
+      "options": [
+        "-3",
+        "-4",
+        "-3.5",
+        "Compile error"
+      ],
+      "correct_index": 0,
+      "explanation": "Rust integer division truncates toward zero, so -7 / 2 prints -3 (whereas Python's -7 // 2 gives -4)."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which command creates a new Rust project folder with Cargo.toml and src/main.rs? (Write the two-word command before the project name.)",
+      "answers": [
+        "cargo new"
+      ],
+      "explanation": "cargo new <project_name> creates a ready-to-build Rust project."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What does the error \"linker link.exe not found\" on Windows usually mean?",
+      "options": [
+        "Your Rust code has a missing semicolon",
+        "You forgot to install Python",
+        "The Visual Studio MSVC C++ build tools and Windows SDK are missing",
+        "The Rust Playground is offline"
+      ],
+      "correct_index": 2,
+      "explanation": "On Windows, rustc relies on Microsoft's MSVC linker (link.exe) from Visual Studio Community or Build Tools."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In Rust, are variables created with let mutable by default?",
+      "options": [
+        "Yes, just like JavaScript let",
+        "Yes, for numbers only",
+        "Only inside main()",
+        "No, they are immutable unless you write let mut"
+      ],
+      "correct_index": 3,
+      "explanation": "Rust variables are immutable by default; add mut (let mut) to allow reassignment."
+    }
+  ]
+}

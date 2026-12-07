@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SR-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to YouTube Help, how does Test and Compare choose the winning title or thumbnail?",
+      "options": [
+        "By raw click count alone",
+        "By watch time share",
+        "By the number of likes",
+        "By how many emojis are in the title"
+      ],
+      "correct_index": 1,
+      "explanation": "YouTube picks the winner based on watch time share, so honest packaging that keeps viewers watching beats clickbait."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Where should you place the most important words in a YouTube title?",
+      "options": [
+        "Near the beginning",
+        "After the episode number",
+        "At the very end",
+        "Inside brackets only"
+      ],
+      "correct_index": 0,
+      "explanation": "Feeds truncate long titles, so front-loading the key words keeps the hook visible."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "YouTube notes that ____ percent of the best-performing videos use custom thumbnails.",
+      "answers": [
+        "90",
+        "90%"
+      ],
+      "explanation": "Official YouTube Help guidance states that 90% of the best-performing videos use custom thumbnails."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How should the thumbnail text relate to the video title?",
+      "options": [
+        "Repeat the entire title word for word",
+        "Use a full paragraph to explain the script",
+        "Complement the title with a few short words instead of repeating it",
+        "List every tool used in the video"
+      ],
+      "correct_index": 2,
+      "explanation": "Thumbnail text and title should work together without repeating the exact same words."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What does a sharp drop in the first 15 seconds of your YouTube Studio Intro retention graph usually signal?",
+      "options": [
+        "Your video file is too large",
+        "Your channel needs more episode numbers",
+        "You used too few caps in the title",
+        "A mismatch between your packaging promise and what the opening delivered"
+      ],
+      "correct_index": 3,
+      "explanation": "When viewers leave in the opening seconds, the intro usually failed to confirm what the title and thumbnail promised."
+    }
+  ]
+}

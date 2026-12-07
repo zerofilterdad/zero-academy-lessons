@@ -1,0 +1,67 @@
+{
+  "lesson_id": "GD-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Under W3C WCAG 2.2 Level AA, what is the minimum contrast ratio for normal text?",
+      "options": [
+        "2:1",
+        "3:1",
+        "4.5:1",
+        "10:1"
+      ],
+      "correct_index": 2,
+      "explanation": "WCAG 2.2 SC 1.4.3 requires at least a 4.5:1 contrast ratio for normal text at Level AA."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does W3C officially define as large-scale text that qualifies for the 3:1 Level AA minimum?",
+      "options": [
+        "At least 18pt (~24px) regular, or at least 14pt (~18.66px) bold",
+        "Any text written in ALL CAPS",
+        "At least 12pt regular weight",
+        "Any headline inside a box"
+      ],
+      "correct_index": 0,
+      "explanation": "Official W3C rules define large-scale text as 18pt (~24px) regular or 14pt (~18.66px) bold and up."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In the 60-30-10 color proportion rule, ____% of the layout should be your high-energy accent color.",
+      "answers": [
+        "10",
+        "10%"
+      ],
+      "explanation": "Using 60% dominant neutral, 30% supporting surface, and 10% accent keeps the accent color punchy."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which HSL slider should you change to create lighter tints and darker shades of the same base color?",
+      "options": [
+        "Hue only",
+        "Lightness while holding Hue steady",
+        "CMYK ink density",
+        "Hex character count"
+      ],
+      "correct_index": 1,
+      "explanation": "Holding Hue steady and adjusting Lightness creates matching tints and shades instantly."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the WCAG 2.2 Level AA minimum contrast ratio for meaningful UI icons, borders, and focus indicators?",
+      "options": [
+        "1.5:1",
+        "2:1",
+        "7:1",
+        "3:1"
+      ],
+      "correct_index": 3,
+      "explanation": "WCAG 2.2 SC 1.4.11 sets a minimum 3:1 contrast ratio for non-text UI components and meaningful graphics."
+    }
+  ]
+}

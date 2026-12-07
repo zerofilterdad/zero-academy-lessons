@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PR-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In Rubinstein, Meyer, and Evans (2001), what are the two stages of executive control that create a switching cost?",
+      "options": [
+        "Goal shifting and rule activation",
+        "Brainstorming and publishing",
+        "Recording and exporting",
+        "Deep work and shallow work"
+      ],
+      "correct_index": 0,
+      "explanation": "Every task switch requires goal shifting (changing what you intend to do) and rule activation (loading the mental rules for the new task)."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Sophie Leroy (2009) coined the term attention ____ to describe focus that stays stuck on an unfinished previous task.",
+      "answers": [
+        "residue",
+        "attention residue"
+      ],
+      "explanation": "Attention residue happens when part of your cognitive capacity remains tied to an earlier unfinished task after you switch."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Roughly how long did UC Irvine observational research find it takes on average to fully return to deep focus after an interruption?",
+      "options": [
+        "About 2 minutes",
+        "About 5 minutes",
+        "About 23 minutes and 15 seconds",
+        "About 90 minutes"
+      ],
+      "correct_index": 2,
+      "explanation": "Observational work by Gloria Mark's UC Irvine team found an average recovery time of about 23 minutes and 15 seconds."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "If you cover breaking gaming news and cannot batch scripts weeks ahead, what should you batch instead?",
+      "options": [
+        "Nothing, because batching is impossible for news",
+        "Only comment replies once a month",
+        "Fake news stories ahead of time",
+        "The reusable wrapper, such as intro templates, thumbnail layouts, and audio presets"
+      ],
+      "correct_index": 3,
+      "explanation": "Batching the wrapper cuts setup friction so only the timely core changes when news breaks."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In the Stream-to-Shorts Cycle, how do streamers avoid scrubbing through hours of VOD footage during post-production?",
+      "options": [
+        "By uploading the entire unedited stream as a Short",
+        "By marking clip timestamps live with a hotkey or chat command",
+        "By streaming seven days a week",
+        "By skipping captions"
+      ],
+      "correct_index": 1,
+      "explanation": "Marking timestamps live lets you pull 3 to 5 strong clips quickly during one post-production block."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Global vs Per-User Cooldown Timeline</text>
+  <text x="400" y="72" text-anchor="middle" fill="#a5b5ca" font-size="16">Global = 5,000 ms   |   Per-User = 15,000 ms</text>
+
+  <!-- Main timeline axis -->
+  <line x1="65" y1="220" x2="735" y2="220" stroke="#39baff" stroke-width="4"/>
+
+  <!-- Event 1: t=1000 -->
+  <circle cx="120" cy="220" r="11" fill="#8bdfbd"/>
+  <text x="120" y="195" text-anchor="middle" fill="#8bdfbd" font-size="17" font-weight="bold">t = 1000</text>
+  <rect x="40" y="255" width="160" height="125" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="120" y="286" text-anchor="middle" fill="#edf3fc" font-size="16" font-weight="bold">User A</text>
+  <text x="120" y="314" text-anchor="middle" fill="#8bdfbd" font-size="16">ALLOWED</text>
+  <text x="120" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">Sets Global +</text>
+  <text x="120" y="366" text-anchor="middle" fill="#a5b5ca" font-size="16">User A timers</text>
+
+  <!-- Event 2: t=3000 -->
+  <circle cx="300" cy="220" r="11" fill="#ff8a8a"/>
+  <text x="300" y="195" text-anchor="middle" fill="#ff8a8a" font-size="17" font-weight="bold">t = 3000</text>
+  <rect x="220" y="255" width="160" height="125" rx="10" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="300" y="286" text-anchor="middle" fill="#edf3fc" font-size="16" font-weight="bold">User B</text>
+  <text x="300" y="314" text-anchor="middle" fill="#ff8a8a" font-size="16">BLOCKED</text>
+  <text x="300" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">Global wait:</text>
+  <text x="300" y="366" text-anchor="middle" fill="#e6c78a" font-size="16">3000 ms left</text>
+
+  <!-- Event 3: t=6000 -->
+  <circle cx="490" cy="220" r="11" fill="#8bdfbd"/>
+  <text x="490" y="195" text-anchor="middle" fill="#8bdfbd" font-size="17" font-weight="bold">t = 6000</text>
+  <rect x="410" y="255" width="160" height="125" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="490" y="286" text-anchor="middle" fill="#edf3fc" font-size="16" font-weight="bold">User B</text>
+  <text x="490" y="314" text-anchor="middle" fill="#8bdfbd" font-size="16">ALLOWED</text>
+  <text x="490" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">Exact 5000 ms</text>
+  <text x="490" y="366" text-anchor="middle" fill="#a5b5ca" font-size="16">boundary met</text>
+
+  <!-- Event 4: t=12000 -->
+  <circle cx="675" cy="220" r="11" fill="#ff8a8a"/>
+  <text x="675" y="195" text-anchor="middle" fill="#ff8a8a" font-size="17" font-weight="bold">t = 12000</text>
+  <rect x="595" y="255" width="165" height="125" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="677" y="286" text-anchor="middle" fill="#edf3fc" font-size="16" font-weight="bold">User A</text>
+  <text x="677" y="314" text-anchor="middle" fill="#ff8a8a" font-size="16">BLOCKED</text>
+  <text x="677" y="344" text-anchor="middle" fill="#a5b5ca" font-size="16">User wait:</text>
+  <text x="677" y="366" text-anchor="middle" fill="#e6c78a" font-size="16">4000 ms left</text>
+
+  <!-- Global cooldown bracket -->
+  <line x1="120" y1="135" x2="490" y2="135" stroke="#70e6ff" stroke-width="3"/>
+  <line x1="120" y1="125" x2="120" y2="145" stroke="#70e6ff" stroke-width="3"/>
+  <line x1="490" y1="125" x2="490" y2="145" stroke="#70e6ff" stroke-width="3"/>
+  <text x="305" y="122" text-anchor="middle" fill="#70e6ff" font-size="16">5000 ms global window (1000 to 6000)</text>
+</svg>

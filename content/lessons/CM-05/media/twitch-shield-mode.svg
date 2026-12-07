@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="46" fill="#edf3fc" font-size="24" font-weight="700">Twitch Shield Mode Workflow</text>
+  <text x="40" y="72" fill="#a5b5ca" font-size="16">Pre-set your defenses ahead of time so one command stops a raid.</text>
+
+  <rect x="40" y="114" width="166" height="170" rx="10" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="123" y="150" text-anchor="middle" fill="#8bdfbd" font-size="18" font-weight="700">1. Pre-Set</text>
+  <text x="123" y="182" text-anchor="middle" fill="#edf3fc" font-size="16">Followers-only</text>
+  <text x="123" y="208" text-anchor="middle" fill="#edf3fc" font-size="16">No First-Time</text>
+  <text x="123" y="234" text-anchor="middle" fill="#edf3fc" font-size="16">Higher AutoMod</text>
+  <text x="123" y="264" text-anchor="middle" fill="#a5b5ca" font-size="16">Before live</text>
+
+  <line x1="206" y1="199" x2="232" y2="199" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="232,193 244,199 232,205" fill="#70e6ff"/>
+
+  <rect x="244" y="114" width="246" height="170" rx="10" fill="#231820" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="367" y="150" text-anchor="middle" fill="#ff8a8a" font-size="18" font-weight="700">2. Trigger /shield</text>
+  <text x="367" y="182" text-anchor="middle" fill="#edf3fc" font-size="16">Mods or streamer act fast</text>
+  <text x="367" y="208" text-anchor="middle" fill="#edf3fc" font-size="16">Add Terms &amp; Phrases</text>
+  <text x="367" y="234" text-anchor="middle" fill="#edf3fc" font-size="16">to bulk-ban raiders</text>
+  <text x="367" y="264" text-anchor="middle" fill="#e6c78a" font-size="16">GIFs auto-disabled</text>
+
+  <line x1="490" y1="199" x2="516" y2="199" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="516,193 528,199 516,205" fill="#70e6ff"/>
+
+  <rect x="528" y="114" width="232" height="170" rx="10" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="644" y="150" text-anchor="middle" fill="#39baff" font-size="18" font-weight="700">3. Run /shieldoff</text>
+  <text x="644" y="182" text-anchor="middle" fill="#edf3fc" font-size="16">Normal settings revert</text>
+  <text x="644" y="208" text-anchor="middle" fill="#edf3fc" font-size="16">Session terms reset</text>
+  <text x="644" y="234" text-anchor="middle" fill="#edf3fc" font-size="16">Check Banned Chatters</text>
+  <text x="644" y="264" text-anchor="middle" fill="#a5b5ca" font-size="16">Report raid</text>
+
+  <rect x="40" y="318" width="720" height="86" rx="10" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="352" text-anchor="middle" fill="#e6c78a" font-size="18" font-weight="700">Watch Out for VIP Permissions</text>
+  <text x="400" y="382" text-anchor="middle" fill="#edf3fc" font-size="16">VIPs bypass Followers-only, Slow, Emote-only, and link blocks. Grant VIP only to trusted regulars.</text>
+</svg>

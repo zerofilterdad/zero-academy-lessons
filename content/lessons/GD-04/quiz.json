@@ -1,0 +1,67 @@
+{
+  "lesson_id": "GD-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should you create your master brand logo as a vector graphic instead of a small raster PNG?",
+      "options": [
+        "Vector files use mathematical paths and scale to any size with sharp edges",
+        "Raster files cannot display color",
+        "Vector files are the only files Twitch accepts for emotes",
+        "Raster editors cannot open photos"
+      ],
+      "correct_index": 0,
+      "explanation": "Vector graphics (SVG, PDF) scale infinitely without blurring and can export to any PNG size cleanly."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "As of December 2026, why should you avoid building transparent stream overlays in Canva Free?",
+      "options": [
+        "Canva Free deletes designs after 24 hours",
+        "Canva Free blocks transparent PNG and SVG exports",
+        "Canva Free only works on Linux",
+        "Canva Free has no templates"
+      ],
+      "correct_index": 1,
+      "explanation": "Canva Free does not allow transparent PNG export, SVG export, or Background Remover as of December 2026."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The free browser-based raster editor that supports PSD files and transparent PNG exports with no install is ____.",
+      "answers": [
+        "Photopea",
+        "photopea"
+      ],
+      "explanation": "Photopea runs locally in your browser at $0 with an ad-supported sidebar and full core raster editing."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which major upgrade arrived in the GIMP 3.0+ / 3.2 desktop series?",
+      "options": [
+        "Required monthly cloud subscription",
+        "Removal of PNG export",
+        "Non-destructive filter editing and a modernized GTK3 interface",
+        "Canva template syncing"
+      ],
+      "correct_index": 2,
+      "explanation": "GIMP 3.0+ introduced non-destructive filter editing, GTK3 UI updates, and multi-layer transforms while staying 100% free and open source."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "As of December 2026, how many personal drafts are included in Figma Starter (Free)?",
+      "options": [
+        "Only 1 draft",
+        "3 drafts total",
+        "10 drafts per month",
+        "Unlimited personal drafts (while team folders cap at 3 Design files)"
+      ],
+      "correct_index": 3,
+      "explanation": "Figma Starter (Free) includes unlimited personal drafts plus transparent PNG and SVG export, with a 3-file cap inside the 1 free team folder."
+    }
+  ]
+}

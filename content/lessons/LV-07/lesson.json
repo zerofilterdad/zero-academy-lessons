@@ -1,0 +1,113 @@
+{
+  "id": "LV-07",
+  "course_id": "LV",
+  "title": "Use rehooks and read a retention graph",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "YouTube Studio on a computer (free)",
+    "Zero Academy Retention Lab (built in)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. YouTube Studio analytics are built into every YouTube channel."
+  },
+  "prerequisites": [
+    "LV-06"
+  ],
+  "objectives": [
+    "Place honest rehooks and partial payoffs at section changes to keep mid-video pacing tight.",
+    "Open and read YouTube Studio's Key moments for audience retention report on a computer.",
+    "Diagnose Intro, Top moments, Spikes, Dips, and Flat lines by watching the actual footage at each timestamp.",
+    "Interpret the Shorts Viewed (vs. swiped away) metric without chasing unverified creator myths."
+  ],
+  "glossary": [
+    {
+      "term": "Rehook",
+      "meaning": "A short forward-pointing line at a section change that sets up the next reason to keep watching."
+    },
+    {
+      "term": "Open loop",
+      "meaning": "An unanswered question or setup introduced early that is resolved later in the video."
+    },
+    {
+      "term": "Dip",
+      "meaning": "A downward drop on a retention graph where viewers skipped ahead or left the video."
+    },
+    {
+      "term": "Spike",
+      "meaning": "An upward bump on a retention graph where more viewers watched, rewatched, or shared that moment."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Assuming every spike on a retention graph is a great moment.",
+      "remedy": "Watch the footage at the spike. Viewers also replay moments that went too fast or confused them."
+    },
+    {
+      "problem": "Stuffing fake rehooks every 20 seconds until the video feels like a loud movie trailer.",
+      "remedy": "Place rehooks naturally at section changes or before likely dips, and deliver partial payoffs along the way."
+    },
+    {
+      "problem": "Giving away the main payoff too early or forgetting to pay off a teased loop at all.",
+      "remedy": "Deliver small wins throughout the video and resolve the main promise cleanly near the end, never after a promised timestamp."
+    },
+    {
+      "problem": "Panicking over a gradual downward slope on your graph.",
+      "remedy": "Remember that YouTube says most videos taper off gradually during playback. Focus on sudden dips and your own 10-video comparison."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Key moments for audience retention is blank on a brand-new upload.",
+      "check": "Check when the video was published and whether you are viewing YouTube Studio on a computer.",
+      "recovery": "Wait 1 to 2 days for YouTube Studio to finish processing retention data, then open Analytics on a computer."
+    },
+    {
+      "symptom": "Your graph shows a sharp dip in the middle of the video followed by a recovery.",
+      "check": "Click the dip timestamp on the graph and watch what is happening on screen.",
+      "recovery": "Look for a skip-ahead cause such as a long setup, repeated explanation, off-topic tangent, or sponsor read, and tighten that section in your next edit."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Key Moments for Audience Retention",
+      "url": "https://support.google.com/youtube/answer/9314415"
+    },
+    {
+      "title": "YouTube Help: Understand Your Content Performance",
+      "url": "https://support.google.com/youtube/answer/12220281"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube Studio report definitions and Shorts Viewed (vs. swiped away) come from YouTube Help as of December 2026. Rehook placement is practitioner technique with no official platform interval; the SVG graph and Retention Lab use illustrative example curves.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Map rehooks and audit one retention graph",
+      "checklist": [
+        "Adjust the rehook and payoff timestamps in the 10-minute Retention Lab below",
+        "Sketch a 6-minute video outline and mark 2 honest rehooks at section changes",
+        "Open YouTube Studio on a computer and view Key moments for audience retention on one past video (or study the SVG diagram if you have no uploads yet)",
+        "Check at least one dip and one spike by watching the actual footage",
+        "Compare your graph against your 10 latest videos of similar length"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-08",
+  "lab": {
+    "type": "retention",
+    "title": "Plan rehooks on a 10-minute timeline",
+    "intro": "This 600-second (10-minute) example starts with a clear hook and two rehooks. Move the rehooks and payoff to see how spacing affects the illustrative curve.",
+    "seconds": 600,
+    "hook": "I tested three free stream layouts for 30 days to see which one kept chat talking.",
+    "rehooks": [
+      150,
+      360
+    ],
+    "payoff": 520
+  }
+}

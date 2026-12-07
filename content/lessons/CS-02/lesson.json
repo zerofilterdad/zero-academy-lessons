@@ -1,0 +1,114 @@
+{
+  "id": "CS-02",
+  "course_id": "CS",
+  "title": "Handle music, Content ID, and copyright strikes",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Web browser",
+    "YouTube Studio",
+    "Notepad or a notebook"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All platform moderation and copyright tools covered here are built in."
+  },
+  "prerequisites": [
+    "CS-01"
+  ],
+  "objectives": [
+    "Tell the difference between a YouTube Content ID claim and a copyright strike.",
+    "Explain the 30-day Content ID dispute window, the 3-strike rule, and how Copyright School works.",
+    "Explain why deleting a struck video does not remove a YouTube copyright strike.",
+    "Explain why personal music subscriptions do not cover Twitch streams and where to check Twitch DMCA rules."
+  ],
+  "glossary": [
+    {
+      "term": "Content ID claim",
+      "meaning": "An automated YouTube match against a rights owner's reference file that can block, monetize, or track a video, usually without a strike."
+    },
+    {
+      "term": "Copyright strike",
+      "meaning": "A formal channel penalty after a valid legal removal request removes your video or stream."
+    },
+    {
+      "term": "Copyright School",
+      "meaning": "YouTube's short 4-question course that you must complete for a copyright strike to expire after 90 days."
+    },
+    {
+      "term": "Counter notification",
+      "meaning": "A formal legal request asking a platform to restore content you believe was removed by mistake or misidentification."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Deleting a video after getting a YouTube copyright strike and thinking the strike is gone.",
+      "remedy": "Deleting does not remove an active strike (except within the 7-day window of a scheduled removal). Complete Copyright School and resolve the strike properly."
+    },
+    {
+      "problem": "Disputing a Content ID claim with 'I gave credit' or 'I do not monetize.'",
+      "remedy": "Only dispute when you hold the rights, have a valid exception like fair use, or see a misidentification. Bad disputes can trigger a removal request and a strike."
+    },
+    {
+      "problem": "Playing Spotify or a bought CD as background music on Twitch.",
+      "remedy": "Personal subscriptions and CDs cover private listening, not public streaming. Use creator-licensed music and save your proof."
+    },
+    {
+      "problem": "Looking for Soundtrack by Twitch.",
+      "remedy": "Soundtrack by Twitch closed in July 2023. Use current creator-safe music libraries instead."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A copyright strike is older than 90 days but still shows on your YouTube channel.",
+      "check": "Check whether you completed YouTube's Copyright School and whether you have fewer than 3 active strikes.",
+      "recovery": "Complete the 4-question Copyright School module in YouTube Studio so the strike can expire."
+    },
+    {
+      "symptom": "You received an email claiming your YouTube channel has a copyright strike.",
+      "check": "Inspect the sender address and check YouTube Studio directly instead of clicking links in the email.",
+      "recovery": "Real YouTube copyright notices come from no-reply@youtube.com. If it is not in YouTube Studio, treat the email as phishing."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: How Content ID works",
+      "url": "https://support.google.com/youtube/answer/2797370"
+    },
+    {
+      "title": "YouTube Help: Dispute a Content ID claim",
+      "url": "https://support.google.com/youtube/answer/2797454"
+    },
+    {
+      "title": "YouTube Help: Copyright strike basics",
+      "url": "https://support.google.com/youtube/answer/2814000"
+    },
+    {
+      "title": "Twitch Music Guidelines",
+      "url": "https://legal.twitch.com/legal/music/"
+    },
+    {
+      "title": "Twitch DMCA Notification Guidelines",
+      "url": "https://legal.twitch.com/legal/dmca-guidelines"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on YouTube Help pages and Twitch policy summaries as of December 2026. Specific Twitch repeat-infringer strike counts and VOD muting details were not directly confirmed and must be checked on Twitch's live DMCA page.",
+  "tasks": [
+    {
+      "id": "claim-or-strike",
+      "title": "Audit your music and sort sample notices",
+      "checklist": [
+        "Classified all 6 mock YouTube notices as either a Content ID claim or a copyright strike",
+        "Picked a safe next action for each notice without relying on invalid dispute reasons",
+        "Listed every song or sound used in your most recent video or stream",
+        "Marked any unlicensed or personal-subscription track for replacement",
+        "Saved the official YouTube and Twitch DMCA links for quick reference"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CS-03"
+}

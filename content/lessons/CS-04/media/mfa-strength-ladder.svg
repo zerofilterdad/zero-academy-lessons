@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="40" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Account Login Protection: Weakest to Strongest</text>
+
+  <!-- Tier 1 (Top / Best) -->
+  <rect x="60" y="70" width="680" height="76" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="86" y="102" fill="#8bdfbd" font-size="19" font-weight="700">1. Phishing-Resistant MFA (Passkey / FIDO Security Key)</text>
+  <text x="86" y="128" fill="#edf3fc" font-size="16">CISA gold standard — checks the real site domain and blocks fake login pages.</text>
+
+  <!-- Tier 2 -->
+  <rect x="60" y="162" width="680" height="76" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="86" y="194" fill="#39baff" font-size="19" font-weight="700">2. Authenticator App / Number-Matching MFA</text>
+  <text x="86" y="220" fill="#edf3fc" font-size="16">Strong backup when passkeys are unavailable; avoids SMS and push-spam attacks.</text>
+
+  <!-- Tier 3 -->
+  <rect x="60" y="254" width="680" height="76" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="86" y="286" fill="#e6c78a" font-size="19" font-weight="700">3. SMS Text Message Code</text>
+  <text x="86" y="312" fill="#a5b5ca" font-size="16">Better than nothing, but weaker than an authenticator app or passkey.</text>
+
+  <!-- Tier 4 -->
+  <rect x="60" y="346" width="680" height="76" rx="10" fill="#2a1a22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="86" y="378" fill="#ff8a8a" font-size="19" font-weight="700">4. Password Only (High Risk)</text>
+  <text x="86" y="404" fill="#edf3fc" font-size="16">CISA warns attackers can get past passwords even when they are complex.</text>
+</svg>

@@ -1,0 +1,161 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "is-reserved-name",
+      "title": "Detect Windows reserved device names",
+      "prompt": "Write `is_reserved_name(name)` that returns `True` if the base stem before the first `.` (case-insensitive, ignoring surrounding spaces and dots) is a Windows reserved device name: `CON`, `PRN`, `AUX`, `NUL`, `COM1`..`COM9`, `LPT1`..`LPT9`, or the superscript variants `COM¹`, `COM²`, `COM³`, `LPT¹`, `LPT²`, `LPT³`. Return `False` for normal names like `\"Console_Review.mp4\"` or empty strings.",
+      "starter": "def is_reserved_name(name):\n    pass\n",
+      "hint": "Build a set of reserved names, then extract base = name.strip(' .').split('.', 1)[0].strip(' .').upper() and return base in RESERVED.",
+      "function": "is_reserved_name",
+      "tests": [
+        {
+          "args": [
+            "con.mp4"
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            "NUL.tar.gz"
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            "LPT1"
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            "COM²"
+          ],
+          "expect": true
+        },
+        {
+          "args": [
+            "Console_Review.mp4"
+          ],
+          "expect": false
+        },
+        {
+          "args": [
+            "auxiliary.mkv"
+          ],
+          "expect": false
+        },
+        {
+          "args": [
+            ""
+          ],
+          "expect": false
+        }
+      ]
+    },
+    {
+      "id": "sanitize-filename",
+      "title": "Sanitize a Windows-safe filename",
+      "prompt": "Write `sanitize_filename(name, replacement=\"_\", max_length=120)`.\n1. Strip trailing spaces and dots from `name`, then split off the last extension if `.` is present and not at index 0.\n2. Replace forbidden chars (`<>:\"/\\\\|?*` and ASCII `0-31`) in the stem with `replacement`, collapse consecutive `replacement` chars, and strip leading/trailing spaces, trailing dots, and leading/trailing `replacement` chars.\n3. Fall back to `\"untitled\"` if the stem is empty.\n4. If `is_reserved_name(stem)` is `True`, prefix with `\"_\"`.\n5. Truncate the stem so `len(stem) + len(ext) <= max_length` and strip trailing spaces/dots again.",
+      "starter": "def sanitize_filename(name, replacement=\"_\", max_length=120):\n    pass\n",
+      "hint": "Clean the stem first, check reserved names before truncating, then slice stem[:max(1, max_length - len(ext))].rstrip(' .') before adding ext.",
+      "function": "sanitize_filename",
+      "tests": [
+        {
+          "args": [
+            "Halo:Part1/2?.mp4"
+          ],
+          "expect": "Halo_Part1_2.mp4"
+        },
+        {
+          "args": [
+            "con.mp4"
+          ],
+          "expect": "_con.mp4"
+        },
+        {
+          "args": [
+            "NUL.tar.gz"
+          ],
+          "expect": "_NUL.tar.gz"
+        },
+        {
+          "args": [
+            "Console_Review.mp4"
+          ],
+          "expect": "Console_Review.mp4"
+        },
+        {
+          "args": [
+            "Final Cut...   "
+          ],
+          "expect": "Final Cut"
+        },
+        {
+          "args": [
+            "clip\u0000\n\t01.mp4"
+          ],
+          "expect": "clip_01.mp4"
+        },
+        {
+          "args": [
+            "***???:::.mp4"
+          ],
+          "expect": "untitled.mp4"
+        },
+        {
+          "label": "Truncation strips newly exposed trailing dot",
+          "args": [
+            "my.vi.clip.mp4",
+            "_",
+            10
+          ],
+          "expect": "my.vi.mp4"
+        }
+      ]
+    },
+    {
+      "id": "plan-video-path",
+      "title": "Build an organized video archive path",
+      "prompt": "Write `plan_video_path(date_str, game, title, ext=\".mp4\")`.\n- Validate `date_str` is `\"YYYY-MM-DD\"` with 4-digit year, month `01..12`, day `01..31`; raise `ValueError(\"Invalid date\")` otherwise.\n- Ensure `ext` starts with `.` (e.g. `\"mkv\"` becomes `\".mkv\"`).\n- Sanitize `game` (`max_length=60`) and `title` (`max_length=80`) using Windows-safe filename rules (replacing spaces inside `game` and `title` with `_` is optional—keep spaces or clean forbidden chars using `sanitize_filename`, no spaces in test inputs).\n- Return `\"{YYYY}/{YYYY-MM}/{safe_game}/{date_str}_{safe_title}{ext}\"`.",
+      "starter": "def plan_video_path(date_str, game, title, ext=\".mp4\"):\n    pass\n",
+      "hint": "Split date_str on '-', verify lengths (4, 2, 2) and numeric ranges, normalize ext, sanitize game and title without extensions, and combine with f-strings.",
+      "function": "plan_video_path",
+      "tests": [
+        {
+          "args": [
+            "2026-12-06",
+            "Space:Quest",
+            "Boss/Clutch?"
+          ],
+          "expect": "2026/2026-12/Space_Quest/2026-12-06_Boss_Clutch.mp4"
+        },
+        {
+          "args": [
+            "2026-03-14",
+            "CON",
+            "NUL",
+            "mkv"
+          ],
+          "expect": "2026/2026-03/_CON/2026-03-14__NUL.mkv"
+        },
+        {
+          "args": [
+            "2026-13-01",
+            "Chess",
+            "Opening"
+          ],
+          "throws": "Invalid date"
+        },
+        {
+          "args": [
+            "12-06-2026",
+            "Chess",
+            "Opening"
+          ],
+          "throws": "Invalid date"
+        }
+      ]
+    }
+  ]
+}

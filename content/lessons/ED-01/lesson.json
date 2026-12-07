@@ -1,0 +1,105 @@
+{
+  "id": "ED-01",
+  "course_id": "ED",
+  "title": "Pick the right video editor for you",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Windows, Mac, or Linux computer",
+  "software": [
+    "DaVinci Resolve 21 (free)",
+    "CapCut (optional)",
+    "Shotcut or Kdenlive (optional)",
+    "Clipchamp (optional)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Paid editors are listed for comparison so you know what you do not need to buy."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Compare free video editors by watermark rules, export limits, and hardware needs.",
+    "Distinguish free tiers from paid subscriptions and one-time licenses.",
+    "Read key license terms before using a cloud-connected editor like CapCut.",
+    "Choose one starting editor that matches your computer and video format."
+  ],
+  "glossary": [
+    {
+      "term": "Watermark",
+      "meaning": "A visible logo or stamp an editor places over your exported video, often on free plans."
+    },
+    {
+      "term": "Open source",
+      "meaning": "Software whose source code is public and free to use without a paid upgrade tier."
+    },
+    {
+      "term": "One-time license",
+      "meaning": "A single purchase price for software instead of a recurring monthly or yearly subscription."
+    },
+    {
+      "term": "UHD",
+      "meaning": "Ultra High Definition video resolution, 3840 by 2160 pixels, often called 4K."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Paying for a monthly subscription before learning basic cuts.",
+      "remedy": "Start with a free, no-watermark editor such as DaVinci Resolve, Shotcut, Kdenlive, or Clipchamp."
+    },
+    {
+      "problem": "Installing a heavy editor on an older laptop with low RAM and getting choppy playback.",
+      "remedy": "Check system requirements first. Use Shotcut, Kdenlive, or Clipchamp on lower-spec computers."
+    },
+    {
+      "problem": "Uploading private or client footage to a cloud editor without reading its terms.",
+      "remedy": "Read the User Content license section first, and keep sensitive footage in offline editors."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "DaVinci Resolve crashes on launch or refuses to open.",
+      "check": "Verify your computer has at least 16 GB RAM, a GPU with 4 GB VRAM supporting OpenCL 1.2 or CUDA 12.8, and updated official GPU drivers.",
+      "recovery": "Update your GPU driver from AMD, Intel, or NVIDIA. If your hardware is below the minimum, switch to Shotcut or Kdenlive."
+    },
+    {
+      "symptom": "A free CapCut project asks you to pay when you try to export.",
+      "check": "Look for Pro badges on effects, templates, fonts, or auto captions on your timeline.",
+      "recovery": "Remove any Pro-badged items from the timeline or switch to a fully free editor."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Studio features and comparison",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+    },
+    {
+      "title": "CapCut: Standard vs Pro plans",
+      "url": "https://www.capcut.com/resource/capcut-standard-vs-pro"
+    },
+    {
+      "title": "CapCut Terms of Service (US)",
+      "url": "https://www.capcut.com/clause/terms-of-service"
+    },
+    {
+      "title": "TechRadar: Best free video editors",
+      "url": "https://www.techradar.com/best/free-video-editor"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on official Blackmagic and CapCut pages plus 2026 third-party roundups as of December 2026. Official pricing pages for Adobe, Apple, and Microsoft were not fetched directly, so those figures are marked approximate.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Pick your starting editor and verify requirements",
+      "checklist": [
+        "Check your computer's operating system, RAM, and graphics card.",
+        "Decide whether your first videos are long-form (16:9) or short-form (9:16).",
+        "Select one free editor from this lesson that fits your hardware and goal.",
+        "Write a two-sentence reason for your choice.",
+        "Download the installer only from the official website."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-02"
+}

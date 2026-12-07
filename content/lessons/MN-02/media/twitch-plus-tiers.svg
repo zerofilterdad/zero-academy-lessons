@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Twitch Plus Program Tiers (US)</text>
+  <text x="400" y="68" text-anchor="middle" fill="#a5b5ca" font-size="16">Hold the monthly Plus Points target for 3 consecutive months</text>
+
+  <!-- Point values bar -->
+  <rect x="40" y="95" width="720" height="62" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="400" y="133" text-anchor="middle" fill="#edf3fc" font-size="17" font-weight="600">Sub Point Values:   Tier 1 = 1 pt   |   Tier 2 = 2 pts   |   Tier 3 = 6 pts</text>
+
+  <!-- Level 1 -->
+  <rect x="40" y="185" width="340" height="140" rx="12" fill="#182638" stroke="#70e6ff" stroke-width="2"/>
+  <text x="210" y="218" text-anchor="middle" fill="#70e6ff" font-size="20" font-weight="700">Level 1: 60 / 40 Split</text>
+  <text x="210" y="254" text-anchor="middle" fill="#edf3fc" font-size="18" font-weight="700">100 Plus Points</text>
+  <text x="210" y="286" text-anchor="middle" fill="#a5b5ca" font-size="16">Held for 3 months in a row</text>
+
+  <!-- Level 2 -->
+  <rect x="420" y="185" width="340" height="140" rx="12" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="590" y="218" text-anchor="middle" fill="#8bdfbd" font-size="20" font-weight="700">Level 2: 70 / 30 Split</text>
+  <text x="590" y="254" text-anchor="middle" fill="#edf3fc" font-size="18" font-weight="700">300 Plus Points</text>
+  <text x="590" y="286" text-anchor="middle" fill="#a5b5ca" font-size="16">Held for 3 months in a row</text>
+
+  <!-- Worked Example -->
+  <rect x="40" y="348" width="720" height="70" rx="10" fill="#15202e" stroke="#e6c78a" stroke-width="1"/>
+  <text x="400" y="378" text-anchor="middle" fill="#e6c78a" font-size="16" font-weight="700">Example: 60 Tier 1 (60) + 10 Tier 2 (20) + 5 Tier 3 (30) = 110 Points</text>
+  <text x="400" y="404" text-anchor="middle" fill="#edf3fc" font-size="16">Meets Level 1 (100+) if held 3 consecutive months; below Level 2 (300).</text>
+</svg>

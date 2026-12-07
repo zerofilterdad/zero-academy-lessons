@@ -1,0 +1,114 @@
+{
+  "id": "WB-06",
+  "course_id": "WB",
+  "title": "Use Git on Windows without losing your work",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Git for Windows (free, includes Git Bash)",
+    "Windows PowerShell, Command Prompt, or Git Bash"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free open-source software only. Git runs completely locally on your Windows computer."
+  },
+  "prerequisites": [
+    "WB-05"
+  ],
+  "objectives": [
+    "Install Git for Windows and configure your name, email, default branch, and Windows line endings.",
+    "Explain Git's three states: Working Directory, Staging Area, and Repository History.",
+    "Initialize a local repository and save clean snapshots with status, add, diff, commit, and log.",
+    "Undo staged files or recent local commits safely with git restore and git reset.",
+    "Avoid destructive commands like git reset --hard and never rewrite already-pushed shared history."
+  ],
+  "glossary": [
+    {
+      "term": "Repository",
+      "meaning": "A project folder tracked by Git, storing its full snapshot history inside a hidden .git folder."
+    },
+    {
+      "term": "Staging Area",
+      "meaning": "Also called the Index, the checklist where you prepare exact file changes before committing them."
+    },
+    {
+      "term": "Commit",
+      "meaning": "A saved snapshot of staged files with a descriptive message stored in Git history."
+    },
+    {
+      "term": "CRLF and LF",
+      "meaning": "Windows uses CRLF line endings while Unix systems use LF; core.autocrlf true converts them cleanly."
+    },
+    {
+      "term": "HEAD~1",
+      "meaning": "Git shorthand referring to the commit right before your current commit."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Running git init inside your home folder instead of your project folder.",
+      "remedy": "Always cd into your specific project folder first before running git init."
+    },
+    {
+      "problem": "Running git reset --hard when you only wanted to unstage a file or undo a commit message.",
+      "remedy": "Use git restore --staged <file> to unstage, or git reset --soft HEAD~1 to undo a local commit without losing edits."
+    },
+    {
+      "problem": "Skipping git status and git diff before running git add . and git commit.",
+      "remedy": "Run git status and git diff first so you never commit stray or broken files by surprise."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Git log opens a screen where your prompt disappears and typing commands does nothing.",
+      "check": "Git opened its text pager to show long history output.",
+      "recovery": "Press the q key to quit the pager and return to your terminal prompt."
+    },
+    {
+      "symptom": "Git refuses to commit and asks who you are.",
+      "check": "Your global user.name and user.email have not been configured yet.",
+      "recovery": "Run git config --global user.name \"Your Name\" and git config --global user.email \"you@example.com\" and try committing again."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Git Official Downloads for Windows",
+      "url": "https://git-scm.com/downloads/win"
+    },
+    {
+      "title": "Pro Git Book: Getting a Git Repository",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"
+    },
+    {
+      "title": "Git Reference Documentation",
+      "url": "https://git-scm.com/docs"
+    },
+    {
+      "title": "Git Docs: git-restore",
+      "url": "https://git-scm.com/docs/git-restore"
+    },
+    {
+      "title": "Git Docs: git-reset",
+      "url": "https://git-scm.com/docs/git-reset"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts and commands are based on official git-scm.com and Pro Git documentation as of December 2026. Installer wizard screens can change slightly between Git for Windows releases.",
+  "tasks": [
+    {
+      "id": "first-git-repo",
+      "title": "Initialize Git and make your first two safe commits",
+      "checklist": [
+        "Installed Git for Windows and verified git --version in PowerShell or Git Bash",
+        "Configured user.name, user.email, init.defaultBranch main, and core.autocrlf true",
+        "Ran git init inside your website project folder (not your home folder)",
+        "Staged and committed index.html and styles.css with clear imperative commit messages",
+        "Inspected history with git log --oneline and practiced unstaging a change with git restore --staged"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-07"
+}

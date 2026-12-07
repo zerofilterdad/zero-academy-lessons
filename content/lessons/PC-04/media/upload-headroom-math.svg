@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Upload Headroom Math (1.5x Safety Buffer)</text>
+  <text x="400" y="62" fill="#a5b5ca" font-size="16" text-anchor="middle">Required Stable Upload &gt;= (Video Bitrate + Audio Bitrate) x 1.5</text>
+
+  <!-- Example 1: Single Twitch Stream -->
+  <rect x="32" y="90" width="736" height="148" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="52" y="122" fill="#39baff" font-size="18" font-weight="700">Example 1: Twitch 1080p60 Single Stream (~6.1 Mbps total)</text>
+
+  <rect x="52" y="142" width="380" height="42" rx="6" fill="#39baff"/>
+  <text x="242" y="169" fill="#101925" font-size="16" font-weight="700" text-anchor="middle">Video (6,000 kbps) + Audio (~128 kbps)</text>
+
+  <rect x="438" y="142" width="210" height="42" rx="6" fill="#8bdfbd"/>
+  <text x="543" y="169" fill="#101925" font-size="16" font-weight="700" text-anchor="middle">1.5x Buffer (ISP/Game)</text>
+
+  <text x="52" y="216" fill="#edf3fc" font-size="16">Target stable upload: <tspan fill="#8bdfbd" font-weight="700">10 to 12+ Mbps</tspan> over wired Cat5e/Cat6 Ethernet</text>
+
+  <!-- Example 2: Multistream -->
+  <rect x="32" y="260" width="736" height="156" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="52" y="292" fill="#e6c78a" font-size="18" font-weight="700">Example 2: Direct Multistream from OBS (Add All Outbound Streams)</text>
+
+  <rect x="52" y="312" width="168" height="42" rx="6" fill="#39baff"/>
+  <text x="136" y="339" fill="#101925" font-size="16" font-weight="700" text-anchor="middle">Twitch 6 Mbps</text>
+
+  <rect x="226" y="312" width="256" height="42" rx="6" fill="#70e6ff"/>
+  <text x="354" y="339" fill="#101925" font-size="16" font-weight="700" text-anchor="middle">YouTube 12 Mbps</text>
+
+  <rect x="488" y="312" width="256" height="42" rx="6" fill="#8bdfbd"/>
+  <text x="616" y="339" fill="#101925" font-size="16" font-weight="700" text-anchor="middle">1.5x Headroom Buffer</text>
+
+  <text x="52" y="388" fill="#edf3fc" font-size="16">18 Mbps outbound x 1.5 = <tspan fill="#e6c78a" font-weight="700">27+ Mbps stable upload</tspan> required</text>
+</svg>

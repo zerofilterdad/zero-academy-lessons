@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Anatomy of a .cube File (Adobe Spec 1.0)</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Plain text · LF line endings only · Max 250 bytes per line · Trailing newline</text>
+
+  <!-- Code box -->
+  <rect x="40" y="95" width="380" height="315" rx="10" fill="#162233" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="132" fill="#a5b5ca" font-size="16" font-family="Consolas, monospace"># Zero Academy LUT</text>
+  <text x="60" y="164" fill="#e6c78a" font-size="16" font-family="Consolas, monospace">TITLE "Warm Stream"</text>
+  <text x="60" y="196" fill="#70e6ff" font-size="16" font-family="Consolas, monospace">LUT_3D_SIZE 33</text>
+
+  <line x1="55" y1="214" x2="405" y2="214" stroke="#2c3e55" stroke-width="1.5"/>
+
+  <text x="60" y="246" fill="#edf3fc" font-size="16" font-family="Consolas, monospace">0.000000 0.000000 0.000000</text>
+  <text x="60" y="276" fill="#edf3fc" font-size="16" font-family="Consolas, monospace">0.031250 0.000000 0.000000</text>
+  <text x="60" y="306" fill="#edf3fc" font-size="16" font-family="Consolas, monospace">0.062500 0.000000 0.000000</text>
+  <text x="60" y="336" fill="#a5b5ca" font-size="16" font-family="Consolas, monospace">... (35,937 total rows) ...</text>
+  <text x="60" y="370" fill="#8bdfbd" font-size="16" font-family="Consolas, monospace">1.000000 1.000000 1.000000</text>
+
+  <!-- Callouts on right -->
+  <line x1="425" y1="126" x2="465" y2="126" stroke="#a5b5ca" stroke-width="2"/>
+  <text x="475" y="132" fill="#a5b5ca" font-size="16">Comment (no leading space)</text>
+
+  <line x1="425" y1="158" x2="465" y2="158" stroke="#e6c78a" stroke-width="2"/>
+  <text x="475" y="164" fill="#e6c78a" font-size="16">Quoted title (optional)</text>
+
+  <line x1="425" y1="190" x2="465" y2="190" stroke="#70e6ff" stroke-width="2"/>
+  <text x="475" y="196" fill="#70e6ff" font-size="16">Grid size N (2 to 256)</text>
+
+  <!-- Ordering box -->
+  <rect x="465" y="232" width="295" height="178" rx="10" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="485" y="264" fill="#8bdfbd" font-size="18" font-weight="700">Row Order Rule</text>
+  <text x="485" y="296" fill="#ff8a8a" font-size="16" font-weight="700">Red changes fastest</text>
+  <text x="485" y="324" fill="#8bdfbd" font-size="16" font-weight="700">Green changes next</text>
+  <text x="485" y="352" fill="#39baff" font-size="16" font-weight="700">Blue changes slowest</text>
+  <text x="485" y="386" fill="#a5b5ca" font-size="16">Index = r + N*g + N*N*b</text>
+</svg>

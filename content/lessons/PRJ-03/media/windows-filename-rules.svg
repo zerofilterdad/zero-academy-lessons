@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Windows Filename Safety Rules</text>
+  <text x="400" y="72" text-anchor="middle" fill="#a5b5ca" font-size="16">Avoid recording and export crashes by sanitizing before saving</text>
+
+  <!-- Box 1: Forbidden chars -->
+  <rect x="40" y="100" width="350" height="145" rx="12" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="62" y="132" fill="#ff8a8a" font-size="18" font-weight="bold">1. Forbidden Characters</text>
+  <text x="62" y="166" fill="#edf3fc" font-size="18">&lt;  &gt;  :  &quot;  /  \  |  ?  *</text>
+  <text x="62" y="198" fill="#a5b5ca" font-size="16">Plus ASCII control chars 0 to 31</text>
+  <text x="62" y="224" fill="#a5b5ca" font-size="16">(\x00, \n, \t, etc.)</text>
+
+  <!-- Box 2: Reserved names -->
+  <rect x="410" y="100" width="350" height="145" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="432" y="132" fill="#e6c78a" font-size="18" font-weight="bold">2. Reserved Device Names</text>
+  <text x="432" y="164" fill="#edf3fc" font-size="16">CON, PRN, AUX, NUL</text>
+  <text x="432" y="190" fill="#edf3fc" font-size="16">COM1-COM9, LPT1-LPT9 (+ ¹ ² ³)</text>
+  <text x="432" y="220" fill="#ff8a8a" font-size="16">CON.mp4 is still invalid! Prefix _</text>
+
+  <!-- Box 3: Trailing rules -->
+  <rect x="40" y="270" width="350" height="140" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="62" y="302" fill="#70e6ff" font-size="18" font-weight="bold">3. No Trailing Space or Dot</text>
+  <text x="62" y="336" fill="#ff8a8a" font-size="16">Bad:  &quot;Final Cut...  &quot;</text>
+  <text x="62" y="366" fill="#8bdfbd" font-size="16">Good: &quot;Final Cut&quot;</text>
+  <text x="62" y="394" fill="#a5b5ca" font-size="16">Re-strip after truncating length</text>
+
+  <!-- Box 4: Path length -->
+  <rect x="410" y="270" width="350" height="140" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="432" y="302" fill="#8bdfbd" font-size="18" font-weight="bold">4. MAX_PATH (260 Chars)</text>
+  <text x="432" y="336" fill="#edf3fc" font-size="16">Standard Win32 limit = 260 chars</text>
+  <text x="432" y="366" fill="#edf3fc" font-size="16">Cap individual filenames at ~120</text>
+  <text x="432" y="394" fill="#a5b5ca" font-size="16">Leaves room for nested folders</text>
+</svg>

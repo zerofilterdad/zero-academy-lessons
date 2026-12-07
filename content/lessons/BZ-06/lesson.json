@@ -1,0 +1,101 @@
+{
+  "id": "BZ-06",
+  "course_id": "BZ",
+  "title": "Spot business scams and fake notices",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer or phone",
+  "software": [
+    "Web browser",
+    "Notes app or paper"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free to learn and practice. Recognizing misleading mailers saves you hundreds of dollars in unnecessary fees."
+  },
+  "prerequisites": [
+    "BZ-02",
+    "BZ-04"
+  ],
+  "objectives": [
+    "Explain why new LLC owners receive official-looking mailers from private companies.",
+    "Cite real warnings issued by state Secretary of State offices and the IRS.",
+    "Identify five common red flags on misleading compliance letters and websites.",
+    "Sort five sample business notices into real government reminders versus misleading solicitations."
+  ],
+  "glossary": [
+    {
+      "term": "Misleading solicitation",
+      "meaning": "An official-looking letter or bill from a private company offering to file a state form or sell a certificate for an inflated fee."
+    },
+    {
+      "term": "Secretary of State (SOS)",
+      "meaning": "The official state government office that registers LLCs and manages official business filings."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Paying a bill-looking letter right away because it says FINAL NOTICE.",
+      "remedy": "Stop and check your business record directly on your state's official .gov Secretary of State website first."
+    },
+    {
+      "problem": "Paying a private company to file an annual report your state does not even require.",
+      "remedy": "Verify what your state actually requires; for example, Delaware LLCs pay an annual tax instead of filing an annual report."
+    },
+    {
+      "problem": "Paying a third-party site for an EIN or reacting to an unsolicited BOI fee notice for a US LLC.",
+      "remedy": "Use irs.gov ($0) for EINs and check fincen.gov/boi for current BOI rules."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You receive a letter demanding a $210 annual report or compliance fee.",
+      "check": "Look for fine print saying the sender is not affiliated with any government agency, and check the return URL or address.",
+      "recovery": "Log in directly to your state's official .gov Secretary of State portal to see your actual status, due date, and official fee."
+    },
+    {
+      "symptom": "You are not sure whether a notice about your LLC is real.",
+      "check": "Compare the notice against your state SOS consumer alerts page and your own calendar of official due dates.",
+      "recovery": "Never call the phone number on a suspicious letter; contact your state's official Secretary of State office using the number on its .gov website."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Delaware Division of Corporations: Consumer Alert",
+      "url": "https://corp.delaware.gov/consumeralert/"
+    },
+    {
+      "title": "Maine SOS: Warning on misleading solicitations",
+      "url": "https://www.maine.gov/sos/news/secretary-bellows-warns-misleading-corporation-and-non-profit-solicitations"
+    },
+    {
+      "title": "North Carolina SOS: Alerts and take action",
+      "url": "https://www.sosnc.gov/divisions/business_registration/alerts_take_action"
+    },
+    {
+      "title": "North Dakota SOS: Misleading mailers alert",
+      "url": "https://www.sos.nd.gov/node/7814"
+    },
+    {
+      "title": "IRS: Get an Employer Identification Number",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Verified against official state Secretary of State consumer alerts (DE, ME, MS, NC, ND) and IRS warnings as of December 2026; BOI scam language is framed cautiously because no specific post-exemption BOI scam alert was verified in this pass.",
+  "tasks": [
+    {
+      "id": "spot-the-scam",
+      "title": "Evaluate the 5 sample letters in the lesson",
+      "checklist": [
+        "Reviewed all 5 sample letters in the Try it step",
+        "Labeled each letter as Official Check or Misleading Solicitation",
+        "Listed at least one red flag for every misleading letter",
+        "Bookmarked your own state's official .gov Secretary of State alerts page"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

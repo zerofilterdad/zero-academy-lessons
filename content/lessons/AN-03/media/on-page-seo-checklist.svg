@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="46" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">On-Page SEO Anatomy for a Creator Page</text>
+  <text x="40" y="74" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Clean structure helps both human readers and Google's mobile-first crawler</text>
+
+  <rect x="40" y="98" width="440" height="320" rx="12" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <rect x="56" y="114" width="408" height="34" rx="6" fill="#101925"/>
+  <text x="70" y="137" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16">example.com/guides/youtube-analytics/</text>
+
+  <rect x="56" y="160" width="408" height="44" rx="6" fill="#101925" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="70" y="188" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">H1: Read YouTube Analytics Cleanly</text>
+
+  <rect x="56" y="216" width="408" height="34" rx="6" fill="#101925"/>
+  <text x="70" y="239" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16">H2: Check Impressions Before CTR</text>
+
+  <rect x="56" y="262" width="408" height="72" rx="6" fill="#101925" stroke="#39baff" stroke-width="1.5"/>
+  <text x="70" y="292" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">[Retention Chart Image]</text>
+  <text x="70" y="318" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16">alt: Retention graph showing 30s drop</text>
+
+  <rect x="56" y="346" width="408" height="54" rx="6" fill="#101925"/>
+  <text x="70" y="370" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Responsive mobile layout</text>
+  <text x="70" y="392" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Same core content &amp; metadata on phone</text>
+
+  <rect x="504" y="98" width="256" height="94" rx="10" fill="#182436" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="520" y="128" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Clean Hyphenated URL</text>
+  <text x="520" y="154" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Readable words, logical</text>
+  <text x="520" y="176" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">folder path</text>
+
+  <rect x="504" y="206" width="256" height="98" rx="10" fill="#182436" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="520" y="236" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Title &amp; Meta Description</text>
+  <text x="520" y="262" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Unique title tag + clear</text>
+  <text x="520" y="284" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">1-2 sentence summary</text>
+
+  <rect x="504" y="318" width="256" height="100" rx="10" fill="#182436" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="520" y="348" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">Crawlable &amp; Indexable</text>
+  <text x="520" y="374" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">HTTP 200 OK, not blocked</text>
+  <text x="520" y="396" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">by robots.txt or noindex</text>
+</svg>

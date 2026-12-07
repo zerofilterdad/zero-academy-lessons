@@ -1,0 +1,67 @@
+{
+  "lesson_id": "GD-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In the C.R.A.P. layout checklist, what does Proximity tell you to do?",
+      "options": [
+        "Place related items physically close together and separate unrelated items",
+        "Make every element the exact same size across the canvas",
+        "Center-align all headlines and body text",
+        "Use at least four different fonts in one graphic"
+      ],
+      "correct_index": 0,
+      "explanation": "Proximity groups related items into one visual unit and uses space to separate unrelated items."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why is center alignment often a beginner tell on multi-line schedules or info panels?",
+      "options": [
+        "Design apps cannot export centered text cleanly",
+        "It uses too much ink when printed",
+        "It creates weak, ragged edges on both sides of the text block",
+        "It hides the text on mobile screens"
+      ],
+      "correct_index": 2,
+      "explanation": "Center-aligned multi-line text has ragged edges on both sides, while left alignment gives the eye one clean edge."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To run the 3-second thumbnail test, shrink your graphic to mobile feed size, about 160 to ____ pixels wide.",
+      "answers": [
+        "200",
+        "200px"
+      ],
+      "explanation": "Checking your layout at 160 to 200 pixels wide shows whether the primary focal point still reads on a phone."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "About how much of a layout should stay open as whitespace for strong scannability?",
+      "options": [
+        "0% to 5%",
+        "25% to 40%",
+        "75% to 90%",
+        "Exactly 50% pure white"
+      ],
+      "correct_index": 1,
+      "explanation": "Leaving 25% to 40% of the canvas open as whitespace frames the focal point and makes the design easier to scan."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which change creates real contrast between a headline and a subhead?",
+      "options": [
+        "Changing the headline from 14pt to 16pt",
+        "Putting dark gray text on a slightly darker gray background",
+        "Using the same font weight for both lines",
+        "Making the headline 2x to 3x larger and ExtraBold next to Regular body text"
+      ],
+      "correct_index": 3,
+      "explanation": "Strong contrast makes different elements obviously different using scale, weight, brightness, or shape."
+    }
+  ]
+}

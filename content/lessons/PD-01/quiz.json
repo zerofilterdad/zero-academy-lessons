@@ -1,0 +1,69 @@
+{
+  "lesson_id": "PD-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should you paste each guest's VDO.Ninja Solo Link into a separate OBS Browser Source instead of capturing one group grid?",
+      "options": [
+        "VDO.Ninja charges money for group grids",
+        "Solo Links let you frame, crop, and route each guest's audio independently",
+        "OBS Studio cannot display more than one person on screen",
+        "Solo Links automatically export MP4 files without OBS"
+      ],
+      "correct_index": 1,
+      "explanation": "Individual Solo Links give every guest their own OBS source so you can control layouts and assign separate audio tracks."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What happens when you add &proaudio to both the guest invite link and the OBS receiver link?",
+      "options": [
+        "Audio bitrate increases up to 256 kbps stereo and built-in echo cancellation turns off",
+        "VDO.Ninja automatically forces acoustic echo cancellation on for open speakers",
+        "Video resolution is locked to 720p to save upload bandwidth",
+        "The Director link automatically pushes the setting to every guest without editing invite links"
+      ],
+      "correct_index": 0,
+      "explanation": "&proaudio raises bitrate up to 256 kbps stereo and disables AEC, noise suppression, and auto-gain, which is why headphones are mandatory."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To keep your recording crash-safe in OBS Studio, set the Recording Format to ____ and remux it to MP4 afterward.",
+      "answers": [
+        "MKV",
+        ".mkv",
+        "Matroska",
+        "Matroska (.mkv)"
+      ],
+      "explanation": "Matroska (.mkv) keeps the video playable up to the moment of a crash, and OBS can remux it losslessly to .mp4."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "In OBS multi-track recording, why should you check Track 1 for all audio sources while also putting each speaker on their own track (Tracks 2, 3, 4)?",
+      "options": [
+        "Track 1 is required to turn on your microphone",
+        "Track 1 reduces the file size by half",
+        "Standard media players only play Track 1, so you get a full mix for quick previews",
+        "OBS deletes Tracks 2 through 6 unless Track 1 is empty"
+      ],
+      "correct_index": 2,
+      "explanation": "Putting all sources on Track 1 gives you a playable preview mix in normal media players while preserving isolated tracks for editing."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What sample rate and file format should you use for a local double-ender backup meant to sync with video?",
+      "options": [
+        "22.05 kHz MP3",
+        "32 kHz mono AAC",
+        "96 kHz compressed M4A",
+        "48 kHz uncompressed WAV (16-bit or 24-bit)"
+      ],
+      "correct_index": 3,
+      "explanation": "48 kHz WAV matches standard video frame timing to prevent audio-video drift and preserves full uncompressed quality."
+    }
+  ]
+}

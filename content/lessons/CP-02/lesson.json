@@ -1,0 +1,100 @@
+{
+  "id": "CP-02",
+  "course_id": "CP",
+  "title": "C++: Types, strings, vectors, references, pointers, and RAII",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Visual Studio Community (MSVC) or MSYS2 UCRT64 (g++)",
+    "Optional: Compiler Explorer (godbolt.org, online only)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline with a local compiler."
+  },
+  "prerequisites": [
+    "CP-01"
+  ],
+  "objectives": [
+    "Use modern C++ types: int, double, bool, std::string, and std::vector with range-for loops.",
+    "Distinguish value copies, references (&), and pointers (*), and predict pass-by-value vs. pass-by-reference output.",
+    "Explain RAII and why std::vector, std::string, and std::unique_ptr replace raw new and delete.",
+    "Recognize common C++ memory bugs (dangling pointers, out-of-bounds v[i], leaks, use-after-free) and use v.at(i) when bounds checking is needed."
+  ],
+  "glossary": [
+    {
+      "term": "std::vector<T>",
+      "meaning": "C++'s standard growable list (dynamic array) that manages its own memory automatically."
+    },
+    {
+      "term": "Reference (int& r)",
+      "meaning": "An alias (another name) for an existing variable; it cannot be reseated to a different variable."
+    },
+    {
+      "term": "Pointer (int* p)",
+      "meaning": "A variable that stores a memory address (&a), read or written through dereferencing (*p)."
+    },
+    {
+      "term": "RAII",
+      "meaning": "Resource Acquisition Is Initialization: objects own resources and automatically release them in their destructors when leaving scope."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Indexing a vector out of bounds with v[i] and assuming C++ will catch it.",
+      "remedy": "Use v.at(i) when you want bounds checking, because v[i] does not check bounds."
+    },
+    {
+      "problem": "Using raw new and delete in beginner C++ code and creating memory leaks or use-after-free bugs.",
+      "remedy": "Follow the C++ Core Guidelines: use std::vector, std::string, and std::unique_ptr so RAII cleans up automatically."
+    },
+    {
+      "problem": "Passing a variable by value (void addCopy(int x)) when you wanted the function to modify the caller's variable.",
+      "remedy": "Pass by reference (void addRef(int& x)) so the function modifies the original variable."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A function modifies its parameter, but the variable in main() never changes.",
+      "check": "Check whether the parameter is int x (a copy) or int& x (a reference).",
+      "recovery": "Change the parameter type to int& x if the function is supposed to update the caller's variable."
+    },
+    {
+      "symptom": "You want to test a short C++20 snippet without setting up a full project.",
+      "check": "Check if you have internet access.",
+      "recovery": "Paste the snippet into Compiler Explorer (godbolt.org) and select GCC, Clang, or MSVC with C++20 enabled."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Learn C++ (learncpp.com) Index",
+      "url": "https://www.learncpp.com/"
+    },
+    {
+      "title": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+    },
+    {
+      "title": "Compiler Explorer",
+      "url": "https://godbolt.org/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Guided by learncpp.com and the C++ Core Guidelines. The short C++ snippets were not compiled locally on this machine; their outputs follow standard C++20 language rules.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Trace C++ strings, vectors, references, and RAII",
+      "checklist": [
+        "Compare copy, reference, and pointer behavior in the diagram.",
+        "Predict the output of the std::vector and std::string snippets.",
+        "Trace pass-by-value vs. pass-by-reference in addCopy and addRef.",
+        "Complete all five predict-the-output and safety quiz questions."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

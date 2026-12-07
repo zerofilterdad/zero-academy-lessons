@@ -1,0 +1,68 @@
+{
+  "lesson_id": "MN-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which income bucket includes Patreon, Ko-fi, tips, and channel memberships?",
+      "options": [
+        "Platform pay",
+        "Fan pay",
+        "Commerce",
+        "Brand pay"
+      ],
+      "correct_index": 1,
+      "explanation": "Fan pay covers direct support from viewers such as memberships, tips, Patreon, and Ko-fi."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "As of December 2026, what platform fee does Patreon charge creators who publish a new page after August 4, 2025?",
+      "options": [
+        "5% flat fee",
+        "8% Pro or 12% Premium",
+        "10% flat fee",
+        "0% platform fee"
+      ],
+      "correct_index": 2,
+      "explanation": "Patreon charges a flat 10% platform fee for pages published after August 4, 2025, plus payment processing fees."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "As of December 2026, Ko-fi charges a ____% platform fee on one-time donations.",
+      "answers": [
+        "0",
+        "0%",
+        "zero"
+      ],
+      "explanation": "Ko-fi charges 0% platform fee on one-time donations and 5% on other sales like memberships and shop items, before payment processor fees."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "If 40 supporters pay $5 per month ($200 gross) through Ko-fi memberships at a 5% platform fee, how much is left before payment processing fees?",
+      "options": [
+        "$190",
+        "$180",
+        "$195",
+        "$200"
+      ],
+      "correct_index": 0,
+      "explanation": "5% of $200 is $10, leaving $190 before payment processor fees."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What must you place right next to an affiliate link?",
+      "options": [
+        "Your channel subscriber count",
+        "Your print-on-demand margin",
+        "Your Patreon fee tier",
+        "A clear FTC disclosure that you earn a commission"
+      ],
+      "correct_index": 3,
+      "explanation": "Affiliate links need a plain disclosure next to the link stating that you earn a commission if the viewer buys."
+    }
+  ]
+}

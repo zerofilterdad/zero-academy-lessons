@@ -1,0 +1,68 @@
+{
+  "lesson_id": "PC-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "How do NVIDIA Studio Drivers compare to Game Ready Drivers on the same driver branch for NVENC video encoding?",
+      "options": [
+        "Studio Drivers disable NVENC and force x264",
+        "Game Ready Drivers produce twice the stream bitrate",
+        "Both contain the exact same NVENC hardware libraries and deliver identical encoding quality and performance",
+        "Studio Drivers only work on laptops"
+      ],
+      "correct_index": 2,
+      "explanation": "On the same driver branch, Studio and Game Ready drivers share identical NVENC libraries; Studio Drivers simply undergo extended stability testing across creative apps."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "According to official OBS guidance, how should you set Windows Game Mode?",
+      "options": [
+        "ON, to help prevent Windows Update driver installs or restarts mid-stream and prioritize capture stability",
+        "OFF, because it blocks OBS from opening",
+        "ON only during video editing in DaVinci Resolve",
+        "OFF unless you stream over Wi-Fi"
+      ],
+      "correct_index": 0,
+      "explanation": "OBS recommends keeping Windows Game Mode ON under Settings, Gaming, Game Mode."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does OBS officially recommend for Hardware-Accelerated GPU Scheduling (HAGS) if you experience GPU stuttering, NVENC errors, or capture hook issues?",
+      "options": [
+        "Turn HAGS ON and raise game graphics",
+        "Turn HAGS OFF and reboot Windows, then verify with the OBS Stats dock",
+        "Uninstall your graphics driver completely",
+        "Switch from NVMe storage to an HDD"
+      ],
+      "correct_index": 1,
+      "explanation": "OBS recommends turning HAGS OFF and rebooting when troubleshooting OBS lag or capture issues, only keeping it ON if a specific game feature requires it and OBS Stats shows zero lag."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "To keep SSD wear-leveling and write caches fast during long recordings and editing, keep at least 15 to ____ percent free space on your OS and active NVMe drives.",
+      "answers": [
+        "20",
+        "20%",
+        "20 percent"
+      ],
+      "explanation": "Keeping at least 15 to 20 percent free space prevents SSD write caches from slowing down during recordings and DaVinci Resolve cache writes."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In the 3-2-1-1-0 backup rule for creators, which files should you EXCLUDE from cloud sync and backups?",
+      "options": [
+        "OBS Profile and Scene Collection exports",
+        "DaVinci Resolve project databases",
+        "Final exported videos",
+        "Temporary render cache (CacheClip) and NVMe scratch folders"
+      ],
+      "correct_index": 3,
+      "explanation": "Temporary render caches and scratch folders are constantly overwritten and waste backup space; back up project files, raw assets, OBS exports, and final videos instead."
+    }
+  ]
+}

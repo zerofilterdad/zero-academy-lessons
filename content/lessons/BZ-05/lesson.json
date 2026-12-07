@@ -1,0 +1,108 @@
+{
+  "id": "BZ-05",
+  "course_id": "BZ",
+  "title": "Separate money, sales tax, and trademarks",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Any computer or phone",
+  "software": [
+    "Web browser",
+    "Notes app or spreadsheet"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Searching brand names and using TM/SM are free. Optional federal USPTO trademark registration starts at $350 per class as of December 2026."
+  },
+  "prerequisites": [
+    "BZ-04"
+  ],
+  "objectives": [
+    "Explain why keeping business and personal bank accounts separate protects your business.",
+    "Explain why digital-product sales tax depends on each buyer's state and why Texas rules require checking official updates.",
+    "Tell when you can use TM, SM, and the registered symbol ® under USPTO rules.",
+    "Run a 5-step brand clearance check in the right legal order before buying a domain."
+  ],
+  "glossary": [
+    {
+      "term": "Commingling",
+      "meaning": "Mixing personal money and business money in the same bank account, which hurts separation and legal compliance."
+    },
+    {
+      "term": "Remote seller",
+      "meaning": "An out-of-state seller shipping or delivering products into a state where they do not have a physical presence."
+    },
+    {
+      "term": "TM / SM",
+      "meaning": "Symbols you can use for free without filing to claim trademark (goods) or service mark (services) rights."
+    },
+    {
+      "term": "® (Registered trademark)",
+      "meaning": "A symbol you may legally use only after federal USPTO registration, and only for the registered goods or services."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using the ® symbol before your trademark is federally registered with the USPTO.",
+      "remedy": "Use TM for goods or SM for services until the USPTO actually registers your mark."
+    },
+    {
+      "problem": "Assuming digital products are never subject to sales tax.",
+      "remedy": "Check each state's official revenue or comptroller page because digital-product tax rules differ by state."
+    },
+    {
+      "problem": "Buying a domain name and printing merch before checking state records and USPTO trademarks.",
+      "remedy": "Check state business names, DBAs, and USPTO trademarks first, then register the domain and social handles."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You are unsure whether your digital PDF or software download is taxable.",
+      "check": "Check the tax agency website for your state and any state where you have significant sales.",
+      "recovery": "Verify current digital-product rules on the state's official revenue site (and check whether a marketplace platform collects tax for you)."
+    },
+    {
+      "symptom": "A bank declines to open a business account during your first visit.",
+      "check": "Confirm you brought your EIN (or SSN for a sole proprietor), state formation documents, ownership agreement, and any required local business license.",
+      "recovery": "Ask the bank for its exact document checklist before scheduling a follow-up visit."
+    }
+  ],
+  "refs": [
+    {
+      "title": "SBA: Open a business bank account",
+      "url": "https://www.sba.gov/business-guide/launch-your-business/open-business-bank-account"
+    },
+    {
+      "title": "Texas Comptroller: Remote sellers and marketplace FAQ",
+      "url": "https://comptroller.texas.gov/taxes/sales/remote-sellers-marketplace-faq.php"
+    },
+    {
+      "title": "Minnesota Revenue: Digital products",
+      "url": "https://www.revenue.state.mn.us/digital-products"
+    },
+    {
+      "title": "USPTO: What is a trademark?",
+      "url": "https://www.uspto.gov/trademarks/basics/what-trademark"
+    },
+    {
+      "title": "USPTO: Trademark fee information",
+      "url": "https://www.uspto.gov/trademarks/trademark-fee-information"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Verified against SBA, USPTO, Texas Comptroller, and Minnesota Revenue pages as of December 2026; Texas data-processing tax rule changes proposed in fall 2026 were not yet confirmed from an official source and are flagged as in flux.",
+  "tasks": [
+    {
+      "id": "brand-clearance",
+      "title": "Run a free brand clearance and TM vs ® check",
+      "checklist": [
+        "Wrote down three candidate brand names",
+        "Checked each name in the 5-step order (SOS, DBA, USPTO, domain, socials)",
+        "Correctly labeled a mock unregistered product with TM and an unregistered service with SM",
+        "Looked up official digital-product sales tax guidance for your own state"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "BZ-06"
+}

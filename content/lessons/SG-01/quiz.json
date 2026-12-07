@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SG-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which platforms announced or enforced originality rules and penalties in 2025 to 2026?",
+      "options": [
+        "Only YouTube",
+        "Facebook, Instagram, and X, alongside TikTok's duplicate-content rule",
+        "Only Twitch and Discord",
+        "No platforms enforce originality rules"
+      ],
+      "correct_index": 1,
+      "explanation": "Facebook (March 2026), Instagram (April 30, 2026), and X (September 2026) all enforce originality rules, and TikTok avoids recommending duplicate content."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Does adding a credit caption or border make someone else's video original on Instagram?",
+      "options": [
+        "Yes, if you tag the creator in the first line",
+        "Yes, if you add subtitles too",
+        "No, borders, watermarks, subtitles, and credit captions do not make a repost original",
+        "Only on Reels under 30 seconds"
+      ],
+      "correct_index": 2,
+      "explanation": "Instagram explicitly states that borders, watermarks, subtitles, and credit captions do not make a repost original."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Re-editing your own recording natively for each platform is called ____.",
+      "answers": [
+        "repurposing",
+        "repurpose"
+      ],
+      "explanation": "Repurposing means re-editing your own footage for each platform rather than reposting others' clips."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why is the claim that a reply equals 150 likes on X outdated?",
+      "options": [
+        "X removed replies in 2025",
+        "Likes are no longer counted on X",
+        "Those weights came from 2023 code; X's 2026 Grok ranker weights predicted probabilities",
+        "X only ranks posts in chronological order"
+      ],
+      "correct_index": 2,
+      "explanation": "The fixed multiplier numbers came from X's 2023 release. The 2026 Grok-based ranker weights predicted probabilities instead."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the safest way to export clips for multiple platforms?",
+      "options": [
+        "Export clean files directly from your own video editor",
+        "Post to one app, download the file with its watermark, and upload it elsewhere",
+        "Screen-record another creator's clip",
+        "Buy views on each upload to test it"
+      ],
+      "correct_index": 0,
+      "explanation": "Exporting clean files from your own editor avoids watermarks and lets you tailor hooks and captions natively."
+    }
+  ]
+}

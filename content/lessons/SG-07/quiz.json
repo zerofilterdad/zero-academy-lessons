@@ -1,0 +1,68 @@
+{
+  "lesson_id": "SG-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "Under Twitch's 2026 lowered Affiliate criteria, you need at least ____ followers.",
+      "answers": [
+        "25",
+        "twenty-five",
+        "twenty five"
+      ],
+      "explanation": "Twitch lowered the Affiliate follower requirement from 50 to 25 in 2026."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the automatic cash payout threshold for Twitch Affiliates and Partners as of December 2026?",
+      "options": [
+        "$10",
+        "$25",
+        "$50",
+        "$100"
+      ],
+      "correct_index": 2,
+      "explanation": "Twitch's May 13, 2026 blog post states that payouts happen automatically at a $50 balance for Affiliates and Partners."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "After Twitch's May 13, 2026 update, can non-Affiliates turn on subs and Bits?",
+      "options": [
+        "Yes, any streamer can turn on subs and Bits, but cash payouts still require Affiliate or Partner status",
+        "No, only Partners can use Bits",
+        "Yes, and non-Affiliates receive cash payouts immediately",
+        "Only if they have 1,000 followers"
+      ],
+      "correct_index": 0,
+      "explanation": "Monetization for all lets every streamer enable Bits, subs, emotes, badges, and Channel Points, while cash payouts still require Affiliate or Partner status."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Does completing Twitch's Path to Partner guarantee Partnership approval?",
+      "options": [
+        "Yes, approval is automatic within 24 hours",
+        "No, it only lists minimum criteria and requires an application review",
+        "Yes, if you also have 25 followers",
+        "Only if you stream every day"
+      ],
+      "correct_index": 1,
+      "explanation": "Twitch's Partners page states that completing Path to Partner only meets the minimum criteria and does not guarantee Partnership."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "On Twitch recommendation shelves, which type of channel generally gets higher priority?",
+      "options": [
+        "Offline channels with long bios",
+        "Channels with zero category tags",
+        "Blocked accounts",
+        "Live channels"
+      ],
+      "correct_index": 3,
+      "explanation": "Twitch's official Recommendations policy states that live channels are generally given higher priority than non-live channels on all shelves."
+    }
+  ]
+}

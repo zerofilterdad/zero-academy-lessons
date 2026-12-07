@@ -1,0 +1,92 @@
+{
+  "id": "BZ-04",
+  "course_id": "BZ",
+  "title": "Get a free EIN and check BOI rules",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Any computer or phone",
+  "software": [
+    "Web browser",
+    "Notes app or PDF viewer"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Getting an EIN directly from IRS.gov is 100% free ($0). Never pay a middleman site."
+  },
+  "prerequisites": [
+    "BZ-02"
+  ],
+  "objectives": [
+    "Explain what an EIN is and why you should only apply directly on IRS.gov.",
+    "List the rules for the IRS online EIN application (hours, one-per-day limit, 15-minute timeout, form LLC first).",
+    "State the late-2026 BOI reporting status for US-formed companies under FinCEN's final rule.",
+    "Tell an official .gov EIN page apart from a paid lookalike site."
+  ],
+  "glossary": [
+    {
+      "term": "EIN (Employer Identification Number)",
+      "meaning": "A free federal tax ID number issued by the IRS to identify a business entity."
+    },
+    {
+      "term": "Responsible party",
+      "meaning": "The person who controls, manages, or directs the business and whose SSN or ITIN is used on the EIN application."
+    },
+    {
+      "term": "BOI (Beneficial Ownership Information)",
+      "meaning": "A FinCEN federal report about who owns or controls a company; US-formed companies are exempt under the August 2026 final rule."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Paying a third-party website to get an EIN.",
+      "remedy": "Type irs.gov directly into your browser; the IRS issues EINs for $0."
+    },
+    {
+      "problem": "Applying for an EIN before your state approves your LLC.",
+      "remedy": "Always form and get approval for your LLC with your state first, then apply for the EIN."
+    },
+    {
+      "problem": "Following outdated 2024 articles that say US LLCs must file a BOI report.",
+      "remedy": "Check fincen.gov/boi directly; US-formed companies are exempt under FinCEN's final rule effective August 14, 2026."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The IRS online EIN form closes or resets while you are filling it out.",
+      "check": "Check whether you paused for more than 15 minutes or applied outside IRS online hours.",
+      "recovery": "Gather your legal business name, address, entity type, and SSN or ITIN first, then finish in one sitting during open Eastern Time hours."
+    },
+    {
+      "symptom": "You need a second EIN for a second LLC on the same day.",
+      "check": "The IRS limits online applications to one EIN per responsible party per day.",
+      "recovery": "Wait until the next day to apply for the second EIN."
+    }
+  ],
+  "refs": [
+    {
+      "title": "IRS: Get an Employer Identification Number",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+    },
+    {
+      "title": "FinCEN: Beneficial Ownership Information (BOI)",
+      "url": "https://www.fincen.gov/boi"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts verified directly against official IRS and FinCEN pages as of December 2026; no live EIN application was submitted for this lesson.",
+  "tasks": [
+    {
+      "id": "ein-prep",
+      "title": "Spot the official IRS page and prepare your EIN checklist",
+      "checklist": [
+        "Identified the official .gov URL among the four sample links in the lesson",
+        "Confirmed you will form your LLC with your state before requesting an EIN",
+        "Listed the five details you need ready before starting the 15-minute session",
+        "Verified current BOI status at fincen.gov/boi"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "BZ-05"
+}

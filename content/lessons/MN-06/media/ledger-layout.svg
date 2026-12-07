@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="40" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Simple Offline Creator Ledger Layout</text>
+  <text x="400" y="66" text-anchor="middle" fill="#a5b5ca" font-size="16">Free spreadsheet structure (LibreOffice Calc or similar)</text>
+
+  <!-- Header Bar -->
+  <rect x="30" y="92" width="740" height="42" rx="6" fill="#1d324a" stroke="#39baff" stroke-width="2"/>
+  <text x="44" y="119" fill="#70e6ff" font-size="16" font-weight="700">Date</text>
+  <text x="148" y="119" fill="#70e6ff" font-size="16" font-weight="700">Payer/Payee</text>
+  <text x="290" y="119" fill="#70e6ff" font-size="16" font-weight="700">Category</text>
+  <text x="442" y="119" fill="#8bdfbd" font-size="16" font-weight="700">Income</text>
+  <text x="530" y="119" fill="#ff8a8a" font-size="16" font-weight="700">Expense</text>
+  <text x="625" y="119" fill="#e6c78a" font-size="16" font-weight="700">Receipt File</text>
+
+  <!-- Row 1 -->
+  <rect x="30" y="142" width="740" height="40" rx="4" fill="#182638"/>
+  <text x="44" y="168" fill="#edf3fc" font-size="16">2026-11-05</text>
+  <text x="148" y="168" fill="#edf3fc" font-size="16">AdSense</text>
+  <text x="290" y="168" fill="#edf3fc" font-size="16">Ad revenue</text>
+  <text x="442" y="168" fill="#8bdfbd" font-size="16">$85.40</text>
+  <text x="530" y="168" fill="#a5b5ca" font-size="16">-</text>
+  <text x="625" y="168" fill="#a5b5ca" font-size="16">...adsense.pdf</text>
+
+  <!-- Row 2 -->
+  <rect x="30" y="188" width="740" height="40" rx="4" fill="#142030"/>
+  <text x="44" y="214" fill="#edf3fc" font-size="16">2026-11-10</text>
+  <text x="148" y="214" fill="#edf3fc" font-size="16">ExampleAudio</text>
+  <text x="290" y="214" fill="#edf3fc" font-size="16">Equipment</text>
+  <text x="442" y="214" fill="#a5b5ca" font-size="16">-</text>
+  <text x="530" y="214" fill="#ff8a8a" font-size="16">$79.99</text>
+  <text x="625" y="214" fill="#a5b5ca" font-size="16">...mic_79.99.pdf</text>
+
+  <!-- Row 3 -->
+  <rect x="30" y="234" width="740" height="40" rx="4" fill="#182638"/>
+  <text x="44" y="260" fill="#edf3fc" font-size="16">2026-11-18</text>
+  <text x="148" y="260" fill="#edf3fc" font-size="16">ExampleBrand</text>
+  <text x="290" y="260" fill="#edf3fc" font-size="16">Sponsorship</text>
+  <text x="442" y="260" fill="#8bdfbd" font-size="16">$150.00</text>
+  <text x="530" y="260" fill="#a5b5ca" font-size="16">-</text>
+  <text x="625" y="260" fill="#a5b5ca" font-size="16">...inv101.pdf</text>
+
+  <!-- Monthly Summary Boxes -->
+  <rect x="30" y="302" width="230" height="108" rx="10" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="145" y="334" text-anchor="middle" fill="#a5b5ca" font-size="16">Sample Month Income</text>
+  <text x="145" y="374" text-anchor="middle" fill="#8bdfbd" font-size="24" font-weight="700">$321.25</text>
+
+  <rect x="285" y="302" width="230" height="108" rx="10" fill="#182638" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="400" y="334" text-anchor="middle" fill="#a5b5ca" font-size="16">Sample Month Expenses</text>
+  <text x="400" y="374" text-anchor="middle" fill="#ff8a8a" font-size="24" font-weight="700">$99.48</text>
+
+  <rect x="540" y="302" width="230" height="108" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="655" y="334" text-anchor="middle" fill="#a5b5ca" font-size="16">Net Profit (Inc - Exp)</text>
+  <text x="655" y="374" text-anchor="middle" fill="#39baff" font-size="24" font-weight="700">$221.77</text>
+</svg>

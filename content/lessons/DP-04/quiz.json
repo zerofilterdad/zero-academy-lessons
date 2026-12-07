@@ -1,0 +1,67 @@
+{
+  "lesson_id": "DP-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What two things should an outcome-first product headline state clearly?",
+      "options": [
+        "Your channel subscriber count and upload schedule",
+        "Who the product is for and what problem it solves",
+        "A promise that the buyer will go viral",
+        "The name of your payment processor"
+      ],
+      "correct_index": 1,
+      "explanation": "An outcome-first headline states who the product is for and what it solves in plain language."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why are real visual previews (screenshots, before/after stills, or a 15-30 second walkthrough) important on a digital product page?",
+      "options": [
+        "They are required by Stripe to process cards",
+        "They replace the need to include a README file",
+        "Buyers cannot physically inspect digital files, so previews reduce anxiety and cut refund requests",
+        "They automatically lower storefront platform fees"
+      ],
+      "correct_index": 2,
+      "explanation": "Visual proof lets buyers inspect what they are getting before checkout, reducing buyer anxiety and refund requests."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What belongs in the What's Included manifest?",
+      "options": [
+        "File formats, counts, resolutions, and software compatibility",
+        "Only a short motivational quote",
+        "Your personal home street address",
+        "A list of other unrelated creators"
+      ],
+      "correct_index": 0,
+      "explanation": "A clear manifest lists exact file formats, counts, resolutions, and supported software versions so buyers never have to guess."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should a product page include a Requirements or Not For section?",
+      "options": [
+        "To make the page look longer",
+        "To hide your refund policy",
+        "To prevent buyers from downloading instant files",
+        "To stop incompatible buyers from purchasing by mistake"
+      ],
+      "correct_index": 3,
+      "explanation": "Stating required software or skill levels keeps incompatible buyers from buying the wrong product and requesting refunds."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Right next to the buy button, confirm how buyers receive files after checkout by adding an ____ delivery note.",
+      "answers": [
+        "instant",
+        "instant delivery"
+      ],
+      "explanation": "An instant delivery note confirms that buyers get an immediate download link and emailed receipt right after checkout."
+    }
+  ]
+}

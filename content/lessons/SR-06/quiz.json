@@ -1,0 +1,68 @@
+{
+  "lesson_id": "SR-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What are the two columns in a standard two-column AV script?",
+      "options": [
+        "Title ideas and thumbnail colors",
+        "Spoken audio cues and planned visuals",
+        "Budget costs and upload dates",
+        "Comments and analytics"
+      ],
+      "correct_index": 1,
+      "explanation": "A two-column AV (Audio/Video) script pairs spoken narration or audio cues alongside exact planned visuals."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why should you group your B-roll shot list by setup or location instead of shooting strictly in script order?",
+      "options": [
+        "Because editing software cannot reorder clips",
+        "Because YouTube requires B-roll first",
+        "So you can capture all shots from one camera setup in a single efficient pass",
+        "To avoid recording A-roll completely"
+      ],
+      "correct_index": 2,
+      "explanation": "Grouping shots by setup saves time because you do not have to move lights and cameras back and forth."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Your primary talking-head or live commentary footage is called A-roll, while supplemental footage that illustrates narration and hides jump cuts is called ____.",
+      "answers": [
+        "B-roll",
+        "b-roll",
+        "b roll"
+      ],
+      "explanation": "B-roll includes close-ups, hands at work, establishing shots, and screen captures that support your A-roll."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do before recording a tutorial screen capture so mobile viewers can follow easily?",
+      "options": [
+        "Hide desktop clutter, silence notifications, and use 1080p or scaled UI for legible text",
+        "Record your full ultrawide desktop at tiny text scale",
+        "Leave all chat pop-ups active for realism",
+        "Wait until editing to figure out which tabs to open"
+      ],
+      "correct_index": 0,
+      "explanation": "Prepping the screen and scaling the UI cleanly keeps menus readable even on small phone screens."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the main craft guardrail for using visual pattern interrupts?",
+      "options": [
+        "Add a zoom and sound effect every two seconds no matter what",
+        "Avoid cutting away from your face at all",
+        "Use random memes whenever the script feels slow",
+        "Every pattern interrupt should serve clarity or story rhythm"
+      ],
+      "correct_index": 3,
+      "explanation": "Intentional visual changes reset attention and clarify the point, whereas gratuitous effects feel noisy and exhausting."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "LV-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In YouTube Studio's Key moments for audience retention, what does a Spike mean?",
+      "options": [
+        "Viewers skipped ahead or left the video",
+        "More viewers watched, rewatched, or shared that part (which can mean a great moment or a confusing moment)",
+        "The video lost audio for ten seconds",
+        "YouTube paused analytics processing"
+      ],
+      "correct_index": 1,
+      "explanation": "YouTube Help defines Spikes as parts more viewers watched, rewatched, or shared. Always watch the footage to check whether it was exciting or confusing."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does a Flat line on a YouTube retention graph show?",
+      "options": [
+        "Nobody clicked the video",
+        "Everyone skipped that section",
+        "Viewers watched that section from start to finish",
+        "The analytics report is broken"
+      ],
+      "correct_index": 2,
+      "explanation": "A flat line means viewers watched that portion start to finish without dropping off."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "On a YouTube retention graph, parts where viewers skipped ahead or stopped watching are called ____.",
+      "answers": [
+        "dips",
+        "dip"
+      ],
+      "explanation": "YouTube Help defines Dips as moments where viewers skipped ahead or left the video."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How long can it take YouTube Studio to process Key moments for audience retention data after an upload?",
+      "options": [
+        "1 to 2 days",
+        "Exactly 30 seconds",
+        "1 to 2 months",
+        "It never updates after the first hour"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube Help notes that Key moments for audience retention data can take 1 to 2 days to process."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is true about YouTube Shorts' Viewed (vs. swiped away) metric?",
+      "options": [
+        "YouTube requires at least 85% to recommend a Short",
+        "It is only visible to channels with 100,000 subscribers",
+        "It measures how many viewers subscribed during the Short",
+        "YouTube publishes no official benchmark for a 'good' percentage"
+      ],
+      "correct_index": 3,
+      "explanation": "YouTube defines Viewed (vs. swiped away) in Studio analytics, but publishes no official benchmark percentage; compare your own Shorts to see what improves."
+    }
+  ]
+}

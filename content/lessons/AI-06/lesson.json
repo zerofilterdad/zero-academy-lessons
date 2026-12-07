@@ -1,0 +1,109 @@
+{
+  "id": "AI-06",
+  "course_id": "AI",
+  "title": "Build a second brain for your projects",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer (or any computer)",
+  "software": [
+    "Obsidian (free) or any plain-text editor",
+    "Optional: Git for version history and private backups"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. As of December 2026, Obsidian is free with no limits, including for commercial use; Sync ($4/user/mo annual) and Publish ($8/site/mo annual) are optional paid add-ons."
+  },
+  "prerequisites": [
+    "AI-05"
+  ],
+  "objectives": [
+    "Sort creator notes by actionability using PARA (Projects, Areas, Resources, Archives).",
+    "Run the CODE workflow (Capture, Organize, Distill, Express) across a creator week.",
+    "Combine PARA folders with Zettelkasten-style atomic linked notes.",
+    "Keep plain Markdown notes in one local folder with templates, daily notes, and one source of truth."
+  ],
+  "glossary": [
+    {
+      "term": "PARA",
+      "meaning": "A four-folder method that sorts notes by actionability: Projects, Areas, Resources, and Archives."
+    },
+    {
+      "term": "CODE",
+      "meaning": "The four-step second-brain habit: Capture, Organize, Distill, and Express."
+    },
+    {
+      "term": "Progressive Summarization",
+      "meaning": "Distilling a note in layers over time by highlighting key lines when you return to it, not all at once."
+    },
+    {
+      "term": "Zettelkasten",
+      "meaning": "A note method built on small atomic notes (one idea each in your own words) connected by links."
+    },
+    {
+      "term": "One source of truth",
+      "meaning": "Keeping each important fact in exactly one note and linking to it everywhere else so copies never drift out of date."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Sorting notes by school-style subjects instead of active projects.",
+      "remedy": "Group notes by where you will use them next (your current video, stream, or build project)."
+    },
+    {
+      "problem": "Capturing hundreds of links and clips without ever distilling or turning them into finished work.",
+      "remedy": "Spend ten minutes once a week moving Inbox items into PARA, bolding key lines, and expressing one note into a script or post."
+    },
+    {
+      "problem": "Copying the same schedule, checklist, or brand spec into three different notes.",
+      "remedy": "Keep one master note and link to it from everywhere else."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your Projects folder grows to 30 items and feels overwhelming.",
+      "check": "Look for ongoing responsibilities or finished work still sitting in Projects.",
+      "recovery": "Move ongoing duties (like Weekly Streams or Finances) to Areas, and move finished projects to Archives."
+    },
+    {
+      "symptom": "You want to sync notes with Git but worry about leaking private data or huge video files.",
+      "check": "Check whether your repository is private and whether you have a .gitignore file.",
+      "recovery": "Keep the remote repository private, add secrets and large media folders to .gitignore, and never store passwords in your vault."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Forte Labs: The PARA Method",
+      "url": "https://fortelabs.com/blog/para/"
+    },
+    {
+      "title": "Forte Labs: Progressive Summarization",
+      "url": "https://fortelabs.com/blog/progressive-summarization/"
+    },
+    {
+      "title": "Obsidian Pricing",
+      "url": "https://obsidian.md/pricing"
+    },
+    {
+      "title": "CODE Method summary",
+      "url": "https://fsferrara.github.io/notes/Productivity/BASB/CODE%20Method"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "PARA definitions, Progressive Summarization, and Obsidian pricing were checked on 2026-12-06. CODE definitions come from secondary summaries, and Zettelkasten and general Markdown/Git setup steps are standard practice not verified against a single primary source.",
+  "tasks": [
+    {
+      "id": "para-and-links",
+      "title": "Build a PARA folder set and 3 linked notes",
+      "checklist": [
+        "Created SecondBrain with 0-Inbox, 1-Projects, 2-Areas, 3-Resources, 4-Archives, Templates, and Daily",
+        "Created Templates/daily.md with Captured today, Did, Next, and Ideas sections",
+        "Created 1 project note in 1-Projects for a real upcoming video, stream, or build",
+        "Created 1 area or resource note and linked it from the project note using [[Note name]]",
+        "Created 1 daily note in Daily that links to your project note"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AI-07"
+}

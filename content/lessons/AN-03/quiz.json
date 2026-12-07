@@ -1,0 +1,68 @@
+{
+  "lesson_id": "AN-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "How do meta descriptions affect Google Search?",
+      "options": [
+        "They are the strongest direct ranking factor in Google Search",
+        "They are not a direct ranking factor, but they influence snippet text and human click-through rate",
+        "They are required to pass mobile-first indexing",
+        "Google always displays them word for word without exception"
+      ],
+      "correct_index": 1,
+      "explanation": "Meta descriptions are not a direct ranking factor, though a clear summary helps shape search snippets and CTR. Google may still substitute body text if it fits a query better."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which Core Web Vitals threshold is rated Good for Largest Contentful Paint (LCP)?",
+      "options": [
+        "2.5 seconds or less",
+        "4.0 seconds or less",
+        "200 milliseconds or less",
+        "0.1 or less"
+      ],
+      "correct_index": 0,
+      "explanation": "LCP measures loading speed: Good is 2.5s or less, Needs Improvement is 2.5s to 4.0s, and Poor is over 4.0s."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "The Core Web Vitals responsiveness metric that replaced FID is called ____.",
+      "answers": [
+        "INP",
+        "Interaction to Next Paint",
+        "inp"
+      ],
+      "explanation": "Interaction to Next Paint (INP) measures responsiveness and replaced First Input Delay (FID). Good INP is 200ms or less."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why does a new or small creator website often show 'No data available' in the Google Search Console Core Web Vitals report?",
+      "options": [
+        "Google banned the website for slow loading",
+        "The site is missing a meta keywords tag",
+        "The page has more than one H1 heading",
+        "CrUX requires a minimum real-user Chrome traffic threshold before showing field data"
+      ],
+      "correct_index": 3,
+      "explanation": "GSC's Core Web Vitals report relies on real-user CrUX field data. Low-traffic sites should use PageSpeed Insights (Lighthouse lab data) and Chrome DevTools until CrUX populates."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which practice follows Google's official guidance for image alt text?",
+      "options": [
+        "Leave every alt attribute blank to save bytes",
+        "List 15 comma-separated keywords in every image alt tag",
+        "Write a concise description of what is in the image in context with the page",
+        "Copy the page URL into the alt attribute"
+      ],
+      "correct_index": 2,
+      "explanation": "Good alt text concisely describes what the image shows in context, helping both screen-reader users and Google Images without triggering spam signals."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "MN-02",
+  "course_id": "MN",
+  "title": "How platform payouts work",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer or phone",
+  "software": [
+    "Web browser",
+    "YouTube Studio or Twitch Creator Dashboard (optional)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Checking platform payout rules and analytics costs nothing."
+  },
+  "prerequisites": [
+    "MN-01"
+  ],
+  "objectives": [
+    "Explain YouTube Partner Program entry thresholds as of December 2026 and the February 1, 2027 changes.",
+    "Calculate long-form (55%) and Shorts pool (45% of allocation) YouTube payouts from worked examples.",
+    "Calculate Twitch Plus Points to see when Level 1 (60/40) or Level 2 (70/30) applies.",
+    "Identify which Twitch and TikTok payout rules were not verified on official help pages and where to check them."
+  ],
+  "glossary": [
+    {
+      "term": "YPP (YouTube Partner Program)",
+      "meaning": "YouTube's monetization program for ad revenue sharing, Premium pools, and fan funding."
+    },
+    {
+      "term": "Creator Pool",
+      "meaning": "The monthly pool of YouTube Shorts Feed ad revenue left after music licensing costs are split out."
+    },
+    {
+      "term": "Engaged views",
+      "meaning": "The view metric YouTube uses by country to divide the monthly Shorts Creator Pool among creators."
+    },
+    {
+      "term": "Plus Points",
+      "meaning": "Monthly points Twitch assigns to paid subscriptions (Tier 1 = 1, Tier 2 = 2, Tier 3 = 6) to unlock higher revenue splits."
+    },
+    {
+      "term": "Revenue-sharing music",
+      "meaning": "Licensed tracks on YouTube that split part of a video's ad revenue with the music rights holder."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Assuming Shorts views earned before accepting the Shorts Monetization Module will be paid.",
+      "remedy": "Accept the Shorts Monetization Module as soon as you qualify; only views after acceptance count."
+    },
+    {
+      "problem": "Quoting old YPP thresholds to new applicants after February 1, 2027.",
+      "remedy": "Check the application date: new ad-sharing applicants from February 1, 2027 need 8,000 watch hours or 20 million Shorts views."
+    },
+    {
+      "problem": "Thinking every Twitch streamer gets a 70/30 subscription split automatically.",
+      "remedy": "Level 2 (70/30) requires holding 300 Plus Points for 3 consecutive months in the US, and Level 1 (60/40) requires 100 Plus Points for 3 consecutive months."
+    },
+    {
+      "problem": "Treating third-party TikTok or Twitch guides as official policy.",
+      "remedy": "Verify current thresholds and splits directly inside TikTok Studio, Twitch Creator Dashboard, or official help pages."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your YouTube long-form video earned less than 55% of net ad revenue.",
+      "check": "Check whether the video uses a revenue-sharing music track.",
+      "recovery": "Use royalty-free or cleared music when you want to keep the full 55% long-form share."
+    },
+    {
+      "symptom": "Your Twitch Plus Points dropped below 100 or 300 for one month.",
+      "check": "Check your monthly Plus Points history in the Twitch Creator Dashboard.",
+      "recovery": "Remember that Plus Program tiers require holding the point threshold for 3 consecutive months."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: YPP overview and eligibility",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en"
+    },
+    {
+      "title": "YouTube Help: Partner earnings overview",
+      "url": "https://support.google.com/youtube/answer/72902"
+    },
+    {
+      "title": "YouTube Help: Shorts monetization policies",
+      "url": "https://support.google.com/youtube/answer/12504220?hl=en"
+    },
+    {
+      "title": "YouTube Official Blog: YPP updates for 2027 (Aug 10, 2026)",
+      "url": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+    },
+    {
+      "title": "Twitch Blog: Update to streamer payout programs (Jan 24, 2024)",
+      "url": "https://blog.twitch.tv/2024/01/24/an-update-to-several-streamer-payout-programs"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube numbers come from official YouTube Help and Blog pages checked 2026-12-06; Twitch Plus tiers come from Twitch's official blog because help.twitch.tv returned 404. Twitch base split, Bits payout, Affiliate bar, and TikTok Creator Rewards rules were not verified on official help pages.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Verify your platform rules and run a payout check",
+      "checklist": [
+        "Open YouTube Studio or Twitch Creator Dashboard to check your live eligibility numbers",
+        "Work through the Shorts Creator Pool math ($100,000 -> $90,000 -> $900 -> $405) by hand",
+        "Calculate your own Twitch Plus Points using 1 point (Tier 1), 2 points (Tier 2), and 6 points (Tier 3)",
+        "Check whether the February 1, 2027 YPP rule change affects your application timeline",
+        "Bookmark the official help page for your main platform"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "MN-03"
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Stack Trace Reading Direction</text>
+  <text x="400" y="72" text-anchor="middle" fill="#a5b5ca" font-size="16">Python prints the crash at the bottom; JavaScript prints it at the top</text>
+
+  <!-- Python panel -->
+  <rect x="40" y="100" width="345" height="310" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="212" y="134" text-anchor="middle" fill="#70e6ff" font-size="19" font-weight="bold">Python: Read Bottom-Up</text>
+  <text x="62" y="172" fill="#a5b5ca" font-size="16">Traceback (most recent call last):</text>
+  <text x="62" y="204" fill="#edf3fc" font-size="16">  File &quot;app.py&quot;, line 12, in main</text>
+  <text x="62" y="232" fill="#edf3fc" font-size="16">    summarize_stream(events)</text>
+  <text x="62" y="266" fill="#e6c78a" font-size="16">  File &quot;app.py&quot;, line 5, in summarize</text>
+  <text x="62" y="294" fill="#e6c78a" font-size="16">    tag = ev[&quot;tag&quot;]</text>
+  <rect x="56" y="314" width="312" height="38" rx="6" fill="#2b1b24" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="68" y="339" fill="#ff8a8a" font-size="16" font-weight="bold">KeyError: 'tag'   &lt;-- START HERE</text>
+  <text x="212" y="386" text-anchor="middle" fill="#8bdfbd" font-size="16">Read upward to your crashing line</text>
+
+  <!-- JS panel -->
+  <rect x="415" y="100" width="345" height="310" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="587" y="134" text-anchor="middle" fill="#e6c78a" font-size="19" font-weight="bold">JavaScript: Read Top-Down</text>
+  <rect x="431" y="152" width="312" height="38" rx="6" fill="#2b1b24" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="442" y="177" fill="#ff8a8a" font-size="16" font-weight="bold">TypeError: undef.trim  &lt;-- START</text>
+  <text x="437" y="220" fill="#e6c78a" font-size="16">  at cleanMsg (bot.js:4:18)</text>
+  <text x="437" y="252" fill="#edf3fc" font-size="16">  at dispatchChat (bot.js:14:9)</text>
+  <text x="437" y="284" fill="#a5b5ca" font-size="16">  at onMessage (bot.js:29:3)</text>
+  <text x="587" y="352" text-anchor="middle" fill="#8bdfbd" font-size="16">Error and crashing frame sit on top</text>
+  <text x="587" y="386" text-anchor="middle" fill="#a5b5ca" font-size="16">Callers appear underneath</text>
+</svg>

@@ -1,0 +1,116 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "make-overlay",
+      "title": "Overlay banner",
+      "prompt": "Write `make_overlay(text, color=\"purple\")` that returns `\"[COLOR] TEXT\"`. If `color` is not passed, it must default to `\"purple\"`.",
+      "starter": "def make_overlay(text, color=\"purple\"):\n    pass\n",
+      "hint": "return f\"[{color}] {text}\"",
+      "function": "make_overlay",
+      "tests": [
+        {
+          "args": [
+            "Live!"
+          ],
+          "expect": "[purple] Live!"
+        },
+        {
+          "args": [
+            "BRB",
+            "red"
+          ],
+          "expect": "[red] BRB"
+        },
+        {
+          "args": [
+            "Raid",
+            "cyan"
+          ],
+          "expect": "[cyan] Raid"
+        }
+      ]
+    },
+    {
+      "id": "stream-stats",
+      "title": "Stream stats tuple",
+      "prompt": "Write `stream_stats(viewers)` that takes a non-empty list of viewer counts and returns a tuple `(min_val, max_val, avg)` where `avg` is rounded to 1 decimal place.",
+      "starter": "def stream_stats(viewers):\n    pass\n",
+      "hint": "Use min(viewers), max(viewers), and round(sum(viewers) / len(viewers), 1).",
+      "function": "stream_stats",
+      "tests": [
+        {
+          "args": [
+            [
+              10,
+              20,
+              30
+            ]
+          ],
+          "expect": [
+            10,
+            30,
+            20.0
+          ]
+        },
+        {
+          "args": [
+            [
+              7
+            ]
+          ],
+          "expect": [
+            7,
+            7,
+            7.0
+          ]
+        },
+        {
+          "args": [
+            [
+              12,
+              15,
+              20
+            ]
+          ],
+          "expect": [
+            12,
+            20,
+            15.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "format-alert",
+      "title": "Tip alert",
+      "prompt": "Write `format_alert(user, amount=5, currency=\"USD\")` that returns `\"USER tipped AMOUNT CURRENCY\"`.",
+      "starter": "def format_alert(user, amount=5, currency=\"USD\"):\n    pass\n",
+      "hint": "return f\"{user} tipped {amount} {currency}\"",
+      "function": "format_alert",
+      "tests": [
+        {
+          "args": [
+            "PixelPanda"
+          ],
+          "expect": "PixelPanda tipped 5 USD"
+        },
+        {
+          "args": [
+            "NightOwlGG",
+            20
+          ],
+          "expect": "NightOwlGG tipped 20 USD"
+        },
+        {
+          "args": [
+            "Ava",
+            10,
+            "EUR"
+          ],
+          "expect": "Ava tipped 10 EUR"
+        }
+      ]
+    }
+  ]
+}

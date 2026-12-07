@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">How SPF, DKIM, and DMARC Protect Your Newsletter</text>
+  <text x="40" y="68" fill="#a5b5ca" font-size="16">Authenticate a custom domain (news@example.com) so Gmail and Yahoo trust your mail</text>
+
+  <!-- Sender Box -->
+  <rect x="40" y="128" width="170" height="150" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="56" y="162" fill="#39baff" font-size="17" font-weight="700">Your ESP</text>
+  <text x="56" y="192" fill="#edf3fc" font-size="16">From:</text>
+  <text x="56" y="216" fill="#70e6ff" font-size="16">news@example.com</text>
+  <text x="56" y="252" fill="#a5b5ca" font-size="16">Adds DKIM sig +</text>
+  <text x="56" y="272" fill="#a5b5ca" font-size="16">RFC 8058 headers</text>
+
+  <line x1="210" y1="203" x2="246" y2="203" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="246,196 258,203 246,210" fill="#70e6ff"/>
+
+  <!-- Middle: 3 DNS Checks -->
+  <rect x="258" y="96" width="290" height="72" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="274" y="124" fill="#8bdfbd" font-size="16" font-weight="700">1. SPF (DNS TXT Record)</text>
+  <text x="274" y="150" fill="#edf3fc" font-size="16">Lists authorized ESP mail servers</text>
+
+  <rect x="258" y="182" width="290" height="72" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="274" y="210" fill="#39baff" font-size="16" font-weight="700">2. DKIM (DNS Signature)</text>
+  <text x="274" y="236" fill="#edf3fc" font-size="16">Proves message was not altered</text>
+
+  <rect x="258" y="268" width="290" height="72" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="274" y="296" fill="#e6c78a" font-size="16" font-weight="700">3. DMARC (_dmarc.example.com)</text>
+  <text x="274" y="322" fill="#edf3fc" font-size="16">Checks alignment + p=none policy</text>
+
+  <line x1="548" y1="203" x2="584" y2="203" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="584,196 596,203 584,210" fill="#8bdfbd"/>
+
+  <!-- Receiver Box -->
+  <rect x="596" y="128" width="164" height="150" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="612" y="162" fill="#8bdfbd" font-size="17" font-weight="700">Gmail / Yahoo</text>
+  <text x="612" y="192" fill="#edf3fc" font-size="16">Checks pass</text>
+  <text x="612" y="218" fill="#8bdfbd" font-size="16">Lands in Inbox</text>
+  <text x="612" y="252" fill="#ff8a8a" font-size="16">Fails = Spam or</text>
+  <text x="612" y="272" fill="#ff8a8a" font-size="16">SMTP rejection</text>
+
+  <!-- Bottom warning bar -->
+  <rect x="40" y="366" width="720" height="52" rx="8" fill="#162436" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="58" y="398" fill="#edf3fc" font-size="16">Bulk rule (5,000+/day Gmail): SPF + DKIM + DMARC, 1-click unsub (2 days), spam &lt; 0.1%.</text>
+</svg>

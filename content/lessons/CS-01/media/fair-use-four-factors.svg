@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="40" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">The Four Fair Use Factors (Case by Case)</text>
+
+  <!-- Card 1 -->
+  <rect x="40" y="68" width="345" height="132" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="98" fill="#39baff" font-size="18" font-weight="700">1. Purpose and Character</text>
+  <text x="60" y="128" fill="#edf3fc" font-size="16">Commercial vs. nonprofit educational.</text>
+  <text x="60" y="154" fill="#edf3fc" font-size="16">Transformative uses add new meaning</text>
+  <text x="60" y="178" fill="#a5b5ca" font-size="16">instead of replacing the original.</text>
+
+  <!-- Card 2 -->
+  <rect x="415" y="68" width="345" height="132" rx="10" fill="#162436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="435" y="98" fill="#70e6ff" font-size="18" font-weight="700">2. Nature of the Work</text>
+  <text x="435" y="128" fill="#edf3fc" font-size="16">Factual works support fair use more</text>
+  <text x="435" y="154" fill="#edf3fc" font-size="16">than creative works (songs, movies).</text>
+  <text x="435" y="178" fill="#a5b5ca" font-size="16">Unpublished works weigh against it.</text>
+
+  <!-- Card 3 -->
+  <rect x="40" y="220" width="345" height="132" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="60" y="250" fill="#8bdfbd" font-size="18" font-weight="700">3. Amount and Substantiality</text>
+  <text x="60" y="280" fill="#edf3fc" font-size="16">How much did you take? Even a short</text>
+  <text x="60" y="306" fill="#edf3fc" font-size="16">clip weighs against you if it is the</text>
+  <text x="60" y="330" fill="#a5b5ca" font-size="16">"heart" of the original work.</text>
+
+  <!-- Card 4 -->
+  <rect x="415" y="220" width="345" height="132" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="435" y="250" fill="#e6c78a" font-size="18" font-weight="700">4. Effect on the Market</text>
+  <text x="435" y="280" fill="#edf3fc" font-size="16">Does your video act as a substitute</text>
+  <text x="435" y="306" fill="#edf3fc" font-size="16">for the original or harm its licensing</text>
+  <text x="435" y="330" fill="#a5b5ca" font-size="16">and sales market?</text>
+
+  <!-- Warning bar -->
+  <rect x="40" y="374" width="720" height="54" rx="10" fill="#2a1a22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="400" y="407" fill="#ff8a8a" font-size="17" font-weight="700" text-anchor="middle">No safe seconds or % — Credit, owning a copy, or no ads are NOT defenses</text>
+</svg>

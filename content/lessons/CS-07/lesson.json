@@ -1,0 +1,113 @@
+{
+  "id": "CS-07",
+  "course_id": "CS",
+  "title": "Recover from a hack and protect your wellbeing",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Web browser",
+    "Notepad or a notebook"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools and free support resources only, including platform recovery tools and the 988 Lifeline."
+  },
+  "prerequisites": [
+    "CS-06"
+  ],
+  "objectives": [
+    "Follow the right recovery order after a YouTube or Twitch hack, starting with your email or Google Account.",
+    "Use YouTube Channel Permissions or Brand Accounts instead of sharing your owner password.",
+    "Explain Twitch age rules (13+, parent supervision for 13-17) and a creator's legal responsibility for YouTube's 'made for kids' setting.",
+    "Spot signs of creator burnout, build a sustainable schedule, and find free 24/7 crisis support such as the 988 Lifeline."
+  ],
+  "glossary": [
+    {
+      "term": "Channel Permissions",
+      "meaning": "A YouTube feature that lets helpers manage parts of your channel with their own login instead of your password."
+    },
+    {
+      "term": "COPPA",
+      "meaning": "The U.S. Children's Online Privacy Protection Act, which YouTube's 'made for kids' setting helps creators follow."
+    },
+    {
+      "term": "988 Lifeline",
+      "meaning": "The U.S. Suicide and Crisis Lifeline, free, confidential, and available 24/7/365 by calling or texting 988 or chatting at chat.988lifeline.org."
+    },
+    {
+      "term": "Burnout",
+      "meaning": "Ongoing physical and mental exhaustion from pushing too hard without real rest days or boundaries."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Trying to fix a hacked YouTube channel before securing the Google Account.",
+      "remedy": "Always recover and lock down your Google Account or primary email first so the attacker cannot keep undoing your fixes."
+    },
+    {
+      "problem": "Waiting months to report a YouTube channel hack or paying a stranger on social media to 'recover' it.",
+      "remedy": "Act right away using official YouTube recovery tools (support covers incidents within the past 9 months). Avoid third-party 'recovery services' on social media."
+    },
+    {
+      "problem": "Marking every YouTube video 'not made for kids' by default without checking.",
+      "remedy": "You are legally responsible for setting the audience accurately under YouTube's FTC/COPPA rules. Check the official guidance for each video."
+    },
+    {
+      "problem": "Streaming through exhaustion out of fear of losing momentum.",
+      "remedy": "Build planned rest days into a written schedule, tell your community before breaks, and reach out for support early."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your YouTube channel was hijacked and then terminated because the attacker ran scam streams.",
+      "check": "Recover your Google Account first and check that the incident happened within the past 9 months.",
+      "recovery": "Once your Google Account is secured, contact YouTube through the hacked channel assistant, Creator Support (if eligible), or @TeamYouTube on X, and appeal the termination."
+    },
+    {
+      "symptom": "You recovered your hacked Twitch account, but worry the attacker still has access.",
+      "check": "Review your Twitch settings for unfamiliar linked emails, phone numbers, third-party connections, and payment methods.",
+      "recovery": "Change your password, reset your stream key, turn on strong MFA, and remove every unknown connection or payment method."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Fix a hacked YouTube account",
+      "url": "https://support.google.com/youtube/answer/76187"
+    },
+    {
+      "title": "YouTube Help: Determine if your content is 'made for kids'",
+      "url": "https://support.google.com/youtube/answer/9528076"
+    },
+    {
+      "title": "988 Suicide and Crisis Lifeline",
+      "url": "https://988lifeline.org/"
+    },
+    {
+      "title": "Take This: Burnout for Content Creators",
+      "url": "https://www.takethis.org/burnout-101/burnout-cc/"
+    },
+    {
+      "title": "eSafety Commissioner: Twitch safety and age guide",
+      "url": "https://www.esafety.gov.au/key-topics/esafety-guide/twitch"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on YouTube Help, 988 Lifeline, Take This, child-safety guides, and secondary Twitch recovery and 2026 parental-control press reports as of December 2026. Check Twitch's live Safety Center and official help pages for current recovery forms and parental-control setup.",
+  "tasks": [
+    {
+      "id": "recovery-and-wellbeing",
+      "title": "Build your Recovery Kit and 4-week sustainable schedule",
+      "checklist": [
+        "Bookmarked the official YouTube and Twitch recovery pages in your browser",
+        "Checked your recovery email, recovery phone, and who has permissions on your channel",
+        "Drafted a 4-week streaming or upload schedule with at least 1 full rest day per week and 1 low-effort slot",
+        "Wrote down your personal early warning signs of burnout in a private note",
+        "Reviewed age/parental rules (if under 18) or checked your YouTube 'made for kids' channel setting"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

@@ -1,0 +1,127 @@
+{
+  "id": "CD-01",
+  "course_id": "CD",
+  "title": "Choose and set up your camera",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer or Mac, plus a smartphone",
+  "software": [
+    "Windows 11 Phone Link (with Link to Windows on Android)",
+    "macOS Continuity Camera (Mac and iPhone)",
+    "OBS Studio (free)",
+    "Optional: Camo (free tier) or DroidCam (free tier)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Use the phone or webcam you already own."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Decide whether to start with a phone, a USB webcam, or a mirrorless camera.",
+    "Connect an Android phone to Windows 11 or an iPhone to a Mac as a webcam.",
+    "Set frame rate and shutter speed to prevent light flicker under 60 Hz or 50 Hz power.",
+    "Lock white balance, exposure, and focus so your picture stays steady."
+  ],
+  "glossary": [
+    {
+      "term": "Frame rate (fps)",
+      "meaning": "How many individual pictures your camera records each second, such as 30 fps or 60 fps."
+    },
+    {
+      "term": "Shutter speed",
+      "meaning": "How long the camera sensor collects light for each frame, written as a fraction of a second like 1/60."
+    },
+    {
+      "term": "180-degree rule",
+      "meaning": "A guideline that sets shutter speed to about double the frame rate, such as 1/60 at 30 fps."
+    },
+    {
+      "term": "White balance",
+      "meaning": "The camera setting that tells it what neutral white looks like under your room lights."
+    },
+    {
+      "term": "Clean HDMI",
+      "meaning": "A video output from a dedicated camera with no on-screen menus, icons, or battery overlays."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using the front selfie camera instead of the rear camera.",
+      "remedy": "Point the rear camera at yourself. It has a sharper lens and handles low light better."
+    },
+    {
+      "problem": "Recording at 24 fps with a 1/48 shutter under US 60 Hz lights.",
+      "remedy": "Use 30 fps or 60 fps with a 1/60 shutter in 60 Hz regions to avoid rolling flicker bands."
+    },
+    {
+      "problem": "Leaving auto exposure and auto white balance turned on.",
+      "remedy": "Lock exposure, focus, and white balance so your face does not brighten or change color when you move."
+    },
+    {
+      "problem": "Running a phone as a webcam on battery power.",
+      "remedy": "Keep the phone plugged into power and mounted in landscape orientation for 16:9 video."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Rolling horizontal bands or pulsing light appear on camera.",
+      "check": "Check your shutter speed against your local power frequency (60 Hz in the US, 50 Hz in Europe).",
+      "recovery": "Set shutter speed to 1/60 at 30 or 60 fps in 60 Hz regions, or 1/50 or 1/100 at 25 or 50 fps in 50 Hz regions."
+    },
+    {
+      "symptom": "Windows 11 does not list your Android phone as a camera.",
+      "check": "Confirm your phone runs Android 10 or later and Link to Windows is version 1.24022.0 or later.",
+      "recovery": "Open Settings > Bluetooth & devices > Mobile devices on the PC, enable camera access, and grant camera permission in Link to Windows."
+    },
+    {
+      "symptom": "Mac Continuity Camera does not detect your iPhone.",
+      "check": "Verify iPhone XR or newer on iOS 16+, Mac on macOS Ventura 13+, same Apple Account with two-factor authentication, and Bluetooth and Wi-Fi enabled.",
+      "recovery": "Lock the iPhone, mount it steady in landscape orientation near the Mac, and pick it in your app's camera menu."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Microsoft Support: Use your mobile device's camera on Windows",
+      "url": "https://support.microsoft.com/en-US/Windows/Apps/PhoneLink/use-your-mobile-device-s-camera"
+    },
+    {
+      "title": "Apple Support: Continuity Camera on Mac",
+      "url": "https://support.apple.com/en-us/102546"
+    },
+    {
+      "title": "PhotoJoseph: Understanding shutter speed and flicker",
+      "url": "https://photojoseph.com/node/20090"
+    },
+    {
+      "title": "Reincubate Camo pricing",
+      "url": "https://reincubate.com/camo/pricing"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Phone Link, Continuity Camera, and flicker rules are based on official support pages and technical guides checked December 2026; mirrorless clean HDMI and ISO noise guidance are general practice not verified against a specific camera manual, and menu names can change between OS updates.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Test your camera and lock your settings",
+      "checklist": [
+        "Connected your phone as a webcam or opened your existing webcam in OBS Studio",
+        "Recorded 10 seconds with a laptop webcam and 10 seconds with your phone in the same light",
+        "Set frame rate to 30 or 60 fps and shutter to 1/60 (or 1/50 in 50 Hz regions) where supported",
+        "Locked exposure, focus, and white balance",
+        "Waved a hand in front of the lens to confirm brightness does not pump"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/camera-upgrade-path.svg"
+    },
+    {
+      "type": "image",
+      "src": "media/shutter-flicker-guide.svg"
+    }
+  ],
+  "next_lesson": "CD-02"
+}

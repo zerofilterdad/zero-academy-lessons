@@ -1,0 +1,190 @@
+{
+  "id": "LV-01",
+  "course_id": "LV",
+  "title": "Talk to chat by name",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Windows computer",
+  "software": [
+    "Twitch, YouTube Live, or another live streaming platform (free)",
+    "A second monitor, phone, or on-screen chat overlay"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Reading and replying to chat costs nothing."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Place your live chat where you can spot new messages within seconds.",
+    "Greet first-time and returning viewers by name and react to what they wrote.",
+    "Use open questions to keep slow chat moving without pausing your content.",
+    "Apply Twitch Creator Camp's three-part engagement framing to your own stream."
+  ],
+  "glossary": [
+    {
+      "term": "Open question",
+      "meaning": "A question that invites more than a yes or no answer, such as asking what game someone played this week."
+    },
+    {
+      "term": "Correlation",
+      "meaning": "Two things that happen together in data, without proof that one directly caused the other."
+    },
+    {
+      "term": "Chat overlay",
+      "meaning": "A transparent window or widget that displays live chat messages over your game or workspace."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Reading a message out loud without actually replying to it.",
+      "remedy": "Say the viewer's name, react to their specific words, and ask a short follow-up question."
+    },
+    {
+      "problem": "Greeting only regulars and missing new names.",
+      "remedy": "Watch for unfamiliar usernames and welcome them with one sentence of context about what is happening on stream."
+    },
+    {
+      "problem": "Getting stuck in polite small-talk loops that stop the stream.",
+      "remedy": "Answer warmly, then return to your game or project within about 10 seconds so the show keeps moving."
+    },
+    {
+      "problem": "Announcing live viewer counts out loud.",
+      "remedy": "Hide the viewer count while live and talk to the people who are present in chat."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You keep missing chat messages while focused on your game or project.",
+      "check": "Look at where your chat window sits relative to your main screen.",
+      "recovery": "Move chat closer to your main monitor edge, increase the chat font size, or turn on a quiet audio ping for new messages."
+    },
+    {
+      "symptom": "You cannot pronounce a viewer's username.",
+      "check": "Look for a short piece of the name you can say clearly.",
+      "recovery": "Ask once, warmly, how they like to be called, then use that name going forward."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Twitch Creator Camp: Engaging Viewers",
+      "url": "https://www.twitch.tv/creatorcamp/en/level1/establish-your-brand/engaging-viewers"
+    },
+    {
+      "title": "Twitch Creator Camp: Growing Your Community",
+      "url": "https://www.twitch.tv/creatorcamp/level1/growing-your-community"
+    },
+    {
+      "title": "TikTok for Business: LIVE Best Practice",
+      "url": "https://ads.tiktok.com/business/en-US/blog/tiktok-live-best-practice"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Twitch Creator Camp and TikTok LIVE guidance as of December 2026. The 10-second return-to-content target and simulated chat replies are teaching aids, not measured platform benchmarks.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Practice spoken chat replies",
+      "checklist": [
+        "Place your chat window or overlay where you can see it with a quick glance",
+        "Complete at least 8 messages in the Chat Lab below",
+        "Use the viewer's name in every greeting or direct reply",
+        "Give a specific reaction instead of a generic hello",
+        "Follow at least 4 replies with an open question tied to your stream"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-02",
+  "lab": {
+    "type": "chat",
+    "title": "First-timers, questions, and returning viewers",
+    "intro": "Practice replying out loud (or in writing) in under 15 words. Use the viewer's name, answer what they wrote, and keep the stream moving.",
+    "messages": [
+      {
+        "user": "PixelPanda",
+        "text": "first time here!",
+        "good": "Welcome in, PixelPanda! We are trying to beat the swamp boss, pull up a chair.",
+        "bad": "ok",
+        "tip": "Use their name and give one line of context about what is happening right now."
+      },
+      {
+        "user": "Maple",
+        "text": "hi",
+        "good": "Hey Maple! Good timing, we just found the secret door.",
+        "bad": "Say nothing and keep playing.",
+        "tip": "A quick hello with immediate context makes a new chatter feel noticed."
+      },
+      {
+        "user": "BrambleFox",
+        "text": "what game is this",
+        "good": "Hey BrambleFox, it is Hollow Forest, a cozy puzzle game. I am on chapter 3.",
+        "bad": "It is in the title.",
+        "tip": "Never punish a viewer for asking; answer warmly so others feel safe asking too."
+      },
+      {
+        "user": "Juniper",
+        "text": "nice play!",
+        "good": "Thanks Juniper, that took me six tries off stream.",
+        "bad": "Stay silent.",
+        "tip": "Acknowledge praise by name and add a tiny human detail."
+      },
+      {
+        "user": "CinderCat",
+        "text": "how long you been streaming?",
+        "good": "About two months, CinderCat! What got you watching streams?",
+        "bad": "A while.",
+        "tip": "Turn a closed question into a conversation by asking an open question back."
+      },
+      {
+        "user": "RiverStone",
+        "text": "how do I beat this part?",
+        "good": "Try jumping on the moss first, RiverStone. Did that work for you?",
+        "bad": "Spoil the whole rest of the game without asking.",
+        "tip": "Give one clear hint and check back without ruining the surprise."
+      },
+      {
+        "user": "MossyOwl",
+        "text": "what's your setup?",
+        "good": "The !setup command has the full list, MossyOwl. Short version: old laptop and a cheap mic.",
+        "bad": "Stop playing for ten minutes to list every cable.",
+        "tip": "Give a two-sentence summary and let a chat command handle the details."
+      },
+      {
+        "user": "Larkspur",
+        "text": "can you play Minecraft next?",
+        "good": "Maybe, Larkspur! I will put Minecraft vs Terraria in a poll at the end.",
+        "bad": "No.",
+        "tip": "Turn requests into future participation instead of shutting them down flat."
+      },
+      {
+        "user": "FernLeaf",
+        "text": "back",
+        "good": "Welcome back, FernLeaf, you just missed a terrible jump.",
+        "bad": "Ignore it.",
+        "tip": "Catching a returning viewer up in one sentence makes them feel part of the room."
+      },
+      {
+        "user": "Kestrel",
+        "text": "this music is too loud",
+        "good": "Thanks Kestrel, turning it down now. Tell me if that sounds better.",
+        "bad": "It sounds fine to me.",
+        "tip": "Treat audio feedback as a favor and confirm the fix with chat."
+      },
+      {
+        "user": "Bram",
+        "text": "can you say hi to my friend Rowan",
+        "good": "Hi Rowan! Tell them we are losing gracefully over here, Bram.",
+        "bad": "No, I do not do shoutouts.",
+        "tip": "A two-second friendly hello builds warmth at zero cost."
+      },
+      {
+        "user": "Willow",
+        "text": "ok I gotta go, gn",
+        "good": "Night Willow, thanks for hanging out. See you Thursday!",
+        "bad": "Ignore it.",
+        "tip": "Use a goodbye to thank them by name and mention your next stream."
+      }
+    ]
+  }
+}

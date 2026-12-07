@@ -1,0 +1,68 @@
+{
+  "lesson_id": "PRJ-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "What timestamp must the very first YouTube video chapter start at?",
+      "answers": [
+        "00:00",
+        "0:00",
+        "00:00:00"
+      ],
+      "explanation": "YouTube requires the first timestamp in the description to start at 00:00."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the minimum number of timestamps and minimum duration per chapter required by YouTube?",
+      "options": [
+        "At least 2 timestamps and 5 seconds per chapter",
+        "At least 3 timestamps and 10 seconds per chapter",
+        "At least 5 timestamps and 30 seconds per chapter",
+        "At least 3 timestamps and 60 seconds per chapter"
+      ],
+      "correct_index": 1,
+      "explanation": "Official YouTube Video Chapters rules require at least 3 timestamps in ascending order and at least 10 seconds per chapter."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Why should you convert timestamps to integer seconds before sorting them?",
+      "options": [
+        "Python cannot sort strings in a list",
+        "YouTube only accepts integer seconds in descriptions",
+        "Alphabetical sorting puts 10:00 before 2:00",
+        "Integer seconds automatically remove duplicate labels"
+      ],
+      "correct_index": 2,
+      "explanation": "In alphabetical string order, '10:00' comes before '2:00', so converting to integer seconds guarantees chronological order."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which Python f-string format specifier pads the integer 5 to two digits as 05?",
+      "options": [
+        "{s:02d}",
+        "{s:2s}",
+        "{s:.2f}",
+        "{s:pad2}"
+      ],
+      "correct_index": 0,
+      "explanation": "The :02d format specifier formats an integer with leading zeros to a width of 2 characters."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What happens when manual chapters are added to a YouTube video description?",
+      "options": [
+        "YouTube ignores manual chapters whenever automatic chapters are turned on",
+        "YouTube merges manual chapters and automatic chapters randomly",
+        "Manual chapters only work on videos shorter than one hour",
+        "Manual timestamps in the description override automatic video chapters"
+      ],
+      "correct_index": 3,
+      "explanation": "Per YouTube Help, valid manual timestamps in the description override YouTube's automatic video chapters."
+    }
+  ]
+}

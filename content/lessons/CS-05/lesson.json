@@ -1,0 +1,109 @@
+{
+  "id": "CS-05",
+  "course_id": "CS",
+  "title": "Spot creator phishing and sponsorship scams",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Web browser",
+    "Notepad or a notebook"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Enhanced Safe Browsing, VirusTotal, and FTC reporting are free."
+  },
+  "prerequisites": [
+    "CS-04"
+  ],
+  "objectives": [
+    "Explain how fake sponsorship emails deliver info-stealing malware to creators.",
+    "Explain how pass-the-cookie theft bypasses passwords and 2FA.",
+    "Verify sponsorship offers and platform notices without clicking risky links or running files.",
+    "Classify 6 sample creator emails as phishing or likely legitimate and report scams properly."
+  ],
+  "glossary": [
+    {
+      "term": "Phishing",
+      "meaning": "A fake message designed to trick you into clicking a link, signing in on a fake page, or opening malware."
+    },
+    {
+      "term": "Info-stealer",
+      "meaning": "Malware built to quickly steal saved passwords and browser session cookies from your computer."
+    },
+    {
+      "term": "Pass-the-cookie",
+      "meaning": "An attack where stolen browser session cookies let an attacker enter an already signed-in account without a password or 2FA code."
+    },
+    {
+      "term": "Enhanced Safe Browsing",
+      "meaning": "A browser security setting that gives stronger warnings against dangerous sites and downloads."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Trusting a Google Drive or Google Docs link just because it is hosted on Google.",
+      "remedy": "Attackers routinely host fake PDFs and links on Google Drive and Docs. Verify the sender independently first."
+    },
+    {
+      "problem": "Assuming 2FA protects you after you run a sponsor's download file.",
+      "remedy": "Info-stealers grab active session cookies, which skip passwords and 2FA. Never run untrusted files on your streaming PC."
+    },
+    {
+      "problem": "Judging whether an email is safe by its spelling and grammar.",
+      "remedy": "AI tools let scammers write polished emails. Always verify the domain, attachment type, and offer through the brand's real website."
+    },
+    {
+      "problem": "Clicking an urgent 'copyright strike' link inside an email.",
+      "remedy": "Check YouTube Studio directly. Real YouTube copyright notices come from no-reply@youtube.com."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You accidentally opened a suspicious file or password-protected archive from a 'sponsor.'",
+      "check": "Treat your browser sessions and passwords on that PC as compromised, even if the file showed a fake error message.",
+      "recovery": "From a separate clean device, sign out of all sessions, change your email and channel passwords, reset your stream key, and run a full antivirus scan on the affected PC."
+    },
+    {
+      "symptom": "A brand email looks real, but you are unsure if the sender works there.",
+      "check": "Compare the sender's domain with the company's official website.",
+      "recovery": "Contact the company through its official website or a known agency instead of replying to or clicking links in the email."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Google TAG: Phishing campaign targets YouTube creators with cookie theft malware (Oct 2021)",
+      "url": "https://blog.google/threat-analysis-group/phishing-campaign-targets-youtube-creators-cookie-theft-malware/"
+    },
+    {
+      "title": "FTC: Protect yourself from phishing scams (Apr 2025)",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/protect-yourself-phishing-scams"
+    },
+    {
+      "title": "FTC: Phishing scams can be hard to spot (Dec 2024)",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/12/phishing-scams-can-be-hard-spot"
+    },
+    {
+      "title": "YouTube Help: Copyright strike basics",
+      "url": "https://support.google.com/youtube/answer/2814000"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on Google TAG's October 2021 report, FTC consumer alerts (2024-2025), and YouTube Help as of December 2026. Newer creator phishing waves continue to evolve, so apply these verification habits to every message.",
+  "tasks": [
+    {
+      "id": "spot-the-phish",
+      "title": "Complete the 6-email Spot the Phish drill",
+      "checklist": [
+        "Evaluated all 6 sample emails in the Try it step",
+        "Named at least two specific clues for each phishing email",
+        "Turned on Enhanced Safe Browsing in your browser",
+        "Bookmarked ReportFraud.ftc.gov for reporting scams",
+        "Set a personal rule never to run sponsor archives or .exe/.scr files on your streaming PC"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CS-06"
+}

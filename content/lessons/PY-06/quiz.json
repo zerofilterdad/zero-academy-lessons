@@ -1,0 +1,69 @@
+{
+  "lesson_id": "PY-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What happens in Python if you run d[\"Tue\"] when \"Tue\" is not a key in d?",
+      "options": [
+        "It returns undefined",
+        "It raises a KeyError",
+        "It returns None",
+        "It adds \"Tue\": None to the dict"
+      ],
+      "correct_index": 1,
+      "explanation": "Bracket lookup on a missing dictionary key raises KeyError in Python."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Which dictionary method lets you safely look up a key and supply a fallback value if it is missing?",
+      "answers": [
+        "get",
+        ".get",
+        "get()",
+        ".get()"
+      ],
+      "explanation": "d.get(key, default) returns the value if found, or default if the key is missing."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does schedule.get(\"Tue\", \"Off day\") return when schedule is {\"Mon\": \"Minecraft\"}?",
+      "options": [
+        "\"Off day\"",
+        "None",
+        "KeyError",
+        "\"Minecraft\""
+      ],
+      "correct_index": 0,
+      "explanation": "Because \"Tue\" is not in schedule, .get() returns the default value \"Off day\"."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which method yields both keys and values as (key, value) pairs in a for loop?",
+      "options": [
+        ".keys()",
+        ".values()",
+        ".items()",
+        ".pairs()"
+      ],
+      "correct_index": 2,
+      "explanation": "for name, count in counts.items(): unpacks each key-value pair."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What does counts[word] = counts.get(word, 0) + 1 do the first time word is seen?",
+      "options": [
+        "Raises KeyError",
+        "Sets counts[word] to 0",
+        "Sets counts[word] to None",
+        "Looks up 0 as the default, adds 1, and stores 1"
+      ],
+      "correct_index": 3,
+      "explanation": "counts.get(word, 0) returns 0 for a new key, so 0 + 1 stores 1."
+    }
+  ]
+}

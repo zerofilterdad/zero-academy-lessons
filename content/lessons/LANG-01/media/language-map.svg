@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Which Language for What?</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Pick the tool that matches your target platform and job</text>
+
+  <!-- Row 1 -->
+  <rect x="36" y="96" width="228" height="145" rx="12" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="150" y="130" fill="#39baff" font-size="20" font-weight="700" text-anchor="middle">JavaScript / TS</text>
+  <text x="150" y="162" fill="#edf3fc" font-size="16" text-anchor="middle">Web front ends</text>
+  <text x="150" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">Browser tools &amp; UIs</text>
+  <text x="150" y="218" fill="#70e6ff" font-size="16" text-anchor="middle">2026 survey: 62%</text>
+
+  <rect x="286" y="96" width="228" height="145" rx="12" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="400" y="130" fill="#8bdfbd" font-size="20" font-weight="700" text-anchor="middle">Python</text>
+  <text x="400" y="162" fill="#edf3fc" font-size="16" text-anchor="middle">Automation &amp; AI</text>
+  <text x="400" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">Data &amp; quick scripts</text>
+  <text x="400" y="218" fill="#70e6ff" font-size="16" text-anchor="middle">2026 survey: 58%</text>
+
+  <rect x="536" y="96" width="228" height="145" rx="12" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="650" y="130" fill="#e6c78a" font-size="20" font-weight="700" text-anchor="middle">Rust</text>
+  <text x="650" y="162" fill="#edf3fc" font-size="16" text-anchor="middle">Safe systems</text>
+  <text x="650" y="188" fill="#a5b5ca" font-size="16" text-anchor="middle">Fast, memory-safe</text>
+  <text x="650" y="218" fill="#a5b5ca" font-size="16" text-anchor="middle">CLIs &amp; engines</text>
+
+  <!-- Row 2 -->
+  <rect x="36" y="266" width="228" height="145" rx="12" fill="#172436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="150" y="300" fill="#ff8a8a" font-size="20" font-weight="700" text-anchor="middle">C++</text>
+  <text x="150" y="332" fill="#edf3fc" font-size="16" text-anchor="middle">Game engines</text>
+  <text x="150" y="358" fill="#a5b5ca" font-size="16" text-anchor="middle">Unreal Engine</text>
+  <text x="150" y="388" fill="#a5b5ca" font-size="16" text-anchor="middle">Native speed</text>
+
+  <rect x="286" y="266" width="228" height="145" rx="12" fill="#172436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="400" y="300" fill="#70e6ff" font-size="20" font-weight="700" text-anchor="middle">C#</text>
+  <text x="400" y="332" fill="#edf3fc" font-size="16" text-anchor="middle">Unity games</text>
+  <text x="400" y="358" fill="#a5b5ca" font-size="16" text-anchor="middle">Windows apps</text>
+  <text x="400" y="388" fill="#a5b5ca" font-size="16" text-anchor="middle">Game scripting</text>
+
+  <rect x="536" y="266" width="228" height="145" rx="12" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="650" y="300" fill="#39baff" font-size="20" font-weight="700" text-anchor="middle">Go</text>
+  <text x="650" y="332" fill="#edf3fc" font-size="16" text-anchor="middle">Cloud servers</text>
+  <text x="650" y="358" fill="#a5b5ca" font-size="16" text-anchor="middle">Networked services</text>
+  <text x="650" y="388" fill="#a5b5ca" font-size="16" text-anchor="middle">Fast CLI tools</text>
+</svg>

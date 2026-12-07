@@ -1,0 +1,116 @@
+{
+  "id": "SR-02",
+  "course_id": "SR",
+  "title": "Structure long-form videos with three acts and open loops",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Any computer or notebook",
+  "software": [
+    "Any text editor or notebook",
+    "YouTube Studio (free, optional for retention reports)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. A notebook or plain text file is enough."
+  },
+  "prerequisites": [
+    "SR-01"
+  ],
+  "objectives": [
+    "Map a long-form video into three acts: Setup, Escalation, and Payoff.",
+    "Use setup, conflict, and payoff inside individual scenes so information feels like a story.",
+    "Place macro and micro open loops to hold curiosity without creating fake teases.",
+    "Read YouTube Studio retention signals (Intros, Continuous segments, Spikes, and Dips) against your outline."
+  ],
+  "glossary": [
+    {
+      "term": "Three-act structure",
+      "meaning": "A pacing map that divides a story into Act I (Setup), Act II (Confrontation or Escalation), and Act III (Resolution or Payoff)."
+    },
+    {
+      "term": "Midpoint shift",
+      "meaning": "A surprise finding, complication, or raise in stakes halfway through Act II that stops the middle from sagging."
+    },
+    {
+      "term": "Macro open loop",
+      "meaning": "The main unanswered question opened in Act I and resolved in Act III."
+    },
+    {
+      "term": "Micro open loop",
+      "meaning": "A smaller question or tease opened right as one section finishes to bridge viewers into the next beat."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Building a flat list middle where points 1 through 5 carry equal energy and no escalation.",
+      "remedy": "Order your beats from simple to complex and add a midpoint complication or mistake."
+    },
+    {
+      "problem": "Spending 60 to 90 seconds on channel housekeeping before establishing the core problem.",
+      "remedy": "Open your macro loop in Act I immediately and cut early housekeeping."
+    },
+    {
+      "problem": "Teasing a dramatic reveal that turns out to be trivial or never gets answered.",
+      "remedy": "Close every major loop you open with an honest, concrete payoff."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your YouTube Studio retention graph shows a steady dip in the middle of the video.",
+      "check": "Look at your Act II beats to see if stakes disappeared or if you delivered a flat list of facts.",
+      "recovery": "Add a clear midpoint shift, show real friction or trade-offs, and cut beats that do not advance toward the payoff."
+    },
+    {
+      "symptom": "You feel stuck trying to figure out how to open Act I.",
+      "check": "Check whether you have clearly defined your Act III payoff yet.",
+      "recovery": "Write Act III first, then work backward so every beat in Act I and Act II builds toward that result."
+    },
+    {
+      "symptom": "Viewers leave right after you finish explaining step two of a four-step video.",
+      "check": "See if you gave viewers a natural exit ramp by closing a point with no bridge to what comes next.",
+      "recovery": "Open a micro loop right before the transition so viewers want to see the next complication."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+    },
+    {
+      "title": "StudioBinder: Three-Act Structure in Film",
+      "url": "https://www.studiobinder.com/blog/three-act-structure-in-film-definition-examples/"
+    },
+    {
+      "title": "NPR Training: A Blueprint for Planning Storytelling Projects",
+      "url": "https://www.npr.org/sections/npr-training/2025/05/30/g-s1-65812/a-blueprint-for-planning-storytelling-projects"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Retention signal definitions come from official YouTube Help documentation verified in December 2026. Story structure frameworks come from established filmmaking craft sources.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Draft a one-page story spine for a 5 to 10 minute video",
+      "checklist": [
+        "Wrote the Act III payoff first so the ending is concrete",
+        "Defined one macro open loop in Act I tied directly to the title and thumbnail",
+        "Listed three escalating Act II beats including one unexpected complication or common mistake",
+        "Added at least one micro loop bridging between Act II beats",
+        "Cut or merged any beat that adds zero tension or does not move toward the payoff"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SR-03",
+  "lab": {
+    "type": "retention",
+    "seconds": 480,
+    "hook": "Can a free microphone sound clear in a noisy bedroom without buying acoustic foam?",
+    "rehooks": [
+      120,
+      300
+    ],
+    "payoff": 420
+  }
+}

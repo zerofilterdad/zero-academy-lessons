@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CS-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which of the following is NOT protected by U.S. copyright?",
+      "options": [
+        "An original song recording",
+        "A video title or short slogan",
+        "A photograph you took",
+        "Original software code"
+      ],
+      "correct_index": 1,
+      "explanation": "Copyright does not protect names, titles, slogans, or short phrases, though trademark law may apply."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the shortest clip length that is always guaranteed to be fair use?",
+      "options": [
+        "5 seconds",
+        "10 seconds",
+        "30 seconds",
+        "There is no fixed safe length or percentage"
+      ],
+      "correct_index": 3,
+      "explanation": "The U.S. Copyright Office states there is no fixed safe percentage or length; courts weigh all four factors case by case."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "According to YouTube Help, is giving credit in your description a valid reason to dispute a Content ID claim?",
+      "options": [
+        "No, YouTube lists giving credit as not a valid dispute reason",
+        "Yes, if you link to the original creator",
+        "Yes, as long as the video is not monetized",
+        "Yes, if you bought a copy of the song"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube explicitly lists giving credit, owning a copy, and choosing not to monetize as not valid reasons to dispute a claim."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "A ____ use adds something new, with a further purpose or different character, and does not substitute for the original.",
+      "answers": [
+        "transformative",
+        "Transformative"
+      ],
+      "explanation": "Under Factor 1 of fair use, transformative uses add a further purpose or different character instead of replacing the original."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "According to the U.S. Copyright Office Part 2 report (January 2025), do text prompts alone make you the copyright author of AI-generated output?",
+      "options": [
+        "Yes, if the prompt is over 100 words",
+        "Yes, for commercial projects only",
+        "No, not with current generally available technology",
+        "No, and adding AI material cancels copyright in your human edits too"
+      ],
+      "correct_index": 2,
+      "explanation": "Part 2 concludes that prompts alone do not give enough control for authorship with current tools, though human edits and creative arrangement can still be protected."
+    }
+  ]
+}

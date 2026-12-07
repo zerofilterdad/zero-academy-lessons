@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Practical Vocal EQ Map (Community Starting Points)</text>
+
+  <!-- Graph container -->
+  <rect x="45" y="70" width="710" height="270" rx="10" fill="#162233" stroke="#2a3d55" stroke-width="2"/>
+
+  <!-- Colored frequency bands -->
+  <rect x="47" y="72" width="120" height="266" fill="#ff8a8a" fill-opacity="0.14"/>
+  <rect x="195" y="72" width="135" height="266" fill="#e6c78a" fill-opacity="0.14"/>
+  <rect x="455" y="72" width="140" height="266" fill="#8bdfbd" fill-opacity="0.14"/>
+  <rect x="595" y="72" width="110" height="266" fill="#39baff" fill-opacity="0.14"/>
+
+  <!-- 0 dB center line -->
+  <line x1="47" y1="205" x2="753" y2="205" stroke="#a5b5ca" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="56" y="198" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">0 dB</text>
+
+  <!-- EQ curve -->
+  <path d="M 55 325 C 110 315, 130 220, 170 205 C 215 205, 235 235, 265 235 C 295 235, 325 205, 390 205 C 455 205, 495 175, 530 175 C 565 175, 585 205, 610 218 C 635 230, 675 230, 700 205 L 745 205" fill="none" stroke="#70e6ff" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Zone callouts -->
+  <text x="107" y="102" text-anchor="middle" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">70–100 Hz</text>
+  <text x="107" y="124" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">HPF Cut</text>
+  <text x="107" y="146" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Rumble</text>
+
+  <text x="262" y="102" text-anchor="middle" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">150–300 Hz</text>
+  <text x="262" y="124" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Cut 2–3 dB</text>
+  <text x="262" y="146" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Boxy / Mud</text>
+
+  <text x="525" y="102" text-anchor="middle" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">2–5 kHz</text>
+  <text x="525" y="124" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">+1 to +2 dB</text>
+  <text x="525" y="146" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Clarity</text>
+
+  <text x="650" y="102" text-anchor="middle" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">5–8 kHz</text>
+  <text x="650" y="124" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">De-Ess</text>
+  <text x="650" y="146" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">S / Sh / T</text>
+
+  <!-- Frequency axis labels -->
+  <text x="60" y="368" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">20 Hz</text>
+  <text x="165" y="368" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">100 Hz</text>
+  <text x="295" y="368" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">300 Hz</text>
+  <text x="415" y="368" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">1 kHz</text>
+  <text x="545" y="368" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">4 kHz</text>
+  <text x="665" y="368" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">8 kHz</text>
+  <text x="750" y="368" text-anchor="end" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">16 kHz</text>
+
+  <text x="400" y="414" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Small cuts sound cleaner than big boosts. Always check on headphones.</text>
+</svg>

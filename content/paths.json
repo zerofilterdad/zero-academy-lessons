@@ -3,7 +3,7 @@
   "paths": [
     {
       "id": "coding",
-      "title": "Learn to Code",
+      "title": "Learn to Code (JavaScript)",
       "description": "JavaScript from your first line to a working chat bot. Levels 1-10 cover the basics and Levels 11-20 go further. Pass every test to unlock the next level.",
       "lessons": [
         "CODE-01",
@@ -29,6 +29,28 @@
       ]
     },
     {
+      "id": "languages",
+      "title": "More Languages: Python, Rust & C++",
+      "description": "Pick the right language, solve 10 hands-on Python levels right inside the Academy, and get started with Rust and C++ on Windows.",
+      "lessons": [
+        "LANG-01",
+        "PY-01",
+        "PY-02",
+        "PY-03",
+        "PY-04",
+        "PY-05",
+        "PY-06",
+        "PY-07",
+        "PY-08",
+        "PY-09",
+        "PY-10",
+        "RS-01",
+        "RS-02",
+        "CP-01",
+        "CP-02"
+      ]
+    },
+    {
       "id": "streaming",
       "title": "Streaming",
       "description": "Set up OBS, sound good, test safely and run a stream with a routine.",
@@ -38,6 +60,21 @@
         "ST-03",
         "ST-04",
         "ST-05"
+      ]
+    },
+    {
+      "id": "live-engagement",
+      "title": "Live Engagement & Retention",
+      "description": "Talk to chat naturally, handle quiet rooms and trolls, write stronger hooks and read audience retention graphs.",
+      "lessons": [
+        "LV-01",
+        "LV-02",
+        "LV-03",
+        "LV-04",
+        "LV-05",
+        "LV-06",
+        "LV-07",
+        "LV-08"
       ]
     },
     {
@@ -55,6 +92,23 @@
       ]
     },
     {
+      "id": "editing-tools",
+      "title": "Editing Tools & Workflow",
+      "description": "Pick an editor, cut fast in DaVinci Resolve and CapCut, clean up audio, pace your edits, and back up your footage.",
+      "lessons": [
+        "ED-01",
+        "ED-02",
+        "ED-03",
+        "ED-04",
+        "ED-05",
+        "ED-06",
+        "ED-07",
+        "ED-08",
+        "ED-09",
+        "ED-10"
+      ]
+    },
+    {
       "id": "editing",
       "title": "Editing",
       "description": "Transcripts, video approval and finishing.",
@@ -64,14 +118,70 @@
       ]
     },
     {
-      "id": "growth",
-      "title": "Growth",
-      "description": "Offers, intake and your website.",
+      "id": "color-captions",
+      "title": "Color, LUTs & Captions",
+      "description": "Read video scopes, correct before grading, build and export your own .cube LUTs, and design readable captions for every screen.",
       "lessons": [
-        "ZA-004",
-        "ZA-009",
-        "ZA-007",
-        "ZA-013"
+        "CL-01",
+        "CL-02",
+        "CL-03",
+        "CL-04",
+        "CL-05",
+        "CL-06"
+      ]
+    },
+    {
+      "id": "camera-design",
+      "title": "Camera, Lighting & Design",
+      "description": "Frame and light your camera on a budget, polish your webcam in OBS, and design thumbnails and channel art that read on a phone.",
+      "lessons": [
+        "CD-01",
+        "CD-02",
+        "CD-03",
+        "CD-04",
+        "CD-05",
+        "CD-06"
+      ]
+    },
+    {
+      "id": "social-growth",
+      "title": "Social Platform Growth",
+      "description": "Build one weekly repurposing plan and learn how discovery works on YouTube, TikTok, Instagram, Facebook, X and Twitch.",
+      "lessons": [
+        "SG-01",
+        "SG-02",
+        "SG-03",
+        "SG-04",
+        "SG-05",
+        "SG-06",
+        "SG-07"
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community & Discord",
+      "description": "Build a safe, welcoming Discord server with clean roles, AutoMod, clear rules, live chat moderation and healthy community habits.",
+      "lessons": [
+        "CM-01",
+        "CM-02",
+        "CM-03",
+        "CM-04",
+        "CM-05",
+        "CM-06"
+      ]
+    },
+    {
+      "id": "ai-skills",
+      "title": "AI Prompting, Automation & Second Brain",
+      "description": "Write clear prompts, check AI answers safely, automate creator routines on Windows, and build a second brain for your projects.",
+      "lessons": [
+        "AI-01",
+        "AI-02",
+        "AI-03",
+        "AI-04",
+        "AI-05",
+        "AI-06",
+        "AI-07"
       ]
     },
     {
@@ -87,6 +197,191 @@
         "ZA-011",
         "ZA-012",
         "ZA-014"
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Offers, Intake & Website",
+      "description": "Offers, intake and your website.",
+      "lessons": [
+        "ZA-004",
+        "ZA-009",
+        "ZA-007",
+        "ZA-013"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Start an Online Business (US)",
+      "description": "General US education on business structures, LLCs, DBAs, free EINs, sales tax, trademarks and spotting fake government letters.",
+      "lessons": [
+        "BZ-01",
+        "BZ-02",
+        "BZ-03",
+        "BZ-04",
+        "BZ-05",
+        "BZ-06"
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money & Monetization",
+      "description": "Map creator income streams, understand platform payouts, price sponsorships safely, follow FTC ad rules, and keep simple books.",
+      "lessons": [
+        "MN-01",
+        "MN-02",
+        "MN-03",
+        "MN-04",
+        "MN-05",
+        "MN-06"
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Copyright & Creator Safety",
+      "description": "Navigate copyright, fair use, Content ID and safe music, lock down accounts, spot phishing scams and protect your privacy.",
+      "lessons": [
+        "CS-01",
+        "CS-02",
+        "CS-03",
+        "CS-04",
+        "CS-05",
+        "CS-06",
+        "CS-07"
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "Audio Engineering & Sound Design",
+      "description": "Pick and place a microphone, tame room echo on a budget, dial in EQ, compression, and mixing, hit loudness targets, and fix hum or sync drift.",
+      "lessons": [
+        "AU-01",
+        "AU-02",
+        "AU-03",
+        "AU-04",
+        "AU-05",
+        "AU-06",
+        "AU-07",
+        "AU-08"
+      ]
+    },
+    {
+      "id": "web-git",
+      "title": "Web Building, HTML/CSS & Git/GitHub",
+      "description": "Learn how the web works, write accessible HTML and responsive CSS, use Git and GitHub safely on Windows, and publish a free creator site.",
+      "lessons": [
+        "WB-01",
+        "WB-02",
+        "WB-03",
+        "WB-04",
+        "WB-05",
+        "WB-06",
+        "WB-07",
+        "WB-08"
+      ]
+    },
+    {
+      "id": "digital-products",
+      "title": "Digital Products & Owned Email Lists",
+      "description": "Validate and package $5 to $25 digital products, compare free storefronts, grow an owned email list, and set up SPF, DKIM, and DMARC.",
+      "lessons": [
+        "DP-01",
+        "DP-02",
+        "DP-03",
+        "DP-04",
+        "DP-05",
+        "DP-06",
+        "DP-07"
+      ]
+    },
+    {
+      "id": "storytelling",
+      "title": "Storytelling, Scripting & On-Camera Delivery",
+      "description": "Package titles and thumbnails first, structure long-form videos and tight Shorts, write for the ear, plan B-roll, and beat camera shyness.",
+      "lessons": [
+        "SR-01",
+        "SR-02",
+        "SR-03",
+        "SR-04",
+        "SR-05",
+        "SR-06",
+        "SR-07"
+      ]
+    },
+    {
+      "id": "creator-pc",
+      "title": "Creator PC, Hardware & Troubleshooting",
+      "description": "Understand PC bottlenecks, pick the right video encoder, fix laggy timelines and dropped frames in OBS, keep Windows clean, and upgrade smart.",
+      "lessons": [
+        "PC-01",
+        "PC-02",
+        "PC-03",
+        "PC-04",
+        "PC-05",
+        "PC-06"
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Coding Capstones: Build Real Creator Tools",
+      "description": "Turn Python and JavaScript into real creator utilities: a chapter logger, metadata checker, safe filename organizer, chat cooldown engine, CSV analyzer, and debugger.",
+      "lessons": [
+        "PRJ-01",
+        "PRJ-02",
+        "PRJ-03",
+        "PRJ-04",
+        "PRJ-05",
+        "PRJ-06"
+      ]
+    },
+    {
+      "id": "graphic-design",
+      "title": "Graphic Design & Brand Identity",
+      "description": "Use contrast, repetition, alignment, and proximity, pair free fonts, build accessible color palettes, design readable emotes, and make a brand sheet.",
+      "lessons": [
+        "GD-01",
+        "GD-02",
+        "GD-03",
+        "GD-04",
+        "GD-05",
+        "GD-06"
+      ]
+    },
+    {
+      "id": "analytics-seo",
+      "title": "Analytics, SEO & Search Discovery",
+      "description": "Read YouTube Studio cleanly, understand Search vs Browse, apply Google SEO basics, run clean A/B tests, and diagnose underperforming videos.",
+      "lessons": [
+        "AN-01",
+        "AN-02",
+        "AN-03",
+        "AN-04",
+        "AN-05",
+        "AN-06"
+      ]
+    },
+    {
+      "id": "productivity",
+      "title": "Creator Productivity, Systems & Burnout",
+      "description": "Build a realistic schedule around real life, batch work, write one-page checklists, stop shiny-object syndrome, and take breaks safely.",
+      "lessons": [
+        "PR-01",
+        "PR-02",
+        "PR-03",
+        "PR-04",
+        "PR-05"
+      ]
+    },
+    {
+      "id": "podcasting",
+      "title": "Podcasting, Interviews & Multi-Guest Shows",
+      "description": "Record remote guests free with VDO.Ninja and OBS, host great interviews, publish via RSS to Spotify, Apple, and YouTube, and co-stream without echo.",
+      "lessons": [
+        "PD-01",
+        "PD-02",
+        "PD-03",
+        "PD-04",
+        "PD-05"
       ]
     }
   ]

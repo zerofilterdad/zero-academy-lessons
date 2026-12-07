@@ -1,0 +1,66 @@
+{
+  "lesson_id": "ED-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is YouTube's recommended SDR bitrate for 1080p video at 60 fps?",
+      "options": [
+        "4 Mbps",
+        "12 Mbps",
+        "35 Mbps",
+        "68 Mbps"
+      ],
+      "correct_index": 1,
+      "explanation": "YouTube Help recommends 12 Mbps for 1080p SDR at 48/50/60 fps (and 8 Mbps at 24/25/30 fps)."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which color space does YouTube recommend for standard dynamic range (SDR) uploads?",
+      "options": [
+        "CMYK",
+        "sRGB 4-bit",
+        "BT.709",
+        "Rec.2020 only"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube Help lists BT.709 as the recommended color space for SDR video."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What happens if you export a vertical Short from a 16:9 timeline?",
+      "options": [
+        "The exported video gets black bars baked onto the sides",
+        "Resolve refuses to render the file",
+        "YouTube automatically removes the audio track",
+        "It upgrades the export to 8K"
+      ],
+      "correct_index": 0,
+      "explanation": "Exporting vertical footage inside a 16:9 frame bakes black sidebars into the video. Use a 1080x1920 vertical timeline instead."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What audio sample rate does YouTube recommend for uploads?",
+      "options": [
+        "22 kHz",
+        "32 kHz",
+        "96 kHz",
+        "48 kHz"
+      ],
+      "correct_index": 3,
+      "explanation": "YouTube recommends AAC-LC (or Opus) audio at 48 kHz stereo."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "For a standard vertical 9:16 HD Short, set your timeline and export resolution to 1080x____.",
+      "answers": [
+        "1920"
+      ],
+      "explanation": "A vertical full-HD frame is 1080 pixels wide by 1920 pixels tall."
+    }
+  ]
+}

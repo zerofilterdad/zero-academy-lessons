@@ -1,0 +1,110 @@
+{
+  "id": "CS-03",
+  "course_id": "CS",
+  "title": "Pick safe licenses, free music, and game footage",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Web browser",
+    "YouTube Studio (Audio Library)",
+    "Notepad or a notebook"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Creative Commons search and the YouTube Audio Library are free to use."
+  },
+  "prerequisites": [
+    "CS-02"
+  ],
+  "objectives": [
+    "Read all six Creative Commons licenses (BY, SA, NC, ND) and explain what CC0 means.",
+    "Explain the difference between royalty-free and copyright-free assets.",
+    "Use the YouTube Audio Library license filter and write required attribution lines.",
+    "Check publisher game content policies using Nintendo's 2024 guidelines and Microsoft's Game Content Usage Rules."
+  ],
+  "glossary": [
+    {
+      "term": "Creative Commons (CC)",
+      "meaning": "A set of six public copyright licenses (all requiring BY attribution) that tell you how you may reuse, edit, or monetize a work."
+    },
+    {
+      "term": "CC0",
+      "meaning": "A Creative Commons public-domain dedication where the creator waives copyright rights as far as the law allows."
+    },
+    {
+      "term": "Royalty-free",
+      "meaning": "A license with no per-use royalty fee; someone still owns the copyright and conditions like credit or limits can still apply."
+    },
+    {
+      "term": "Game Content Usage Rules",
+      "meaning": "A publisher's published terms explaining how creators may stream, record, or monetize footage of its games."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Treating 'royalty-free' as if it means 'copyright-free with no rules.'",
+      "remedy": "Read the license every time. Check whether credit, platform limits, or noncommercial rules apply."
+    },
+    {
+      "problem": "Using CC BY-NC music or images on a monetized channel.",
+      "remedy": "NC means noncommercial only. Stick to CC BY, CC BY-SA, CC BY-ND (without editing), CC0, or standard-license tracks for monetized work."
+    },
+    {
+      "problem": "Cropping, remixing, or cutting a CC BY-ND asset into a video.",
+      "remedy": "ND bans derivatives and adaptations. Pick an asset without ND when you plan to edit or remix it."
+    },
+    {
+      "problem": "Putting a full Microsoft game playthrough behind a paid subscription or uploading raw uncommented Nintendo footage.",
+      "remedy": "Check the publisher's live policy page first, include required notices, and add your own commentary."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You want to use a YouTube Audio Library standard-license track on another platform.",
+      "check": "Check the exact license terms inside YouTube Studio Audio Library for that track.",
+      "recovery": "Do not assume standard-license tracks are cleared outside YouTube; verify the terms or use a CC BY track with proper credit."
+    },
+    {
+      "symptom": "You are unsure whether a game's background music is covered by the publisher's gameplay policy.",
+      "check": "Look for a music or third-party audio section on the publisher's policy page.",
+      "recovery": "Turn off licensed in-game music in the game's audio settings and swap in cleared music."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Creative Commons: About CC Licenses",
+      "url": "https://creativecommons.org/share-your-work/cclicenses/"
+    },
+    {
+      "title": "YouTube Help: Use music and sound effects from the Audio Library",
+      "url": "https://support.google.com/youtube/answer/3376882"
+    },
+    {
+      "title": "Nintendo Game Content Guidelines",
+      "url": "https://www.nintendo.co.jp/networkservice_guideline/en/index.html"
+    },
+    {
+      "title": "Xbox: Microsoft Game Content Usage Rules",
+      "url": "https://www.xbox.com/en-US/developers/rules"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on Creative Commons, YouTube Help, Nintendo guidelines (2024 revision), and Microsoft rules (2015 revision) as of December 2026. Publisher rules can change without notice, and Nintendo monetization wording has conflicting summaries; always check the live official page.",
+  "tasks": [
+    {
+      "id": "classify-assets",
+      "title": "Classify 8 example assets and write an attribution line",
+      "checklist": [
+        "Classified all 8 example assets in the Try it exercise",
+        "Identified which Creative Commons licenses allow commercial use and edits",
+        "Wrote one sample Creative Commons attribution line with title, creator, source, and license",
+        "Looked up the live content policy for one game you play",
+        "Saved the publisher policy URL and today's date in your notes"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CS-04"
+}

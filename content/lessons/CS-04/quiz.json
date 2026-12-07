@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CS-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does CISA call the 'gold standard' for multi-factor authentication (MFA)?",
+      "options": [
+        "SMS text message codes",
+        "Phishing-resistant MFA, such as FIDO security keys or passkeys",
+        "Secret security questions",
+        "A 12-character password without MFA"
+      ],
+      "correct_index": 1,
+      "explanation": "CISA calls phishing-resistant MFA (such as FIDO security keys) the gold standard because it resists fake login pages."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which account should you secure with a unique password and MFA first?",
+      "options": [
+        "Your primary email account",
+        "Your backup gaming forum account",
+        "Your OBS overlay account",
+        "Your public merch store"
+      ],
+      "correct_index": 0,
+      "explanation": "Your primary email receives password-reset links for your other accounts, so securing it first protects everything else."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Can a strong password stored in a password manager stop all account takeovers on its own?",
+      "options": [
+        "Yes, if it is over 16 characters long",
+        "Yes, if you change it once a year",
+        "No, CISA warns attackers can still get past passwords, which is why MFA matters",
+        "Yes, on streaming platforms only"
+      ],
+      "correct_index": 2,
+      "explanation": "CISA states that attackers can get past passwords even when they are complex or kept in a password manager, so MFA is essential."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "To reset a leaked Twitch stream key, go to Creator Dashboard -> Settings -> ____ -> Primary Stream Key -> Reset.",
+      "answers": [
+        "Stream",
+        "stream"
+      ],
+      "explanation": "In Twitch Creator Dashboard, the Primary Stream Key reset option is under Settings -> Stream, after which you paste the new key into OBS or Streamlabs."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where should you store your one-time MFA backup codes?",
+      "options": [
+        "In a pinned message in your Discord server",
+        "In a draft inside the same email account they protect",
+        "In your public YouTube channel description",
+        "Offline in a safe physical place separate from the account they protect"
+      ],
+      "correct_index": 3,
+      "explanation": "Backup codes should be saved offline in a secure place, never inside the same email account they are meant to protect."
+    }
+  ]
+}

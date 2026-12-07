@@ -1,0 +1,91 @@
+{
+  "id": "PY-03",
+  "course_id": "PY",
+  "title": "Level 3: if, elif, else, and truthiness",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-02"
+  ],
+  "objectives": [
+    "Write multi-branch conditions using if, elif, and else with colons and indentation.",
+    "Combine boolean checks using Python's and, or, and not operators.",
+    "Explain why empty lists [] and empty dicts {} are false in Python even though they are true in JavaScript.",
+    "Order conditional checks so more specific rules run before general ones."
+  ],
+  "glossary": [
+    {
+      "term": "elif",
+      "meaning": "Python's keyword for 'else if' when checking another condition in a chain."
+    },
+    {
+      "term": "Truthiness",
+      "meaning": "Whether a non-boolean value counts as True or False inside an if statement."
+    },
+    {
+      "term": "Boolean operator",
+      "meaning": "The words and, or, and not used to combine or flip True/False checks."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing else if, &&, ||, !, or === from JavaScript.",
+      "remedy": "Use elif, and, or, not, and == in Python."
+    },
+    {
+      "problem": "Checking divisible by 3 before checking divisible by both 3 and 5.",
+      "remedy": "Put the most specific condition (n % 3 == 0 and n % 5 == 0) first so 15 does not stop early."
+    },
+    {
+      "problem": "Assuming an empty list [] is truthy like in JavaScript.",
+      "remedy": "Remember that empty sequences ([], \"\", {}) are false in Python, so if items: safely checks whether a list has data."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "SyntaxError on your elif or else line.",
+      "check": "Check that elif/else is lined up with the matching if and ends with a colon.",
+      "recovery": "Write elif condition: and else: at the same indentation level as if."
+    },
+    {
+      "symptom": "fizz_raid(15) returns 'Raid' instead of 'RaidHype'.",
+      "check": "Look at the order of your if and elif checks.",
+      "recovery": "Check both 3 and 5 first before checking 3 alone or 5 alone."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: More Control Flow Tools",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      "title": "Python Docs: Truth Value Testing",
+      "url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 3 Python challenges",
+      "checklist": [
+        "Compare Python truthiness with JavaScript truthiness in the diagram.",
+        "Pass rank(followers) using if, elif, and else.",
+        "Pass fizz_raid(n) by checking 3 and 5 together first.",
+        "Pass ready_to_stream(mic, cam, internet) using and."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-04"
+}

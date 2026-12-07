@@ -1,0 +1,95 @@
+{
+  "id": "PRJ-04",
+  "course_id": "PRJ",
+  "title": "Build a chat command and cooldown engine",
+  "difficulty": "Intermediate",
+  "minutes": 40,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: JavaScript runs inside the Academy sandbox"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Runs offline in the built-in JavaScript runner."
+  },
+  "prerequisites": [
+    "PRJ-03"
+  ],
+  "objectives": [
+    "Parse chat commands case-insensitively and sanitize arguments against slash-command injection.",
+    "Use JavaScript Map instead of plain objects to prevent prototype key collisions from usernames.",
+    "Implement deterministic global and per-user cooldowns by passing nowMs as a parameter.",
+    "Handle zero-timestamp edge cases (nowMs === 0), exact cooldown boundaries, and moderator bypass."
+  ],
+  "glossary": [
+    {
+      "term": "Global cooldown",
+      "meaning": "A wait period after a command runs during which no viewer can trigger that same command."
+    },
+    {
+      "term": "Per-user cooldown",
+      "meaning": "A wait period that limits how often one specific viewer can repeat a command."
+    },
+    {
+      "term": "Map",
+      "meaning": "A built-in JavaScript key-value collection that safely stores arbitrary keys without colliding with Object.prototype."
+    },
+    {
+      "term": "Time injection",
+      "meaning": "Passing the current timestamp (nowMs) into a function as an argument instead of calling Date.now() so tests are fast and deterministic."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using a plain object {} to store viewer cooldowns.",
+      "remedy": "Use new Map() so usernames like constructor, toString, or __proto__ never collide with Object.prototype properties."
+    },
+    {
+      "problem": "Writing if (lastUsed) to check whether a command ran before.",
+      "remedy": "Check lastUsed !== undefined && lastUsed !== null (or Map.has()) so a valid timestamp of 0 is not treated as missing."
+    },
+    {
+      "problem": "Calling Date.now() directly inside cooldown logic.",
+      "remedy": "Accept nowMs as a parameter so your bot logic can be tested instantly without real-time delays."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A command fails when its first run happens at nowMs = 0.",
+      "check": "Inspect your cooldown check for truthy shortcuts like if (lastGlobalMs).",
+      "recovery": "Replace if (lastGlobalMs) with if (lastGlobalMs !== null && lastGlobalMs !== undefined) or map.has(key)."
+    },
+    {
+      "symptom": "A viewer is still blocked right when nowMs - lastUsed equals cooldownMs.",
+      "check": "Check whether you used <= instead of < when comparing elapsed time to the cooldown.",
+      "recovery": "Block only when elapsed < cooldownMs so the exact boundary (elapsed === cooldownMs) is allowed."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN Web Docs: Map",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"
+    },
+    {
+      "title": "MDN Web Docs: String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "JavaScript Map and String behavior verified against MDN docs; challenges verified in Node with apps/web/static/runner.js.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and verify the JavaScript chat command engine",
+      "checklist": [
+        "Review why Map is safer than plain objects for arbitrary usernames.",
+        "Pass the parseCommand challenge including slash-command injection cleanup.",
+        "Pass the evaluateCooldown challenge with nowMs = 0 and exact boundary tests.",
+        "Pass the runChatSession challenge with global cooldowns, user cooldowns, and mod bypass."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PRJ-05"
+}

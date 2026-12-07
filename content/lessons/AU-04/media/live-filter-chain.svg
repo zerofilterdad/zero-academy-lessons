@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="700">Recommended Live Voice Filter Order (Community Guideline)</text>
+
+  <!-- Row 1: Steps 1 -> 2 -> 3 -->
+  <rect x="40" y="80" width="215" height="120" rx="12" fill="#162233" stroke="#39baff" stroke-width="2"/>
+  <text x="58" y="112" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">1. Noise Suppression</text>
+  <text x="58" y="142" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Remove steady fan</text>
+  <text x="58" y="166" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">or AC hum first.</text>
+
+  <line x1="255" y1="140" x2="283" y2="140" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="283,134 295,140 283,146" fill="#70e6ff"/>
+
+  <rect x="295" y="80" width="215" height="120" rx="12" fill="#162233" stroke="#70e6ff" stroke-width="2"/>
+  <text x="313" y="112" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">2. Gate / Expander</text>
+  <text x="313" y="142" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Lower keyboard clicks</text>
+  <text x="313" y="166" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">between sentences.</text>
+
+  <line x1="510" y1="140" x2="538" y2="140" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="538,134 550,140 538,146" fill="#70e6ff"/>
+
+  <rect x="550" y="80" width="210" height="120" rx="12" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="568" y="112" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">3. Equalizer (EQ)</text>
+  <text x="568" y="142" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Cut rumble &amp; mud;</text>
+  <text x="568" y="166" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">gently shape tone.</text>
+
+  <!-- Connector down from 3 to 4 -->
+  <path d="M 655 200 L 655 228 L 147 228 L 147 248" fill="none" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="141,248 147,260 153,248" fill="#70e6ff"/>
+
+  <!-- Row 2: Steps 4 -> 5 -> 6 -->
+  <rect x="40" y="260" width="215" height="120" rx="12" fill="#162233" stroke="#e6c78a" stroke-width="2"/>
+  <text x="58" y="292" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">4. De-Esser (Opt.)</text>
+  <text x="58" y="322" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Tame sharp 5–8 kHz</text>
+  <text x="58" y="346" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">S sounds after EQ.</text>
+
+  <line x1="255" y1="320" x2="283" y2="320" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="283,314 295,320 283,326" fill="#70e6ff"/>
+
+  <rect x="295" y="260" width="215" height="120" rx="12" fill="#162233" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="313" y="292" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">5. Compressor</text>
+  <text x="313" y="322" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Even out quiet words</text>
+  <text x="313" y="346" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">and sudden laughs.</text>
+
+  <line x1="510" y1="320" x2="538" y2="320" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="538,314 550,320 538,326" fill="#70e6ff"/>
+
+  <rect x="550" y="260" width="210" height="120" rx="12" fill="#162233" stroke="#ff8a8a" stroke-width="2.5"/>
+  <text x="568" y="292" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">6. Limiter (LAST)</text>
+  <text x="568" y="322" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Hard safety ceiling</text>
+  <text x="568" y="346" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">at -1 to -2 dB.</text>
+
+  <text x="400" y="420" text-anchor="middle" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Clean noise first -> shape tone -> control dynamics -> protect peaks last.</text>
+</svg>

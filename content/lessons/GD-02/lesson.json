@@ -1,0 +1,109 @@
+{
+  "id": "GD-02",
+  "course_id": "GD",
+  "title": "Pick and pair fonts you are allowed to use",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Web browser (Google Fonts)",
+    "Any design or video editor that uses desktop fonts (GIMP, Inkscape, OBS Studio, DaVinci Resolve, or Figma)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Google Fonts provides open-source fonts under the SIL Open Font License at $0 for commercial and personal use."
+  },
+  "prerequisites": [
+    "GD-01"
+  ],
+  "objectives": [
+    "Verify a font's license on Google Fonts and follow SIL Open Font License (OFL 1.1) rules.",
+    "Distinguish between sans-serif, serif, display, and monospace font roles.",
+    "Pair up to two font families using structural contrast, matching x-height, or a superfamily.",
+    "Set readable line height, line length, weight contrast, and letter spacing."
+  ],
+  "glossary": [
+    {
+      "term": "SIL Open Font License (OFL 1.1)",
+      "meaning": "A free open-source license that allows commercial use of a font in designs, logos, videos, and merch without paying or giving credit."
+    },
+    {
+      "term": "x-height",
+      "meaning": "The height of lowercase letters like x, which helps two paired fonts look balanced next to each other."
+    },
+    {
+      "term": "Line height (leading)",
+      "meaning": "The vertical space between lines of text, usually written as a multiplier like 1.5 or a percentage like 150%."
+    },
+    {
+      "term": "Tracking (letter spacing)",
+      "meaning": "The even horizontal space added or removed between all letters in a word or line."
+    },
+    {
+      "term": "Superfamily",
+      "meaning": "A single font family that includes matching sans-serif, serif, and monospace versions designed to work together."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using three or four unrelated fonts on one thumbnail or stream layout.",
+      "remedy": "Stick to 1 or 2 font families per brand, plus an optional monospace font only for timers, stats, or code."
+    },
+    {
+      "problem": "Pairing two fonts that look almost identical, such as Roboto and Open Sans.",
+      "remedy": "Pair fonts with clear structural contrast, like a bold display or serif headline with a clean sans-serif body."
+    },
+    {
+      "problem": "Using Thin (100 to 200) font weights over busy video or photo backgrounds.",
+      "remedy": "Use Bold (700) or ExtraBold (800) for headlines and Regular (400) for clean body text."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Multi-line thumbnail titles look split apart with big vertical gaps.",
+      "check": "Look at your line height setting; default software spacing is often too loose for large display text.",
+      "recovery": "Tighten headline line height to 1.0 to 1.2 (100% to 120%) so the title reads as one solid block."
+    },
+    {
+      "symptom": "You are not sure if a free font allows commercial merch or YouTube thumbnails.",
+      "check": "Open the font's page on Google Fonts and click the License tab to confirm SIL OFL 1.1.",
+      "recovery": "If the license is unclear or restricted on another site, replace it with an SIL OFL font from Google Fonts."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Google Fonts Catalog",
+      "url": "https://fonts.google.com/"
+    },
+    {
+      "title": "Google Fonts Knowledge",
+      "url": "https://fonts.google.com/knowledge"
+    },
+    {
+      "title": "SIL Open Font License (OFL 1.1) Overview",
+      "url": "https://openfontlicense.org/"
+    },
+    {
+      "title": "SIL International: OFL License Text",
+      "url": "https://scripts.sil.org/OFL"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Licensing facts verified from Google Fonts and SIL OFL 1.1 documentation; typography pairing and spacing rules are general design craft guidance.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Choose and test a legal 2-font brand pair",
+      "checklist": [
+        "Picked 1 headline font and 1 body font from Google Fonts",
+        "Checked the License tab on both font pages to confirm SIL OFL 1.1",
+        "Downloaded the .ttf or .otf files for local use if needed",
+        "Set headline line height to 1.0 to 1.2 and body line height to 1.4 to 1.6",
+        "Tested Bold (700) or ExtraBold (800) headlines next to Regular (400) body text"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "GD-03"
+}

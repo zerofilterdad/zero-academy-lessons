@@ -1,0 +1,66 @@
+{
+  "lesson_id": "CS-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What should you recover FIRST if your YouTube channel is hacked?",
+      "options": [
+        "Your Google Account (email login)",
+        "Your channel banner image",
+        "Your OBS scene collection",
+        "Your public Discord server"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube instructs creators to recover and secure the Google Account first (password change, Security Checkup, or account recovery) before reverting channel changes."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How far back does YouTube's hacked-channel support cover incidents?",
+      "options": [
+        "Up to 30 days",
+        "Up to 90 days",
+        "Within the past 9 months",
+        "Up to 5 years"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube Help states that hacked-channel support covers incidents within the past 9 months."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Who is legally responsible for accurately marking whether a YouTube video is 'made for kids' under COPPA rules?",
+      "options": [
+        "YouTube's automated system",
+        "The creator",
+        "The viewer's internet provider",
+        "Only creators with over 100,000 subscribers"
+      ],
+      "correct_index": 1,
+      "explanation": "Under YouTube's agreement with the FTC, every creator must set whether content is made for kids and is legally responsible for getting it right."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "In the United States, the free, confidential, 24/7 Suicide and Crisis Lifeline can be reached by calling or texting ____.",
+      "answers": [
+        "988"
+      ],
+      "explanation": "You can call or text 988, or chat at chat.988lifeline.org, 24/7/365 for free confidential crisis support."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is Twitch's minimum account age, and what applies to users aged 13 to 17?",
+      "options": [
+        "Minimum age is 10, with no supervision required",
+        "Minimum age is 16, and no one under 18 may watch streams",
+        "There is no minimum age on Twitch",
+        "Minimum age is 13, and users aged 13 to 17 require supervision from a parent or guardian who agrees to Twitch's Terms of Service"
+      ],
+      "correct_index": 3,
+      "explanation": "Twitch requires users to be at least 13, and 13-to-17-year-olds may use it only under the supervision of a parent or guardian who agrees to the Terms of Service."
+    }
+  ]
+}

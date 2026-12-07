@@ -1,0 +1,98 @@
+{
+  "id": "ED-10",
+  "course_id": "ED",
+  "title": "Organize footage and back up your projects",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Windows, Mac, or Linux computer",
+  "software": [
+    "DaVinci Resolve 21 (free)",
+    "File Explorer or Finder",
+    "External drive and cloud storage (optional)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Folder templates, Resolve bins, and Live Save cost $0. Use any free cloud tier or existing external drive you already own for backups."
+  },
+  "prerequisites": [
+    "ED-09"
+  ],
+  "objectives": [
+    "Build a reusable six-folder project template on disk and mirror it as Resolve bins.",
+    "Name files consistently with ISO dates and version numbers so you never lose the latest cut.",
+    "Enable automatic saving and project backups inside DaVinci Resolve.",
+    "Apply the general-practice 3-2-1 backup rule to protect footage from drive failure."
+  ],
+  "glossary": [
+    {
+      "term": "Bin",
+      "meaning": "A folder inside your video editor's Media Pool used to group footage, audio, music, and graphics."
+    },
+    {
+      "term": "Media Offline",
+      "meaning": "A red warning in Resolve showing that a source file was moved, renamed, or deleted on your hard drive."
+    },
+    {
+      "term": "Live Save",
+      "meaning": "A DaVinci Resolve preference that saves project changes automatically as you work."
+    },
+    {
+      "term": "3-2-1 backup rule",
+      "meaning": "General backup practice: keep 3 copies of important files, on 2 different media types, with 1 copy stored offsite."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Moving or renaming raw video files on your hard drive after importing them into Resolve.",
+      "remedy": "Organize and rename files inside your project folder before importing, or relink clips inside Resolve if a folder moves."
+    },
+    {
+      "problem": "Leaving every recording in the Windows Downloads or Desktop folder with names like final_final2.mp4.",
+      "remedy": "Copy footage into a dated project folder template and use clear version numbers like v01 and v02."
+    },
+    {
+      "problem": "Keeping the only copy of a big project on one internal SSD.",
+      "remedy": "Keep an extra local copy on an external drive and one offsite copy so one failed drive cannot wipe your work."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Clips on your timeline suddenly turn red and say Media Offline.",
+      "check": "Check whether the source folder was moved, renamed, or stored on an unplugged external drive.",
+      "recovery": "Plug the drive back in, or select the offline clips in the Media Pool, right-click, and relink them to their current folder."
+    },
+    {
+      "symptom": "You cannot find Live Save or Project Backups in Preferences.",
+      "check": "Look under DaVinci Resolve > Preferences > User > Project Save and Load.",
+      "recovery": "If Resolve 21.x moved the option, use the Help menu or official Resolve manual to locate Project Save and Load."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Studio and Free product overview",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+    },
+    {
+      "title": "OBS Knowledge Base: Hybrid MP4 (crash-safe recording files)",
+      "url": "https://obsproject.com/kb/hybrid-mp4"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Folder structure, naming conventions, Resolve Live Save/Project Backups path, and the 3-2-1 backup rule are presented as general industry practice; the original US-CERT/CISA 3-2-1 PDF text could not be extracted during research, and Resolve 21.x Preferences wording should be verified in-app.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Create a reusable project folder template and verify Resolve backups",
+      "checklist": [
+        "Create a blank template folder containing 01_Footage, 02_Audio, 03_Music, 04_Graphics, 05_Project, and 06_Exports.",
+        "Rename three sample files using the YYYY-MM-DD_name_v01 pattern.",
+        "Mirror the same numbered folders as bins on Resolve's Media page.",
+        "Open DaVinci Resolve Preferences > User > Project Save and Load and confirm Live Save and Project Backups are enabled.",
+        "Write down where your 3 copies (PC, second drive, offsite) will live for your next video."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

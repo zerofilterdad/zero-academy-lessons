@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AI-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to Anthropic's overview, what three things should be in place before you start prompt engineering?",
+      "options": [
+        "A paid plan, a long system prompt, and a custom model",
+        "Clear success criteria, a way to test against them, and a first-draft prompt",
+        "At least 20 examples, a database, and an API key",
+        "A list of banned words, a spreadsheet, and a script"
+      ],
+      "correct_index": 1,
+      "explanation": "Anthropic recommends starting with clear success criteria, a way to test outputs against them, and a first-draft prompt."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why should you explain the reason behind a rule in your prompt?",
+      "options": [
+        "It makes the prompt longer so the model charges more",
+        "It hides your goal from the model",
+        "It helps the model generalize the rule cleanly to edge cases",
+        "It replaces the need to state a task"
+      ],
+      "correct_index": 2,
+      "explanation": "When the model knows why a rule exists, such as avoiding ellipses for text-to-speech, it can apply the rule more accurately."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In OpenAI's API, instructions in a ____ message take priority over user messages.",
+      "answers": [
+        "developer",
+        "Developer"
+      ],
+      "explanation": "OpenAI states that developer messages take priority over user messages, like a function definition governs its arguments."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the 'colleague test' for checking a prompt?",
+      "options": [
+        "Asking a coworker to write the final answer instead of using AI",
+        "Checking whether a coworker with little context would understand the prompt without confusion",
+        "Sending the same prompt to five different AI tools at once",
+        "Counting the words in the prompt to make sure it is under 20 words"
+      ],
+      "correct_index": 1,
+      "explanation": "If a colleague with little context would be confused by your prompt, the AI model will be confused too."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the best balance between detailed and concise prompts?",
+      "options": [
+        "Detailed about what you want, concise in wording",
+        "As short as possible, even if key limits are left out",
+        "As long as possible with repeated reminders",
+        "Only give a role and let the model invent the task"
+      ],
+      "correct_index": 0,
+      "explanation": "Every sentence should add useful context, a reason, a constraint, or an example, without filler."
+    }
+  ]
+}

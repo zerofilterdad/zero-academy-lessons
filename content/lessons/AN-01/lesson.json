@@ -1,0 +1,111 @@
+{
+  "id": "AN-01",
+  "course_id": "AN",
+  "title": "Read YouTube Studio analytics without guessing",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Computer or phone with a web browser",
+  "software": [
+    "YouTube Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. YouTube Studio analytics is built into every YouTube channel at no cost."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Explain how YouTube counts Impressions and Impressions Click-Through Rate (CTR).",
+    "Read CTR alongside Impressions so you avoid the high-CTR, low-views trap.",
+    "Compare Average View Duration (AVD) and Average Percentage Viewed (APV) across different video lengths.",
+    "Use New, Returning, Casual, and Regular viewer metrics to measure real audience loyalty."
+  ],
+  "glossary": [
+    {
+      "term": "Impressions",
+      "meaning": "Count of times a video thumbnail is shown on YouTube for more than 1 second with at least 50% visible on screen."
+    },
+    {
+      "term": "Impressions CTR",
+      "meaning": "Percentage of counted YouTube impressions that turned into a view."
+    },
+    {
+      "term": "Average View Duration (AVD)",
+      "meaning": "Total watch time divided by total video plays, shown in minutes and seconds."
+    },
+    {
+      "term": "Average Percentage Viewed (APV)",
+      "meaning": "Average share of a video's total length watched per view."
+    },
+    {
+      "term": "Returning Viewers",
+      "meaning": "Viewers who watched your channel before and came back to watch again in the selected date range."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Chasing a universal CTR number such as 8% or 10%.",
+      "remedy": "Compare CTR only against your own channel baseline for the same traffic source and format."
+    },
+    {
+      "problem": "Judging a video from CTR when it has fewer than 500 impressions.",
+      "remedy": "Wait for enough impressions before making packaging decisions, because a few clicks swing small numbers wildly."
+    },
+    {
+      "problem": "Comparing Search CTR directly against Browse or Home CTR.",
+      "remedy": "Check traffic sources separately because active search viewers click at higher rates than passive Home scrollers."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My CTR dropped from 11% on day one to 5% on day three.",
+      "check": "Open the Reach tab and look at whether Impressions surged at the same time.",
+      "recovery": "If impressions climbed while CTR dropped, YouTube is testing your video with a wider, colder audience. That scale effect is normal and healthy."
+    },
+    {
+      "symptom": "My video got views from social media, but Impressions did not go up.",
+      "check": "Check the Reach tab traffic sources to see if views came from External links, embeds, or non-YouTube apps.",
+      "recovery": "External websites, embeds, cards, end screens, and non-YouTube apps are excluded from counted impressions. Read those views under External traffic instead."
+    },
+    {
+      "symptom": "A loyal viewer says they watch every week, but New Viewers still looks high.",
+      "check": "Remember how YouTube classifies New Viewers in the Audience tab.",
+      "recovery": "Viewers using private browsing, cleared watch history, or returning after more than 1 year are counted as New. Focus on 28-day trends rather than single-day totals."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Impressions and click-through rate FAQs",
+      "url": "https://support.google.com/youtube/answer/7628154"
+    },
+    {
+      "title": "YouTube Help: Understand your YouTube video reach",
+      "url": "https://support.google.com/youtube/answer/9314355"
+    },
+    {
+      "title": "YouTube Help: Understand your YouTube engagement",
+      "url": "https://support.google.com/youtube/answer/9313698"
+    },
+    {
+      "title": "YouTube Help: Know your YouTube audience",
+      "url": "https://support.google.com/youtube/answer/15481745"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts and metric definitions are documented from official YouTube Help pages as of December 2026; exact YouTube Studio menu labels may shift across interface updates.",
+  "tasks": [
+    {
+      "id": "studio-baseline",
+      "title": "Audit one recent upload against your own baseline",
+      "checklist": [
+        "Opened YouTube Studio and inspected one video in the Reach tab",
+        "Recorded both Impressions and Impressions CTR together",
+        "Checked whether the video has at least 500 impressions before trusting CTR",
+        "Recorded both Average View Duration (AVD) and Average Percentage Viewed (APV)",
+        "Checked New vs Returning Viewers in the Audience tab for the last 28 days"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AN-02"
+}

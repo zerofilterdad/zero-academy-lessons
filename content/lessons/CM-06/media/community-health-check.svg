@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="46" fill="#edf3fc" font-size="24" font-weight="700">Monthly Community Health Check</text>
+  <text x="40" y="72" fill="#a5b5ca" font-size="16">Track 6 simple signals in Server Insights and #mod-log each month.</text>
+
+  <rect x="40" y="100" width="346" height="92" rx="10" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <circle cx="68" cy="134" r="10" fill="#8bdfbd"/>
+  <text x="90" y="140" fill="#edf3fc" font-size="18" font-weight="700">1. Retention (Insights)</text>
+  <text x="60" y="172" fill="#a5b5ca" font-size="16">New joiners who stay and chat</text>
+
+  <rect x="414" y="100" width="346" height="92" rx="10" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <circle cx="442" cy="134" r="10" fill="#8bdfbd"/>
+  <text x="464" y="140" fill="#edf3fc" font-size="18" font-weight="700">2. First Messages</text>
+  <text x="434" y="172" fill="#a5b5ca" font-size="16">Watch for onboarding friction</text>
+
+  <rect x="40" y="208" width="346" height="92" rx="10" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <circle cx="68" cy="242" r="10" fill="#e6c78a"/>
+  <text x="90" y="248" fill="#edf3fc" font-size="18" font-weight="700">3. Distinct Voices</text>
+  <text x="60" y="280" fill="#a5b5ca" font-size="16">More than just the same 3 people</text>
+
+  <rect x="414" y="208" width="346" height="92" rx="10" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <circle cx="442" cy="242" r="10" fill="#e6c78a"/>
+  <text x="464" y="248" fill="#edf3fc" font-size="18" font-weight="700">4. Event Attendance</text>
+  <text x="434" y="280" fill="#a5b5ca" font-size="16">Game nights and watch parties</text>
+
+  <rect x="40" y="316" width="346" height="92" rx="10" fill="#231820" stroke="#ff8a8a" stroke-width="2"/>
+  <circle cx="68" cy="350" r="10" fill="#ff8a8a"/>
+  <text x="90" y="356" fill="#edf3fc" font-size="18" font-weight="700">5. AutoMod Alerts</text>
+  <text x="60" y="388" fill="#a5b5ca" font-size="16">Watch for spikes or raid waves</text>
+
+  <rect x="414" y="316" width="346" height="92" rx="10" fill="#231820" stroke="#ff8a8a" stroke-width="2"/>
+  <circle cx="442" cy="350" r="10" fill="#ff8a8a"/>
+  <text x="464" y="356" fill="#edf3fc" font-size="18" font-weight="700">6. Mod Load &amp; Repeaters</text>
+  <text x="434" y="388" fill="#a5b5ca" font-size="16">Check mod burnout early</text>
+</svg>

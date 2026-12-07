@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">5-Step Creator Account Lockdown Order</text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="84" width="218" height="136" rx="10" fill="#162436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="153" y="114" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">1. Primary Email</text>
+  <text x="153" y="144" fill="#edf3fc" font-size="16" text-anchor="middle">Lock this first.</text>
+  <text x="153" y="170" fill="#a5b5ca" font-size="16" text-anchor="middle">Email resets every</text>
+  <text x="153" y="194" fill="#a5b5ca" font-size="16" text-anchor="middle">other account.</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="262" y1="152" x2="290" y2="152" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="284,146 294,152 284,158" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="291" y="84" width="218" height="136" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="400" y="114" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">2. Password Manager</text>
+  <text x="400" y="144" fill="#edf3fc" font-size="16" text-anchor="middle">Long, random, unique</text>
+  <text x="400" y="170" fill="#a5b5ca" font-size="16" text-anchor="middle">password for each</text>
+  <text x="400" y="194" fill="#a5b5ca" font-size="16" text-anchor="middle">creator login.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="509" y1="152" x2="537" y2="152" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="531,146 541,152 531,158" fill="#70e6ff"/>
+
+  <!-- Step 3 -->
+  <rect x="538" y="84" width="218" height="136" rx="10" fill="#162436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="647" y="114" fill="#70e6ff" font-size="18" font-weight="700" text-anchor="middle">3. Channel MFA</text>
+  <text x="647" y="144" fill="#edf3fc" font-size="16" text-anchor="middle">YouTube, Twitch,</text>
+  <text x="647" y="170" fill="#a5b5ca" font-size="16" text-anchor="middle">Discord, socials:</text>
+  <text x="647" y="194" fill="#a5b5ca" font-size="16" text-anchor="middle">passkey or auth app.</text>
+
+  <!-- Step 4 -->
+  <rect x="108" y="262" width="270" height="142" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="243" y="294" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">4. Offline Backup Codes</text>
+  <text x="243" y="324" fill="#edf3fc" font-size="16" text-anchor="middle">Print or store offline.</text>
+  <text x="243" y="350" fill="#a5b5ca" font-size="16" text-anchor="middle">Check recovery email</text>
+  <text x="243" y="376" fill="#a5b5ca" font-size="16" text-anchor="middle">and phone number.</text>
+
+  <!-- Arrow 4->5 -->
+  <line x1="378" y1="333" x2="420" y2="333" stroke="#70e6ff" stroke-width="2"/>
+  <polygon points="414,327 424,333 414,339" fill="#70e6ff"/>
+
+  <!-- Step 5 -->
+  <rect x="422" y="262" width="270" height="142" rx="10" fill="#2a1a22" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="557" y="294" fill="#ff8a8a" font-size="18" font-weight="700" text-anchor="middle">5. Stream Key Hygiene</text>
+  <text x="557" y="324" fill="#edf3fc" font-size="16" text-anchor="middle">Never show OBS Stream</text>
+  <text x="557" y="350" fill="#a5b5ca" font-size="16" text-anchor="middle">settings on screen.</text>
+  <text x="557" y="376" fill="#ff8a8a" font-size="16" text-anchor="middle">Reset right away if leaked.</text>
+</svg>

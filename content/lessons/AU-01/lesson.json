@@ -1,0 +1,107 @@
+{
+  "id": "AU-01",
+  "course_id": "AU",
+  "title": "Choose a microphone, place it right, and set gain",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer with a USB or XLR microphone",
+  "software": [
+    "OBS Studio (free) or Audacity (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Use any microphone you already own to practice placement and gain."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Tell the difference between a dynamic microphone and a condenser microphone.",
+    "Aim a cardioid microphone so its rear null points away from room noise.",
+    "Set microphone distance and pop filter spacing to control bass buildup and plosives.",
+    "Set hardware preamp gain so speech sits at a clean level without clipping."
+  ],
+  "glossary": [
+    {
+      "term": "Dynamic microphone",
+      "meaning": "A moving-coil mic that needs no external power and rejects distant room noise well."
+    },
+    {
+      "term": "Condenser microphone",
+      "meaning": "A sensitive capacitor mic that needs +48V phantom power or USB power and captures fine detail."
+    },
+    {
+      "term": "Cardioid pattern",
+      "meaning": "A heart-shaped pickup pattern that hears best at the front (0 degrees) and rejects sound from the rear (180 degrees)."
+    },
+    {
+      "term": "Proximity effect",
+      "meaning": "Extra bass boost that happens when you speak close to a directional microphone."
+    },
+    {
+      "term": "Gain staging",
+      "meaning": "Setting volume cleanly at each step from voice to preamp to software so audio stays loud and clear without clipping."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Buying a sensitive condenser mic for a noisy, untreated room and placing it two feet away.",
+      "remedy": "Keep any mic 2 to 6 inches from your mouth, or choose a dynamic cardioid mic for untreated rooms."
+    },
+    {
+      "problem": "Setting preamp gain too low and boosting volume later in software.",
+      "remedy": "Set hardware gain so normal speech averages -18 to -12 dBFS with loud peaks near -6 dBFS."
+    },
+    {
+      "problem": "Letting loud laughs hit 0 dBFS on the meter.",
+      "remedy": "Lower the hardware gain knob so peaks stay at or below -6 dBFS, because digital clipping at 0 dBFS cannot be cleanly fixed later."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My XLR condenser microphone makes no sound at all.",
+      "check": "Check whether +48V phantom power is switched on at your audio interface or mixer.",
+      "recovery": "Turn on +48V phantom power. Dynamic microphones do not need phantom power."
+    },
+    {
+      "symptom": "My voice sounds boomy and muffled when I lean in.",
+      "check": "Check how close your mouth is to the directional mic capsule.",
+      "recovery": "Back off slightly toward 4 to 6 inches, or use a gentle high-pass filter later in your software."
+    },
+    {
+      "symptom": "Loud P and B sounds make a thumping pop in the recording.",
+      "check": "Check if you are speaking straight into the capsule without a pop filter.",
+      "recovery": "Place a pop filter 2 to 4 inches in front of the mic, or angle the mic 30 to 45 degrees off-axis."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Shure Educational Guides and Insights",
+      "url": "https://www.shure.com/en-US/insights"
+    },
+    {
+      "title": "Shure Support Knowledge Base",
+      "url": "https://www.shure.com/en-US/support/find-an-answer"
+    },
+    {
+      "title": "RODE Official Guides",
+      "url": "https://rode.com/en/about/news-info"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Shure and RODE vendor guidance and standard creator gain-staging guidelines. Exact gain knob positions differ by microphone and audio interface, so always verify using your live meter.",
+  "tasks": [
+    {
+      "id": "mic-setup-check",
+      "title": "Place your mic and set clean gain",
+      "checklist": [
+        "Identified whether my microphone is dynamic or condenser",
+        "Pointed the rear (180 degrees) of my cardioid mic toward my loudest noise source",
+        "Positioned the mic 2 to 6 inches from my mouth with a pop filter or 30 to 45 degree angle",
+        "Adjusted hardware gain so normal speech averages -18 to -12 dBFS",
+        "Tested a loud laugh or shout and confirmed peaks stay below -6 dBFS with zero clipping at 0 dBFS"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-02"
+}

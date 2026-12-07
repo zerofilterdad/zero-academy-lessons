@@ -1,0 +1,106 @@
+{
+  "id": "AU-05",
+  "course_id": "AU",
+  "title": "Record and clean up voiceovers in free tools",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Audacity (free)",
+    "DaVinci Resolve Free (Fairlight)",
+    "Optional free VST3 de-essers: TDR Nova or Techivation T-De-Esser 2"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. DaVinci Resolve Studio AI Voice Isolation is a paid feature and is not required for this workflow."
+  },
+  "prerequisites": [
+    "AU-04"
+  ],
+  "objectives": [
+    "Record clean voiceovers in 48 kHz 24-bit WAV with a 5 to 10 second room-tone sample.",
+    "Run a complete six-step voiceover cleanup workflow in free Audacity.",
+    "Run the free DaVinci Resolve Fairlight workflow without relying on paid Studio-only tools.",
+    "Export a loudness-normalized, peak-limited voiceover ready for video or podcast publishing."
+  ],
+  "glossary": [
+    {
+      "term": "Room tone",
+      "meaning": "5 to 10 seconds of silence recorded in your room before speaking, used to teach Noise Reduction what background noise sounds like."
+    },
+    {
+      "term": "WAV (PCM)",
+      "meaning": "An uncompressed audio file format that keeps full recording quality during editing."
+    },
+    {
+      "term": "48 kHz, 24-bit",
+      "meaning": "The standard sample rate (48,000 samples per second) and bit depth for video and YouTube voiceovers."
+    },
+    {
+      "term": "Loudness normalization",
+      "meaning": "Adjusting a finished recording so its perceived average loudness hits a target LUFS level (such as -16 LUFS or -14 LUFS)."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Forgetting to record silent room tone before speaking.",
+      "remedy": "Always sit quietly for 5 to 10 seconds at the start of every recording so Noise Reduction has a clean noise sample."
+    },
+    {
+      "problem": "Trying to use DaVinci Resolve AI Voice Isolation on the Free version.",
+      "remedy": "AI Voice Isolation is DaVinci Resolve Studio only (paid). Use Fairlight FX Noise Reduction in Manual / Learn mode on the Free tier."
+    },
+    {
+      "problem": "Checking 'Normalize stereo channels independently' on a voice track in Audacity.",
+      "remedy": "Keep that option unchecked for voice so left and right channels stay balanced."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Audacity Noise Reduction makes my voice sound underwater or robotic.",
+      "check": "Check whether your Noise Profile included a breath or voice sound, or if the reduction amount is set too high.",
+      "recovery": "Select 2 to 5 seconds of pure room silence, click Get Noise Profile again, and apply a gentler reduction amount."
+    },
+    {
+      "symptom": "DaVinci Resolve shows a paid Studio prompt when I turn on Voice Isolation.",
+      "check": "AI Voice Isolation requires the paid DaVinci Resolve Studio license.",
+      "recovery": "Turn off Voice Isolation and insert Fairlight FX Noise Reduction in Manual / Learn mode instead, which is fully included in the Free version."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Audacity Official Support and Documentation",
+      "url": "https://support.audacityteam.org/"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve and Fairlight Free Training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Support and Manuals",
+      "url": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
+    },
+    {
+      "title": "Techivation: T-De-Esser 2 (Free VST3)",
+      "url": "https://techivation.com/t-de-esser/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from official Audacity and Blackmagic Design documentation. Exact menu paths may shift slightly in newer versions; check the official support links if a submenu name changes.",
+  "tasks": [
+    {
+      "id": "voiceover-cleanup",
+      "title": "Record and clean a 30-second voiceover",
+      "checklist": [
+        "Recorded in uncompressed WAV at 48 kHz, 24-bit",
+        "Captured 5 to 10 seconds of silent room tone at the start of the take",
+        "Applied gentle Noise Reduction using the room-tone sample",
+        "Applied a High-Pass Filter (~80 Hz), Compression, and Loudness Normalization (-16 LUFS or -14 LUFS)",
+        "Added a final Limiter at -1.0 to -1.5 dB and exported a clean test file"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-06"
+}

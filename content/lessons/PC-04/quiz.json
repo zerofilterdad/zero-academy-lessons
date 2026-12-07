@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PC-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which OBS Stats dock counter ONLY increases during live streaming and always stays at 0 during local recording?",
+      "options": [
+        "Frames missed due to rendering lag",
+        "Skipped frames due to encoding lag",
+        "Dropped frames (Network)",
+        "Average time to render frame"
+      ],
+      "correct_index": 2,
+      "explanation": "Dropped frames (Network) measures frames lost between OBS and the streaming ingest server, so it only occurs while live streaming."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Your OBS Stats dock shows Frames missed due to rendering lag climbing while playing a game, while Dropped frames (Network) is 0. What is the best first fix?",
+      "options": [
+        "Cap in-game FPS or lower game graphics so the GPU has headroom left for OBS",
+        "Lower your Twitch bitrate by 500 kbps",
+        "Switch to a different Twitch ingest server",
+        "Turn on Dynamic Bitrate"
+      ],
+      "correct_index": 0,
+      "explanation": "Rendering lag means your GPU is maxed out at 100 percent; capping in-game FPS or lowering graphics gives OBS GPU headroom to composite scenes."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Using the practical upload headroom rule of thumb, multiply your combined video and audio bitrate by ____ to leave a 30 to 50 percent safety buffer.",
+      "answers": [
+        "1.5",
+        "1.5x"
+      ],
+      "explanation": "Required Stable Upload Speed >= (Video Bitrate + Audio Bitrate) x 1.5 leaves headroom for ISP dips, game traffic, and other devices."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why is wired Ethernet (Cat5e or Cat6) OBS Studio's top network recommendation over Wi-Fi?",
+      "options": [
+        "Wi-Fi cannot connect to Twitch or YouTube",
+        "Wired Ethernet is full-duplex with low jitter, avoiding Wi-Fi interference and packet-loss spikes",
+        "Ethernet increases your GPU VRAM automatically",
+        "Wi-Fi disables hardware encoding"
+      ],
+      "correct_index": 1,
+      "explanation": "Wi-Fi is half-duplex and prone to interference and micro-jitter, while wired Ethernet delivers steady, full-duplex throughput."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where in OBS Studio do you enable Dynamic Bitrate to help prevent network dropped frames during temporary upload dips?",
+      "options": [
+        "View, Docks, Stats",
+        "Tools, Auto-Configuration Wizard",
+        "Help, Log Files",
+        "Settings, Advanced, Network"
+      ],
+      "correct_index": 3,
+      "explanation": "Dynamic Bitrate is located under Settings, Advanced, Network in OBS Studio."
+    }
+  ]
+}

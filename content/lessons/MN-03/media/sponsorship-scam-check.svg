@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Sponsorship Scam Safety Check</text>
+  <text x="400" y="68" text-anchor="middle" fill="#a5b5ca" font-size="16">Stop before opening files or signing into any third-party portal</text>
+
+  <!-- Red Flags Column -->
+  <rect x="40" y="98" width="350" height="310" rx="12" fill="#182638" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="60" y="132" fill="#ff8a8a" font-size="19" font-weight="700">STOP: Red Flags</text>
+  <text x="60" y="170" fill="#edf3fc" font-size="16">- Password-protected .rar or .zip files</text>
+  <text x="60" y="206" fill="#edf3fc" font-size="16">- .exe or .scr "contract" downloads</text>
+  <text x="60" y="242" fill="#edf3fc" font-size="16">- "Sign in with Google" brand portal</text>
+  <text x="60" y="278" fill="#edf3fc" font-size="16">- Lookalike or brand-new hidden domain</text>
+  <text x="60" y="314" fill="#edf3fc" font-size="16">- Rush pressure or "pay upfront"</text>
+  <text x="60" y="350" fill="#edf3fc" font-size="16">- Overpayment + "refund the difference"</text>
+  <text x="60" y="388" fill="#ff8a8a" font-size="16" font-weight="600">Risk: Malware or Google account hijack</text>
+
+  <!-- Safe Steps Column -->
+  <rect x="410" y="98" width="350" height="310" rx="12" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="430" y="132" fill="#8bdfbd" font-size="19" font-weight="700">SAFE: Verify First</text>
+  <text x="430" y="170" fill="#edf3fc" font-size="16">1. Check exact sender domain spelling</text>
+  <text x="430" y="206" fill="#edf3fc" font-size="16">2. Look up the brand's official site</text>
+  <text x="430" y="242" fill="#edf3fc" font-size="16">3. Confirm the offer independently</text>
+  <text x="430" y="278" fill="#edf3fc" font-size="16">4. Use plain text or safe PDF briefs</text>
+  <text x="430" y="314" fill="#edf3fc" font-size="16">5. Keep strong 2FA or passkeys on</text>
+  <text x="430" y="350" fill="#edf3fc" font-size="16">6. Send W-9 only after verifying deal</text>
+  <text x="430" y="388" fill="#8bdfbd" font-size="16" font-weight="600">Real brands respect basic security</text>
+</svg>

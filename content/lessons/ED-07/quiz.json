@@ -1,0 +1,67 @@
+{
+  "lesson_id": "ED-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Per CapCut's official November 2026 comparison page, which plan includes the auto caption generator and background remover?",
+      "options": [
+        "Standard (free)",
+        "Pro",
+        "Offline Basic",
+        "Neither plan"
+      ],
+      "correct_index": 1,
+      "explanation": "CapCut's official comparison page lists auto captions, background remover, motion tracking, noise reduction, and AI tools under Pro."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Who is the US contracting company named in CapCut's US Terms of Service (updated 15 April 2026)?",
+      "options": [
+        "Blackmagic Design LLC",
+        "Adobe Systems Inc.",
+        "TikTok USDS Joint Venture LLC",
+        "Microsoft Clipchamp Corp."
+      ],
+      "correct_index": 2,
+      "explanation": "For US users, CapCut's Terms of Service name TikTok USDS Joint Venture LLC as the contracting entity."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Under CapCut's US Terms of Service, is the license you grant for your User Content perpetual?",
+      "options": [
+        "Yes, you keep ownership but grant a perpetual, worldwide, sublicensable license",
+        "No, it expires 24 hours after export",
+        "No, CapCut takes full legal ownership of your video",
+        "Only if you subscribe to Pro"
+      ],
+      "correct_index": 0,
+      "explanation": "You keep ownership of your content, but you grant a perpetual, worldwide, royalty-free, sublicensable license to operate and provide the services."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why does CapCut require an internet connection to generate Auto Captions?",
+      "options": [
+        "To download a 4K watermark",
+        "Because MP4 exports cannot run offline",
+        "To unlock the Split tool",
+        "Because auto captions are processed in the cloud"
+      ],
+      "correct_index": 3,
+      "explanation": "CapCut's official Help Center states that auto captions are generated in the cloud and require a stable internet connection."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "CapCut's primary timeline track closes gaps automatically when you delete a clip because it is a ____ main track.",
+      "answers": [
+        "magnetic",
+        "Magnetic"
+      ],
+      "explanation": "CapCut uses a magnetic main track so deleting a cut segment pulls later clips left automatically."
+    }
+  ]
+}

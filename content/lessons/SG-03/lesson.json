@@ -1,0 +1,97 @@
+{
+  "id": "SG-03",
+  "course_id": "SG",
+  "title": "Grow on TikTok",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Phone or Windows computer",
+  "software": [
+    "TikTok app or web browser (free)",
+    "TikTok Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Posting and checking analytics in TikTok Studio cost $0."
+  },
+  "prerequisites": [
+    "SG-02"
+  ],
+  "objectives": [
+    "Explain the three signal groups TikTok's official 2020 explainer lists for the For You feed.",
+    "Use strong opening hooks to improve video completion instead of worrying about follower count.",
+    "Avoid duplicate content and artificial traffic tactics that TikTok excludes from recommendations.",
+    "Understand the third-party reported Creator Rewards requirements and confirm them in the app."
+  ],
+  "glossary": [
+    {
+      "term": "For You feed",
+      "meaning": "TikTok's main discovery feed that ranks videos by predicted viewer interest."
+    },
+    {
+      "term": "Video completion",
+      "meaning": "Whether a viewer watches a video all the way to the end, which TikTok names as a strong interest signal."
+    },
+    {
+      "term": "Creator Rewards Program",
+      "meaning": "TikTok's payout program for eligible personal accounts posting qualifying videos at least 1 minute long."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Padding a 20-second idea with filler just to hit 1 minute for Creator Rewards.",
+      "remedy": "Only make 1-minute-plus videos when the topic genuinely holds attention to the end."
+    },
+    {
+      "problem": "Buying followers to hit eligibility numbers.",
+      "remedy": "Grow real followers. Third-party reports note Creator Rewards requires authentic followers, and fake traffic breaks spam rules."
+    },
+    {
+      "problem": "Using a business account while planning to join Creator Rewards.",
+      "remedy": "Keep a personal creator account if you plan to apply, and confirm eligibility inside TikTok Studio."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your videos stall at low views right after posting.",
+      "check": "Watch the first 3 seconds of your video and check whether viewers finish it in TikTok Studio analytics.",
+      "recovery": "Tighten the opening hook so the point is clear immediately, and make sure the video is not a duplicate of an existing upload."
+    },
+    {
+      "symptom": "You cannot find Creator Rewards in your account.",
+      "check": "Confirm your account type (personal vs business), age requirement, and whether your country is supported in TikTok's official app screens.",
+      "recovery": "Switch away from a business account if needed and check the current eligibility list inside TikTok Studio."
+    }
+  ],
+  "refs": [
+    {
+      "title": "TikTok Newsroom: How TikTok recommends videos #ForYou (June 18, 2020)",
+      "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you"
+    },
+    {
+      "title": "Buffer: TikTok Creator Rewards Program guide (third-party)",
+      "url": "https://buffer.com/resources/tiktok-creativity-program/"
+    },
+    {
+      "title": "Toptal: How to Join the TikTok Creator Rewards Program (third-party)",
+      "url": "https://www.toptal.com/creator/post/how-to-join-the-tiktok-creator-rewards-program"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Recommendation signals come from TikTok's official June 18, 2020 newsroom explainer. Creator Rewards numbers come from third-party guides checked on 2026-12-06 and should be confirmed inside the TikTok app. Exact TikTok Studio menu labels and upload length limits were not verified hands-on.",
+  "tasks": [
+    {
+      "id": "hook-test",
+      "title": "Test two opening hooks on the same 20-second idea",
+      "checklist": [
+        "Filmed one 20-second idea twice with two different first-3-second hooks",
+        "Exported clean original files with no other app's watermark",
+        "Posted the two versions a few days apart",
+        "Checked watch time and completion in TikTok Studio analytics",
+        "Wrote down which hook kept more people watching"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SG-04"
+}

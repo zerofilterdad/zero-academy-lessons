@@ -1,0 +1,109 @@
+{
+  "id": "CD-02",
+  "course_id": "CD",
+  "title": "Frame yourself well",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Windows computer or Mac, plus your webcam or phone",
+  "software": [
+    "OBS Studio (free) or your built-in Camera app"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Use books, a box, or a simple stand to raise your camera."
+  },
+  "prerequisites": [
+    "CD-01"
+  ],
+  "objectives": [
+    "Position your camera lens at eye level for a natural speaking angle.",
+    "Align your eyes near the upper horizontal line of a rule-of-thirds grid.",
+    "Leave balanced headroom so you look neither cramped nor sunk in the frame.",
+    "Create visual depth between your chair and the background wall."
+  ],
+  "glossary": [
+    {
+      "term": "Eye line",
+      "meaning": "The horizontal height of your eyes inside the video frame."
+    },
+    {
+      "term": "Headroom",
+      "meaning": "The empty space between the top of your head and the top edge of the frame."
+    },
+    {
+      "term": "Rule of thirds",
+      "meaning": "A common framing habit that divides the screen into a 3x3 grid and places key subjects along the lines."
+    },
+    {
+      "term": "Background separation",
+      "meaning": "Visual distance and contrast that keep you standing out clearly from the wall behind you."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Leaving a laptop flat on the desk so the webcam looks up at your chin and ceiling.",
+      "remedy": "Raise the laptop or webcam on sturdy books or a stand until the lens sits at eye level."
+    },
+    {
+      "problem": "Leaving huge empty ceiling space above your head.",
+      "remedy": "Tilt the camera down slightly so your eyes sit near the upper third line with only a small gap above your hair."
+    },
+    {
+      "problem": "Pushing your chair flat against the back wall.",
+      "remedy": "Pull your desk or chair forward if your room allows, so shadows fall behind you instead of flat on the wall."
+    },
+    {
+      "problem": "Looking at a side monitor while speaking directly to viewers.",
+      "remedy": "Place your camera directly above the main monitor you look at most often."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You still look small and far away even at eye level.",
+      "check": "Check whether your webcam has a wide-angle lens or sits too far back on the desk.",
+      "recovery": "Move the camera closer, or crop the edges slightly in OBS Studio using the Crop/Pad filter."
+    },
+    {
+      "symptom": "Your top of head gets clipped whenever you sit up straight.",
+      "check": "Check your headroom while sitting in your normal posture, not slouched.",
+      "recovery": "Tilt the camera up slightly until a small, comfortable gap stays above your head even when you sit tall."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Knowledge Base: Filters Guide (Crop/Pad)",
+      "url": "https://obsproject.com/kb/filters-guide"
+    },
+    {
+      "title": "Ecamm: Lighting and camera setup for live streaming",
+      "url": "https://ecamm.com/blog/lighting-for-live-streaming/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Framing guidance (eye level, rule of thirds, headroom, and background depth) is taught as common studio practice and was not verified against a primary composition textbook in this pass; adjust to fit your room and camera lens.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Run a live framing check at your desk",
+      "checklist": [
+        "Raised the camera lens to eye level using a stand, box, or stack of books",
+        "Positioned your eyes near the upper third line of the preview frame",
+        "Left a small, natural gap of headroom without cutting off your hair",
+        "Checked your posture while sitting tall and leaning slightly forward",
+        "Cleared distracting clutter directly behind your head"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/rule-of-thirds-grid.svg"
+    },
+    {
+      "type": "image",
+      "src": "media/camera-height-headroom.svg"
+    }
+  ],
+  "next_lesson": "CD-03"
+}

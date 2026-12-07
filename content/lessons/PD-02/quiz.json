@@ -1,0 +1,69 @@
+{
+  "lesson_id": "PD-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should a 1-page pre-interview brief include 3 to 5 discussion pillars instead of a word-for-word script?",
+      "options": [
+        "Pillars help guests recall real stories while keeping the conversation natural",
+        "Scripts are banned by podcast directories",
+        "Pillars make the calendar invite shorter so VDO.Ninja loads faster",
+        "Guests do not need to know the episode topic ahead of time"
+      ],
+      "correct_index": 0,
+      "explanation": "Discussion pillars prepare the guest without making them read rehearsed answers."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which question is most likely to unlock a vivid story from a guest?",
+      "options": [
+        "Did you enjoy launching your first game?",
+        "Was your launch stressful?",
+        "Walk me through the moment you realized the launch was actually working.",
+        "Did you use OBS and VDO.Ninja and did you like them?"
+      ],
+      "correct_index": 2,
+      "explanation": "Open-ended prompts starting with 'Walk me through' invite a concrete story instead of a one-word answer."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "During Minute 2 of the pre-flight tech check, what peak level range should you aim for in OBS Studio?",
+      "options": [
+        "-30 to -24 dBFS",
+        "-12 to -6 dBFS",
+        "0 to +3 dBFS",
+        "-40 to -35 dBFS"
+      ],
+      "correct_index": 1,
+      "explanation": "Peaking around -12 to -6 dBFS gives a strong, clean signal with safe headroom below 0 dBFS clipping."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "Waiting 1 to 2 beats after a guest finishes speaking is called the ____ pause, which invites deeper thoughts and creates clean edit points.",
+      "answers": [
+        "2-second",
+        "two-second",
+        "2 second",
+        "two second"
+      ],
+      "explanation": "The 2-second pause lets guests add their most honest thought and prevents crosstalk at edit points."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What should a plain-language guest permission confirmation cover before you publish an episode?",
+      "options": [
+        "Only the guest's favorite social media handle",
+        "Only whether the guest wants a copy of the raw MKV file",
+        "A promise never to edit out any pauses or mistakes",
+        "Permission to record, edit for clarity, and publish across full video, audio RSS, thumbnails, and vertical clips"
+      ],
+      "correct_index": 3,
+      "explanation": "Explicit upfront permission should cover full video, audio RSS, thumbnails, vertical clips, and editing for clarity without misrepresenting meaning."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "CD-05",
+  "course_id": "CD",
+  "title": "Design thumbnails that read on a phone",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer, Mac, or browser",
+  "software": [
+    "Canva (free tier)",
+    "Photopea (free in browser)",
+    "GIMP (free)",
+    "Krita (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools and free Google Fonts only. Free-tier features can change; check each tool's website."
+  },
+  "prerequisites": [
+    "CD-04"
+  ],
+  "objectives": [
+    "Export thumbnails that meet YouTube's official size, aspect ratio, and file limit as of December 2026.",
+    "Pick free design tools and commercially safe fonts under the SIL Open Font License.",
+    "Build clear visual hierarchy using one focal subject, bold text in 3 to 5 words, and two fonts maximum.",
+    "Apply complementary colors, 4.5:1 text contrast, the small-size test, and the squint test."
+  ],
+  "glossary": [
+    {
+      "term": "Visual hierarchy",
+      "meaning": "Arranging size, contrast, and placement so the viewer's eye sees the main subject first and the words second."
+    },
+    {
+      "term": "Complementary colors",
+      "meaning": "Colors sitting directly opposite each other on the color wheel, such as blue and orange, that create strong contrast."
+    },
+    {
+      "term": "Contrast ratio (4.5:1)",
+      "meaning": "A brightness difference target between text and background so words stay easy to read on small screens."
+    },
+    {
+      "term": "SIL Open Font License (OFL)",
+      "meaning": "The free license used by most Google Fonts that allows commercial design use without paying royalties."
+    },
+    {
+      "term": "Squint test",
+      "meaning": "Squinting at a small copy of your thumbnail to check whether the main subject and text still stand out clearly."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing a full sentence or repeating the video title in tiny text.",
+      "remedy": "Keep thumbnail text to 3 to 5 bold words that add curiosity or context instead of repeating the full title."
+    },
+    {
+      "problem": "Using thin, script, or decorative fonts and mixing three or more typefaces.",
+      "remedy": "Stick to heavy, blocky fonts and use at most two fonts in a single thumbnail."
+    },
+    {
+      "problem": "Placing key text or faces right against the outer edges.",
+      "remedy": "Leave clean margin around all edges because mobile feeds can crop or zoom 16:9 thumbnails, and keep the bottom-right corner clear."
+    },
+    {
+      "problem": "Designing only at full desktop zoom without shrinking the image.",
+      "remedy": "Zoom out to phone size and run the squint test before exporting your final file."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "YouTube will not let you upload a custom thumbnail.",
+      "check": "Check whether your YouTube account is verified in YouTube Studio.",
+      "recovery": "Verify your YouTube account by phone through YouTube Studio settings; custom thumbnails require a verified account."
+    },
+    {
+      "symptom": "Your thumbnail text blends into the background when viewed on a phone.",
+      "check": "Check the brightness contrast between the letters and the area right behind them.",
+      "recovery": "Darken or blur the background behind the words, switch to a high-contrast color pair (4.5:1 or higher), or add a solid backing shape."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Add video thumbnails on YouTube",
+      "url": "https://support.google.com/youtube/answer/72431?hl=en"
+    },
+    {
+      "title": "Google Fonts FAQ (commercial use and licensing)",
+      "url": "https://developers.google.com/fonts/faq"
+    },
+    {
+      "title": "SIL Open Font License (OFL) FAQ",
+      "url": "https://tug.ctan.org/fonts/gentium/OFL-FAQ.txt"
+    },
+    {
+      "title": "TechSmith: YouTube thumbnail sizes and contrast",
+      "url": "https://www.techsmith.com/blog/youtube-thumbnail-sizes/"
+    },
+    {
+      "title": "vidIQ: YouTube thumbnail design tips",
+      "url": "https://vidiq.com/blog/post/youtube-thumbnail-design-tips/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube thumbnail specs (as of December 2026), Google Fonts / OFL rules, and 4.5:1 contrast guidance are based on official help pages and creator guides; general typography rules (2 fonts max) and the bottom-right timestamp margin are taught as common design practice.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Make and compare an 8-word vs 3-word thumbnail",
+      "checklist": [
+        "Created a 16:9 canvas (1280x720 or 1920x1080) in Canva free, Photopea, GIMP, or Krita",
+        "Placed one clear subject or face on a rule-of-thirds line",
+        "Made Version A with 8 words and Version B with 3 bold words using a heavy Google Font",
+        "Checked for strong text-to-background contrast (4.5:1 or higher) and clear margins",
+        "Shrunk both versions to phone feed size and ran the squint test to compare readability"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/color-wheel-contrast.svg"
+    },
+    {
+      "type": "image",
+      "src": "media/thumbnail-hierarchy-grid.svg"
+    }
+  ],
+  "next_lesson": "CD-06"
+}

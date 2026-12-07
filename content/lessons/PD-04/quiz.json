@@ -1,0 +1,68 @@
+{
+  "lesson_id": "PD-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "If you upload a native video episode to Spotify for Creators, what do listeners on Apple Podcasts receive through your RSS feed?",
+      "options": [
+        "They receive the full 1080p video automatically",
+        "They receive an error because Apple blocks Spotify RSS feeds",
+        "They automatically receive the audio-only version",
+        "They receive a 60-second preview clip"
+      ],
+      "correct_index": 2,
+      "explanation": "Native video uploaded to Spotify for Creators plays as video on Spotify only; external RSS directories automatically receive the audio-only version."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which show cover artwork meets Apple Podcasts Connect requirements (as of December 2026)?",
+      "options": [
+        "1920 x 1080 px PNG with transparent background",
+        "3000 x 3000 px RGB JPEG at 72 dpi with a solid background",
+        "800 x 800 px CMYK JPEG at 300 dpi",
+        "1400 x 1400 px PNG with a transparent background and an Apple logo"
+      ],
+      "correct_index": 1,
+      "explanation": "Apple Podcasts requires square 1:1 artwork between 1400 x 1400 and 3000 x 3000 px in RGB at 72 dpi (JPEG or PNG) with no transparency or Apple logos."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To verify ownership when connecting an audio RSS feed to YouTube Studio, YouTube sends a verification code to the email address in your feed's <itunes:____> tag.",
+      "answers": [
+        "email",
+        "itunes:email",
+        "<itunes:email>"
+      ],
+      "explanation": "YouTube RSS ingestion requires the <itunes:email> tag in your RSS feed so it can email you an ownership verification code."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should a video creator NOT connect an audio RSS feed to the same YouTube Podcast playlist where they upload 16:9 MP4 episodes?",
+      "options": [
+        "It will create duplicate episodes in the playlist",
+        "YouTube deletes MP4 videos when RSS is enabled",
+        "Spotify shuts down your RSS feed",
+        "Apple Podcasts removes your show"
+      ],
+      "correct_index": 0,
+      "explanation": "Use direct MP4 uploads for video podcasts and RSS ingestion only for audio-only shows so you do not generate duplicate static-image episodes."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "How can you move your podcast to a different hosting provider later without losing your subscribers?",
+      "options": [
+        "Delete your old episodes and re-submit a brand-new show name",
+        "Ask every listener to unsubscribe and search again",
+        "Change every episode's <guid> tag to a new number",
+        "Set up an HTTP 301 redirect and <itunes:new-feed-url> pointing to your new RSS feed"
+      ],
+      "correct_index": 3,
+      "explanation": "An HTTP 301 redirect paired with <itunes:new-feed-url> tells podcast apps to move subscribers automatically to your new feed."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "PY-02",
+  "course_id": "PY",
+  "title": "Level 2: Variables, types, and numbers",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-01"
+  ],
+  "objectives": [
+    "Create variables in Python without let or const keywords.",
+    "Distinguish int, float, str, bool (True/False), and None.",
+    "Use /, //, %, **, and round() accurately for stream math.",
+    "Predict how Python division differs from JavaScript division."
+  ],
+  "glossary": [
+    {
+      "term": "int",
+      "meaning": "A whole number with no decimal point and no fixed size limit in Python."
+    },
+    {
+      "term": "float",
+      "meaning": "A number with a decimal point, such as 5.0 or 12.34."
+    },
+    {
+      "term": "Floor division (//)",
+      "meaning": "Division that rounds down to the nearest whole number, even for negative numbers."
+    },
+    {
+      "term": "None",
+      "meaning": "Python's single value meaning 'no value', replacing both null and undefined from JavaScript."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing true, false, or null in lowercase like JavaScript.",
+      "remedy": "Capitalize True, False, and None in Python."
+    },
+    {
+      "problem": "Assuming 10 / 2 returns an integer 5.",
+      "remedy": "Remember that / always returns a float (5.0); use // when you need a whole-number quotient."
+    },
+    {
+      "problem": "Forgetting to zero-pad minutes in clock strings like 2:05.",
+      "remedy": "Use :02d inside an f-string (f\"{hours}:{mins:02d}\") to pad single digits with a leading zero."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "NameError: name 'true' is not defined.",
+      "check": "Check the capitalization of boolean values and None.",
+      "recovery": "Change true to True, false to False, and null to None."
+    },
+    {
+      "symptom": "Your clock string returns '2:5' instead of '2:05'.",
+      "check": "Inspect the format specifier after the minutes expression in your f-string.",
+      "recovery": "Add :02d so Python pads numbers below 10 to two digits."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Informal Introduction (Numbers)",
+      "url": "https://docs.python.org/3/tutorial/introduction.html"
+    },
+    {
+      "title": "Python Built-in Types",
+      "url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 2 Python challenges",
+      "checklist": [
+        "Review how /, //, %, and ** work in Python.",
+        "Pass minutes_to_clock(m) using //, %, and :02d.",
+        "Pass avg_viewers(total, streams) using / and round().",
+        "Pass bits_to_dollars(bits) to convert bits into dollars."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-03"
+}

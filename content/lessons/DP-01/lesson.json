@@ -1,0 +1,99 @@
+{
+  "id": "DP-01",
+  "course_id": "DP",
+  "title": "Pick and validate a $5 to $25 digital product idea",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "A plain text editor or spreadsheet app (free)",
+    "Your existing creator tools (such as OBS Studio, DaVinci Resolve, Notion, or Canva)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Validating a small digital product idea costs $0."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Identify reusable creator assets you already build in your normal workflow.",
+    "Mine real audience questions to pick a product that solves one concrete problem.",
+    "Test demand with a free or low-friction sample before building a full paid pack.",
+    "Place your idea on a clear starter price ladder from $0 to $25 and beyond."
+  ],
+  "glossary": [
+    {
+      "term": "Marginal reproduction cost",
+      "meaning": "The cost to make one extra copy of a product. For digital files, it is $0."
+    },
+    {
+      "term": "Lead magnet",
+      "meaning": "A free, useful download that gives a fast win and invites people to join your email list."
+    },
+    {
+      "term": "Tripwire or micro-product",
+      "meaning": "A small, focused paid product (often $5 to $19) that solves one specific problem."
+    },
+    {
+      "term": "Validation",
+      "meaning": "Checking that real people want a product before you spend weeks building it."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Building a huge mega-course before checking if anyone wants the topic.",
+      "remedy": "Start with a small $5 to $25 asset that solves one clear problem and test a free sample first."
+    },
+    {
+      "problem": "Guessing what buyers want instead of reading your own comments and chat.",
+      "remedy": "Collect repeated questions from comments, DMs, and chat logs before you pick an idea."
+    },
+    {
+      "problem": "Writing a vague product scope like 'Everything you need to stream.'",
+      "remedy": "Write one specific outcome with a clear time or format, such as a 1080p stream layout setup."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You have no repeated audience questions yet because your channel is brand new.",
+      "check": "Look at the problems you had to solve for yourself in the last 30 days.",
+      "recovery": "Turn one checklist, preset, or template you built for yourself into a free test download and watch which topic gets downloads or replies."
+    },
+    {
+      "symptom": "Your free test sample gets views but almost no downloads.",
+      "check": "Read your title and description to see if the outcome is vague or too broad.",
+      "recovery": "Narrow the promise to one fast, concrete result and test again before building a paid version."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Payhip Pricing (Official)",
+      "url": "https://payhip.com/pricing"
+    },
+    {
+      "title": "Ko-fi Help Center (Official)",
+      "url": "https://help.ko-fi.com/"
+    },
+    {
+      "title": "Gumroad Pricing (Official)",
+      "url": "https://gumroad.com/pricing"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on documented creator digital product validation practices as of December 2026. Demand and sales results vary by audience size and topic, and were not tested on a live storefront.",
+  "tasks": [
+    {
+      "id": "validate-idea",
+      "title": "Pick and validate one $5 to $25 product idea",
+      "checklist": [
+        "Listed at least 5 repeated questions from comments, chat, DMs, or your own workflow",
+        "Picked one reusable asset format (overlay, LUT, template, PDF guide, or checklist)",
+        "Wrote a one-sentence concrete outcome for the product",
+        "Planned a small free sample or mini-pack to test demand first",
+        "Placed the free sample and paid product on the starter price ladder"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "DP-02"
+}

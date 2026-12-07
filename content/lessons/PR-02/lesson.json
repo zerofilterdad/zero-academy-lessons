@@ -1,0 +1,113 @@
+{
+  "id": "PR-02",
+  "course_id": "PR",
+  "title": "Use batching to stop losing hours to task switching",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer, phone, or paper planner",
+  "software": [
+    "Any free calendar app or weekly planner",
+    "Optional: OBS Studio or a free video editor for recording and editing blocks"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Batching is a scheduling habit and needs no paid software."
+  },
+  "prerequisites": [
+    "PR-01"
+  ],
+  "objectives": [
+    "Explain task-switching costs, attention residue, and interruption recovery using peer-reviewed research.",
+    "Spot why trying to script, record, edit, and publish every day drains solo creators.",
+    "Choose either a Theme-Day Cycle or a Stream-to-Shorts Cycle for your week.",
+    "Use wrapper batching when you cover timely news or live events."
+  ],
+  "glossary": [
+    {
+      "term": "Switching cost",
+      "meaning": "The time and mental energy lost every time your brain changes from one task to another."
+    },
+    {
+      "term": "Attention residue",
+      "meaning": "Mental focus that stays stuck on an unfinished previous task after you switch to a new one."
+    },
+    {
+      "term": "Batching",
+      "meaning": "Grouping similar tasks into one focused session so you stay in the same mental mode and setup."
+    },
+    {
+      "term": "Wrapper batching",
+      "meaning": "Preparing reusable intros, templates, and audio presets ahead of time when the main topic must be timely."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Scripting, lighting, filming, editing, and designing thumbnails every single day.",
+      "remedy": "Group like tasks into theme blocks so you only set up your gear and switch mental modes once."
+    },
+    {
+      "problem": "Keeping chat apps, email, or phone notifications on during an edit session.",
+      "remedy": "Mute notifications during batch blocks so you do not lose 20 or more minutes recovering focus."
+    },
+    {
+      "problem": "Trying to batch breaking news weeks in advance.",
+      "remedy": "Batch the reusable wrapper (templates, presets, graphics) and record only the timely segment fresh."
+    },
+    {
+      "problem": "Overloading one batch session until you feel exhausted.",
+      "remedy": "Cap each batch block at 1 to 3 hours and stop cleanly when the block ends."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your batch recording session feels stiff or low-energy by video three.",
+      "check": "Check how many videos you tried to record in one sitting without a break.",
+      "recovery": "Limit recording batches to one long-form video or three to four short clips, with a five-minute stretch break between takes."
+    },
+    {
+      "symptom": "You keep jumping between editing and checking comments.",
+      "check": "Check whether your browser or phone is open to Studio or social feeds while you edit.",
+      "recovery": "Close Studio tabs and move comment replies into a dedicated 20-minute packaging block at the end of the week."
+    }
+  ],
+  "refs": [
+    {
+      "title": "American Psychological Association: Multitasking and Switching Costs",
+      "url": "https://www.apa.org/research/action/multitask"
+    },
+    {
+      "title": "Sophie Leroy (2009): Attention Residue When Switching Between Work Tasks",
+      "url": "https://www.sciencedirect.com/science/article/pii/S07495978(09)00039-9"
+    },
+    {
+      "title": "Mark, Gudith, and Klocke (2008): The Cost of Interrupted Work (ACM DOI)",
+      "url": "https://doi.org/10.1145/1357054.1357072"
+    },
+    {
+      "title": "Mark, Gudith, and Klocke (2008): CHI Paper PDF (UC Irvine)",
+      "url": "https://www.ics.uci.edu/~gmark/chi08-mark.pdf"
+    },
+    {
+      "title": "YouTube Help: Tips for Dealing with Creator Burnout",
+      "url": "https://support.google.com/youtube/answer/12835948"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Built from peer-reviewed cognitive psychology studies (Rubinstein et al., Leroy, Mark et al.) and official YouTube Help guidance. Weekly batching templates are practical workflow habits you can adapt to your channel format.",
+  "tasks": [
+    {
+      "id": "batch-cycle",
+      "title": "Design and test one weekly batching cycle",
+      "checklist": [
+        "Picked either the Theme-Day Cycle or the Stream-to-Shorts Cycle",
+        "Grouped similar tasks into dedicated blocks on my calendar",
+        "Muted phone and desktop notifications for one full batch block",
+        "Completed at least one batched session (outlines, clips, or thumbnails) without switching task types",
+        "Noted one wrapper item I can reuse for timely topics"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PR-03"
+}

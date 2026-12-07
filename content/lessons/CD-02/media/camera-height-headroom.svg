@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Camera Height and Headroom: Avoid vs Aim For</text>
+
+  <!-- Left panel: Avoid -->
+  <rect x="35" y="72" width="350" height="345" rx="12" fill="#182538" stroke="#ff8a8a" stroke-width="2.5"/>
+  <text x="210" y="106" fill="#ff8a8a" font-size="20" font-weight="700" text-anchor="middle">Avoid: Low Angle &amp; Sunk Frame</text>
+
+  <!-- Bad frame preview -->
+  <rect x="65" y="124" width="290" height="164" rx="6" fill="#111b29" stroke="#ff8a8a" stroke-width="1.5"/>
+  <!-- Ceiling line -->
+  <line x1="65" y1="158" x2="355" y2="158" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="210" y="148" fill="#a5b5ca" font-size="16" text-anchor="middle">Wasted ceiling space</text>
+  <!-- Head too low -->
+  <ellipse cx="210" cy="252" rx="34" ry="40" fill="#2a425e"/>
+  <circle cx="198" cy="246" r="3.5" fill="#edf3fc"/>
+  <circle cx="222" cy="246" r="3.5" fill="#edf3fc"/>
+
+  <text x="58" y="320" fill="#edf3fc" font-size="16">- Laptop flat on desk points upward</text>
+  <text x="58" y="346" fill="#edf3fc" font-size="16">- Huge empty gap above your head</text>
+  <text x="58" y="372" fill="#edf3fc" font-size="16">- Chair pressed flat against wall</text>
+
+  <!-- Right panel: Aim For -->
+  <rect x="415" y="72" width="350" height="345" rx="12" fill="#182538" stroke="#8bdfbd" stroke-width="2.5"/>
+  <text x="590" y="106" fill="#8bdfbd" font-size="20" font-weight="700" text-anchor="middle">Aim For: Eye Level &amp; Balanced</text>
+
+  <!-- Good frame preview -->
+  <rect x="445" y="124" width="290" height="164" rx="6" fill="#111b29" stroke="#8bdfbd" stroke-width="1.5"/>
+  <!-- Upper third line y = 124 + 55 = 179 -->
+  <line x1="445" y1="179" x2="735" y2="179" stroke="#8bdfbd" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Good subject -->
+  <path d="M 520 288 C 525 245, 550 232, 590 232 C 630 232, 655 245, 660 288 Z" fill="#233750"/>
+  <ellipse cx="590" cy="186" rx="34" ry="42" fill="#2a425e" stroke="#70e6ff" stroke-width="1.5"/>
+  <circle cx="578" cy="179" r="3.5" fill="#edf3fc"/>
+  <circle cx="602" cy="179" r="3.5" fill="#edf3fc"/>
+
+  <text x="438" y="320" fill="#edf3fc" font-size="16">- Lens raised to eye height</text>
+  <text x="438" y="346" fill="#edf3fc" font-size="16">- Eyes near upper third line</text>
+  <text x="438" y="372" fill="#edf3fc" font-size="16">- Small headroom &amp; space behind</text>
+</svg>

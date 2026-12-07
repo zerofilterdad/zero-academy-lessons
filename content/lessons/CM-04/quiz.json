@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CM-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What two things should every clear community rule include?",
+      "options": [
+        "A joke and an emoji",
+        "The specific behavior and its consequence",
+        "A link to Server Boosts and a timeout command",
+        "Only the phrase Be nice"
+      ],
+      "correct_index": 1,
+      "explanation": "Naming both the specific behavior and the consequence removes guesswork for members and moderators."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Many Twitch streamers follow an informal three-strike norm: warning, then ____, then ban.",
+      "answers": [
+        "timeout",
+        "time out"
+      ],
+      "explanation": "Twitch notes the informal three-strike progression: warning, then timeout, then ban."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "If a moderator bans someone you think was innocent, what should you do first?",
+      "options": [
+        "Call the mod out in public chat",
+        "Remove all moderators from the server",
+        "Discuss it privately in #mod-chat, unban if agreed, and update your escalation guide",
+        "Turn off AutoMod permanently"
+      ],
+      "correct_index": 2,
+      "explanation": "Handling disagreements privately in #mod-chat keeps the team united and helps clarify the guide."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "When someone posts your possible personal info in Twitch chat, why does Twitch suggest adding decoy words alongside private blocked terms?",
+      "options": [
+        "So blocking a rare personal word alone does not confirm that it is really yours",
+        "Because Twitch requires at least 500 blocked words",
+        "To disable Shield Mode automatically",
+        "To turn on Emote-only mode"
+      ],
+      "correct_index": 0,
+      "explanation": "Blocking only a rare personal term like your street name can confirm it is yours, so Twitch suggests adding false-positive terms alongside it."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which Discord permissions are best for a brand-new trial moderator?",
+      "options": [
+        "Administrator and Manage Webhooks",
+        "Manage Server and Ban Members",
+        "Only View Channel",
+        "Time Out Members and Manage Messages"
+      ],
+      "correct_index": 3,
+      "explanation": "Starting trial mods with Time Out Members and Manage Messages follows least privilege while letting them handle everyday issues."
+    }
+  ]
+}

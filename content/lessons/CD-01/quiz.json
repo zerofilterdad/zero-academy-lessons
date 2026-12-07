@@ -1,0 +1,68 @@
+{
+  "lesson_id": "CD-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the minimum Android version needed to use an Android phone as a webcam with Windows 11 Phone Link?",
+      "options": [
+        "Android 8",
+        "Android 9",
+        "Android 10",
+        "Android 13"
+      ],
+      "correct_index": 2,
+      "explanation": "Microsoft Support lists Android 10 or later and Link to Windows version 1.24022.0 or later as the requirements."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the oldest iPhone model supported for Mac Continuity Camera?",
+      "options": [
+        "iPhone XR",
+        "iPhone 8",
+        "iPhone 12",
+        "iPhone 14"
+      ],
+      "correct_index": 0,
+      "explanation": "Apple Support lists iPhone XR or newer on iOS 16 or later with a Mac on macOS Ventura 13 or later."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Under US 60 Hz mains power, set your shutter speed to ____ at 30 or 60 fps to avoid visible light flicker.",
+      "answers": [
+        "1/60",
+        "1/60s",
+        "1/60 sec"
+      ],
+      "explanation": "A 1/60 shutter speed matches 60 Hz mains power (120 light pulses per second) and avoids flicker."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you lock white balance and exposure before recording?",
+      "options": [
+        "It increases your camera resolution to 4K",
+        "It turns on Center Stage automatically",
+        "It reduces your internet upload speed",
+        "It stops brightness and skin color from shifting when you move or your screen changes"
+      ],
+      "correct_index": 3,
+      "explanation": "Auto exposure and auto white balance constantly adjust when lighting or movement changes, causing distracting brightness pumping and color shifts."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In a 50 Hz power region such as Europe, which shutter speed matches 25 or 50 fps to prevent flicker?",
+      "options": [
+        "1/48",
+        "1/50",
+        "1/60",
+        "1/75"
+      ],
+      "correct_index": 1,
+      "explanation": "In 50 Hz regions, lights pulse 100 times per second, so 1/50 or 1/100 shutter speeds avoid flicker."
+    }
+  ]
+}

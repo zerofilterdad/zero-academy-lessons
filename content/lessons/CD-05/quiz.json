@@ -1,0 +1,68 @@
+{
+  "lesson_id": "CD-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, what is YouTube's official maximum file size for a video thumbnail?",
+      "options": [
+        "2 MB",
+        "10 MB",
+        "50 MB",
+        "100 MB"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube Help lists up to 50 MB for video thumbnails (JPG or PNG) on desktop and mobile; the old 2 MB limit in third-party blogs is out of date."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What minimum contrast ratio between text and background is recommended so thumbnail words stay readable?",
+      "options": [
+        "4.5:1",
+        "1.5:1",
+        "2:1",
+        "10:1 only"
+      ],
+      "correct_index": 0,
+      "explanation": "Aiming for at least 4.5:1 contrast keeps text readable even when shrunk to a small phone screen."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Most Google Fonts are released under the SIL ____ Font License, allowing free commercial design use.",
+      "answers": [
+        "Open",
+        "Open Font License",
+        "OFL"
+      ],
+      "explanation": "The SIL Open Font License (OFL) lets you use Google Fonts in commercial designs without extra permission."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you avoid thin or script fonts on video thumbnails?",
+      "options": [
+        "YouTube rejects thumbnails that use script fonts",
+        "They increase the PNG file size past 50 MB",
+        "They cannot be used in Canva or GIMP",
+        "Their thin strokes become unreadable when shrunk to phone size"
+      ],
+      "correct_index": 3,
+      "explanation": "Heavy, blocky fonts remain legible on small phone feeds, while thin and script fonts disappear."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the purpose of the squint test when designing a thumbnail?",
+      "options": [
+        "To measure exact pixel width in GIMP",
+        "To check whether the main subject and bold words still stand out clearly at a glance",
+        "To verify that your YouTube account is verified",
+        "To test whether your webcam white balance is locked"
+      ],
+      "correct_index": 1,
+      "explanation": "Squinting at a small preview reveals immediately whether your hierarchy and contrast hold up on a busy feed."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Fan-Funding Fee Comparison ($200 Gross)</text>
+  <text x="400" y="68" text-anchor="middle" fill="#a5b5ca" font-size="16">40 supporters x $5/month (as of Dec 2026, before payment processing fees)</text>
+
+  <!-- Row 1: Ko-fi Donations -->
+  <text x="40" y="128" fill="#edf3fc" font-size="17" font-weight="600">Ko-fi one-time donations (0% fee)</text>
+  <rect x="40" y="140" width="600" height="42" rx="6" fill="#8bdfbd"/>
+  <text x="655" y="167" fill="#8bdfbd" font-size="18" font-weight="700">$200 kept</text>
+  <text x="340" y="167" text-anchor="middle" fill="#101925" font-size="16" font-weight="700">$0 platform fee</text>
+
+  <!-- Row 2: Ko-fi Memberships -->
+  <text x="40" y="222" fill="#edf3fc" font-size="17" font-weight="600">Ko-fi memberships (5% fee)</text>
+  <rect x="40" y="234" width="570" height="42" rx="6" fill="#39baff"/>
+  <rect x="610" y="234" width="30" height="42" rx="4" fill="#ff8a8a"/>
+  <text x="655" y="261" fill="#39baff" font-size="18" font-weight="700">$190 kept</text>
+  <text x="325" y="261" text-anchor="middle" fill="#101925" font-size="16" font-weight="700">$190 creator share ($10 fee)</text>
+
+  <!-- Row 3: Patreon -->
+  <text x="40" y="316" fill="#edf3fc" font-size="17" font-weight="600">Patreon new page after Aug 4, 2025 (10% fee)</text>
+  <rect x="40" y="328" width="540" height="42" rx="6" fill="#e6c78a"/>
+  <rect x="580" y="328" width="60" height="42" rx="4" fill="#ff8a8a"/>
+  <text x="655" y="355" fill="#e6c78a" font-size="18" font-weight="700">$180 kept</text>
+  <text x="310" y="355" text-anchor="middle" fill="#101925" font-size="16" font-weight="700">$180 creator share ($20 fee)</text>
+
+  <!-- Legend / Note -->
+  <rect x="40" y="395" width="16" height="16" rx="3" fill="#ff8a8a"/>
+  <text x="64" y="409" fill="#a5b5ca" font-size="16">Platform fee cut. Payment processor fees (PayPal/Stripe) still apply on top.</text>
+</svg>

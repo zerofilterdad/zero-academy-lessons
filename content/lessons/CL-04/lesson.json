@@ -1,0 +1,110 @@
+{
+  "id": "CL-04",
+  "course_id": "CL",
+  "title": "Make your own LUT and load it everywhere",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Zero Academy LUT Lab (built in)",
+    "OBS Studio (free)",
+    "DaVinci Resolve (free) or CapCut Desktop (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Exporting and loading .cube LUTs works in the built-in LUT Lab, OBS Studio, DaVinci Resolve free, and CapCut Desktop."
+  },
+  "prerequisites": [
+    "CL-03"
+  ],
+  "objectives": [
+    "Build a custom look in the LUT Lab and export a 33-point .cube file.",
+    "Generate and install a .cube LUT in DaVinci Resolve (free).",
+    "Load a .cube LUT in CapCut Desktop, Premiere Pro, and the OBS Studio Apply LUT filter.",
+    "Test a LUT safely with an identity check and blend amount before going live."
+  ],
+  "glossary": [
+    {
+      "term": "Adjustment layer",
+      "meaning": "An empty timeline layer that applies a LUT or color grade to every clip underneath it."
+    },
+    {
+      "term": "Input LUT",
+      "meaning": "A technical LUT placed first (such as Premiere Basic Correction) to convert camera log footage."
+    },
+    {
+      "term": "Creative Look",
+      "meaning": "A stylistic LUT applied after correction (such as Premiere Lumetri Creative > Look)."
+    },
+    {
+      "term": "Apply LUT filter",
+      "meaning": "OBS Studio's built-in Effect Filter that loads a .cube or .png LUT onto a video source."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Trying to import custom .cube files in CapCut Online (web).",
+      "remedy": "Use CapCut Desktop for custom LUTs; CapCut Online cannot import them."
+    },
+    {
+      "problem": "Loading a creative look in Premiere's Basic Correction Input LUT slot.",
+      "remedy": "Put creative .cube files in Lumetri Color > Creative > Look, and reserve Input LUT for technical log conversion."
+    },
+    {
+      "problem": "Leaving OBS Apply LUT Amount at 1.0 when the look is too strong.",
+      "remedy": "Lower Amount (for example to 0.5 or 0.6) so your camera stays natural on stream."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Premiere Pro's Browse button reloads the previous LUT instead of opening the file picker.",
+      "check": "Check whether Auto-Refresh Input LUT/Look is enabled in the Lumetri panel menu (a known 2025 issue reported by users).",
+      "recovery": "Untick Auto-Refresh Input LUT/Look in the Lumetri panel menu, or browse for the .cube file from Effect Controls instead."
+    },
+    {
+      "symptom": "A LUT exported from DaVinci Resolve appears to do nothing in OBS Studio.",
+      "check": "Verify the OBS Apply LUT Amount is above 0.0 and test with a fresh .cube exported from the Zero Academy LUT Lab.",
+      "recovery": "Some users have reported unresolved incompatibilities with certain Resolve-made LUTs in OBS; test on a local preview first or export from the LUT Lab."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Knowledge Base: Apply LUT Filter",
+      "url": "https://obsproject.com/kb/apply-lut-filter"
+    },
+    {
+      "title": "MakeUseOf: Import and Export LUTs in DaVinci Resolve",
+      "url": "https://www.makeuseof.com/how-to-import-export-lut-davinci-resolve/"
+    },
+    {
+      "title": "CapCut: LUTs for Color Grading",
+      "url": "https://www.capcut.com/resource/luts-for-color-grading"
+    },
+    {
+      "title": "Adobe HelpX: Looks and LUTs in Premiere Pro",
+      "url": "https://helpx.adobe.com/premiere-pro/using/looks-and-luts.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Menu paths for Resolve export/install, CapCut Desktop, Premiere Pro, and OBS Apply LUT settings are verified from official and technical docs. Exact Resolve refresh/node menu labels and OBS right-click paths vary by version and were not tested hands-on.",
+  "tasks": [
+    {
+      "id": "export-and-load-obs",
+      "title": "Export a .cube LUT and load it in OBS Studio",
+      "checklist": [
+        "Export an identity (Neutral) .cube from the LUT Lab and confirm it leaves the image unchanged",
+        "Build a subtle look in the LUT Lab and export a 33-point .cube file",
+        "Open OBS Studio and add the Apply LUT Effect Filter to your camera source",
+        "Set Path to your exported .cube file and dial Amount to 0.6",
+        "Toggle the filter eye icon off and on to verify skin tones stay natural and nothing clips"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CL-05",
+  "lab": {
+    "type": "lut",
+    "intro": "Build a subtle camera look, export a 33-point .cube file, and load it into OBS Studio at Amount 0.6."
+  }
+}

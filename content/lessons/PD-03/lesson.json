@@ -1,0 +1,109 @@
+{
+  "id": "PD-03",
+  "course_id": "PD",
+  "title": "Turn one recorded episode into a podcast, YouTube video, and Shorts",
+  "difficulty": "Intermediate",
+  "minutes": 40,
+  "device": "Windows computer",
+  "software": [
+    "DaVinci Resolve Free ($0)",
+    "OBS Studio (free, for remuxing MKV if needed)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. DaVinci Resolve Free exports up to 4K UHD with Multicam, 9:16 timelines, and Fairlight LUFS normalization at $0."
+  },
+  "prerequisites": [
+    "PD-02"
+  ],
+  "objectives": [
+    "Sync multi-track OBS video and local double-ender WAV files in DaVinci Resolve Free.",
+    "Edit a 45-minute episode using Multicam switching and Timeline Markers without relying on paid Studio features.",
+    "Normalize podcast audio in Fairlight to -15 to -16 LUFS with a -1.0 dBTP true peak ceiling.",
+    "Export three assets from one recording: a 16:9 full video, an audio podcast master, and 3 to 5 vertical 9:16 Shorts."
+  ],
+  "glossary": [
+    {
+      "term": "Multicam Clip",
+      "meaning": "A synced group of camera angles in DaVinci Resolve that lets you switch views while watching the episode play."
+    },
+    {
+      "term": "Fairlight",
+      "meaning": "The built-in audio mixing workspace inside DaVinci Resolve."
+    },
+    {
+      "term": "LUFS",
+      "meaning": "Loudness Units Full Scale, a measure of perceived average loudness used by YouTube, Spotify, and Apple Podcasts."
+    },
+    {
+      "term": "dBTP",
+      "meaning": "Decibels True Peak, the maximum peak ceiling used to prevent digital distortion after compression."
+    },
+    {
+      "term": "High-Pass Filter",
+      "meaning": "An audio filter that removes low-frequency rumble (such as below 80 Hz) without changing speech clarity."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Clicking DaVinci Resolve Studio-only buttons like AI Voice Isolation or AI Smart Reframe",
+      "remedy": "Use free-tier tools instead: clean recording plus Fairlight Gate and EQ for audio, and manual X/Y Position keyframes or a 2-up vertical stack for Shorts."
+    },
+    {
+      "problem": "Exporting Shorts without changing timeline settings from 16:9",
+      "remedy": "Create a new timeline, uncheck Use Project Settings, and set custom resolution to 1080 x 1920 (9:16)."
+    },
+    {
+      "problem": "Leaving the backup WebRTC audio track unmuted after syncing a local double-ender WAV",
+      "remedy": "Mute or disable the WebRTC audio track as soon as the 48 kHz local WAV is aligned so voices do not double up."
+    },
+    {
+      "problem": "Hunting for Shorts clips only after the whole edit is finished",
+      "remedy": "Drop Timeline Markers with the M key on strong 30 to 60 second moments during your main content cut."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "DaVinci Resolve asks you to upgrade to Studio when you click an effect",
+      "check": "Check whether you clicked a Studio-only AI feature such as AI Voice Isolation or AI Smart Reframe.",
+      "recovery": "Remove the Studio effect and use Fairlight Gate/EQ or manual Transform Position/Zoom controls included in DaVinci Resolve Free."
+    },
+    {
+      "symptom": "Playback stutters when editing 10-bit camera footage in DaVinci Resolve Free",
+      "check": "Check if your camera recorded 10-bit video, which has limited hardware decode in the free edition depending on OS.",
+      "recovery": "Generate Proxy Media in DaVinci Resolve or record 8-bit H.264 in OBS Studio."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Studio Multi-Track Audio Recording Guide",
+      "url": "https://obsproject.com/kb/multiple-audio-track-recording-guide"
+    },
+    {
+      "title": "Spotify for Creators: Video Podcast Specifications",
+      "url": "https://support.spotify.com/us/creators/article/video-specs"
+    },
+    {
+      "title": "Apple Podcasts: Audio Requirements",
+      "url": "https://podcasters.apple.com/support/audio-requirements"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on DaVinci Resolve Free capabilities and official OBS, Spotify, and Apple Podcasts audio/video specs as of December 2026. Feature splits between Resolve Free and Studio can change on major releases.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Export all three assets from a short test interview",
+      "checklist": [
+        "Synced two audio/video tracks using the clap spike or Auto Align Clips > Based on Waveform",
+        "Applied a High-Pass Filter (~80 Hz) and normalized loudness to -15 to -16 LUFS at -1.0 dBTP in Fairlight",
+        "Exported a 16:9 H.264 MP4 video master with 48 kHz stereo AAC audio (192 to 320 kbps)",
+        "Exported an audio-only podcast file (MP3 128 to 192 kbps stereo or AAC/M4A)",
+        "Created a custom 1080 x 1920 (9:16) timeline and exported one 30 to 60 second vertical clip"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PD-04"
+}

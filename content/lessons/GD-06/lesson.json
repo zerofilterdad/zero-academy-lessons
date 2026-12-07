@@ -1,0 +1,104 @@
+{
+  "id": "GD-06",
+  "course_id": "GD",
+  "title": "Make a one-page brand style guide",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Figma Starter (Free), Inkscape, or Canva Free"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Build and export your one-page reference sheet as a PDF or PNG at $0."
+  },
+  "prerequisites": [
+    "GD-05"
+  ],
+  "objectives": [
+    "Organize logo lockups, color variants, clear space rules, and logo don'ts onto one reference page.",
+    "Document your five-color palette with HEX codes, 60-30-10 ratios, and WCAG-verified text pairs.",
+    "Record your two-font typography rules, weights, line heights, and visual type specimen.",
+    "Set repeatable visual rules for YouTube thumbnails, channel banners, overlays, and products."
+  ],
+  "glossary": [
+    {
+      "term": "Brand style guide",
+      "meaning": "A single reference sheet that locks in your logo, colors, fonts, and layout rules so every graphic matches."
+    },
+    {
+      "term": "Logo lockup",
+      "meaning": "An approved arrangement of your logo icon and brand name, such as a horizontal lockup or square avatar mark."
+    },
+    {
+      "term": "Clear space",
+      "meaning": "The minimum empty buffer required around all four sides of a logo so nearby text or edges do not crowd it."
+    },
+    {
+      "term": "Type specimen",
+      "meaning": "A small side-by-side preview showing your exact H1, H2, body text, and caption styles."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Trying to write a 60-page corporate brand book instead of shipping a usable sheet.",
+      "remedy": "Keep everything on one clean page exported as a pinned PDF or PNG so you actually open it before every upload."
+    },
+    {
+      "problem": "Saving only one full horizontal logo with no 1:1 square avatar version.",
+      "remedy": "Include a square icon mark that stays recognizable inside tiny circular profile pictures on YouTube, Twitch, X, and Discord."
+    },
+    {
+      "problem": "Placing key thumbnail text in the bottom-right corner.",
+      "remedy": "Keep the bottom-right corner of 1280x720 thumbnails clear because YouTube places its video timestamp there."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your channel banner looks cut off on phones even though it looked fine on desktop.",
+      "check": "Inspect where your logo, tagline, and schedule sit relative to the center safe zone.",
+      "recovery": "Move key banner text and logos into the center mobile/desktop safe zone so outer edges can crop cleanly on phones and TVs."
+    },
+    {
+      "symptom": "An editor or collaborator keeps using slightly wrong shades of your brand colors.",
+      "check": "Check whether your style guide lists exact HEX codes and approved text/background contrast pairs.",
+      "recovery": "Add copyable HEX codes and explicit WCAG-passing pairs to your one-page PDF and share that single file."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Figma Pricing and Starter Plan",
+      "url": "https://www.figma.com/pricing/"
+    },
+    {
+      "title": "Inkscape Official Website",
+      "url": "https://inkscape.org/"
+    },
+    {
+      "title": "Google Fonts Catalog",
+      "url": "https://fonts.google.com/"
+    },
+    {
+      "title": "W3C WCAG 2.2: Understanding SC 1.4.3 Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Structured from industry brand-guide best practices combined with verified WCAG 2.2 contrast and Google Fonts references; individual editor export menus were not tested hands-on.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Export your one-page creator brand style guide",
+      "checklist": [
+        "Added primary logo lockup, 1:1 avatar icon, color/monochrome variants, clear space rule, and 3 don'ts",
+        "Listed all 5 brand HEX codes, 60-30-10 ratios, and WCAG-verified text/background pairs",
+        "Listed headline and body Google Fonts names, allowed weights, line heights, and a live type specimen",
+        "Documented corner radius, border style, and 1280x720 YouTube thumbnail / banner safe-zone rules",
+        "Exported the finished single-page guide as a pinned PDF or PNG"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

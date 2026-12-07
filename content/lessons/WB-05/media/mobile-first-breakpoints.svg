@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Mobile-first CSS progression from phone to desktop and DevTools shortcuts">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Mobile-First Responsive Progression</text>
+  <text x="400" y="62" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Start with clean phone styles, then layer min-width breakpoints</text>
+
+  <!-- Phone frame -->
+  <rect x="45" y="92" width="165" height="245" rx="14" fill="#18273a" stroke="#39baff" stroke-width="2"/>
+  <text x="127" y="122" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Base CSS</text>
+  <text x="127" y="144" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Phone (1 col)</text>
+  <rect x="65" y="160" width="125" height="36" rx="6" fill="#203852" stroke="#70e6ff" stroke-width="1.5"/>
+  <rect x="65" y="206" width="125" height="52" rx="6" fill="#203852" stroke="#70e6ff" stroke-width="1.5"/>
+  <rect x="65" y="268" width="125" height="52" rx="6" fill="#203852" stroke="#70e6ff" stroke-width="1.5"/>
+
+  <!-- Arrow 1 -->
+  <line x1="220" y1="215" x2="268" y2="215" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="274,215 262,208 262,222" fill="#e6c78a"/>
+
+  <!-- Tablet frame -->
+  <rect x="282" y="92" width="210" height="245" rx="14" fill="#18273a" stroke="#e6c78a" stroke-width="2"/>
+  <text x="387" y="122" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">@media (min-width: 48rem)</text>
+  <text x="387" y="144" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Tablet / Laptop (2 cols)</text>
+  <rect x="302" y="160" width="170" height="36" rx="6" fill="#243448" stroke="#e6c78a" stroke-width="1.5"/>
+  <rect x="302" y="206" width="102" height="114" rx="6" fill="#243448" stroke="#e6c78a" stroke-width="1.5"/>
+  <rect x="414" y="206" width="58" height="114" rx="6" fill="#243448" stroke="#e6c78a" stroke-width="1.5"/>
+
+  <!-- Arrow 2 -->
+  <line x1="502" y1="215" x2="548" y2="215" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="554,215 542,208 542,222" fill="#8bdfbd"/>
+
+  <!-- Desktop frame -->
+  <rect x="562" y="92" width="195" height="245" rx="14" fill="#18273a" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="659" y="122" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Wide Screen</text>
+  <text x="659" y="144" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Grid + max-width</text>
+  <rect x="580" y="160" width="159" height="34" rx="6" fill="#1b3a36" stroke="#8bdfbd" stroke-width="1.5"/>
+  <rect x="580" y="204" width="48" height="54" rx="6" fill="#1b3a36" stroke="#8bdfbd" stroke-width="1.5"/>
+  <rect x="635" y="204" width="48" height="54" rx="6" fill="#1b3a36" stroke="#8bdfbd" stroke-width="1.5"/>
+  <rect x="691" y="204" width="48" height="54" rx="6" fill="#1b3a36" stroke="#8bdfbd" stroke-width="1.5"/>
+  <rect x="580" y="268" width="159" height="52" rx="6" fill="#1b3a36" stroke="#8bdfbd" stroke-width="1.5"/>
+
+  <!-- DevTools footer -->
+  <rect x="45" y="356" width="712" height="66" rx="10" fill="#152233" stroke="#2c4159" stroke-width="1.5"/>
+  <text x="400" y="384" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Windows DevTools Shortcuts: F12 (Open)  |  Ctrl + Shift + M (Device Mode)</text>
+  <text x="400" y="408" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16" text-anchor="middle">Chrome &amp; Edge: Media queries &amp; contrast  |  Firefox: Grid &amp; Flexbox inspectors</text>
+</svg>

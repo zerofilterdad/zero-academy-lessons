@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="40" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Example Sustainable Weekly Plan</text>
+  <text x="400" y="66" fill="#a5b5ca" font-size="16" text-anchor="middle">Personal pace strategy, not an official algorithm requirement</text>
+
+  <!-- 7 Day Columns -->
+  <!-- Mon -->
+  <rect x="24" y="95" width="100" height="250" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="74" y="126" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">MON</text>
+  <rect x="34" y="148" width="80" height="72" rx="8" fill="#1e3550"/>
+  <text x="74" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Stream 1</text>
+  <text x="74" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">Mark clips</text>
+
+  <!-- Tue -->
+  <rect x="134" y="95" width="100" height="250" rx="10" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="184" y="126" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">TUE</text>
+  <rect x="144" y="148" width="80" height="72" rx="8" fill="#1e3550"/>
+  <text x="184" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Clip 1</text>
+  <text x="184" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">Short/Reel</text>
+
+  <!-- Wed -->
+  <rect x="244" y="95" width="100" height="250" rx="10" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="294" y="126" fill="#e6c78a" font-size="17" font-weight="700" text-anchor="middle">WED</text>
+  <rect x="254" y="148" width="80" height="72" rx="8" fill="#2c2a22"/>
+  <text x="294" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Text Post</text>
+  <text x="294" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">X + replies</text>
+
+  <!-- Thu -->
+  <rect x="354" y="95" width="100" height="250" rx="10" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="404" y="126" fill="#39baff" font-size="17" font-weight="700" text-anchor="middle">THU</text>
+  <rect x="364" y="148" width="80" height="72" rx="8" fill="#1e3550"/>
+  <text x="404" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Stream 2</text>
+  <text x="404" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">Mark clips</text>
+
+  <!-- Fri -->
+  <rect x="464" y="95" width="100" height="250" rx="10" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="514" y="126" fill="#70e6ff" font-size="17" font-weight="700" text-anchor="middle">FRI</text>
+  <rect x="474" y="148" width="80" height="72" rx="8" fill="#1e3550"/>
+  <text x="514" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Clip 2</text>
+  <text x="514" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">Short/Reel</text>
+
+  <!-- Sat -->
+  <rect x="574" y="95" width="100" height="250" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="624" y="126" fill="#8bdfbd" font-size="17" font-weight="700" text-anchor="middle">SAT</text>
+  <rect x="584" y="148" width="80" height="72" rx="8" fill="#1b3530"/>
+  <text x="624" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Clip 3</text>
+  <text x="624" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">+ Recap</text>
+
+  <!-- Sun -->
+  <rect x="684" y="95" width="92" height="250" rx="10" fill="#162334" stroke="#a5b5ca" stroke-width="2"/>
+  <text x="730" y="126" fill="#a5b5ca" font-size="17" font-weight="700" text-anchor="middle">SUN</text>
+  <rect x="692" y="148" width="76" height="72" rx="8" fill="#1e2938"/>
+  <text x="730" y="178" fill="#edf3fc" font-size="16" font-weight="600" text-anchor="middle">Rest</text>
+  <text x="730" y="202" fill="#a5b5ca" font-size="16" text-anchor="middle">Review</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="24" y="368" width="752" height="54" rx="10" fill="#162334" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="400" y="401" fill="#edf3fc" font-size="17" font-weight="600" text-anchor="middle">Total: 2 Streams + 3 Clean Clips + 1 Recap + 1 Rest Day</text>
+</svg>

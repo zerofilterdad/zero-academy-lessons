@@ -1,0 +1,113 @@
+{
+  "id": "CL-03",
+  "course_id": "CL",
+  "title": "Understand what a LUT is",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Zero Academy LUT Lab (built in)",
+    "Notepad or any plain text editor"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. You can inspect any .cube file in Notepad for free."
+  },
+  "prerequisites": [
+    "CL-02"
+  ],
+  "objectives": [
+    "Explain the difference between a 1D LUT and a 3D LUT.",
+    "Distinguish technical LUTs (log to Rec.709) from creative look LUTs.",
+    "Read the header and RGB data rows of a .cube text file.",
+    "Choose between 17-point, 33-point, and 65-point 3D LUT sizes."
+  ],
+  "glossary": [
+    {
+      "term": "LUT",
+      "meaning": "Lookup Table: a sampled math table that maps every input color to an output color."
+    },
+    {
+      "term": "1D LUT",
+      "meaning": "Three independent per-channel curves for Red, Green, and Blue; handles gamma, contrast, and tint."
+    },
+    {
+      "term": "3D LUT",
+      "meaning": "An N by N by N RGB grid that maps whole colors, enabling saturation, hue shifts, and split-toning."
+    },
+    {
+      "term": "Log footage",
+      "meaning": "Camera footage recorded with a flat profile on purpose to preserve extra highlight and shadow range."
+    },
+    {
+      "term": "Rec.709",
+      "meaning": "The standard color space used by most HD monitors, TVs, and web video players."
+    },
+    {
+      "term": "Identity LUT",
+      "meaning": "A LUT whose output equals its input, leaving the image completely unchanged."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Applying a log-to-Rec.709 technical LUT onto standard Rec.709 footage.",
+      "remedy": "Only use a technical log LUT on flat log camera files; use creative LUTs on Rec.709 footage."
+    },
+    {
+      "problem": "Saving a .cube file with Windows CRLF line endings.",
+      "remedy": "Use LF (0x0A) line endings only and include a trailing newline, as required by the Adobe Cube LUT Specification."
+    },
+    {
+      "problem": "Expecting a LUT to store masks, face tracking, or film grain.",
+      "remedy": "A LUT only maps color values; apply masks, tracking, and grain as separate effects."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "An editor rejects a custom .cube file or fails to load it.",
+      "check": "Open the .cube file in a plain text editor and check for CRLF line endings, lines over 250 bytes, or conflicting INPUT_RANGE / DOMAIN keywords.",
+      "recovery": "Save with LF line endings, keep every line under 250 bytes, and omit DOMAIN_MIN / DOMAIN_MAX for standard 0-to-1 LUTs."
+    },
+    {
+      "symptom": "Smooth gradients like skies show visible steps (banding) after applying a strong LUT.",
+      "check": "Check the LUT_3D_SIZE header line in the .cube file.",
+      "recovery": "Re-export the LUT at 33 points or 65 points instead of 17 points."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Adobe Cube LUT Specification 1.0 (mirror, CC BY-NC-SA 3.0)",
+      "url": "https://kono.phpage.fr/images/a/a1/Adobe-cube-lut-specification-1.0.pdf"
+    },
+    {
+      "title": "Tella: Export a .cube LUT from DaVinci Resolve (33 vs 65 points)",
+      "url": "https://www.tella.com/blog/export-cube-lut-from-davinci-resolve"
+    },
+    {
+      "title": "FFmpeg Trac #10431 (INPUT_RANGE vs DOMAIN_MIN/MAX)",
+      "url": "https://fftrac-bg.ffmpeg.org/ticket/10431"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "All .cube syntax rules, size limits, and ordering details are verified directly from the Adobe Cube LUT Specification 1.0 (Sept 2013, attributed to Adobe). The mirrored PDF URL was used because Adobe's original 2013 link is no longer live.",
+  "tasks": [
+    {
+      "id": "inspect-cube",
+      "title": "Export and read a real .cube file",
+      "checklist": [
+        "Export a .cube file from the LUT Lab below",
+        "Open the downloaded .cube file in Notepad or VS Code",
+        "Find the TITLE line and the LUT_3D_SIZE line in the header",
+        "Look at the first few RGB data rows and confirm the first column (Red) changes fastest",
+        "Check that the number of data rows equals N times N times N"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CL-04",
+  "lab": {
+    "type": "lut",
+    "intro": "Adjust the sliders, export a .cube file, and open it in a text editor to inspect its header and RGB rows."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "PR-04",
+  "course_id": "PR",
+  "title": "Beat shiny-object syndrome and perfectionism with WIP limits",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Any computer, phone, or sticky notes on a wall",
+  "software": [
+    "Any free board or notes app (Trello, Notion, plain text file, or paper sticky notes)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Paper sticky notes or a free text file works just as well as any app."
+  },
+  "prerequisites": [
+    "PR-03"
+  ],
+  "objectives": [
+    "Explain why starting more projects slows everything down using Little's Law.",
+    "Explain the difference between maximizing and satisficing from behavioral psychology.",
+    "Set up a 4-column creator board with a hard WIP limit of 1 to 2 active projects.",
+    "Use the 72-Hour Parking Lot and a 3-tier Shipping Standard to finish work without endless polishing."
+  ],
+  "glossary": [
+    {
+      "term": "WIP (Work-in-Progress) limit",
+      "meaning": "A strict cap on how many projects you allow to be active at the same time."
+    },
+    {
+      "term": "Little's Law",
+      "meaning": "A queuing formula (Cycle Time = WIP / Throughput) showing that adding active projects makes every project take longer."
+    },
+    {
+      "term": "Maximizer",
+      "meaning": "Someone who keeps searching and polishing for the absolute best outcome, often leading to regret and stalled work."
+    },
+    {
+      "term": "Satisficer",
+      "meaning": "Someone who sets clear good-enough criteria in advance and ships once a project meets them."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Keeping six half-edited videos and a channel rebrand open at the same time.",
+      "remedy": "Cap In Progress at 1 to 2 projects and archive or park the rest until one ships."
+    },
+    {
+      "problem": "Dropping your current edit to chase a brand-new tool or viral format.",
+      "remedy": "Write the new idea in your Idea Parking Lot with today's date and wait 72 hours."
+    },
+    {
+      "problem": "Spending five extra hours tweaking tiny animations nobody notices.",
+      "remedy": "Put a hard 45-minute timer on nice-to-have polish and export when the timer rings."
+    },
+    {
+      "problem": "Leaving dead projects sitting in In Progress out of guilt.",
+      "remedy": "Explicitly kill or archive stalled projects so they free up a WIP slot."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your In Progress column is stuck at 2 items for weeks and nothing ships.",
+      "check": "Check whether one of those two items is too big or no longer excites you.",
+      "recovery": "Archive the stalled item or split it into a smaller video, then drop your WIP limit to 1 until you ship."
+    },
+    {
+      "symptom": "You feel nervous right before clicking Publish and keep re-watching the export.",
+      "check": "Check your 3-tier Shipping Standard: does it pass all four non-negotiables?",
+      "recovery": "If audio, facts, hook, and safety checks pass, publish now and write down one small improvement for the next video."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Atlassian Agile Coach: Working with WIP Limits for Kanban",
+      "url": "https://www.atlassian.com/agile/kanban/wip-limits"
+    },
+    {
+      "title": "Schwartz et al. (2002): Maximizing Versus Satisficing (PubMed / APA JPSP)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12416921/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Built from Kanban WIP limit guidance (Atlassian Agile Coach, Little's Law) and peer-reviewed psychology research (Schwartz et al., 2002). The 4-column board, 72-Hour Parking Lot, and 3-tier Shipping Standard are practical creator workflow habits.",
+  "tasks": [
+    {
+      "id": "wip-board",
+      "title": "Set up a 4-column WIP board and shipping standard",
+      "checklist": [
+        "Created four columns: Idea Parking Lot, Up Next, In Progress, and Shipped",
+        "Moved all but 1 or 2 active projects out of In Progress",
+        "Explicitly archived or parked at least one stalled project",
+        "Wrote down my four Non-Negotiables for shipping a video",
+        "Set a hard time limit (such as 45 minutes) for nice-to-have polish on my next edit"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PR-05"
+}

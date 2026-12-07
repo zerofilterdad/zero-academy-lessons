@@ -1,0 +1,67 @@
+{
+  "lesson_id": "LV-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to Twitch Creator Camp's platform-reported numbers, what engagement lift do channels that run polls see when chat is visible?",
+      "options": [
+        "10% more viewers engaging",
+        "25% more viewers engaging",
+        "50% more viewers engaging",
+        "100% more viewers engaging"
+      ],
+      "correct_index": 0,
+      "explanation": "Twitch Creator Camp reports that channels running polls have 10% more viewers engaging when chat is visible."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What must be enabled on a Twitch channel before you can use Predictions?",
+      "options": [
+        "Sub-only chat",
+        "Channel Points",
+        "Hype Trains",
+        "A third-party bot"
+      ],
+      "correct_index": 1,
+      "explanation": "Twitch's Predictions terms require Channel Points to be enabled on your channel before using Predictions."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A YouTube Live poll supports between 2 and ____ options.",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "explanation": "YouTube Live polls allow 2 to 4 options and can only be created from YouTube on a computer."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What happens to unanswered questions when you end a YouTube Live Q&A session?",
+      "options": [
+        "They are saved in YouTube Analytics",
+        "They are posted automatically as video comments",
+        "They are emailed to your moderators",
+        "They are deleted"
+      ],
+      "correct_index": 3,
+      "explanation": "YouTube Help states that unanswered Q&A questions are deleted when the session ends, and Q&A details are not stored in YouTube Analytics."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "How are Channel Points paid out to winners of a Twitch Prediction?",
+      "options": [
+        "Everyone gets the same flat bonus",
+        "Only the first viewer to vote wins",
+        "Correct predictors split the point pool in proportion to their stake",
+        "Winners receive real-money payouts"
+      ],
+      "correct_index": 2,
+      "explanation": "Predictions use virtual Channel Points only, and correct predictors split the pool in proportion to how many points they staked."
+    }
+  ]
+}

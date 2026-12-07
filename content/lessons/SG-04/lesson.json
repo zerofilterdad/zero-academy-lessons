@@ -1,0 +1,99 @@
+{
+  "id": "SG-04",
+  "course_id": "SG",
+  "title": "Grow on Instagram",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Phone or Windows computer",
+  "software": [
+    "Instagram app (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Posting Reels, using Remix or Collabs, and checking Account Status cost $0."
+  },
+  "prerequisites": [
+    "SG-03"
+  ],
+  "objectives": [
+    "Explain what secondary coverage reports as Instagram's top ranking signals and avoid weight myths.",
+    "Apply Instagram's April 30, 2026 originality rules to Reels, photos, and carousels.",
+    "Use Account Status to check recommendation eligibility and recover over a rolling 30 days.",
+    "Share other creators' work safely with Collabs, Remix, and Stories."
+  ],
+  "glossary": [
+    {
+      "term": "Account Status",
+      "meaning": "The screen inside Instagram Settings that shows whether your account has recommendation or reach limits and lets you remove posts or appeal."
+    },
+    {
+      "term": "Material edit",
+      "meaning": "Meaningful changes to third-party content, such as context-giving text, graphics that add new information, or Remix commentary."
+    },
+    {
+      "term": "Sends per reach",
+      "meaning": "How often viewers share your post or Reel with someone else in Direct Messages compared with how many people saw it."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Assuming a credit caption like 'credit: @name' makes a repost original.",
+      "remedy": "Create your own posts or use Remix, Collabs, or Story shares with attribution."
+    },
+    {
+      "problem": "Adding a border, watermark, or subtitles to someone else's clip and posting it as your own.",
+      "remedy": "Add genuine new information, commentary, or original footage instead."
+    },
+    {
+      "problem": "Never checking Account Status when reach drops.",
+      "remedy": "Open Profile > Settings > Account Status to see if originality limits are active."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your followers still see your posts, but non-followers stopped discovering you.",
+      "check": "Open Profile > Settings > Account Status to check whether your account is marked non-recommendable.",
+      "recovery": "Remove flagged unoriginal posts or appeal if a post was wrongly flagged, then publish original photos, carousels, and Reels across the next rolling 30 days."
+    },
+    {
+      "symptom": "You want to react to a trending clip without losing recommendation eligibility.",
+      "check": "Check whether your edit adds new context or only puts your logo or subtitles over the clip.",
+      "recovery": "Use Instagram's built-in Remix or Collabs tool, or share the original post to your Story with attribution."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Instagram Creators: Rewarding original creators on Instagram (April 30, 2026)",
+      "url": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"
+    },
+    {
+      "title": "Instagram: Instagram Ranking Explained",
+      "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained"
+    },
+    {
+      "title": "Meta Transparency: Instagram Feed AI system",
+      "url": "https://transparency.meta.com/features/explaining-ranking/ig-feed"
+    },
+    {
+      "title": "Buffer: How the Instagram Algorithm Works (secondary coverage)",
+      "url": "https://buffer.com/resources//instagram-algorithms/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Originality rules and Account Status recovery come from Instagram's official April 30, 2026 blog post. Top ranking signals (watch time, likes, sends) come from secondary press coverage of Adam Mosseri's January 2025 remarks. Exact Reels length limits and Insights metric names were not verified hands-on.",
+  "tasks": [
+    {
+      "id": "ig-audit",
+      "title": "Audit your last 30 days of Instagram posts",
+      "checklist": [
+        "Opened Profile > Settings > Account Status and checked for reach limits",
+        "Marked every post from the last 30 days as O (original), R (remix with value), or U (unoriginal repost)",
+        "Calculated my percentage of O + R posts",
+        "Replaced my next 3 planned reposts with original posts, Remix, or Story shares"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SG-05"
+}

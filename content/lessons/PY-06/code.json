@@ -1,0 +1,115 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "count-emotes",
+      "title": "Count emotes",
+      "prompt": "Write `count_emotes(words)` that returns a dictionary mapping each word in `words` to how many times it appears. Return `{}` for an empty list.",
+      "starter": "def count_emotes(words):\n    pass\n",
+      "hint": "Start with counts = {}, then for w in words: counts[w] = counts.get(w, 0) + 1.",
+      "function": "count_emotes",
+      "tests": [
+        {
+          "args": [
+            [
+              "PogChamp",
+              "LUL",
+              "PogChamp"
+            ]
+          ],
+          "expect": {
+            "PogChamp": 2,
+            "LUL": 1
+          }
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": {}
+        },
+        {
+          "args": [
+            [
+              "GG",
+              "GG",
+              "GG"
+            ]
+          ],
+          "expect": {
+            "GG": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "top-chatter",
+      "title": "Top chatter",
+      "prompt": "Write `top_chatter(counts)` that takes a dictionary of `{name: message_count}` and returns the name with the highest count, or `None` if the dictionary is empty.",
+      "starter": "def top_chatter(counts):\n    pass\n",
+      "hint": "If not counts, return None. Otherwise loop over counts.items() or use max(counts, key=counts.get).",
+      "function": "top_chatter",
+      "tests": [
+        {
+          "args": [
+            {
+              "ava": 5,
+              "bo": 9,
+              "cy": 2
+            }
+          ],
+          "expect": "bo"
+        },
+        {
+          "args": [
+            {}
+          ],
+          "expect": null
+        },
+        {
+          "args": [
+            {
+              "pixel": 1
+            }
+          ],
+          "expect": "pixel"
+        }
+      ]
+    },
+    {
+      "id": "schedule-lookup",
+      "title": "Schedule lookup",
+      "prompt": "Write `schedule_lookup(schedule, day)` that returns the game scheduled for `day`, or `\"Off day\"` if `day` is not in `schedule`.",
+      "starter": "def schedule_lookup(schedule, day):\n    pass\n",
+      "hint": "return schedule.get(day, \"Off day\")",
+      "function": "schedule_lookup",
+      "tests": [
+        {
+          "args": [
+            {
+              "Mon": "Minecraft"
+            },
+            "Mon"
+          ],
+          "expect": "Minecraft"
+        },
+        {
+          "args": [
+            {
+              "Mon": "Minecraft"
+            },
+            "Tue"
+          ],
+          "expect": "Off day"
+        },
+        {
+          "args": [
+            {},
+            "Fri"
+          ],
+          "expect": "Off day"
+        }
+      ]
+    }
+  ]
+}

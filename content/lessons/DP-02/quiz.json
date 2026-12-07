@@ -1,0 +1,69 @@
+{
+  "lesson_id": "DP-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, what is Payhip's platform fee on its Free Forever plan (before Stripe or PayPal fees)?",
+      "options": [
+        "0%",
+        "2%",
+        "5%",
+        "10% + $0.50"
+      ],
+      "correct_index": 2,
+      "explanation": "Payhip's Free Forever plan charges a 5% platform fee per sale, plus Stripe or PayPal processing fees."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why might a new Ko-fi creator see a 5% platform fee on tips even on the Free plan?",
+      "options": [
+        "Ko-fi Contributor mode is enabled by default and must be turned off in Settings > Payment",
+        "Ko-fi charges 5% on all tips with no way to change it",
+        "Ko-fi requires Ko-fi Gold to receive any tips",
+        "Ko-fi is a full Merchant of Record"
+      ],
+      "correct_index": 0,
+      "explanation": "New Ko-fi accounts default to Contributor mode (5% fee on tips for extra perks). Turning it off in Settings > Payment restores 0% platform fees on tips."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which storefront acts as a full Merchant of Record worldwide (handling global sales tax, VAT, and GST) as of December 2026?",
+      "options": [
+        "Ko-fi",
+        "Gumroad",
+        "Stripe Standard",
+        "PayPal Guest Checkout"
+      ],
+      "correct_index": 1,
+      "explanation": "Effective January 1, 2025, Gumroad acts as a full Merchant of Record worldwide."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is Stripe's US standard online card processing fee as of December 2026?",
+      "options": [
+        "1.5% + $0.10",
+        "5% flat",
+        "3.49% + $0.49",
+        "2.9% + $0.30"
+      ],
+      "correct_index": 3,
+      "explanation": "Stripe's US standard online rate for domestic cards and wallets is 2.9% + $0.30 per successful transaction."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "At $12/month for Ko-fi Gold (0% fee) versus 5% on the free tier, the monthly break-even point in fee-bearing sales is $____.",
+      "answers": [
+        "240",
+        "$240",
+        "240/mo",
+        "240/month"
+      ],
+      "explanation": "5% of $240 is $12, so Ko-fi Gold breaks even at $240/month in fee-bearing sales."
+    }
+  ]
+}

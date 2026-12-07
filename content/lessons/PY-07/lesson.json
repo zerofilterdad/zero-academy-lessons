@@ -1,0 +1,91 @@
+{
+  "id": "PY-07",
+  "course_id": "PY",
+  "title": "Level 7: Functions, defaults, and keyword arguments",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-06"
+  ],
+  "objectives": [
+    "Define functions with default parameter values so optional arguments are not required.",
+    "Call functions using keyword arguments to make call sites clear and order-independent.",
+    "Return multiple values cleanly from a Python function using a tuple.",
+    "Avoid the mutable default argument trap when writing Python functions."
+  ],
+  "glossary": [
+    {
+      "term": "Default argument",
+      "meaning": "A fallback value written right in the def header, such as color=\"purple\", used when the caller omits that argument."
+    },
+    {
+      "term": "Keyword argument",
+      "meaning": "Passing an argument by parameter name when calling a function, like make_overlay(\"BRB\", color=\"red\")."
+    },
+    {
+      "term": "Tuple",
+      "meaning": "An ordered, immutable sequence written with parentheses or commas, often used to return multiple values at once."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Putting a required parameter after a default parameter in def.",
+      "remedy": "Always list required parameters first and parameters with default values after them."
+    },
+    {
+      "problem": "Using a mutable list [] or dict {} as a default parameter value.",
+      "remedy": "Use None as the default and create a new list inside the function if the parameter is None."
+    },
+    {
+      "problem": "Forgetting to round the average in stream_stats.",
+      "remedy": "Call round(sum(viewers) / len(viewers), 1) so the third tuple value is rounded to 1 decimal place."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "SyntaxError: parameter without a default follows parameter with a default.",
+      "check": "Look at the order of parameters in your def line.",
+      "recovery": "Move all required parameters to the left and all parameters with = defaults to the right."
+    },
+    {
+      "symptom": "TypeError: missing 1 required positional argument.",
+      "check": "Check whether your optional parameter actually has an = default value in the def header.",
+      "recovery": "Add the default value, for example def make_overlay(text, color=\"purple\"):."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Defining Functions (Default and Keyword Arguments)",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      "title": "Python Tutorial: Data Structures (Tuples and Sequences)",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete all three Level 7 Python challenges",
+      "checklist": [
+        "Review positional args, keyword args, and default values in the diagram.",
+        "Pass make_overlay(text, color=\"purple\") with a default argument.",
+        "Pass stream_stats(viewers) returning a 3-value tuple (min, max, avg).",
+        "Pass format_alert(user, amount=5, currency=\"USD\") with two defaults."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-08"
+}

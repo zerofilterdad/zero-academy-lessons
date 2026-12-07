@@ -1,0 +1,97 @@
+{
+  "id": "SG-02",
+  "course_id": "SG",
+  "title": "Grow on YouTube with long form and Shorts",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer or phone",
+  "software": [
+    "A web browser",
+    "YouTube Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. YouTube Studio and uploading long-form videos or Shorts cost $0."
+  },
+  "prerequisites": [
+    "SG-01"
+  ],
+  "objectives": [
+    "Explain the official signals YouTube uses to recommend videos.",
+    "Format Shorts correctly using YouTube's verified length and shape rules.",
+    "Track the two YouTube Partner Program paths as of December 2026.",
+    "Prepare for the February 1, 2027 terms update and check your Studio Earn screen."
+  ],
+  "glossary": [
+    {
+      "term": "YouTube Partner Program (YPP)",
+      "meaning": "YouTube's monetization program that lets eligible, reviewed channels earn from ads and fan funding."
+    },
+    {
+      "term": "Qualified watch hours",
+      "meaning": "Public long-form watch time from the last 12 months that counts toward YPP, excluding private, unlisted, deleted, ad-campaign, and Shorts Feed views."
+    },
+    {
+      "term": "Satisfaction survey",
+      "meaning": "A short prompt YouTube shows viewers asking whether they were glad they watched a video."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Counting on Shorts Feed watch time to reach 4,000 watch hours.",
+      "remedy": "Track long-form watch hours and Shorts views separately. Shorts Feed hours do not add to the 4,000-hour lane."
+    },
+    {
+      "problem": "Setting older public videos to private or unlisted.",
+      "remedy": "Leave public videos public if you want their watch hours to keep counting toward YPP."
+    },
+    {
+      "problem": "Going more than 6 months without posting anything.",
+      "remedy": "Upload a video or publish a Posts tab update before 6 months pass so you do not risk losing monetization."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your Shorts views are rising, but your 4,000 watch hours bar barely moves.",
+      "check": "Open YouTube Studio > Earn and compare both progress bars.",
+      "recovery": "Remember that Shorts Feed watch time does not count toward the 4,000-hour goal. Focus on long-form videos for the watch-hours path or aim for 10 million qualified Shorts views in 90 days."
+    },
+    {
+      "symptom": "Your YPP application was rejected.",
+      "check": "Read the rejection notice in YouTube Studio > Earn to see which policy your channel missed.",
+      "recovery": "If you believe it was a mistake, appeal within 21 days. Otherwise, fix the underlying channel issues before reapplying after 30 days (or 90 days after a repeat rejection)."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube: How YouTube Works - Recommendations",
+      "url": "https://www.youtube.com/howyoutubeworks/product-features/recommendations/"
+    },
+    {
+      "title": "YouTube Help: YouTube Partner Program overview and eligibility",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en"
+    },
+    {
+      "title": "YouTube Help: Understand three-minute YouTube Shorts",
+      "url": "https://support.google.com/youtube/answer/15424877?hl=en"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from official YouTube Help and How YouTube Works pages checked on 2026-12-06. Studio Analytics tab names and upload pixel specs were not verified hands-on and may change between updates.",
+  "tasks": [
+    {
+      "id": "yt-audit",
+      "title": "Check your YouTube Studio Earn progress and top video",
+      "checklist": [
+        "Opened YouTube Studio > Earn and turned on Get notified if eligible",
+        "Wrote down my current subscribers, watch hours, and Shorts views",
+        "Checked my last 5 videos in Analytics to find which held viewers longest",
+        "Wrote one sentence explaining why that video kept attention",
+        "Planned my next video around that lesson"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SG-03"
+}

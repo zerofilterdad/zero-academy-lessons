@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">The 5-Minute Guest Pre-Flight Tech Check</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Run these 5 checks in order before hitting record on every episode</text>
+
+  <!-- Connecting line -->
+  <line x1="90" y1="130" x2="710" y2="130" stroke="#39baff" stroke-width="3"/>
+
+  <!-- Step 1 -->
+  <circle cx="96" cy="130" r="22" fill="#172435" stroke="#39baff" stroke-width="3"/>
+  <text x="89" y="136" fill="#edf3fc" font-size="18" font-weight="700">1</text>
+  <rect x="30" y="170" width="132" height="190" rx="10" fill="#172435" stroke="#39baff" stroke-width="2"/>
+  <text x="44" y="200" fill="#39baff" font-size="16" font-weight="700">Min 1: Echo</text>
+  <text x="44" y="228" fill="#edf3fc" font-size="16">Headphones</text>
+  <text x="44" y="250" fill="#edf3fc" font-size="16">on &amp; set as</text>
+  <text x="44" y="272" fill="#edf3fc" font-size="16">output.</text>
+  <text x="44" y="306" fill="#a5b5ca" font-size="16">Test voice:</text>
+  <text x="44" y="328" fill="#8bdfbd" font-size="16">zero echo.</text>
+
+  <!-- Step 2 -->
+  <circle cx="248" cy="130" r="22" fill="#172435" stroke="#70e6ff" stroke-width="3"/>
+  <text x="241" y="136" fill="#edf3fc" font-size="18" font-weight="700">2</text>
+  <rect x="182" y="170" width="132" height="190" rx="10" fill="#172435" stroke="#70e6ff" stroke-width="2"/>
+  <text x="196" y="200" fill="#70e6ff" font-size="16" font-weight="700">Min 2: Mic</text>
+  <text x="196" y="228" fill="#edf3fc" font-size="16">Select real</text>
+  <text x="196" y="250" fill="#edf3fc" font-size="16">mic (not</text>
+  <text x="196" y="272" fill="#edf3fc" font-size="16">webcam).</text>
+  <text x="196" y="306" fill="#a5b5ca" font-size="16">OBS peaks:</text>
+  <text x="196" y="328" fill="#8bdfbd" font-size="16">-12 to -6 dB</text>
+
+  <!-- Step 3 -->
+  <circle cx="400" cy="130" r="22" fill="#172435" stroke="#8bdfbd" stroke-width="3"/>
+  <text x="393" y="136" fill="#edf3fc" font-size="18" font-weight="700">3</text>
+  <rect x="334" y="170" width="132" height="190" rx="10" fill="#172435" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="348" y="200" fill="#8bdfbd" font-size="16" font-weight="700">Min 3: Cam</text>
+  <text x="348" y="228" fill="#edf3fc" font-size="16">Eye-level</text>
+  <text x="348" y="250" fill="#edf3fc" font-size="16">camera &amp;</text>
+  <text x="348" y="272" fill="#edf3fc" font-size="16">front light.</text>
+  <text x="348" y="306" fill="#a5b5ca" font-size="16">16:9 safe</text>
+  <text x="348" y="328" fill="#a5b5ca" font-size="16">for 9:16.</text>
+
+  <!-- Step 4 -->
+  <circle cx="552" cy="130" r="22" fill="#172435" stroke="#e6c78a" stroke-width="3"/>
+  <text x="545" y="136" fill="#edf3fc" font-size="18" font-weight="700">4</text>
+  <rect x="486" y="170" width="132" height="190" rx="10" fill="#172435" stroke="#e6c78a" stroke-width="2"/>
+  <text x="500" y="200" fill="#e6c78a" font-size="16" font-weight="700">Min 4: Lock</text>
+  <text x="500" y="228" fill="#edf3fc" font-size="16">Phone on</text>
+  <text x="500" y="250" fill="#edf3fc" font-size="16">DND. Mute</text>
+  <text x="500" y="272" fill="#edf3fc" font-size="16">PC alerts.</text>
+  <text x="500" y="306" fill="#a5b5ca" font-size="16">Close heavy</text>
+  <text x="500" y="328" fill="#a5b5ca" font-size="16">tabs/syncs.</text>
+
+  <!-- Step 5 -->
+  <circle cx="704" cy="130" r="22" fill="#172435" stroke="#ff8a8a" stroke-width="3"/>
+  <text x="697" y="136" fill="#edf3fc" font-size="18" font-weight="700">5</text>
+  <rect x="638" y="170" width="132" height="190" rx="10" fill="#172435" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="652" y="200" fill="#ff8a8a" font-size="16" font-weight="700">Min 5: Roll</text>
+  <text x="652" y="228" fill="#edf3fc" font-size="16">Record MKV</text>
+  <text x="652" y="250" fill="#edf3fc" font-size="16">&amp; local WAV.</text>
+  <text x="652" y="278" fill="#e6c78a" font-size="16">3-2-1 Clap</text>
+  <text x="652" y="306" fill="#a5b5ca" font-size="16">5 sec silent</text>
+  <text x="652" y="328" fill="#a5b5ca" font-size="16">room tone.</text>
+
+  <!-- Footer -->
+  <rect x="30" y="384" width="740" height="42" rx="8" fill="#142234" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="48" y="411" fill="#edf3fc" font-size="16">Include a 10-minute calendar buffer (5 min pre-flight + 5 min wrap) on every invite.</text>
+</svg>

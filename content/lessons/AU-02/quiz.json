@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AU-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is the number-one $0 way to reduce audible room echo before buying any acoustic gear?",
+      "options": [
+        "Turn preamp gain all the way up",
+        "Move the microphone closer to your mouth to improve direct-to-reflected sound ratio",
+        "Sit dead-center in a square room",
+        "Stick 1-inch thin foam on one corner"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving closer increases the direct-to-reflected sound ratio so your direct voice is much stronger than room reflections."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is true about cheap 1-inch acoustic foam squares?",
+      "options": [
+        "They completely soundproof a room from outside traffic",
+        "They remove deep bass buildup better than thick blankets",
+        "They only dampen high-frequency flutter echo and do not soundproof a room",
+        "They replace the need for close mic placement"
+      ],
+      "correct_index": 2,
+      "explanation": "Stopping outside noise requires heavy mass and airtight sealing. Thin 1-inch foam only reduces high-frequency flutter echo."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Heavy quilted ____ blankets (about $10 to $25 each) absorb more mid and high echo than cheap 1-inch foam.",
+      "answers": [
+        "moving",
+        "Moving"
+      ],
+      "explanation": "Thick, dense quilted moving blankets absorb far more mid- and high-frequency reflections than thin foam squares."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which room position should you avoid because low frequencies build up unevenly?",
+      "options": [
+        "Slightly off-center with soft surfaces nearby",
+        "Facing into an open closet full of coats",
+        "Dead-center in a square room or pushed flat into a bare corner",
+        "At a desk covered with a desk mat and curtains closed"
+      ],
+      "correct_index": 2,
+      "explanation": "Vendor guidance warns against sitting dead-center in a square room or flat in a bare corner where low frequencies pile up."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why does putting a folded towel or desk mat on a bare desk help your voice?",
+      "options": [
+        "It stops early sound reflections from bouncing off the hard desk into your mic",
+        "It supplies +48V phantom power to the mic",
+        "It blocks street traffic outside the window",
+        "It changes a condenser mic into a dynamic mic"
+      ],
+      "correct_index": 0,
+      "explanation": "A soft surface on a bare desk absorbs early reflections right underneath the microphone."
+    }
+  ]
+}

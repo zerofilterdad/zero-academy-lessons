@@ -1,0 +1,114 @@
+{
+  "id": "CS-06",
+  "course_id": "CS",
+  "title": "Protect your privacy and prevent doxxing on stream",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Windows File Explorer",
+    "OBS Studio",
+    "Web browser"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Windows EXIF removal, Twitch Shield Mode, and YouTube comment filters are built in."
+  },
+  "prerequisites": [
+    "CS-05"
+  ],
+  "objectives": [
+    "Spot and remove visual privacy leaks in your room, camera view, and desktop screen.",
+    "Strip GPS location metadata (EXIF) from photos on Windows before posting them online.",
+    "Set up fast anti-harassment defenses on Twitch (Shield Mode and blocked terms) and YouTube (comment hold settings).",
+    "Explain swatting awareness, how local opt-in registries work, and why police still respond to every call."
+  ],
+  "glossary": [
+    {
+      "term": "Doxxing",
+      "meaning": "Finding and publishing someone's private personal information (such as a home address or real name) without permission."
+    },
+    {
+      "term": "EXIF metadata",
+      "meaning": "Hidden details stored inside photo files, including GPS coordinates, timestamps, and camera or phone model."
+    },
+    {
+      "term": "Swatting",
+      "meaning": "Making a fake emergency call meant to send armed police to a target's home."
+    },
+    {
+      "term": "Shield Mode",
+      "meaning": "A Twitch one-click or chat-command (/shield) safety toggle that turns on preset anti-harassment controls all at once."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Relying on social media platforms to strip photo GPS metadata for you.",
+      "remedy": "Strip EXIF metadata yourself before uploading and turn off GPS location tagging in your camera settings."
+    },
+    {
+      "problem": "Doing a live unboxing with shipping labels facing the camera.",
+      "remedy": "Peel off or black out every shipping label and barcode before the box enters your room."
+    },
+    {
+      "problem": "Assuming an anti-swatting registry stops police from responding to a 911 call.",
+      "remedy": "Police still respond to every emergency call. A registry only gives dispatchers context and a number to call ahead."
+    },
+    {
+      "problem": "Waiting until a hate raid starts before setting up blocked words and Shield Mode.",
+      "remedy": "Configure AutoMod, blocked terms, and Shield Mode presets ahead of time and test them offline."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You posted a photo from your phone and worry it still contains your home GPS location.",
+      "check": "Open the original file on Windows: right-click -> Properties -> Details and look for a GPS section.",
+      "recovery": "Delete the public post, strip metadata with 'Remove Properties and Personal Information' (or remove location in your phone's Photos app), check for visual clues, and re-upload."
+    },
+    {
+      "symptom": "Your live chat is suddenly flooded by hostile messages during a raid.",
+      "check": "Look for Shield Mode on Twitch or moderation settings on YouTube.",
+      "recovery": "Type /shield in Twitch chat (turn off later with /shieldoff) to apply your safety presets, or hold comments for review in YouTube Studio."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Norton: How to remove GPS and other metadata from photos",
+      "url": "https://us.norton.com/blog/how-to/how-to-remove-gps-and-other-metadata-locations-from-photos"
+    },
+    {
+      "title": "PCWorld: How to use Windows to wipe your location data from a photo",
+      "url": "https://www.pcworld.com/article/3043529/how-to-use-windows-to-wipe-your-location-data-from-a-photo.html"
+    },
+    {
+      "title": "CHOICE: How to remove photo metadata",
+      "url": "https://www.choice.com.au/consumers-and-data/protecting-your-data/data-privacy-and-safety/articles/how-to-remove-photo-metadata"
+    },
+    {
+      "title": "YouTube Help: Learn about comment settings",
+      "url": "https://support.google.com/youtube/answer/9483359"
+    },
+    {
+      "title": "Engadget: Seattle Police anti-swatting registry (Oct 2018)",
+      "url": "https://www.engadget.com/2018-10-02-swatting-seattle-police.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on YouTube Help, consumer-tech EXIF guides, secondary Twitch moderation guides, and 2018-2019 press reports on Seattle's registry. Check Twitch Safety Center for current Shield Mode menus and your local police department for current non-emergency programs.",
+  "tasks": [
+    {
+      "id": "scene-leak-audit",
+      "title": "Run a Scene Leak Audit and strip EXIF from a test photo",
+      "checklist": [
+        "Took a private screenshot of your stream scene and checked for windows, reflections, mail, logos, and open tabs",
+        "Checked your PC username, desktop notifications, and any weather or time widget for city leaks",
+        "Stripped EXIF metadata from one test photo on Windows using Properties -> Details",
+        "Set up basic blocked terms or comment hold settings on your streaming or video platform",
+        "Wrote a private household safety plan offline (with no real address typed into Zero Academy)"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CS-07"
+}

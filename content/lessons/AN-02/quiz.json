@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AN-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which three pillars does YouTube Search primarily use to rank videos?",
+      "options": [
+        "Upload time, tag count, and subscriber count",
+        "Relevance, Engagement, and Quality",
+        "Video length, resolution, and comment count",
+        "Paid promotion, hashtags, and channel age"
+      ],
+      "correct_index": 1,
+      "explanation": "Official YouTube Search documentation lists Relevance, Engagement (for that specific query), and Quality as the three main ranking pillars."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What role do video tags play in YouTube discovery according to official YouTube documentation?",
+      "options": [
+        "They are the single strongest ranking signal for Search",
+        "They boost Home feed impressions by 50%",
+        "They play a minimal role and are mainly useful for commonly misspelled words",
+        "They are required to qualify for Suggested videos"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube Help states that tags play a minimal role and are mainly helpful when content is commonly misspelled; title, thumbnail, and description matter far more."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Recommendations evaluate creator videos using three signals: Appeal, Engagement, and ____.",
+      "answers": [
+        "Satisfaction",
+        "satisfaction"
+      ],
+      "explanation": "YouTube measures Appeal (clicks vs ignores), Engagement (watch duration), and Satisfaction (likes, shares, surveys, and returning viewers)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What happens in YouTube's recommendation system if a creator takes a two-week break from uploading?",
+      "options": [
+        "The channel is permanently penalized in Browse features",
+        "Search rankings drop to zero until five videos are uploaded",
+        "Old videos stop receiving Suggested traffic",
+        "No penalty is applied, because each video is evaluated on its own performance"
+      ],
+      "correct_index": 3,
+      "explanation": "YouTube's Search and Discovery FAQ states that each video is evaluated individually and breaks are not penalized by the recommendation system."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which traffic source is NOT counted in YouTube Impressions CTR?",
+      "options": [
+        "External links such as Google Search, websites, and social embeds",
+        "YouTube Search",
+        "Browse features (Home)",
+        "Suggested videos (Up Next)"
+      ],
+      "correct_index": 0,
+      "explanation": "External traffic comes from off-platform links and embeds, which are excluded from counted YouTube Impressions CTR."
+    }
+  ]
+}

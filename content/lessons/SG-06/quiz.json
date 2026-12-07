@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SG-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "When did X first open-source its recommendation algorithm?",
+      "options": [
+        "March 2023",
+        "January 2021",
+        "September 2026",
+        "November 2025"
+      ],
+      "correct_index": 0,
+      "explanation": "X first open-sourced its recommendation code in March 2023, which is where the outdated fixed action weights originated."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What program replaced X's Creator Revenue Sharing in September 2026?",
+      "options": [
+        "Creator Fast Track",
+        "YouTube Partner Program",
+        "Original Content Rewards Program",
+        "Super Follows Plus"
+      ],
+      "correct_index": 2,
+      "explanation": "Creator Revenue Sharing closed on September 7, 2026, and was replaced by the Original Content Rewards Program."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Under X's Original Content Rewards Program, payouts are based on unique impressions from whom?",
+      "options": [
+        "All logged-out visitors on Search",
+        "Premium users on the Home Timeline feed",
+        "Accounts that click external links",
+        "Only followers you have blocked"
+      ],
+      "correct_index": 1,
+      "explanation": "Official X Help snippets state payouts are based on unique impressions from Premium users on the Home Timeline feed."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "In X's 2026 Grok-based Phoenix ranker, weights multiply predicted ____ rather than raw action counts.",
+      "answers": [
+        "probabilities",
+        "probability"
+      ],
+      "explanation": "Phoenix predicts probabilities of actions and dwell time, and weights scale those predicted probabilities rather than raw counts."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should small creators confirm X's numeric payout thresholds inside Creator Studio?",
+      "options": [
+        "Because X has no Studio menu",
+        "Because thresholds never change",
+        "Because X pays everyone automatically on day one",
+        "Because the reported 500 verified followers and 500,000 impressions numbers come from unconfirmed press reports"
+      ],
+      "correct_index": 3,
+      "explanation": "The full X Help page could not be read directly during research, so those thresholds are press reports and must be confirmed in Creator Studio > Original Content Rewards."
+    }
+  ]
+}

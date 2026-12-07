@@ -1,0 +1,66 @@
+{
+  "lesson_id": "SG-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, how do creators join Facebook Content Monetization?",
+      "options": [
+        "Anyone automatically joins at 1,000 followers",
+        "It is an invite-only program, and creators express interest in Professional Dashboard > Monetization",
+        "You pay a monthly fee to unlock it",
+        "Only Groups can monetize on Facebook"
+      ],
+      "correct_index": 1,
+      "explanation": "Meta states that Content Monetization is currently invite-only. Creators express interest via the Monetization tab in Professional Dashboard."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Does changing playback speed or adding a border make a reposted video original on Facebook?",
+      "options": [
+        "Yes, if you speed it up by 10%",
+        "Yes, if you also add captions",
+        "Only on Facebook Pages",
+        "No, Meta lists borders, captions, and speed changes on others' videos as unoriginal"
+      ],
+      "correct_index": 3,
+      "explanation": "Meta's March 2026 rules list borders, captions, and speed changes on third-party videos as low-value unoriginal edits."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Facebook Feed ranking uses viewer surveys asking whether a post was \"____ your time\".",
+      "answers": [
+        "worth"
+      ],
+      "explanation": "Meta's Transparency Center states that Feed ranking predicts whether viewers will rate a post as 'worth your time'."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which of these is an example of unoriginal content under Meta's March 2026 Facebook rules?",
+      "options": [
+        "Watching along and reacting with facial expressions only",
+        "Filming your own tutorial from scratch",
+        "Adding original analysis and new information to a clip",
+        "Recording your own live stream recap"
+      ],
+      "correct_index": 0,
+      "explanation": "Meta explicitly names watching along and reacting with facial expressions only as unoriginal content."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where in Facebook do you check for recommendation or monetization risk?",
+      "options": [
+        "Marketplace",
+        "Saved Reels",
+        "Support home",
+        "Friends list"
+      ],
+      "correct_index": 2,
+      "explanation": "Meta for Creators states that risk of recommendation or monetization penalties appears on the Support home screen."
+    }
+  ]
+}

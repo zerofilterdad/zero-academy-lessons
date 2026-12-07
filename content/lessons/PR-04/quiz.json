@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PR-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to Little's Law (Cycle Time = WIP / Throughput), what happens when a solo creator with fixed weekly hours doubles their active projects?",
+      "options": [
+        "Every project finishes twice as fast",
+        "Cycle time doubles, so every active project takes longer to finish",
+        "Throughput automatically triples",
+        "Audio quality improves"
+      ],
+      "correct_index": 1,
+      "explanation": "With fixed weekly hours (throughput), increasing WIP directly increases Cycle Time, making every project take longer or stall."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "In Schwartz et al. (2002), people who define clear good-enough criteria and stop once those criteria are met are called ____.",
+      "answers": [
+        "satisficers",
+        "satisficer"
+      ],
+      "explanation": "Satisficers set clear standards and ship when they are met, reporting lower regret and higher satisfaction than maximizers."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "When is it okay to pull a new project into your In Progress column?",
+      "options": [
+        "Whenever a brand-new AI tool launches",
+        "Whenever you feel bored halfway through editing",
+        "Only after an active project is Shipped or Explicitly Killed and Archived",
+        "Every Monday morning regardless of open work"
+      ],
+      "correct_index": 2,
+      "explanation": "A hard WIP limit of 1 to 2 projects only works when you finish or archive an active item before starting a new one."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How long should a sudden shiny idea sit in your Idea Parking Lot before you act on it?",
+      "options": [
+        "72 hours (or until your current active item ships)",
+        "5 minutes",
+        "1 full year",
+        "No wait time if it feels exciting"
+      ],
+      "correct_index": 0,
+      "explanation": "The 72-Hour Parking Lot lets the novelty rush cool off so impulse ideas do not derail active projects."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "In the 3-Tier Shipping Standard, how should you handle nice-to-have polish like extra B-roll or micro color-grading?",
+      "options": [
+        "Never use B-roll in any video",
+        "Spend as many days as needed until it is flawless",
+        "Skip audio checks to make room for B-roll",
+        "Put it on a hard timer (such as 45 minutes max) and export when the timer rings"
+      ],
+      "correct_index": 3,
+      "explanation": "Time-boxing nice-to-haves prevents perfectionism from delaying an export once all non-negotiables pass."
+    }
+  ]
+}

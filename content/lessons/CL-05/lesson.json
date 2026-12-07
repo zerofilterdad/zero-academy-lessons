@@ -1,0 +1,115 @@
+{
+  "id": "CL-05",
+  "course_id": "CL",
+  "title": "Write captions people can read",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Zero Academy Captions Lab (built in)",
+    "Any free video editor"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Practice readability, contrast, and safe zones in the built-in Captions Lab."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Tell the difference between open captions, closed captions, and subtitles.",
+    "Format lines within 2 lines, 42 characters per line, and bottom-heavy pyramid breaks.",
+    "Check reading speed (20 cps adults, 17 cps kids) and duration (40 frames to 6 seconds).",
+    "Meet WCAG 2.2 AA contrast (4.5:1) and place vertical captions in a cautious 9:16 safe area."
+  ],
+  "glossary": [
+    {
+      "term": "Closed captions",
+      "meaning": "A separate caption track (such as SRT or VTT) that viewers can toggle on, off, or restyle."
+    },
+    {
+      "term": "Open captions",
+      "meaning": "Captions burned permanently into the video pixels so they cannot be turned off."
+    },
+    {
+      "term": "CPS",
+      "meaning": "Characters per second: how fast text appears for the viewer to read."
+    },
+    {
+      "term": "Contrast ratio",
+      "meaning": "The brightness difference between text and its background; WCAG AA requires at least 4.5:1."
+    },
+    {
+      "term": "Safe zone",
+      "meaning": "The central part of a vertical 9:16 frame not covered by app buttons, captions, or channel names."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Stacking three or more lines of captions across the bottom of the screen.",
+      "remedy": "Limit captions to at most 2 lines and about 42 characters per line."
+    },
+    {
+      "problem": "Putting bare yellow or white text over a bright sky with no shadow or box.",
+      "remedy": "Add a drop/rim shadow or a translucent dark background box so contrast stays at or above 4.5:1."
+    },
+    {
+      "problem": "Flashing captions on screen for less than about 1 second.",
+      "remedy": "Keep every caption up for at least 40 frames (and no longer than 6 seconds)."
+    },
+    {
+      "problem": "Placing vertical captions at the very bottom edge where TikTok, Reels, or Shorts buttons cover them.",
+      "remedy": "Keep captions inside a conservative central safe area and preview on a real phone."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Viewers say the captions are too fast to read even though the words are accurate.",
+      "check": "Check characters per second (cps) and duration in the Captions Lab.",
+      "recovery": "Keep speed around 20 cps or less for adults (17 cps for kids) and let captions borrow up to 15 frames before or after speech."
+    },
+    {
+      "symptom": "White text disappears whenever the video cuts to a bright white scene.",
+      "check": "Test text contrast against the brightest pixels behind the caption.",
+      "recovery": "Place a translucent dark box behind white sans-serif text so contrast stays at least 4.5:1 on every scene."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Netflix English (USA) Timed Text Style Guide",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977"
+    },
+    {
+      "title": "DCMP Captioning Key: Text and Placement",
+      "url": "https://dcmp.org/learn/captioningkey/597"
+    },
+    {
+      "title": "W3C WAI: Captions and Subtitles",
+      "url": "https://www.w3.org/WAI/media/av/captions/"
+    },
+    {
+      "title": "W3C WCAG 2.2 Contrast Guidelines",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Line limits, reading speeds, duration bounds, and contrast ratios are verified from primary standards (Netflix, DCMP, W3C WAI, WCAG 2.2). Platform 9:16 organic safe-zone pixels are not officially published by TikTok, Instagram, or YouTube, so safe-zone guidance uses cautious community-measured estimates.",
+  "tasks": [
+    {
+      "id": "caption-readability",
+      "title": "Check a caption for readability, contrast, and safe area",
+      "checklist": [
+        "Open the Captions Lab below and inspect the sample caption",
+        "Split the text into 2 balanced lines (bottom-heavy pyramid) with 42 characters or fewer per line",
+        "Confirm reading speed stays around 20 cps or under for adults",
+        "Turn on a shadow or translucent dark box so contrast passes 4.5:1",
+        "Toggle the 9:16 safe-area overlay and move the caption clear of the bottom and right UI zones"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CL-06",
+  "lab": {
+    "type": "captions",
+    "sample": "Wait for it... this jump actually worked on the first try!"
+  }
+}

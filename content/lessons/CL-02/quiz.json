@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CL-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What should you fix first before applying a creative color look?",
+      "options": [
+        "Film grain and sharpening",
+        "Exposure, white balance, and contrast",
+        "A creative LUT at 100 percent",
+        "Caption placement and font size"
+      ],
+      "correct_index": 1,
+      "explanation": "Correcting exposure, white balance, and contrast first stops a creative LUT from exaggerating bad input and clipping detail."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which tone control adjusts the midtones where most skin and scene detail live?",
+      "options": [
+        "Lift",
+        "Gain",
+        "Gamma",
+        "Temperature"
+      ],
+      "correct_index": 2,
+      "explanation": "Lift controls shadows, Gamma bends midtones, and Gain controls highlights."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "At roughly what strength should you usually blend a creative LUT after correcting a clip?",
+      "options": [
+        "About 50 to 80 percent",
+        "Always 100 percent",
+        "Under 5 percent",
+        "Zero percent"
+      ],
+      "correct_index": 0,
+      "explanation": "Blending a creative LUT around 50 to 80 percent keeps skin tones and highlights natural."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why can a color LUT not add film grain to your video?",
+      "options": [
+        "LUTs only work on black-and-white footage",
+        "Film grain is only allowed in paid editors",
+        "LUTs cannot change brightness",
+        "Grain is spatial across pixels, whereas a LUT only maps input color to output color"
+      ],
+      "correct_index": 3,
+      "explanation": "A LUT maps each color value independently and cannot generate spatial texture like film grain."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "In neutral state, Lift is 0, Gamma is 1, and ____ is 1.",
+      "answers": [
+        "Gain",
+        "gain"
+      ],
+      "explanation": "Neutral Lift/Gamma/Gain values are Lift 0, Gamma 1, and Gain 1."
+    }
+  ]
+}

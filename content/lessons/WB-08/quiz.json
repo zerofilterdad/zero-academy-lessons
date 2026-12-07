@@ -1,0 +1,67 @@
+{
+  "lesson_id": "WB-08",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, which free hosting path does Cloudflare recommend for new static and full-stack projects?",
+      "options": [
+        "FTP uploads only",
+        "Cloudflare Workers Static Assets (with Workers Builds)",
+        "GitHub Pages Direct Upload",
+        "Paid dedicated servers only"
+      ],
+      "correct_index": 1,
+      "explanation": "Cloudflare recommends Workers with Workers Static Assets and Workers Builds for new projects while continuing to support existing Cloudflare Pages projects."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the commercial use policy on GitHub Pages (Free) as of December 2026?",
+      "options": [
+        "Unlimited e-commerce stores are encouraged",
+        "Commercial SaaS is allowed if you use a custom domain",
+        "Restricted: not permitted for commercial SaaS, e-commerce, or business hosting",
+        "Only commercial sites are allowed on GitHub Pages"
+      ],
+      "correct_index": 2,
+      "explanation": "GitHub Pages restricts commercial SaaS, e-commerce, and business hosting; Cloudflare Pages and Workers Static Assets permit commercial use."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Before pointing DNS records for a custom domain to GitHub Pages, you should enter the custom domain inside Repository Settings -> ____ first to help prevent domain takeover.",
+      "answers": [
+        "Pages",
+        "pages"
+      ],
+      "explanation": "Entering your custom domain in Settings -> Pages before updating DNS helps prevent domain takeover."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What important lock-in rule applies when you create a Cloudflare Pages project?",
+      "options": [
+        "Once created with Git integration, it cannot be switched to Direct Upload later (and vice versa)",
+        "You can never update index.html after the first deploy",
+        "HTTPS expires after 7 days",
+        "You must pay for a custom domain before deploying"
+      ],
+      "correct_index": 0,
+      "explanation": "Cloudflare Pages projects cannot switch between Git integration and Direct Upload after creation."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When connecting a plain HTML and CSS repository (with no bundler) to Cloudflare Git integration, what should you put for the build command and asset directory?",
+      "options": [
+        "Build command: git init, asset directory: /windows",
+        "Build command: npm run destroy, asset directory: .git",
+        "Build command: CNAME, asset directory: styles.css",
+        "Leave the build command blank and set the asset directory to ."
+      ],
+      "correct_index": 3,
+      "explanation": "Plain static HTML/CSS sites need no build command, and setting the asset directory to . serves files from the repository root."
+    }
+  ]
+}

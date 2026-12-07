@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="48" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Camera Upgrade Order for Beginners</text>
+  <text x="400" y="76" fill="#a5b5ca" font-size="16" text-anchor="middle">Start free with what you own. Upgrade only when you hit a real limit.</text>
+
+  <!-- Step 1 -->
+  <rect x="35" y="110" width="220" height="285" rx="14" fill="#182538" stroke="#8bdfbd" stroke-width="2.5"/>
+  <rect x="35" y="110" width="220" height="44" rx="14" fill="#1f3542"/>
+  <text x="145" y="138" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">1. Phone You Own</text>
+  <text x="145" y="180" fill="#edf3fc" font-size="18" font-weight="600" text-anchor="middle">Cost: $0</text>
+  <text x="55" y="216" fill="#edf3fc" font-size="16">Windows 11:</text>
+  <text x="55" y="238" fill="#a5b5ca" font-size="16">Phone Link (Android 10+)</text>
+  <text x="55" y="274" fill="#edf3fc" font-size="16">Mac:</text>
+  <text x="55" y="296" fill="#a5b5ca" font-size="16">Continuity (iPhone XR+)</text>
+  <text x="55" y="336" fill="#8bdfbd" font-size="16">Use rear camera,</text>
+  <text x="55" y="358" fill="#8bdfbd" font-size="16">landscape, plugged in.</text>
+
+  <!-- Arrow 1 -->
+  <line x1="262" y1="250" x2="286" y2="250" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="286,242 298,250 286,258" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="302" y="110" width="205" height="285" rx="14" fill="#182538" stroke="#39baff" stroke-width="2"/>
+  <rect x="302" y="110" width="205" height="44" rx="14" fill="#1a2f4a"/>
+  <text x="404" y="138" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">2. USB Webcam</text>
+  <text x="404" y="180" fill="#edf3fc" font-size="18" font-weight="600" text-anchor="middle">Optional Step</text>
+  <text x="320" y="220" fill="#edf3fc" font-size="16">Best when you need</text>
+  <text x="320" y="242" fill="#edf3fc" font-size="16">your phone free for</text>
+  <text x="320" y="264" fill="#edf3fc" font-size="16">chat or alerts.</text>
+  <text x="320" y="308" fill="#a5b5ca" font-size="16">Always plugged in.</text>
+  <text x="320" y="334" fill="#a5b5ca" font-size="16">No mount to rebuild</text>
+  <text x="320" y="356" fill="#a5b5ca" font-size="16">before each stream.</text>
+
+  <!-- Arrow 2 -->
+  <line x1="514" y1="250" x2="538" y2="250" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="538,242 550,250 538,258" fill="#70e6ff"/>
+
+  <!-- Step 3 -->
+  <rect x="554" y="110" width="212" height="285" rx="14" fill="#182538" stroke="#e6c78a" stroke-width="2"/>
+  <rect x="554" y="110" width="212" height="44" rx="14" fill="#2d2922"/>
+  <text x="660" y="138" fill="#e6c78a" font-size="18" font-weight="700" text-anchor="middle">3. Mirrorless</text>
+  <text x="660" y="180" fill="#edf3fc" font-size="18" font-weight="600" text-anchor="middle">Later Upgrade</text>
+  <text x="572" y="220" fill="#edf3fc" font-size="16">General checklist:</text>
+  <text x="572" y="248" fill="#a5b5ca" font-size="16">- Clean HDMI out</text>
+  <text x="572" y="274" fill="#a5b5ca" font-size="16">- Capture card</text>
+  <text x="572" y="300" fill="#a5b5ca" font-size="16">- Dummy battery or</text>
+  <text x="572" y="322" fill="#a5b5ca" font-size="16">  USB-C power</text>
+  <text x="572" y="358" fill="#e6c78a" font-size="16">Check camera manual.</text>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CM-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Do you need to be a Twitch Affiliate or Partner to raid another channel?",
+      "options": [
+        "Yes, Affiliate is required",
+        "No, any Twitch creator can raid",
+        "Yes, Partner is required",
+        "Only if you have 100 followers"
+      ],
+      "correct_index": 1,
+      "explanation": "Any Twitch creator can use raids regardless of Affiliate or Partner status."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What does a non-Affiliate, non-Partner guest need to join a Twitch Stream Together call?",
+      "options": [
+        "A paid Server Boost",
+        "A Twitch Partner invite code",
+        "A verified phone number",
+        "At least 1,000 followers"
+      ],
+      "correct_index": 2,
+      "explanation": "Twitch requires a verified phone number for guests who are not Affiliates or Partners."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "According to YouTube Help, YouTube Collaborations let you invite up to ____ creators to be added as collaborators in your video.",
+      "answers": [
+        "10",
+        "ten"
+      ],
+      "explanation": "YouTube Help states that you can invite up to 10 creators as collaborators on a video."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which Discord Community feature shows whether your server is active and what retention looks like?",
+      "options": [
+        "Server Insights",
+        "Rules Screening",
+        "Legacy Welcome Screen",
+        "Block Mention Spam"
+      ],
+      "correct_index": 0,
+      "explanation": "Server Insights is unlocked when you enable Community and shows activity and retention."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "How long does Twitch's quick action pause incoming raids?",
+      "options": [
+        "10 minutes",
+        "24 hours",
+        "7 days",
+        "1 hour"
+      ],
+      "correct_index": 3,
+      "explanation": "Twitch's quick action is Stop Raids for 1 Hour."
+    }
+  ]
+}

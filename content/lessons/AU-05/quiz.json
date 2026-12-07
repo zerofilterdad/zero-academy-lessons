@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AU-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should you record voiceovers in uncompressed WAV at 48 kHz, 24-bit?",
+      "options": [
+        "It creates the smallest possible file for email",
+        "48 kHz matches standard video and YouTube sample rates and uncompressed WAV preserves quality while editing",
+        "Audacity cannot open any other file format",
+        "It automatically removes all room echo"
+      ],
+      "correct_index": 1,
+      "explanation": "48 kHz matches standard video and YouTube sample rates to avoid conversion artifacts, and 24-bit WAV keeps full quality during editing."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Before speaking, record 5 to 10 seconds of silent ____ tone so Noise Reduction can learn your room's background noise.",
+      "answers": [
+        "room",
+        "Room"
+      ],
+      "explanation": "Silent room tone gives Noise Reduction a clean sample of background hum without any voice mixed in."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which noise-removal feature in DaVinci Resolve requires the paid Studio edition and is NOT free?",
+      "options": [
+        "Fairlight FX Noise Reduction (Manual / Learn mode)",
+        "Fairlight FX De-Esser",
+        "One-knob AI Voice Isolation",
+        "Fairlight Track EQ"
+      ],
+      "correct_index": 2,
+      "explanation": "AI Voice Isolation is DaVinci Resolve Studio only (paid). Manual/Learn Noise Reduction, De-Esser, Track EQ, Dynamics, and Loudness Meter are all included in Free."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "In Audacity's Loudness Normalization effect, how should you set 'Normalize stereo channels independently' for a voiceover?",
+      "options": [
+        "Keep it unchecked",
+        "Always check it",
+        "Only check it for podcasts",
+        "It only applies to MIDI tracks"
+      ],
+      "correct_index": 0,
+      "explanation": "Keep 'Normalize stereo channels independently' unchecked for voice so your stereo balance does not shift."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What ceiling should you set on your final Audacity Limiter before exporting to MP3 or AAC?",
+      "options": [
+        "0.0 dB",
+        "+3.0 dB",
+        "-1.0 dB (or -1.5 dB)",
+        "-18.0 dB"
+      ],
+      "correct_index": 2,
+      "explanation": "A final Limiter ceiling of -1.0 dB to -1.5 dB prevents clipping during lossy MP3 or AAC export."
+    }
+  ]
+}

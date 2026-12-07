@@ -1,0 +1,67 @@
+{
+  "lesson_id": "LV-08",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Who proposed the 1994 information-gap theory of curiosity?",
+      "options": [
+        "George Loewenstein",
+        "Donald Horton and Richard Wohl",
+        "Robert Cialdini",
+        "Microsoft Canada"
+      ],
+      "correct_index": 0,
+      "explanation": "Loewenstein (1994) proposed that curiosity arises from a perceived gap in knowledge that people want to close."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What did the 2025 meta-analysis by Ghibellini and Meier find about the Zeigarnik effect versus the Ovsiankina effect?",
+      "options": [
+        "Both effects were completely disproven",
+        "The Zeigarnik memory boost failed to replicate broadly, while the Ovsiankina urge to resume interrupted tasks held up",
+        "Unfinished tasks always double viewer retention on YouTube",
+        "Goldfish have a 9-second attention span"
+      ],
+      "correct_index": 1,
+      "explanation": "Ghibellini and Meier (2025) found no general memory advantage for unfinished tasks (Zeigarnik), but did find a general tendency to resume interrupted tasks (Ovsiankina)."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Where did the popular '8-second goldfish attention span' claim actually come from?",
+      "options": [
+        "A 2025 peer-reviewed neuroscience study",
+        "An official YouTube Creator Blog guideline",
+        "A 2015 Microsoft Canada marketing report graphic citing a third-party site called Statistic Brain, not Microsoft's own research",
+        "Horton and Wohl's 1956 paper on television"
+      ],
+      "correct_index": 2,
+      "explanation": "The 8-second figure was cited to Statistic Brain inside a 2015 Microsoft Canada marketing report, not Microsoft's own research; real attention is task-dependent."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "Under YouTube's spam and deceptive-practices policy, receiving ____ strikes within 90 days can lead to channel termination.",
+      "answers": [
+        "3",
+        "three"
+      ],
+      "explanation": "YouTube Help states that violations of its spam and deceptive-practices policy (including malicious clickbait) can lead to termination after three strikes in 90 days."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which description best matches Kahneman and colleagues' (1993) peak-end rule?",
+      "options": [
+        "Longer streams always get higher ratings regardless of how they end",
+        "Viewers only remember the first 3 seconds of any video",
+        "People never notice how an experience ends",
+        "People judge an experience largely by its strongest peak moment and its ending, rather than its total duration"
+      ],
+      "correct_index": 3,
+      "explanation": "Fredrickson and Kahneman (1993) and Kahneman et al. (1993) showed that peak intensity and the ending explain most of how people evaluate an experience."
+    }
+  ]
+}

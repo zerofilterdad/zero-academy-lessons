@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">How to Get Your Free EIN at IRS.gov</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="76" width="165" height="130" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="112" y="106" text-anchor="middle" fill="#39baff" font-size="16" font-weight="700">1. Form LLC</text>
+  <text x="112" y="136" text-anchor="middle" fill="#edf3fc" font-size="16">Get state LLC</text>
+  <text x="112" y="158" text-anchor="middle" fill="#edf3fc" font-size="16">approval first</text>
+  <text x="112" y="186" text-anchor="middle" fill="#a5b5ca" font-size="16">US address req.</text>
+
+  <line x1="195" y1="141" x2="217" y2="141" stroke="#70e6ff" stroke-width="2.5"/>
+  <polygon points="217,135 227,141 217,147" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="227" y="76" width="165" height="130" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="309" y="106" text-anchor="middle" fill="#39baff" font-size="16" font-weight="700">2. Type irs.gov</text>
+  <text x="309" y="136" text-anchor="middle" fill="#edf3fc" font-size="16">Skip paid ads</text>
+  <text x="309" y="158" text-anchor="middle" fill="#edf3fc" font-size="16">Check ET hours</text>
+  <text x="309" y="186" text-anchor="middle" fill="#8bdfbd" font-size="16">Fee: $0</text>
+
+  <line x1="392" y1="141" x2="414" y2="141" stroke="#70e6ff" stroke-width="2.5"/>
+  <polygon points="414,135 424,141 414,147" fill="#70e6ff"/>
+
+  <!-- Step 3 -->
+  <rect x="424" y="76" width="165" height="130" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="506" y="106" text-anchor="middle" fill="#39baff" font-size="16" font-weight="700">3. One Session</text>
+  <text x="506" y="136" text-anchor="middle" fill="#edf3fc" font-size="16">SSN or ITIN</text>
+  <text x="506" y="158" text-anchor="middle" fill="#edf3fc" font-size="16">Finish in 1 try</text>
+  <text x="506" y="186" text-anchor="middle" fill="#e6c78a" font-size="16">15-min timeout</text>
+
+  <line x1="589" y1="141" x2="611" y2="141" stroke="#70e6ff" stroke-width="2.5"/>
+  <polygon points="611,135 621,141 611,147" fill="#70e6ff"/>
+
+  <!-- Step 4 -->
+  <rect x="621" y="76" width="149" height="130" rx="10" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="695" y="106" text-anchor="middle" fill="#8bdfbd" font-size="16" font-weight="700">4. Save Letter</text>
+  <text x="695" y="136" text-anchor="middle" fill="#edf3fc" font-size="16">Issued right</text>
+  <text x="695" y="158" text-anchor="middle" fill="#edf3fc" font-size="16">away online</text>
+  <text x="695" y="186" text-anchor="middle" fill="#8bdfbd" font-size="16">Print &amp; back up</text>
+
+  <!-- Hours & Limits box -->
+  <rect x="30" y="246" width="740" height="162" rx="12" fill="#182638" stroke="#e6c78a" stroke-width="2"/>
+  <text x="400" y="280" text-anchor="middle" fill="#e6c78a" font-size="18" font-weight="700">IRS Online EIN Hours (Eastern Time) &amp; Key Limits</text>
+  <text x="60" y="316" fill="#edf3fc" font-size="16">Mon - Fri:  6:00 a.m. to 1:00 a.m. next day</text>
+  <text x="60" y="346" fill="#edf3fc" font-size="16">Saturday:   6:00 a.m. to 9:00 p.m.</text>
+  <text x="60" y="376" fill="#edf3fc" font-size="16">Sunday:     6:00 p.m. to midnight</text>
+
+  <line x1="435" y1="296" x2="435" y2="392" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="460" y="320" fill="#8bdfbd" font-size="16" font-weight="700">Cost: $0 on irs.gov</text>
+  <text x="460" y="350" fill="#edf3fc" font-size="16">Limit: 1 EIN per responsible</text>
+  <text x="460" y="374" fill="#edf3fc" font-size="16">party per day</text>
+</svg>

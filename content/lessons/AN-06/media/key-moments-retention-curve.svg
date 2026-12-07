@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="44" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">Reading Key Moments for Audience Retention</text>
+  <text x="40" y="72" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Requires videos longer than 60s with 100+ views (watch for noise under ~500 views)</text>
+
+  <rect x="40" y="96" width="720" height="270" rx="12" fill="#182436"/>
+  <line x1="80" y1="326" x2="730" y2="326" stroke="#a5b5ca" stroke-width="1.5"/>
+  <line x1="80" y1="126" x2="80" y2="326" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="50" y="138" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">100%</text>
+  <text x="56" y="330" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">0%</text>
+
+  <polyline fill="none" stroke="#39baff" stroke-width="4" points="80,136 145,205 280,210 355,212 390,178 425,216 510,224 555,282 620,276 720,295"/>
+
+  <circle cx="145" cy="205" r="6" fill="#e6c78a"/>
+  <text x="108" y="246" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Intro (0:30)</text>
+
+  <text x="195" y="192" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Flat line (strong hold)</text>
+
+  <circle cx="390" cy="178" r="6" fill="#70e6ff"/>
+  <text x="342" y="156" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Spike (check why!)</text>
+
+  <circle cx="555" cy="282" r="6" fill="#ff8a8a"/>
+  <text x="488" y="312" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Dip (check 30s before)</text>
+
+  <rect x="40" y="384" width="720" height="44" rx="8" fill="#182436"/>
+  <text x="60" y="412" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Top Moments = replicate these beats  |  Spikes = great visual OR confusing rewind  |  Dips = cut tangents</text>
+</svg>

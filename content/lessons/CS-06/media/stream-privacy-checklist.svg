@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="600" fill="#101925"/>
+  <text x="400" y="40" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Stream Privacy Checklist: 6 Common Leaks</text>
+
+  <!-- Row 1 -->
+  <rect x="40" y="72" width="345" height="136" rx="10" fill="#162436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="60" y="102" fill="#ff8a8a" font-size="18" font-weight="700">1. Windows and Outside Views</text>
+  <text x="60" y="132" fill="#edf3fc" font-size="16">Street signs, landmarks, or buildings</text>
+  <text x="60" y="156" fill="#edf3fc" font-size="16">visible behind you can reveal location.</text>
+  <text x="60" y="186" fill="#8bdfbd" font-size="16">Fix: Close curtains or angle camera.</text>
+
+  <rect x="415" y="72" width="345" height="136" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="435" y="102" fill="#e6c78a" font-size="18" font-weight="700">2. Reflections</text>
+  <text x="435" y="132" fill="#edf3fc" font-size="16">Glasses, glossy monitors, and frames</text>
+  <text x="435" y="156" fill="#edf3fc" font-size="16">can mirror private screens or room.</text>
+  <text x="435" y="186" fill="#8bdfbd" font-size="16">Fix: Check a test screenshot zoomed in.</text>
+
+  <!-- Row 2 -->
+  <rect x="40" y="228" width="345" height="136" rx="10" fill="#162436" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="60" y="258" fill="#ff8a8a" font-size="18" font-weight="700">3. Mail, Packages, and Logos</text>
+  <text x="60" y="288" fill="#edf3fc" font-size="16">Shipping labels, school shirts, and</text>
+  <text x="60" y="312" fill="#edf3fc" font-size="16">work badges show names and towns.</text>
+  <text x="60" y="342" fill="#8bdfbd" font-size="16">Fix: Peel labels before unboxing.</text>
+
+  <rect x="415" y="228" width="345" height="136" rx="10" fill="#162436" stroke="#39baff" stroke-width="2"/>
+  <text x="435" y="258" fill="#39baff" font-size="18" font-weight="700">4. Tabs and Notifications</text>
+  <text x="435" y="288" fill="#edf3fc" font-size="16">Email popups, DMs, and open tabs</text>
+  <text x="435" y="312" fill="#edf3fc" font-size="16">leak real names and accounts live.</text>
+  <text x="435" y="342" fill="#8bdfbd" font-size="16">Fix: Turn on Do Not Disturb mode.</text>
+
+  <!-- Row 3 -->
+  <rect x="40" y="384" width="345" height="136" rx="10" fill="#162436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="60" y="414" fill="#70e6ff" font-size="18" font-weight="700">5. Weather, Time, and Wi-Fi</text>
+  <text x="60" y="444" fill="#edf3fc" font-size="16">Taskbar weather widgets and Wi-Fi</text>
+  <text x="60" y="468" fill="#edf3fc" font-size="16">names can pinpoint your city.</text>
+  <text x="60" y="498" fill="#8bdfbd" font-size="16">Fix: Hide widgets; use Game Capture.</text>
+
+  <rect x="415" y="384" width="345" height="136" rx="10" fill="#162436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="435" y="414" fill="#e6c78a" font-size="18" font-weight="700">6. PC Username and Paths</text>
+  <text x="435" y="444" fill="#edf3fc" font-size="16">File dialogs show your home folder</text>
+  <text x="435" y="468" fill="#edf3fc" font-size="16">and PC login name when saving live.</text>
+  <text x="435" y="498" fill="#8bdfbd" font-size="16">Fix: Use a creator handle on stream PC.</text>
+
+  <!-- Footer -->
+  <rect x="40" y="536" width="720" height="46" rx="8" fill="#1b2b40" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="400" y="565" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">Rule: Audit an offline screenshot before every new scene or camera move.</text>
+</svg>

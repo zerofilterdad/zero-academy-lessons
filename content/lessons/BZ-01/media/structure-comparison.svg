@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" text-anchor="middle" fill="#edf3fc" font-size="22" font-weight="700">Comparing Four Common US Options</text>
+
+  <!-- Card 1: Sole Prop -->
+  <rect x="24" y="64" width="176" height="330" rx="10" fill="#182638" stroke="#e6c78a" stroke-width="2"/>
+  <text x="112" y="96" text-anchor="middle" fill="#e6c78a" font-size="18" font-weight="700">Sole Prop</text>
+  <line x1="40" y1="112" x2="184" y2="112" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="112" y="142" text-anchor="middle" fill="#a5b5ca" font-size="16">Liability Shield</text>
+  <text x="112" y="166" text-anchor="middle" fill="#ff8a8a" font-size="16" font-weight="700">None</text>
+  <text x="112" y="206" text-anchor="middle" fill="#a5b5ca" font-size="16">Federal Tax</text>
+  <text x="112" y="230" text-anchor="middle" fill="#edf3fc" font-size="16">Personal return</text>
+  <text x="112" y="252" text-anchor="middle" fill="#edf3fc" font-size="16">+ 15.3% SE tax</text>
+  <text x="112" y="294" text-anchor="middle" fill="#a5b5ca" font-size="16">Best For</text>
+  <text x="112" y="318" text-anchor="middle" fill="#edf3fc" font-size="16">Low-risk testing</text>
+  <text x="112" y="342" text-anchor="middle" fill="#8bdfbd" font-size="16">$0 state startup</text>
+
+  <!-- Card 2: SMLLC -->
+  <rect x="216" y="64" width="176" height="330" rx="10" fill="#182638" stroke="#39baff" stroke-width="2"/>
+  <text x="304" y="96" text-anchor="middle" fill="#39baff" font-size="18" font-weight="700">1-Member LLC</text>
+  <line x1="232" y1="112" x2="376" y2="112" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="304" y="142" text-anchor="middle" fill="#a5b5ca" font-size="16">Liability Shield</text>
+  <text x="304" y="166" text-anchor="middle" fill="#8bdfbd" font-size="16" font-weight="700">Yes (general)</text>
+  <text x="304" y="206" text-anchor="middle" fill="#a5b5ca" font-size="16">Federal Tax</text>
+  <text x="304" y="230" text-anchor="middle" fill="#edf3fc" font-size="16">Disregarded</text>
+  <text x="304" y="252" text-anchor="middle" fill="#edf3fc" font-size="16">+ 15.3% SE tax</text>
+  <text x="304" y="294" text-anchor="middle" fill="#a5b5ca" font-size="16">Best For</text>
+  <text x="304" y="318" text-anchor="middle" fill="#edf3fc" font-size="16">Solo creators</text>
+  <text x="304" y="342" text-anchor="middle" fill="#edf3fc" font-size="16">with contracts</text>
+
+  <!-- Card 3: MMLLC -->
+  <rect x="408" y="64" width="176" height="330" rx="10" fill="#182638" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="496" y="96" text-anchor="middle" fill="#8bdfbd" font-size="18" font-weight="700">Multi-LLC</text>
+  <line x1="424" y1="112" x2="568" y2="112" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="496" y="142" text-anchor="middle" fill="#a5b5ca" font-size="16">Liability Shield</text>
+  <text x="496" y="166" text-anchor="middle" fill="#8bdfbd" font-size="16" font-weight="700">Yes (general)</text>
+  <text x="496" y="206" text-anchor="middle" fill="#a5b5ca" font-size="16">Federal Tax</text>
+  <text x="496" y="230" text-anchor="middle" fill="#edf3fc" font-size="16">Partnership</text>
+  <text x="496" y="252" text-anchor="middle" fill="#edf3fc" font-size="16">pass-through</text>
+  <text x="496" y="294" text-anchor="middle" fill="#a5b5ca" font-size="16">Key Need</text>
+  <text x="496" y="318" text-anchor="middle" fill="#edf3fc" font-size="16">Written</text>
+  <text x="496" y="342" text-anchor="middle" fill="#edf3fc" font-size="16">agreement</text>
+
+  <!-- Card 4: S-Corp -->
+  <rect x="600" y="64" width="176" height="330" rx="10" fill="#182638" stroke="#70e6ff" stroke-width="2"/>
+  <text x="688" y="96" text-anchor="middle" fill="#70e6ff" font-size="18" font-weight="700">S-Corp Status</text>
+  <line x1="616" y1="112" x2="760" y2="112" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="688" y="142" text-anchor="middle" fill="#a5b5ca" font-size="16">What It Is</text>
+  <text x="688" y="166" text-anchor="middle" fill="#70e6ff" font-size="16" font-weight="700">Tax election</text>
+  <text x="688" y="206" text-anchor="middle" fill="#a5b5ca" font-size="16">IRS Filing</text>
+  <text x="688" y="230" text-anchor="middle" fill="#edf3fc" font-size="16">Form 2553</text>
+  <text x="688" y="252" text-anchor="middle" fill="#edf3fc" font-size="16">100 max owners</text>
+  <text x="688" y="294" text-anchor="middle" fill="#a5b5ca" font-size="16">Extra Duties</text>
+  <text x="688" y="318" text-anchor="middle" fill="#edf3fc" font-size="16">Payroll &amp; strict</text>
+  <text x="688" y="342" text-anchor="middle" fill="#edf3fc" font-size="16">IRS rules</text>
+
+  <text x="400" y="428" text-anchor="middle" fill="#a5b5ca" font-size="16">2026 SE tax: 15.3% (12.4% SS up to $184,500 + 2.9% Medicare). File Schedule SE at $400+.</text>
+</svg>

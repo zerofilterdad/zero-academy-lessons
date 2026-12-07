@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Project Folder Template Mirrored to Resolve Bins</text>
+
+  <!-- Left: Disk Folders -->
+  <rect x="45" y="75" width="320" height="335" rx="12" fill="#182738" stroke="#39baff" stroke-width="2"/>
+  <text x="205" y="108" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">On Disk: ProjectName/</text>
+
+  <text x="72" y="148" fill="#edf3fc" font-size="17" font-weight="700">01_Footage</text>
+  <text x="200" y="148" fill="#a5b5ca" font-size="16">OBS, camera, B-roll</text>
+  <text x="72" y="188" fill="#edf3fc" font-size="17" font-weight="700">02_Audio</text>
+  <text x="200" y="188" fill="#a5b5ca" font-size="16">Voiceovers, stems</text>
+  <text x="72" y="228" fill="#edf3fc" font-size="17" font-weight="700">03_Music</text>
+  <text x="200" y="228" fill="#a5b5ca" font-size="16">Royalty-free + SFX</text>
+  <text x="72" y="268" fill="#edf3fc" font-size="17" font-weight="700">04_Graphics</text>
+  <text x="200" y="268" fill="#a5b5ca" font-size="16">Logos, thumbnails</text>
+  <text x="72" y="308" fill="#edf3fc" font-size="17" font-weight="700">05_Project</text>
+  <text x="200" y="308" fill="#a5b5ca" font-size="16">.drp files &amp; notes</text>
+  <text x="72" y="348" fill="#edf3fc" font-size="17" font-weight="700">06_Exports</text>
+  <text x="200" y="348" fill="#a5b5ca" font-size="16">Final MP4 renders</text>
+
+  <text x="205" y="390" fill="#8bdfbd" font-size="16" text-anchor="middle">Name: 2026-12-06_clip_v01</text>
+
+  <!-- Mirror Arrow -->
+  <line x1="375" y1="240" x2="425" y2="240" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="425,232 440,240 425,248" fill="#70e6ff"/>
+  <text x="405" y="222" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">Mirror</text>
+
+  <!-- Right: Resolve Bins -->
+  <rect x="445" y="75" width="310" height="335" rx="12" fill="#182738" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="600" y="108" fill="#8bdfbd" font-size="18" font-weight="700" text-anchor="middle">Resolve Media Pool Bins</text>
+
+  <rect x="475" y="128" width="250" height="34" rx="6" fill="#101925" stroke="#39baff" stroke-width="1.5"/>
+  <text x="600" y="151" fill="#edf3fc" font-size="16" text-anchor="middle">Bin: 01_Footage</text>
+
+  <rect x="475" y="172" width="250" height="34" rx="6" fill="#101925" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="600" y="195" fill="#edf3fc" font-size="16" text-anchor="middle">Bin: 02_Audio</text>
+
+  <rect x="475" y="216" width="250" height="34" rx="6" fill="#101925" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="600" y="239" fill="#edf3fc" font-size="16" text-anchor="middle">Bin: 03_Music</text>
+
+  <rect x="475" y="260" width="250" height="34" rx="6" fill="#101925" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="600" y="283" fill="#edf3fc" font-size="16" text-anchor="middle">Bin: 04_Graphics</text>
+
+  <rect x="475" y="304" width="250" height="34" rx="6" fill="#101925" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="600" y="327" fill="#edf3fc" font-size="16" text-anchor="middle">Bin: Timelines</text>
+
+  <text x="600" y="384" fill="#ff8a8a" font-size="16" text-anchor="middle">Do not move files after import</text>
+</svg>

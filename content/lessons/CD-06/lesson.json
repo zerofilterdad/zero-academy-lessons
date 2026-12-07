@@ -1,0 +1,120 @@
+{
+  "id": "CD-06",
+  "course_id": "CD",
+  "title": "Channel art and overlay sizes",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer, Mac, or browser",
+  "software": [
+    "Canva (free tier)",
+    "Photopea (free in browser)",
+    "GIMP (free)",
+    "Krita (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free design tools only. Upload and preview inside YouTube Studio and Twitch Creator Dashboard for free."
+  },
+  "prerequisites": [
+    "CD-05"
+  ],
+  "objectives": [
+    "Build a YouTube channel banner using the official size, safe area, and 6 MB file limit as of December 2026.",
+    "Export a YouTube profile picture and video watermark that meet official limits.",
+    "Identify which Twitch image size is consistent (320 px panel width) and verify conflicting sizes on Twitch's upload screen.",
+    "Keep stream overlays clean and visually consistent with your channel art."
+  ],
+  "glossary": [
+    {
+      "term": "Safe area",
+      "meaning": "The centered zone inside a banner where text and logos stay visible on every screen size, from phones to TVs."
+    },
+    {
+      "term": "Video watermark",
+      "meaning": "A small square icon displayed in the corner of your YouTube videos to brand your channel."
+    },
+    {
+      "term": "Twitch panel",
+      "meaning": "An info graphic placed below your Twitch video player for About, Schedule, or Links sections."
+    },
+    {
+      "term": "Stream overlay",
+      "meaning": "Graphics layered over your live stream in OBS Studio, such as a webcam frame or subtle label bar."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Placing your channel name or schedule outside the banner safe area.",
+      "remedy": "Keep all text and logos inside the centered safe area (1235x338 at 2048x1152, or about 1546x423 on a 2560x1440 canvas) and let only the background extend outward."
+    },
+    {
+      "problem": "Adding decorative borders, frames, or drop shadows around the outer edge of a YouTube banner.",
+      "remedy": "Follow YouTube's branding rule: use no shadows, borders, or frames so crops look clean on desktop, mobile, and TV."
+    },
+    {
+      "problem": "Trusting a single third-party blog for Twitch banner or file size limits.",
+      "remedy": "Third-party Twitch guides conflict on several sizes; always check Twitch's Creator Dashboard upload screen before exporting."
+    },
+    {
+      "problem": "Covering half your gameplay with thick, busy stream overlays.",
+      "remedy": "Keep overlays light, clean, and tucked toward the edges using the same two fonts and colors as your channel banner."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your channel name gets cut off on phones after uploading a YouTube banner.",
+      "check": "Check YouTube Studio's banner preview across TV, Desktop, and All Devices.",
+      "recovery": "Move all text and logos inward into the centered safe area and re-upload."
+    },
+    {
+      "symptom": "YouTube rejects your banner or profile picture upload.",
+      "check": "Check the file size and image format: banners must be 6 MB or less, and profile pictures must be 15 MB or less with no animated GIFs.",
+      "recovery": "Export as a standard PNG or JPG under the official size limit and upload again."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Manage your channel branding",
+      "url": "https://support.google.com/youtube/answer/10456525?hl=en"
+    },
+    {
+      "title": "Have Camera Will Travel: YouTube banner size guide",
+      "url": "https://havecamerawilltravel.com/workflow/youtube-banner-size/"
+    },
+    {
+      "title": "Streamlabs: Twitch size guide",
+      "url": "https://streamlabs.com/content-hub/post/twitch-size-guide-panel-sizes-profile-picture-guide-and-more"
+    },
+    {
+      "title": "Kapwing: Twitch banner size guide",
+      "url": "https://www.kapwing.com/resources/twitch-banner-size/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube channel branding specs are from YouTube Help as of December 2026; Twitch sizes come from third-party guides that disagree on several items (only 320 px panel width is consistent), so verify exact Twitch limits on Twitch's upload screen. Stream overlay layout advice is general practice.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and preview a YouTube safe-area banner",
+      "checklist": [
+        "Created a 2560x1440 canvas (16:9) in Canva free, Photopea, GIMP, or Krita",
+        "Placed a centered safe-area guide box (about 1546x423 at 2560x1440, matching YouTube's 1235x338 ratio)",
+        "Kept all channel text and logos inside the safe area with background art filling the full canvas",
+        "Avoided outer borders, frames, or edge shadows and exported under 6 MB",
+        "Uploaded or previewed the banner in YouTube Studio on mobile, desktop, and TV previews"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/youtube-banner-safe-area.svg"
+    },
+    {
+      "type": "image",
+      "src": "media/channel-branding-grid.svg"
+    }
+  ],
+  "next_lesson": null
+}

@@ -1,0 +1,68 @@
+{
+  "lesson_id": "AI-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What is indirect prompt injection according to OWASP LLM01?",
+      "options": [
+        "Typing a typo into your own prompt",
+        "Hidden instructions inside outside content such as web pages, files, or emails that the AI reads",
+        "Using a free chatbot instead of a paid API",
+        "Asking the AI to write shorter sentences"
+      ],
+      "correct_index": 1,
+      "explanation": "Indirect prompt injection hides malicious instructions inside outside content like web pages, documents, or emails."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "According to OWASP LLM01:2026, does a reliable, complete prevention for prompt injection exist today?",
+      "options": [
+        "Yes, adding 'ignore hackers' to the prompt stops it completely",
+        "Yes, XML tags eliminate all prompt injection",
+        "No, so defenses must be architectural such as limiting permissions and requiring human approval",
+        "Yes, paid models are completely immune"
+      ],
+      "correct_index": 2,
+      "explanation": "OWASP LLM01:2026 states that no reliable prevention exists today, so defenses must be architectural."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "For recent or obscure facts, Google recommends using ____ grounding instead of relying on the model alone.",
+      "answers": [
+        "Search",
+        "search",
+        "web search"
+      ],
+      "explanation": "Google recommends Search grounding for recent or obscure facts and code execution for math and counting."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do when you need an AI's help setting up code that uses an API key or bot token?",
+      "options": [
+        "Paste the real token so the AI can test it for you",
+        "Send the token in a screenshot instead of text",
+        "Keep the token out of the chat and ask for code that reads it from an environment variable",
+        "Commit the token to a public Git repository"
+      ],
+      "correct_index": 2,
+      "explanation": "Never paste secrets into a chat; use placeholders and read real tokens from local environment variables or a git-ignored .env file."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When refining a prompt that missed one item on your checklist, what is the best next step?",
+      "options": [
+        "Change one thing at a time and rerun against the same checklist",
+        "Delete the checklist and accept the first draft",
+        "Rewrite every single sentence at once",
+        "Add ten extra paragraphs of filler"
+      ],
+      "correct_index": 0,
+      "explanation": "Changing one thing per run lets you see which edit actually fixed the problem."
+    }
+  ]
+}

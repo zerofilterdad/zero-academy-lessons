@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SR-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "When is a bullet-point outline usually better than a full teleprompter script?",
+      "options": [
+        "When reading exact legal compliance disclosures",
+        "For conversational commentary, tutorials, and natural vocal inflection",
+        "When every single technical spec must be quoted verbatim",
+        "Only when filming without a camera"
+      ],
+      "correct_index": 1,
+      "explanation": "Speaking from bullet points lets you retrieve ideas naturally, keeping tone, facial expressions, and emphasis authentic."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How can you reduce visible left-to-right eye scanning when reading from a teleprompter or screen?",
+      "options": [
+        "Stretch the text across the full monitor width",
+        "Sit as close to the screen as possible",
+        "Turn up the auto-scroll speed to maximum",
+        "Narrow the text column width, place it near the lens axis, and sit slightly further back"
+      ],
+      "correct_index": 3,
+      "explanation": "A narrow column near the lens axis combined with a bit more distance keeps eye movement subtle."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Holding an intentional ____ to 1 second pause before or after an important point lets the idea land and gives editors clean cut points.",
+      "answers": [
+        "0.5",
+        "half"
+      ],
+      "explanation": "A 0.5 to 1 second purposeful pause projects calm authority and creates clean edit points."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you avoid staring at your preview monitor or flip-out screen while speaking?",
+      "options": [
+        "It pulls your eyeline off the lens and increases self-consciousness",
+        "It stops the microphone from recording",
+        "It lowers the video resolution",
+        "It drains the script file"
+      ],
+      "correct_index": 0,
+      "explanation": "The camera lens is the viewer's eyes; watching yourself pulls eye contact off-axis and distracts you."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Where should your camera height be positioned for natural posture and breath support?",
+      "options": [
+        "Flat on the desk pointing up at your chin",
+        "At or slightly above eye level",
+        "Off to the far left side of your desk",
+        "Below your keyboard"
+      ],
+      "correct_index": 1,
+      "explanation": "Eye-level or slightly higher placement prevents hunching over a low webcam and supports open diaphragmatic breathing."
+    }
+  ]
+}

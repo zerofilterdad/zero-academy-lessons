@@ -1,0 +1,109 @@
+{
+  "id": "MN-06",
+  "course_id": "MN",
+  "title": "Keep simple books",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "LibreOffice Calc (free, offline) or any spreadsheet",
+    "Optional: Wave Starter (verify current terms on Wave's site)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. An offline spreadsheet costs $0 and keeps full control of your records."
+  },
+  "prerequisites": [
+    "MN-05"
+  ],
+  "objectives": [
+    "Build a free offline creator ledger with clear columns for date, payer or payee, category, amount, and receipt link.",
+    "Sort creator money into consistent income and expense categories and compute monthly net profit.",
+    "Organize digital receipts and run a short monthly bookkeeping routine.",
+    "Set aside tax money using the MN-05 estimation method instead of guessing."
+  ],
+  "glossary": [
+    {
+      "term": "Ledger",
+      "meaning": "A dated list of every dollar that comes in and goes out of your creator business."
+    },
+    {
+      "term": "Net profit",
+      "meaning": "Total business income minus total business expenses for a month or year."
+    },
+    {
+      "term": "SUMIFS",
+      "meaning": "A spreadsheet formula that adds numbers matching a specific category or date range."
+    },
+    {
+      "term": "Tax bucket",
+      "meaning": "A separate savings account or sub-account where you park money set aside for quarterly and annual taxes."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Waiting until tax season to rebuild a full year of payouts and receipts from memory.",
+      "remedy": "Run a 15-minute monthly routine at the end of every month while details are fresh."
+    },
+    {
+      "problem": "Relying only on 1099 forms instead of keeping your own income ledger.",
+      "remedy": "Log every payout yourself, because income is taxable even when no 1099-K or 1099-NEC is issued."
+    },
+    {
+      "problem": "Mixing personal groceries and creator gear in the same bank account without notes.",
+      "remedy": "Keep a separate checking account for creator income if possible, and note the business purpose on mixed-use receipts."
+    },
+    {
+      "problem": "Treating a rule-of-thumb tax set-aside percentage as an official IRS rate.",
+      "remedy": "Estimate your own tax rate using the MN-05 method (SE tax plus your expected income tax bracket) or IRS Form 1040-ES."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your ledger totals do not match your bank statement at the end of the month.",
+      "check": "Look for small platform fees, payment processing fees, refunds, or payouts that arrived on the first day of the next month.",
+      "recovery": "Add missing fee rows and match each deposit date to your bank statement so every dollar is accounted for."
+    },
+    {
+      "symptom": "You cannot find a receipt for a gear purchase you made months ago.",
+      "check": "Search your email inbox and store order history for the vendor name and date.",
+      "recovery": "Save the PDF invoice using the YYYY-MM-DD_vendor_amount.pdf format inside your yearly receipts folder right away."
+    }
+  ],
+  "refs": [
+    {
+      "title": "IRS FS-2022-38: Hobby vs business (complete and accurate books)",
+      "url": "https://www.irs.gov/newsroom/know-the-difference-between-a-hobby-and-a-business"
+    },
+    {
+      "title": "IRS IR-2025-107: FAQs on Form 1099-K threshold",
+      "url": "https://irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000"
+    },
+    {
+      "title": "IRS: Simplified option for home office deduction",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"
+    },
+    {
+      "title": "TechRepublic: Wave Accounting review (secondary source for Starter vs Pro)",
+      "url": "https://www.techrepublic.com/article/wave-accounting-review/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "IRS recordkeeping facts come from IRS pages checked 2026-12-06. Wave Starter and Pro plan details come from 2026 third-party reviews rather than Wave's own pricing page and may change; IRS Publication 583 record-retention periods were not fetched, so check irs.gov for how long to keep records.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Create your creator ledger and import the sample month",
+      "checklist": [
+        "Create a new spreadsheet with all 9 ledger columns (Date through Notes)",
+        "Paste or type the 7 sample-month CSV rows and confirm Income = $321.25, Expenses = $99.48, Net = $221.77",
+        "Add a monthly summary block using SUMIFS by category",
+        "Create a yearly folder for receipts using the YYYY-MM-DD_vendor_amount.pdf naming rule",
+        "Schedule a recurring 15-minute end-of-month bookkeeping reminder"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

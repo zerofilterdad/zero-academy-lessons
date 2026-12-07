@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Hook types card and YouTube Intro metric">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="50" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">Hook Types for the First 30 Seconds</text>
+  <text x="40" y="78" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">YouTube's Intro metric = still watching at 30s (no official "3-second rule")</text>
+
+  <!-- Row 1: 3 cards -->
+  <rect x="40" y="104" width="228" height="122" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="58" y="134" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">1. Direct Question</text>
+  <text x="58" y="162" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"Can streaming daily</text>
+  <text x="58" y="186" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">grow a tiny channel?"</text>
+  <text x="58" y="212" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">YouTube blog method</text>
+
+  <rect x="286" y="104" width="228" height="122" rx="12" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="304" y="134" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">2. Payoff Preview</text>
+  <text x="304" y="162" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Show the end result,</text>
+  <text x="304" y="186" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">then "here is how."</text>
+  <text x="304" y="212" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">YouTube blog method</text>
+
+  <rect x="532" y="104" width="228" height="122" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="550" y="134" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">3. Cold Open / Action</text>
+  <text x="550" y="162" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Start mid-action with</text>
+  <text x="550" y="186" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">zero intro or logo.</text>
+  <text x="550" y="212" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">YouTube blog method</text>
+
+  <!-- Row 2: 3 cards -->
+  <rect x="40" y="244" width="228" height="122" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="58" y="274" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">4. Curiosity Gap</text>
+  <text x="58" y="302" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"Day 12 changed it,</text>
+  <text x="58" y="326" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">not how I expected."</text>
+  <text x="58" y="352" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Close the gap later</text>
+
+  <rect x="286" y="244" width="228" height="122" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="304" y="274" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">5. Clear Stakes</text>
+  <text x="304" y="302" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"If this failed, I was</text>
+  <text x="304" y="326" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">going to quit."</text>
+  <text x="304" y="352" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Real stakes only</text>
+
+  <rect x="532" y="244" width="228" height="122" rx="12" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <text x="550" y="274" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">6. Bold True Claim</text>
+  <text x="550" y="302" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">"My smallest stream</text>
+  <text x="550" y="326" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">taught me the most."</text>
+  <text x="550" y="352" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Only if truly earned</text>
+
+  <!-- Bottom warning bar -->
+  <rect x="40" y="384" width="720" height="44" rx="10" fill="#162334" stroke="#ff8a8a" stroke-width="1.5"/>
+  <text x="60" y="412" fill="#ff8a8a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">Rule:</text>
+  <text x="114" y="412" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Every hook must match your title, your thumbnail, and the real payoff in your video.</text>
+</svg>

@@ -1,0 +1,69 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "live-banner",
+      "title": "Print a live banner",
+      "prompt": "Set `game = \"Minecraft\"` and use `print()` with an f-string to output exactly two lines:\nLine 1: `Stream starting soon!`\nLine 2: `Game: Minecraft`",
+      "starter": "game = \"Minecraft\"\nprint(\"TODO\")\n",
+      "hint": "Use two print() calls. The second one can be print(f\"Game: {game}\").",
+      "tests": [
+        {
+          "output": "Stream starting soon!\nGame: Minecraft"
+        }
+      ]
+    },
+    {
+      "id": "greet",
+      "title": "Welcome message",
+      "prompt": "Write `greet(name)` that returns `Welcome to the stream, NAME!` using an f-string.",
+      "starter": "def greet(name):\n    pass\n",
+      "hint": "return f\"Welcome to the stream, {name}!\"",
+      "function": "greet",
+      "tests": [
+        {
+          "args": [
+            "Ava"
+          ],
+          "expect": "Welcome to the stream, Ava!"
+        },
+        {
+          "args": [
+            "PixelPanda"
+          ],
+          "expect": "Welcome to the stream, PixelPanda!"
+        },
+        {
+          "args": [
+            ""
+          ],
+          "expect": "Welcome to the stream, !"
+        }
+      ]
+    },
+    {
+      "id": "stream-title",
+      "title": "Stream title",
+      "prompt": "Write `stream_title(game, day)` that returns `GAME | Day DAY` using an f-string.",
+      "starter": "def stream_title(game, day):\n    pass\n",
+      "hint": "return f\"{game} | Day {day}\"",
+      "function": "stream_title",
+      "tests": [
+        {
+          "args": [
+            "Minecraft",
+            3
+          ],
+          "expect": "Minecraft | Day 3"
+        },
+        {
+          "args": [
+            "Chess",
+            10
+          ],
+          "expect": "Chess | Day 10"
+        }
+      ]
+    }
+  ]
+}

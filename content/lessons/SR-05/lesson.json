@@ -1,0 +1,106 @@
+{
+  "id": "SR-05",
+  "course_id": "SR",
+  "title": "Speak naturally on camera from bullet points or a prompter",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Computer webcam, phone, or camera",
+  "software": [
+    "Any free camera or recording app",
+    "Sticky notes or a free teleprompter window (optional)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Paper notes taped near your lens or a narrow text window work with any camera."
+  },
+  "prerequisites": [
+    "SR-04"
+  ],
+  "objectives": [
+    "Choose between a bullet-point outline and a full teleprompter script based on your video format.",
+    "Set up a teleprompter or notes close to the lens axis so your eye contact stays natural.",
+    "Use eye-level camera placement, open posture, and natural hand gestures to support steady breathing.",
+    "Apply vocal variety and 0.5 to 1 second purposeful pauses to keep delivery clear and engaging."
+  ],
+  "glossary": [
+    {
+      "term": "Lens axis",
+      "meaning": "The straight line between your eyes and the center of the camera lens."
+    },
+    {
+      "term": "Prompter voice",
+      "meaning": "Flat, rushed, glassy-eyed delivery caused by reading a scrolling script without natural pauses or eye contact."
+    },
+    {
+      "term": "Operative word",
+      "meaning": "The single most important word in a sentence that carries the main emphasis."
+    },
+    {
+      "term": "Purposeful pause",
+      "meaning": "An intentional 0.5 to 1 second silence before or after a key point so the idea lands and editors get clean cut points."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Watching yourself on the preview monitor or flip-out screen instead of looking into the lens.",
+      "remedy": "Check framing first, then look directly into the center of the lens while speaking."
+    },
+    {
+      "problem": "Setting teleprompter auto-scroll too fast, eliminating pauses and triggering flat reading.",
+      "remedy": "Slow the scroll speed, narrow the text column, and mark pauses directly in your script."
+    },
+    {
+      "problem": "Slouching down toward a low laptop webcam, which compresses breathing and weakens your voice.",
+      "remedy": "Raise the camera to eye level or slightly above and sit or stand tall with relaxed, open shoulders."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Viewers can clearly see your eyes darting left and right as you read.",
+      "check": "Look at how wide your text window is and how close you are sitting to the lens.",
+      "recovery": "Narrow the text column, move the text closer to the lens axis, and sit slightly further back."
+    },
+    {
+      "symptom": "Your delivery sounds monotone even though the script is well written.",
+      "check": "Listen back to see if your pace, pitch, and volume stay flat from start to finish.",
+      "recovery": "Slow down on key takeaways, stress one operative word per sentence, and add a slight smile before pressing record."
+    },
+    {
+      "symptom": "You feel rushed and out of breath halfway through a paragraph.",
+      "check": "Check your posture and whether you are skipping pauses between ideas.",
+      "recovery": "Open your shoulders for diaphragmatic breathing and insert 0.5 to 1 second pauses after key points."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Wistia: Directing Non-Actors",
+      "url": "https://wistia.com/blog/directing-non-actors"
+    },
+    {
+      "title": "Wistia: Guide to Being on Camera",
+      "url": "https://wistia.com/blog/wistia-guide-on-camera"
+    },
+    {
+      "title": "NPR Training: How to Write a Script for the Ear",
+      "url": "https://www.npr.org/2023/02/17/1156597697/how-to-write-script-speech-podcast-voice"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Grounded in video production and broadcast presentation craft guides from Wistia and NPR Training verified in December 2026. These are craft practices rather than platform rules.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Run the 2-take delivery comparison",
+      "checklist": [
+        "Set your camera at or slightly above eye level before recording",
+        "Recorded a 45-second take reading verbatim from a narrow text column near the lens",
+        "Recorded a second 45-second take speaking from three or four bullet points taped right next to the lens",
+        "Watched both takes back with sound on and with sound muted to check eye contact, posture, and gestures",
+        "Noted which method felt more natural and where one intentional 0.5 to 1 second pause improved clarity"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SR-06"
+}

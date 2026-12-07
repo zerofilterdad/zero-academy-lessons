@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AN-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In the 4-stage diagnostic funnel, which layer should you check FIRST when a video underperforms?",
+      "options": [
+        "Mid-video pacing dips",
+        "Low Impressions (topic demand, audience fit, and Search metadata)",
+        "End-screen click rate",
+        "Comment sentiment"
+      ],
+      "correct_index": 1,
+      "explanation": "Always diagnose from outermost reach to innermost retention, starting with Stage 1 (Impressions) before CTR, 0:30 Intro, and Mid-Video Dips."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "A video has normal impressions, good CTR, and a steep drop in the first 30 seconds. What is the most likely root cause?",
+      "options": [
+        "Packaging-to-intro mismatch or a slow opening with throat-clearing",
+        "Too few keyword tags in YouTube Studio",
+        "A healthy Browse Scale Effect",
+        "Poor Google Core Web Vitals"
+      ],
+      "correct_index": 0,
+      "explanation": "Good CTR with a steep 0:30 drop means viewers clicked the promise, but the opening either failed to match it or stalled with logos and preamble."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "YouTube's Key Moments for Audience Retention report only appears for videos longer than 60 seconds with at least ____ views.",
+      "answers": [
+        "100",
+        "100 views"
+      ],
+      "explanation": "The official threshold for Key Moments for Audience Retention is a video longer than 60 seconds with at least 100 views."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "When you see a sharp Dip on your retention curve, which part of the video should you inspect to find the cause?",
+      "options": [
+        "Only the final 5 seconds of the outro",
+        "The thumbnail file size",
+        "The 30 seconds leading up to the dip",
+        "The channel About page"
+      ],
+      "correct_index": 2,
+      "explanation": "Viewers decide to skip or leave during the beat right before the drop, so inspect the 30 seconds leading up to the dip for tangents, repetition, or abrupt shifts."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you always watch the exact timestamp of a Spike on your audience retention graph?",
+      "options": [
+        "Spikes mean YouTube removed views for spam",
+        "Spikes only happen when viewers click an external link",
+        "Spikes automatically trigger a Test and Compare winner",
+        "A spike can be positive (great takeaway or joke) OR negative (a confusing, too-fast explanation forcing rewinds)"
+      ],
+      "correct_index": 3,
+      "explanation": "Spikes show rewatching or sharing, which can mean either a standout moment worth repeating or a confusing moment that forced viewers to rewind."
+    }
+  ]
+}

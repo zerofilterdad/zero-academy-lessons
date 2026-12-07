@@ -1,0 +1,101 @@
+{
+  "id": "CM-02",
+  "course_id": "CM",
+  "title": "Set up roles and permissions",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Discord app (Windows or web) (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Discord roles, channel overrides, and category syncing are free."
+  },
+  "prerequisites": [
+    "CM-01"
+  ],
+  "objectives": [
+    "Lock down the @everyone role using the least-privilege rule.",
+    "Create and order roles from Owner down to @everyone.",
+    "Use category and channel permission overrides and re-sync channels when needed.",
+    "Explain why Administrator and Manage Webhooks carry high risk.",
+    "Review bot permissions safely before adding any bot to your server."
+  ],
+  "glossary": [
+    {
+      "term": "Least privilege",
+      "meaning": "Giving each role or bot only the permissions it needs to do its job, and nothing extra."
+    },
+    {
+      "term": "@everyone",
+      "meaning": "The one premade role in every Discord server whose permissions apply to all members."
+    },
+    {
+      "term": "Channel override",
+      "meaning": "A channel-level allow or deny rule that overrides server-wide role permissions for that room."
+    },
+    {
+      "term": "Synced channel",
+      "meaning": "A channel whose permissions automatically stay matched to its parent category."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Giving moderators Administrator to save time.",
+      "remedy": "Grant only the specific mod permissions they need, such as Time Out Members and Manage Messages."
+    },
+    {
+      "problem": "Leaving Mention @everyone, @here, and All Roles enabled for regular members.",
+      "remedy": "Turn it off on every non-admin, non-mod role so a troll or hijacked account cannot ping the whole server."
+    },
+    {
+      "problem": "Editing one channel's permissions and forgetting it is no longer synced to its category.",
+      "remedy": "Change permissions at the category level when possible, or use Sync Now to re-sync a channel."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Regular members can still see your private STAFF channels.",
+      "check": "Check the STAFF category permissions and each channel inside it for @everyone View Channel.",
+      "recovery": "Right-click STAFF > Edit Category > Permissions, deny View Channel for @everyone, allow it for Mod, and click Sync Now on any unsynced channel inside STAFF."
+    },
+    {
+      "symptom": "A new member cannot post in #general.",
+      "check": "Look at both the server-wide @everyone role and the #general channel overrides.",
+      "recovery": "Allow Send Messages for @everyone (or your Member role) in the COMMUNITY category and check that #general has no red X overriding it."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Discord Help: Setting Up Permissions FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/206029707"
+    },
+    {
+      "title": "Discord Help: How to Protect Your Server from Raids 101",
+      "url": "https://support.discord.com/hc/en-us/articles/10989121220631"
+    },
+    {
+      "title": "Discord Help: AutoMod FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/4421269296535"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Role creation, overrides, category sync, and @everyone mention hardening are based on Discord Help Center pages checked on 2026-12-06. Explanations of Administrator, Manage Webhooks, and bot OAuth safety are standard moderation practice rather than quoted Discord documentation.",
+  "tasks": [
+    {
+      "id": "lock-permissions",
+      "title": "Lock down roles and test with a second account",
+      "checklist": [
+        "Turned off Mention @everyone, @here, and All Roles on non-staff roles",
+        "Created Mod, Regular, and Member roles in order",
+        "Hid the STAFF category from @everyone and allowed Mod",
+        "Set #rules and #announcements to read-only for regular members",
+        "Verified with a second account or friend that a plain member cannot see STAFF or post in #announcements"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CM-03"
+}

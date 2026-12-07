@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">Core DaVinci Resolve Edit Page Shortcuts</text>
+  <text x="400" y="64" fill="#a5b5ca" font-size="16" text-anchor="middle">Verify active keys under DaVinci Resolve &gt; Keyboard Customization</text>
+
+  <!-- Left Hand Cluster -->
+  <rect x="35" y="95" width="350" height="310" rx="12" fill="#182738" stroke="#39baff" stroke-width="2"/>
+  <text x="210" y="128" fill="#39baff" font-size="18" font-weight="700" text-anchor="middle">Tools &amp; Modes (Left Hand)</text>
+
+  <rect x="55" y="150" width="58" height="46" rx="8" fill="#101925" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="84" y="180" fill="#8bdfbd" font-size="20" font-weight="700" text-anchor="middle">A</text>
+  <text x="128" y="179" fill="#edf3fc" font-size="16">Selection mode (default)</text>
+
+  <rect x="55" y="208" width="58" height="46" rx="8" fill="#101925" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="84" y="238" fill="#ff8a8a" font-size="20" font-weight="700" text-anchor="middle">B</text>
+  <text x="128" y="237" fill="#edf3fc" font-size="16">Blade tool (Ctrl/Cmd+B splits)</text>
+
+  <rect x="55" y="266" width="58" height="46" rx="8" fill="#101925" stroke="#e6c78a" stroke-width="2"/>
+  <text x="84" y="296" fill="#e6c78a" font-size="20" font-weight="700" text-anchor="middle">T</text>
+  <text x="128" y="295" fill="#edf3fc" font-size="16">Trim Edit mode (W = Dynamic)</text>
+
+  <rect x="55" y="324" width="58" height="46" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="2"/>
+  <text x="84" y="354" fill="#70e6ff" font-size="20" font-weight="700" text-anchor="middle">N</text>
+  <text x="128" y="353" fill="#edf3fc" font-size="16">Toggle Snapping on / off</text>
+
+  <!-- Right Hand Cluster -->
+  <rect x="415" y="95" width="350" height="310" rx="12" fill="#182738" stroke="#70e6ff" stroke-width="2"/>
+  <text x="590" y="128" fill="#70e6ff" font-size="18" font-weight="700" text-anchor="middle">Playback &amp; Delete (Right Hand)</text>
+
+  <rect x="435" y="150" width="90" height="46" rx="8" fill="#101925" stroke="#70e6ff" stroke-width="2"/>
+  <text x="480" y="180" fill="#70e6ff" font-size="19" font-weight="700" text-anchor="middle">J / K / L</text>
+  <text x="540" y="179" fill="#edf3fc" font-size="16">Rewind / Pause / Forward</text>
+
+  <rect x="435" y="208" width="90" height="46" rx="8" fill="#101925" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="480" y="238" fill="#8bdfbd" font-size="19" font-weight="700" text-anchor="middle">I / O</text>
+  <text x="540" y="237" fill="#edf3fc" font-size="16">Mark In and Out points</text>
+
+  <rect x="435" y="266" width="90" height="46" rx="8" fill="#101925" stroke="#e6c78a" stroke-width="2"/>
+  <text x="480" y="296" fill="#e6c78a" font-size="19" font-weight="700" text-anchor="middle">, / .</text>
+  <text x="540" y="295" fill="#edf3fc" font-size="16">Nudge 1 frame left / right</text>
+
+  <rect x="435" y="324" width="135" height="46" rx="8" fill="#101925" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="502" y="353" fill="#ff8a8a" font-size="16" font-weight="700" text-anchor="middle">Shift+Bksp</text>
+  <text x="582" y="353" fill="#edf3fc" font-size="16">Ripple Delete (Win)</text>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SG-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "Full YouTube Partner Program eligibility requires ____ subscribers plus either 4,000 watch hours or 10 million Shorts views.",
+      "answers": [
+        "1000",
+        "1,000"
+      ],
+      "explanation": "As of December 2026, both full YPP paths require 1,000 subscribers."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Do watch hours from Shorts in the Shorts Feed count toward the 4,000-hour YPP threshold?",
+      "options": [
+        "Yes, if the Short is longer than 60 seconds",
+        "Yes, at half the normal rate",
+        "No, Shorts Feed watch hours do not count toward the 4,000 hours",
+        "Only for channels with 2-Step Verification"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube Help states that watch hours from Shorts in the Shorts Feed do not count toward the 4,000 qualified watch hours."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How many qualified Shorts views in 90 days are needed for the full YPP Shorts path as of December 2026?",
+      "options": [
+        "1 million",
+        "3 million",
+        "5 million",
+        "10 million"
+      ],
+      "correct_index": 3,
+      "explanation": "The full YPP Shorts route requires 10 million qualified public Shorts views in the last 90 days."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "If your YPP application is rejected, how many days do you have to file an appeal?",
+      "options": [
+        "21 days",
+        "7 days",
+        "60 days",
+        "90 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Appeals must be filed within 21 days. Otherwise, you can reapply after 30 days (or 90 days after a repeat rejection)."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What does YouTube's official Help page confirm about February 1, 2027?",
+      "options": [
+        "YPP thresholds double to 8,000 hours and 20 million Shorts views",
+        "Updated YPP terms start on February 1, 2027, and must be accepted by January 31, 2027",
+        "Shorts will be limited to 60 seconds again",
+        "All channels will lose monetization automatically"
+      ],
+      "correct_index": 1,
+      "explanation": "YouTube's official page confirms updated YPP terms start February 1, 2027 (accept by January 31, 2027). The claim that thresholds double is unconfirmed."
+    }
+  ]
+}

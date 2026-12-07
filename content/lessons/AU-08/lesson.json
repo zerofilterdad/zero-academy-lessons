@@ -1,0 +1,101 @@
+{
+  "id": "AU-08",
+  "course_id": "AU",
+  "title": "Fix hum, buzz, clipping, and audio-video sync drift",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "OBS Studio (free)",
+    "Windows Sound Settings"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free troubleshooting steps and built-in OBS Studio / Windows settings. Optional balanced XLR/TRS cables or inline audio ground-loop isolators are one-time hardware fixes if needed."
+  },
+  "prerequisites": [
+    "AU-07"
+  ],
+  "objectives": [
+    "Tell a 60 Hz or 50 Hz ground loop hum apart from electromagnetic (EMI/RFI) buzz using a quick physical test.",
+    "Fix ground loops safely without ever defeating AC electrical safety grounding.",
+    "Locate and prevent clipping at the microphone capsule, preamp, and software bus.",
+    "Fix both constant audio-video sync offset and progressive sync drift in OBS Studio."
+  ],
+  "glossary": [
+    {
+      "term": "Ground loop hum",
+      "meaning": "A smooth, steady 60 Hz (Americas) or 50 Hz (Europe) drone caused by audio devices plugged into different electrical grounds."
+    },
+    {
+      "term": "EMI / RFI buzz",
+      "meaning": "Harsh, raspy buzz or whine picked up from nearby power bricks, dimmer switches, LED drivers, GPU coil whine, or unshielded cables."
+    },
+    {
+      "term": "Sync offset (ms)",
+      "meaning": "A constant delay added in OBS Advanced Audio Properties to match fast microphone audio with slower camera or capture-card video."
+    },
+    {
+      "term": "Progressive sync drift",
+      "meaning": "Audio that starts in sync with video but slowly falls out of sync over 30 to 60+ minutes due to sample-rate mismatch, driver timestamps, or dropped frames."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using a 3-prong-to-2-prong AC 'cheater plug' to silence a ground loop hum.",
+      "remedy": "NEVER defeat AC safety grounding — it creates a serious electrical shock hazard. Plug gear into the same power strip, use balanced XLR/TRS cables, or use an inline audio ground-loop isolator."
+    },
+    {
+      "problem": "Running audio cables side-by-side along power strips and power bricks.",
+      "remedy": "Move audio cables away from power adapters, and cross power and audio cables at 90-degree angles when they must cross."
+    },
+    {
+      "problem": "Leaving Windows audio set to 44.1 kHz while OBS Studio runs at 48 kHz.",
+      "remedy": "Lock Windows Sound Settings, your audio interface driver, and OBS (Settings -> Audio) to the exact same sample rate: 48 kHz for video workflows."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "I adjusted Sync Offset in OBS Studio, but my headphones still sound unchanged when I monitor myself.",
+      "check": "OBS Sync Offset applies to recordings and streams, not to local Audio Monitoring.",
+      "recovery": "Record a quick 10-second clap test and play the recorded video file back to verify your exact Sync Offset in milliseconds."
+    },
+    {
+      "symptom": "My audio starts synced with my camera, then drifts half a second off after 45 minutes.",
+      "check": "Check sample rates across Windows and OBS, check Use Device Timestamps on the audio source, and open View -> Stats in OBS for dropped frames.",
+      "recovery": "Lock all devices and OBS to 48 kHz, toggle Use Device Timestamps in OBS Audio Source Properties, and record at Constant Frame Rate (CFR) without encoding lag."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Shure Support Knowledge Base",
+      "url": "https://www.shure.com/en-US/support/find-an-answer"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Advanced Audio Properties",
+      "url": "https://obsproject.com/kb/advanced-audio-properties"
+    },
+    {
+      "title": "OBS Studio Knowledge Base: Audio Filters and Troubleshooting",
+      "url": "https://obsproject.com/kb/audio-filters"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from Shure Support and OBS Studio official documentation plus standard video sample-rate guidelines. Exact OBS Sync Offset values depend on your specific camera or capture card latency.",
+  "tasks": [
+    {
+      "id": "troubleshoot-audio-health",
+      "title": "Run a full audio health and sync check",
+      "checklist": [
+        "Plugged my PC, audio interface, and monitors into the same power strip where safe and separated audio cables from power bricks",
+        "Confirmed zero clipping at the mic capsule, hardware preamp (peaks below -6 dBFS), and software master bus",
+        "Locked Windows Sound Settings, interface driver, and OBS Studio (Settings -> Audio) to 48 kHz",
+        "Recorded a 10-second on-camera clap test and tuned Sync Offset (ms) in OBS Advanced Audio Properties if needed",
+        "Checked OBS View -> Stats during a test recording to confirm zero rendering or encoding lag"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

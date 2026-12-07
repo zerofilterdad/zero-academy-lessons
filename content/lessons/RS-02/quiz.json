@@ -1,0 +1,67 @@
+{
+  "lesson_id": "RS-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Predict what happens if you add println!(\"{b}\"); after let mut c = b; where b is a String:",
+      "options": [
+        "It prints an empty string",
+        "It prints a copy of c",
+        "Compile error: borrow of moved value b",
+        "It prints None"
+      ],
+      "correct_index": 2,
+      "explanation": "Assigning a String moves ownership from b to c, so reading b afterward is a compile-time error."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Predict the output of:\nprintln!(\"{:?}\", \"42\".parse::<i32>());",
+      "options": [
+        "Ok(42)",
+        "Some(42)",
+        "42",
+        "Err(42)"
+      ],
+      "correct_index": 0,
+      "explanation": "parse::<i32>() returns a Result, so valid numeric text produces Ok(42)."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Which built-in Rust enum replaces null with Some and None?",
+      "answers": [
+        "Option",
+        "Option<T>"
+      ],
+      "explanation": "Rust has no null; it uses Option<T> with Some(value) and None."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "According to Rust's borrowing rule, how many mutable references (&mut) to the same value can exist at the same time?",
+      "options": [
+        "Unlimited, as long as the value is mut",
+        "At most one",
+        "Two",
+        "Zero"
+      ],
+      "correct_index": 1,
+      "explanation": "At any moment you may have either one mutable reference (&mut) or any number of immutable references (&)."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Predict the output when find(&[10, 20, 30], 99) returns None and is matched with:\nSome(i) => println!(\"found at {i}\"), None => println!(\"missing\")",
+      "options": [
+        "found at -1",
+        "null",
+        "Compile error",
+        "missing"
+      ],
+      "correct_index": 3,
+      "explanation": "99 is not in [10, 20, 30], so find returns None and the None arm prints missing."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "WB-07",
+  "course_id": "WB",
+  "title": "Use GitHub branches, pull requests, and .gitignore safely",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Git for Windows",
+    "Free GitHub account (web browser)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free GitHub personal account. Secret scanning and push protection are enabled by default for free public repositories."
+  },
+  "prerequisites": [
+    "WB-06"
+  ],
+  "objectives": [
+    "Follow solo GitHub Flow by keeping main deployable and working on short-lived feature branches.",
+    "Open a Pull Request on GitHub, self-review the diff line by line, merge cleanly, and sync main locally.",
+    "Write a .gitignore file before your first commit to keep junk and secret files out of Git.",
+    "Untrack an accidentally committed file with git rm --cached and rotate any exposed secret immediately.",
+    "Explain how client-side code visibility and GitHub push protection guard against leaked API keys."
+  ],
+  "glossary": [
+    {
+      "term": "Branch",
+      "meaning": "An isolated line of commits where you build a feature without breaking main."
+    },
+    {
+      "term": "Pull Request (PR)",
+      "meaning": "A GitHub proposal to merge a branch into main, showing a line-by-line diff for review."
+    },
+    {
+      "term": ".gitignore",
+      "meaning": "A text file listing patterns of untracked files and folders that Git should never stage or commit."
+    },
+    {
+      "term": "Push protection",
+      "meaning": "A GitHub security feature enabled by default on free public repos that blocks git push if a recognized secret is detected."
+    },
+    {
+      "term": "Secret rotation",
+      "meaning": "Revoking a leaked API key or token at its provider and generating a brand-new replacement."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Adding a file to .gitignore after it was already committed and expecting Git to stop tracking it.",
+      "remedy": "Run git rm --cached <file> to remove it from tracking, and if it held a secret, revoke and rotate that key immediately."
+    },
+    {
+      "problem": "Putting API keys or private tokens inside client-side HTML or JavaScript.",
+      "remedy": "Never put secrets in static frontend files because anyone can read them in DevTools; keep local dev secrets in an ignored .env file."
+    },
+    {
+      "problem": "Pushing every experiment directly to main without reviewing changes.",
+      "remedy": "Create a short-lived feature branch, open a Pull Request, and review your own diff before merging."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "GitHub blocks your git push with a push protection warning.",
+      "check": "Read the terminal output: GitHub tells you the exact file and commit containing the detected secret.",
+      "recovery": "Remove the secret from the file and commit before pushing again, and keep secrets in an ignored .env file."
+    },
+    {
+      "symptom": "A file listed in .gitignore still shows up as modified in git status.",
+      "check": "The file was already committed to Git history before you added it to .gitignore.",
+      "recovery": "Run git rm --cached <file> and commit that change so Git stops tracking it while leaving your local copy intact."
+    }
+  ],
+  "refs": [
+    {
+      "title": "GitHub Docs: GitHub flow",
+      "url": "https://docs.github.com/en/get-started/using-github/github-flow"
+    },
+    {
+      "title": "GitHub Docs: About pull requests",
+      "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests"
+    },
+    {
+      "title": "GitHub Docs: Ignoring files (.gitignore)",
+      "url": "https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files"
+    },
+    {
+      "title": "GitHub Docs: About push protection",
+      "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection"
+    },
+    {
+      "title": "GitHub Docs: Removing sensitive data from a repository",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts and commands are based on official GitHub Docs as of December 2026. GitHub web button labels may change slightly over time.",
+  "tasks": [
+    {
+      "id": "solo-pr-workflow",
+      "title": "Practice solo GitHub Flow with a .gitignore and Pull Request",
+      "checklist": [
+        "Created a .gitignore listing .env, .env.local, *.key, *.pem, node_modules/, dist/, .DS_Store, and Thumbs.db",
+        "Created a feature branch with git switch -c feat/contact-form",
+        "Committed a small, focused update and pushed it with git push -u origin feat/contact-form",
+        "Opened a Pull Request on GitHub and self-reviewed every changed line in the diff",
+        "Merged the Pull Request into main, deleted the merged branch, and synced locally with git switch main and git pull"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-08"
+}

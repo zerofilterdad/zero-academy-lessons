@@ -1,0 +1,109 @@
+{
+  "id": "AN-06",
+  "course_id": "AN",
+  "title": "Diagnose why a video underperformed",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Computer with a web browser",
+  "software": [
+    "YouTube Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All Reach, CTR, and Key Moments for Audience Retention reports are free inside YouTube Studio."
+  },
+  "prerequisites": [
+    "AN-05"
+  ],
+  "objectives": [
+    "Walk through the 4-stage diagnostic funnel in order: Impressions, CTR, 30-second Intro, and Mid-Video Pacing.",
+    "Distinguish a real packaging failure from a healthy Browse Scale Effect.",
+    "Read YouTube's Key Moments for Audience Retention labels: Intro, Top Moments, Spikes, and Dips.",
+    "Decide what can be fixed on a live video versus what to apply to your next script and edit."
+  ],
+  "glossary": [
+    {
+      "term": "Key Moments for Audience Retention",
+      "meaning": "A YouTube Studio report highlighting Intro (past 0:30), Top Moments, Spikes, and Dips for videos over 60 seconds with at least 100 views."
+    },
+    {
+      "term": "Spike",
+      "meaning": "A bump on the retention curve where viewers rewatched or shared a segment; it can signal a great moment or a confusing explanation."
+    },
+    {
+      "term": "Dip",
+      "meaning": "A sharp drop on the retention curve where viewers skipped ahead or left; inspect the 30 seconds leading up to it."
+    },
+    {
+      "term": "Promise-delivery mismatch",
+      "meaning": "When a thumbnail and title promise one outcome, but the first 30 seconds talk about something else or stall."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Blaming 'the algorithm' instead of checking where viewers actually stopped.",
+      "remedy": "Check the 4-stage funnel in order from outermost reach (Impressions) to innermost retention (Mid-Video Dips)."
+    },
+    {
+      "problem": "Assuming every Spike on the retention graph is good.",
+      "remedy": "Watch the exact timestamp of the spike. Viewers rewind both for great takeaways and for confusing or too-fast explanations."
+    },
+    {
+      "problem": "Obsessing over a single jagged dip on a 120-view video.",
+      "remedy": "Between 100 and 500 views, one viewer scrubbing back and forth creates jagged lines. Confirm patterns across multiple uploads."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "I cannot see Key Moments for Audience Retention on my video.",
+      "check": "Check the video's duration and total view count in YouTube Studio.",
+      "recovery": "YouTube only generates Key Moments for Audience Retention for videos longer than 60 seconds that have reached at least 100 views."
+    },
+    {
+      "symptom": "My video has a steep 30-second intro drop after upload.",
+      "check": "Watch the first 30 seconds and compare it directly against your title and thumbnail promise.",
+      "recovery": "If there is dead preamble or a long logo at the very start, use YouTube Studio's built-in trim tool to cut it. For the next video, confirm the promise within the first 5 to 10 seconds."
+    },
+    {
+      "symptom": "My impressions are normal, CTR is below baseline, and I am not sure if it is a packaging problem.",
+      "check": "Open the Reach tab to see whether impressions shifted heavily into Browse or Suggested.",
+      "recovery": "If impressions surged 5x and CTR dropped modestly, that can be a healthy Scale Effect. If impressions are normal and CTR is below baseline for the same traffic source, swap packaging or run Test and Compare."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Measure key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415"
+    },
+    {
+      "title": "YouTube Help: Understand your YouTube video reach",
+      "url": "https://support.google.com/youtube/answer/9314355"
+    },
+    {
+      "title": "YouTube Help: Impressions and click-through rate FAQs",
+      "url": "https://support.google.com/youtube/answer/7628154"
+    },
+    {
+      "title": "YouTube Help: Performance FAQ and troubleshooting",
+      "url": "https://support.google.com/youtube/answer/141805"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Key Moments definitions, the 60-second/100-view reporting threshold, and reach/retention diagnostics are documented from official YouTube Help pages as of December 2026.",
+  "tasks": [
+    {
+      "id": "underperforming-diagnosis",
+      "title": "Diagnose one underperforming video using the 4-stage funnel",
+      "checklist": [
+        "Picked one published video over 60 seconds old enough to have 7+ days of data",
+        "Checked Stage 1 (Impressions vs 7-day baseline) before looking at CTR or retention",
+        "Checked Stage 2 (CTR vs same-source baseline, ruling out a healthy Browse Scale Effect)",
+        "Checked Stage 3 (0:30 Intro retention and whether the first 5-10 seconds confirm the promise)",
+        "Inspected the 30 seconds leading up to any major Mid-Video Dip and wrote one concrete fix for the next upload"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

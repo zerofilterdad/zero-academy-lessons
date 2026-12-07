@@ -1,0 +1,110 @@
+{
+  "id": "AU-07",
+  "course_id": "AU",
+  "title": "Hit loudness targets for YouTube, Twitch, Spotify, and podcasts",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "DaVinci Resolve Free (Fairlight Loudness Meter)",
+    "Youlean Loudness Meter 2 (Free Edition)",
+    "FFmpeg (free CLI)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free built-in and plugin meters only. Youlean Loudness Meter Pro is optional and paid (adds standalone drag-and-drop scanning and CLI)."
+  },
+  "prerequisites": [
+    "AU-06"
+  ],
+  "objectives": [
+    "Explain LUFS/LKFS, Integrated Loudness, and True Peak (dBTP) under ITU-R BS.1770.",
+    "Distinguish official platform loudness specs (EBU R 128, Spotify, Apple Podcasts) from community guidelines (YouTube, Twitch).",
+    "Follow official upload and broadcast audio encoding specs for YouTube and Twitch.",
+    "Measure any finished video or audio file with free loudness meters including Fairlight, Youlean Free, or FFmpeg."
+  ],
+  "glossary": [
+    {
+      "term": "LUFS / LKFS",
+      "meaning": "Identical units measuring perceived average loudness over time under the ITU-R BS.1770 standard."
+    },
+    {
+      "term": "True Peak (dBTP)",
+      "meaning": "The real maximum peak level of a waveform including inter-sample peaks that appear during playback or MP3/AAC encoding."
+    },
+    {
+      "term": "Integrated Loudness",
+      "meaning": "The overall average loudness measured across an entire video, track, or podcast episode (ignoring silent gaps)."
+    },
+    {
+      "term": "Loudness Range (LRA)",
+      "meaning": "A measure of how wide the difference is between the quietest and loudest sections of a program."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Assuming YouTube will boost a quiet -24 LUFS video up to -14 LUFS.",
+      "remedy": "YouTube turns down uploads louder than about -14 LUFS, but it does not turn up quiet uploads. Aim near -14 LUFS as a community reference."
+    },
+    {
+      "problem": "Treating community guidelines for YouTube or Twitch LUFS as official mandatory upload rules.",
+      "remedy": "Know the difference: Spotify, Apple Podcasts, and EBU R 128 publish official LUFS/LKFS targets, while YouTube and Twitch publish codec, sample rate, and bitrate specs rather than an official upload LUFS rule."
+    },
+    {
+      "problem": "Ignoring True Peak (dBTP) and letting peaks sit at 0.0 dBTP.",
+      "remedy": "Keep Maximum True Peak at or below -1.0 dBTP (or -2.0 dBTP for loud masters) so lossy encoding does not distort."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My YouTube video sounds much quieter than other channels when viewers play it.",
+      "check": "Right-click your YouTube video, open Stats for nerds, and read the content loudness line.",
+      "recovery": "If content loudness is strongly negative (for example, -8 dB), your export was too quiet because YouTube does not turn quiet uploads up. Re-export closer to -14 LUFS with True Peak at -1.0 dBTP."
+    },
+    {
+      "symptom": "Youlean Loudness Meter Free will not let me drag and drop an MP4 file directly onto a standalone app.",
+      "check": "Standalone drag-and-drop file scanning and CLI belong to the paid Youlean Pro edition.",
+      "recovery": "Load Youlean Free as a VST2/VST3 plugin inside OBS, Audacity, or Resolve, or measure any file instantly for free with the FFmpeg ebur128 command."
+    }
+  ],
+  "refs": [
+    {
+      "title": "ITU-R BS.1770 Loudness and True-Peak Measurement Standard",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770"
+    },
+    {
+      "title": "EBU R 128 Broadcast Loudness Recommendation",
+      "url": "https://tech.ebu.ch/publications/r128"
+    },
+    {
+      "title": "Spotify for Artists: Loudness Normalization",
+      "url": "https://support.spotify.com/us/artists/article/loudness-normalization/"
+    },
+    {
+      "title": "Apple Podcasts: Audio Requirements",
+      "url": "https://podcasters.apple.com/support/893-audio-requirements"
+    },
+    {
+      "title": "YouTube Help: Recommended Upload Encoding Settings",
+      "url": "https://support.google.com/youtube/answer/1722171"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Written from ITU-R BS.1770, EBU R 128, Spotify, Apple Podcasts, YouTube, Twitch, Youlean, and FFmpeg official documentation. Platform playback features like YouTube Stable Volume can change over time; check the linked official pages for updates.",
+  "tasks": [
+    {
+      "id": "measure-loudness",
+      "title": "Measure and verify a finished export",
+      "checklist": [
+        "Measured Integrated Loudness (LUFS) on one finished video or audio file using Fairlight, Youlean Free, or FFmpeg",
+        "Checked Maximum True Peak (dBTP) and confirmed it stays at or below -1.0 dBTP",
+        "Matched my audio export to the right target (for example, -16 LKFS for podcasts or ~-14 LUFS community guideline for YouTube)",
+        "Verified sample rate is 48 kHz for YouTube/Twitch video workflows",
+        "Checked Stats for nerds on a YouTube video (or ran FFmpeg ebur128) to see real loudness numbers"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AU-08"
+}

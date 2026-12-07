@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Prompt iteration loop with five steps">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">The Prompt Iteration Loop</text>
+  <text x="40" y="66" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Score against your checklist and change one thing per run.</text>
+
+  <rect x="40" y="130" width="150" height="90" rx="10" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="115" y="166" text-anchor="middle" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">1. Draft</text>
+  <text x="115" y="194" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Write checklist</text>
+
+  <line x1="194" y1="175" x2="226" y2="175" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="234,175 222,168 222,182" fill="#70e6ff"/>
+
+  <rect x="236" y="130" width="150" height="90" rx="10" fill="#172436" stroke="#39baff" stroke-width="2"/>
+  <text x="311" y="166" text-anchor="middle" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">2. Run</text>
+  <text x="311" y="194" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Test 3 inputs</text>
+
+  <line x1="390" y1="175" x2="422" y2="175" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="430,175 418,168 418,182" fill="#70e6ff"/>
+
+  <rect x="432" y="130" width="150" height="90" rx="10" fill="#172436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="507" y="166" text-anchor="middle" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">3. Score</text>
+  <text x="507" y="194" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Check criteria</text>
+
+  <line x1="586" y1="175" x2="618" y2="175" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="626,175 614,168 614,182" fill="#8bdfbd"/>
+
+  <rect x="628" y="130" width="132" height="90" rx="10" fill="#172436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="694" y="166" text-anchor="middle" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">4. Edit</text>
+  <text x="694" y="194" text-anchor="middle" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Change 1 item</text>
+
+  <path d="M 694 224 L 694 310 L 311 310 L 311 228" fill="none" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="311,222 304,234 318,234" fill="#e6c78a"/>
+  <rect x="380" y="286" width="245" height="46" rx="8" fill="#1b2b40" stroke="#e6c78a" stroke-width="2"/>
+  <text x="502" y="315" text-anchor="middle" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="16" font-weight="700">5. Repeat until checks pass</text>
+
+  <rect x="40" y="362" width="720" height="54" rx="8" fill="#172436" stroke="#a5b5ca" stroke-width="1"/>
+  <text x="60" y="395" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Good single edits: add 1 example, move long text to top, or state why a rule exists.</text>
+</svg>

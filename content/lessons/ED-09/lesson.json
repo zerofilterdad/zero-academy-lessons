@@ -1,0 +1,106 @@
+{
+  "id": "ED-09",
+  "course_id": "ED",
+  "title": "Use J-cuts, L-cuts, B-roll, and pacing to hold attention",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows, Mac, or Linux computer",
+  "software": [
+    "DaVinci Resolve 21 (free)",
+    "CapCut (optional)",
+    "Any multi-track video editor"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All craft techniques work in any free editor, and free royalty-free music is available from YouTube Audio Library."
+  },
+  "prerequisites": [
+    "ED-04"
+  ],
+  "objectives": [
+    "Build smooth audio transitions using J-cuts and L-cuts.",
+    "Hide edits with cutting on action, jump cuts with subtle punch-ins, and V2 B-roll.",
+    "Apply short-form and long-form pacing guidelines without treating them as rigid laws.",
+    "Layer dialogue, royalty-free music, and subtle sound effects so speech stays clear."
+  ],
+  "glossary": [
+    {
+      "term": "J-cut",
+      "meaning": "An edit where the next clip's audio starts before its picture appears, forming a J shape on the timeline."
+    },
+    {
+      "term": "L-cut",
+      "meaning": "An edit where the current clip's audio continues over the next picture, forming an L shape on the timeline."
+    },
+    {
+      "term": "Cutting on action",
+      "meaning": "Placing a cut mid-movement (like turning a head or opening a door) so the motion hides the edit."
+    },
+    {
+      "term": "B-roll",
+      "meaning": "Supplemental video placed on track V2 above your main talking shot (A-roll) to show what you describe or hide jump cuts."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Making every cut a straight audio-and-video hard cut during conversations.",
+      "remedy": "Overlap audio by a half-second to two seconds with J-cuts and L-cuts so transitions feel natural."
+    },
+    {
+      "problem": "Cutting static shots right before or after someone moves instead of mid-movement.",
+      "remedy": "Cut during the movement itself and match the motion in the next shot."
+    },
+    {
+      "problem": "Using copyrighted songs in the background or mixing sound effects louder than the speaker.",
+      "remedy": "Use royalty-free tracks such as YouTube Audio Library, keep music -20 to -30 dB below voice, and keep SFX subtle."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Trimming the audio edge also trims the video edge when trying to make a J-cut or L-cut.",
+      "check": "Check whether the clip's video and audio are still linked together.",
+      "recovery": "In Resolve, hold Alt while dragging only the audio edge (or unlink with Ctrl+Shift+L). In CapCut, select the clip and choose Separate audio."
+    },
+    {
+      "symptom": "Jump cuts in a talking-head video feel repetitive or jerky.",
+      "check": "Look at how many cuts happen back-to-back on the exact same camera framing.",
+      "recovery": "Cover every few jump cuts with B-roll on track V2, or add a subtle 5 to 10 percent punch-in (Scale 105 to 110 percent) on alternating cuts."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Adobe: J-cut and L-cut explained",
+      "url": "https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut"
+    },
+    {
+      "title": "Vimeo: Guide to J-cuts and L-cuts",
+      "url": "https://vimeo.com/blog/post/j-cuts-l-cuts"
+    },
+    {
+      "title": "PremiumBeat: Essential cuts every editor should know",
+      "url": "https://www.premiumbeat.com/blog/8-essential-cuts-every-editor-should-know"
+    },
+    {
+      "title": "Vimeo: Guide to film cuts",
+      "url": "https://vimeo.com/blog/post/guide-to-film-cuts"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "J-cut, L-cut, cutting on action, and jump cut definitions are verified from Adobe, Vimeo, and PremiumBeat guides. Pacing numbers are creator guidelines only, not an official standard. Menu shortcuts for unlinking/ducking vary by app version; check the Help menu if yours differs.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Edit a 30-second sequence using J/L cuts and B-roll",
+      "checklist": [
+        "Film two angles (or a two-person test) and place at least one J-cut and one L-cut.",
+        "Record 5 to 10 short B-roll shots on your phone (hands, desk, screen).",
+        "Cover at least three jump cuts in your talking shot by laying B-roll on track V2.",
+        "Add a subtle 105 to 110 percent punch-in on one uncovered jump cut.",
+        "Layer one royalty-free music track at -20 to -30 dB below your voice."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-10"
+}

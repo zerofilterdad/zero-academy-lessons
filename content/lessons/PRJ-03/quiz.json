@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PRJ-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why is the filename con.mp4 invalid on Windows?",
+      "options": [
+        "Windows does not allow lowercase filenames",
+        "CON is a reserved Windows device name even when a file extension is added",
+        "The .mp4 extension requires at least four letters in the stem",
+        "Periods are never allowed in Windows filenames"
+      ],
+      "correct_index": 1,
+      "explanation": "Microsoft Learn specifies that reserved device names like CON, PRN, AUX, and NUL are invalid even with an extension attached."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "What is the standard Windows MAX_PATH character limit when long-path opt-in is not enabled?",
+      "answers": [
+        "260",
+        "260 characters"
+      ],
+      "explanation": "The traditional Win32 MAX_PATH limit is 260 characters."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which of these filenames is SAFE on Windows and should NOT be prefixed as a reserved name?",
+      "options": [
+        "NUL.tar.gz",
+        "LPT1.mkv",
+        "Console_Review.mp4",
+        "aux.txt"
+      ],
+      "correct_index": 2,
+      "explanation": "Console_Review is not an exact match for CON, so it is a completely valid Windows filename."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which two characters must NEVER appear at the end of a Windows file or folder name?",
+      "options": [
+        "A space or a period",
+        "An underscore or a hyphen",
+        "A digit or an uppercase letter",
+        "A parenthesis or a plus sign"
+      ],
+      "correct_index": 0,
+      "explanation": "Windows forbids ending a file or directory name with a space or a period."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What should you do right after truncating a sanitized file stem to fit max_length?",
+      "options": [
+        "Convert the entire filename to uppercase",
+        "Remove the file extension",
+        "Replace every underscore with a colon",
+        "Strip any trailing spaces or periods that slicing may have exposed"
+      ],
+      "correct_index": 3,
+      "explanation": "Truncating a stem can land directly on a period or space, so you must strip trailing spaces and periods again before adding the extension."
+    }
+  ]
+}

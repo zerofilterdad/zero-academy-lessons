@@ -1,0 +1,101 @@
+{
+  "id": "ED-02",
+  "course_id": "ED",
+  "title": "Record in OBS so editing is easy",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows, Mac, or Linux computer",
+  "software": [
+    "OBS Studio (30.2 or newer)",
+    "DaVinci Resolve 21 (free) or another multi-track editor"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. OBS Studio and DaVinci Resolve free cost $0."
+  },
+  "prerequisites": [
+    "ED-01"
+  ],
+  "objectives": [
+    "Choose Hybrid MP4 (or MKV with remux) so a crash does not ruin your recording.",
+    "Route microphone, game audio, and music to separate audio tracks before recording.",
+    "Match your recording frame rate and 48 kHz AAC audio to your editing timeline.",
+    "Verify multi-track recording by testing a clip in your video editor."
+  ],
+  "glossary": [
+    {
+      "term": "Hybrid MP4",
+      "meaning": "An OBS recording format (added in OBS 30.2) that survives crashes like MKV and opens directly as an MP4."
+    },
+    {
+      "term": "Remux",
+      "meaning": "Repackaging a video into a different container (such as MKV to MP4) without re-encoding the video."
+    },
+    {
+      "term": "Audio stem",
+      "meaning": "An isolated audio track, such as microphone only or game audio only, saved inside the same video file."
+    },
+    {
+      "term": "Constant frame rate (CFR)",
+      "meaning": "Video where every second has the exact same number of frames, helping keep audio in sync during editing."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Recording plain MP4 on older OBS and losing the entire file during a power loss or crash.",
+      "remedy": "Use Hybrid MP4 on OBS 30.2 or newer, or record MKV and remux to MP4."
+    },
+    {
+      "problem": "Leaving only Audio Track 1 enabled, which bakes mic, game, and music together.",
+      "remedy": "Enable Tracks 1 through 4 and route each source in Advanced Audio Properties before you hit Record."
+    },
+    {
+      "problem": "Using PCM audio in MKV and remuxing to MP4, which can drop extra audio tracks.",
+      "remedy": "Use AAC audio at 48 kHz for MP4 workflows, or Hybrid MOV if you specifically need PCM."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Only one audio track appears when you drag the recording into your editor.",
+      "check": "Open OBS Output > Recording and check which Audio Track boxes are ticked, then check Advanced Audio Properties.",
+      "recovery": "Tick Tracks 1 through 4 in Recording settings and assign each source before your next recording. A remux cannot split a mixed track afterward."
+    },
+    {
+      "symptom": "Audio slowly drifts out of sync with video inside DaVinci Resolve.",
+      "check": "Check your OBS stats for dropped or lagged frames, or check if a capture source uses variable frame rate.",
+      "recovery": "Lower your recording load to stop dropped frames. For an already-recorded drifting file, common practice is to transcode it to a constant-frame-rate copy using a free tool such as HandBrake or Shutter Encoder."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Knowledge Base: Hybrid MP4",
+      "url": "https://obsproject.com/kb/hybrid-mp4"
+    },
+    {
+      "title": "OBS Blog: OBS Studio Hybrid MP4",
+      "url": "https://obsproject.com/blog/obs-studio-hybrid-mp4"
+    },
+    {
+      "title": "YouTube Help: Recommended upload encoding settings",
+      "url": "https://support.google.com/youtube/answer/1722171"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Hybrid MP4, Hybrid MOV, remux behavior, and audio track facts are verified against OBS Knowledge Base, OBS blog, and OBS forum posts. Exact OBS 32.x menu labels were not re-checked hands-on and may vary slightly by version.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Record and verify a 4-track test clip",
+      "checklist": [
+        "Set Recording Format to Hybrid MP4 (or MKV on older OBS).",
+        "Enable Audio Tracks 1 through 4 in Recording settings.",
+        "Route Mic to Tracks 1 and 2, Game to 1 and 3, and Music to 1 and 4.",
+        "Set Audio sample rate to 48 kHz and encoder to AAC.",
+        "Record a 2-minute test clip, import it into your editor, and mute Track 4 to prove the music is separate."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-03"
+}

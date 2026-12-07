@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">OBS Multi-Track Recording to Editor Flow</text>
+
+  <!-- Step 1: OBS Sources -->
+  <rect x="30" y="85" width="150" height="250" rx="10" fill="#182738" stroke="#39baff" stroke-width="2"/>
+  <text x="105" y="114" fill="#39baff" font-size="16" font-weight="700" text-anchor="middle">OBS Sources</text>
+  <rect x="48" y="135" width="114" height="44" rx="6" fill="#101925" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="105" y="162" fill="#edf3fc" font-size="16" text-anchor="middle">Mic</text>
+  <rect x="48" y="195" width="114" height="44" rx="6" fill="#101925" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="105" y="222" fill="#edf3fc" font-size="16" text-anchor="middle">Game</text>
+  <rect x="48" y="255" width="114" height="44" rx="6" fill="#101925" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="105" y="282" fill="#edf3fc" font-size="16" text-anchor="middle">Music</text>
+
+  <!-- Arrow 1 -->
+  <line x1="185" y1="210" x2="220" y2="210" stroke="#a5b5ca" stroke-width="3"/>
+  <polygon points="220,203 232,210 220,217" fill="#a5b5ca"/>
+
+  <!-- Step 2: Audio Tracks -->
+  <rect x="235" y="85" width="175" height="250" rx="10" fill="#182738" stroke="#70e6ff" stroke-width="2"/>
+  <text x="322" y="114" fill="#70e6ff" font-size="16" font-weight="700" text-anchor="middle">Audio Tracks (AAC)</text>
+  <rect x="252" y="130" width="141" height="38" rx="6" fill="#101925" stroke="#a5b5ca" stroke-width="1.5"/>
+  <text x="322" y="155" fill="#edf3fc" font-size="16" text-anchor="middle">Track 1: Full Mix</text>
+  <rect x="252" y="178" width="141" height="38" rx="6" fill="#101925" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="322" y="203" fill="#edf3fc" font-size="16" text-anchor="middle">Track 2: Mic Only</text>
+  <rect x="252" y="226" width="141" height="38" rx="6" fill="#101925" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="322" y="251" fill="#edf3fc" font-size="16" text-anchor="middle">Track 3: Game</text>
+  <rect x="252" y="274" width="141" height="38" rx="6" fill="#101925" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="322" y="299" fill="#edf3fc" font-size="16" text-anchor="middle">Track 4: Music</text>
+
+  <!-- Arrow 2 -->
+  <line x1="415" y1="210" x2="450" y2="210" stroke="#a5b5ca" stroke-width="3"/>
+  <polygon points="450,203 462,210 450,217" fill="#a5b5ca"/>
+
+  <!-- Step 3: Hybrid MP4 -->
+  <rect x="465" y="135" width="130" height="150" rx="10" fill="#182738" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="530" y="185" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="middle">Hybrid MP4</text>
+  <text x="530" y="212" fill="#edf3fc" font-size="16" text-anchor="middle">Crash-safe</text>
+  <text x="530" y="236" fill="#a5b5ca" font-size="16" text-anchor="middle">48 kHz AAC</text>
+  <text x="530" y="260" fill="#a5b5ca" font-size="16" text-anchor="middle">30 or 60 fps</text>
+
+  <!-- Arrow 3 -->
+  <line x1="600" y1="210" x2="630" y2="210" stroke="#a5b5ca" stroke-width="3"/>
+  <polygon points="630,203 642,210 630,217" fill="#a5b5ca"/>
+
+  <!-- Step 4: Editor Timeline -->
+  <rect x="645" y="85" width="130" height="250" rx="10" fill="#182738" stroke="#39baff" stroke-width="2"/>
+  <text x="710" y="114" fill="#39baff" font-size="16" font-weight="700" text-anchor="middle">Editor Lanes</text>
+  <rect x="660" y="132" width="100" height="32" rx="4" fill="#23405c"/>
+  <text x="710" y="154" fill="#edf3fc" font-size="16" text-anchor="middle">V1 Video</text>
+  <rect x="660" y="174" width="100" height="30" rx="4" fill="#1f3b34"/>
+  <text x="710" y="195" fill="#8bdfbd" font-size="16" text-anchor="middle">A1 Mix</text>
+  <rect x="660" y="212" width="100" height="30" rx="4" fill="#1f3b34"/>
+  <text x="710" y="233" fill="#8bdfbd" font-size="16" text-anchor="middle">A2 Mic</text>
+  <rect x="660" y="250" width="100" height="30" rx="4" fill="#1e3547"/>
+  <text x="710" y="271" fill="#70e6ff" font-size="16" text-anchor="middle">A3 Game</text>
+  <rect x="660" y="288" width="100" height="30" rx="4" fill="#3a3322"/>
+  <text x="710" y="309" fill="#e6c78a" font-size="16" text-anchor="middle">A4 Music</text>
+
+  <!-- Footer Note -->
+  <text x="400" y="395" fill="#a5b5ca" font-size="16" text-anchor="middle">Set tracks before recording. Mute or adjust each lane independently in Resolve, then Deliver.</text>
+</svg>

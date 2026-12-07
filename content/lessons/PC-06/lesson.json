@@ -1,0 +1,111 @@
+{
+  "id": "PC-06",
+  "course_id": "PC",
+  "title": "Upgrade creator gear in the right order on a budget",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Windows Task Manager",
+    "OBS Studio (free)",
+    "DaVinci Resolve (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only for diagnosing bottlenecks and completing the $0 pre-upgrade gate. Hardware upgrades are optional and based on your own budget."
+  },
+  "prerequisites": [
+    "PC-05"
+  ],
+  "objectives": [
+    "Run the $0 pre-upgrade gate to confirm a problem is not a free settings, lighting, or workflow fix before buying gear.",
+    "Apply the practical five-step creator upgrade ladder (Audio, Lighting, Storage and RAM, Camera, GPU and CPU) for maximum viewer impact per dollar.",
+    "Match each upgrade tier to concrete bottleneck evidence from Task Manager, the OBS Stats dock, and DaVinci Resolve.",
+    "Avoid expensive early GPU, CPU, or mirrorless camera purchases that fail to fix the real weak link."
+  ],
+  "glossary": [
+    {
+      "term": "$0 pre-upgrade gate",
+      "meaning": "A mandatory check of free fixes (settings, proxies, Ethernet, mic placement, and existing room lighting) before spending money on new hardware."
+    },
+    {
+      "term": "Upgrade ladder",
+      "meaning": "A practical return-on-investment order for creator gear: Audio, then Lighting, then Storage and RAM, then Camera, then GPU and CPU."
+    },
+    {
+      "term": "Key light",
+      "meaning": "Your main diffused front light, typically angled about 45 degrees off-center so any camera sensor can run cleaner with less grain."
+    },
+    {
+      "term": "ISO noise",
+      "meaning": "Grainy speckles in camera video caused by shooting in dim light where the sensor must boost brightness electronically."
+    },
+    {
+      "term": "Boom arm",
+      "meaning": "An adjustable desk mount that holds your microphone 4 to 6 inches from your mouth while reducing desk vibration and keyboard noise."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Buying a mirrorless camera before fixing harsh audio or poor room lighting.",
+      "remedy": "Upgrade audio and front lighting first; viewers tolerate 720p video with clean sound, and a well-lit webcam beats an unlit mirrorless camera."
+    },
+    {
+      "problem": "Buying a new GPU or CPU to fix lag that was actually caused by Wi-Fi, HAGS, VFR clips, or missing proxies.",
+      "remedy": "Complete the $0 pre-upgrade gate and check OBS Stats dock and Task Manager before spending money on PC parts."
+    },
+    {
+      "problem": "Buying a dedicated camera before testing your existing smartphone over USB.",
+      "remedy": "Test your existing smartphone as a USB webcam first with a free or low-cost app before investing in a mirrorless camera and HDMI capture card."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your webcam looks grainy and muddy even though it is rated for 1080p.",
+      "check": "Check whether your face is lit only by an overhead room bulb or monitor glow.",
+      "recovery": "Face a window or place a desk lamp or diffused key light about 45 degrees in front of you so the sensor runs at lower ISO."
+    },
+    {
+      "symptom": "Your microphone picks up loud keyboard clicks, room echo, and clipping.",
+      "check": "Measure how far the mic sits from your mouth and check whether OBS audio filters are enabled.",
+      "recovery": "Move the mic 4 to 6 inches from your mouth (ideally on a boom arm), lower input gain, and add free OBS Noise Suppression, Compressor, and Limiter filters."
+    },
+    {
+      "symptom": "You are unsure whether your next upgrade should be RAM, storage, or a graphics card.",
+      "check": "Run your real OBS stream or DaVinci Resolve timeline with DNxHR LB proxies enabled while watching Task Manager and the OBS Stats dock.",
+      "recovery": "Upgrade to 32 GB RAM and a 1 to 2 TB NVMe SSD plus external backup drive before replacing a GPU or CPU unless VRAM or encoder load is still genuinely maxed out."
+    }
+  ],
+  "refs": [
+    {
+      "title": "OBS Project: Encoding Performance Troubleshooting",
+      "url": "https://obsproject.com/wiki/Encoding-Performance-Troubleshooting"
+    },
+    {
+      "title": "OBS Project: Dropped Frames and General Connection Issues",
+      "url": "https://obsproject.com/wiki/Dropped-Frames-and-General-Connection-Issues"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Support and Documentation Hub",
+      "url": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Upgrade priority order is a practical creator ROI framework grounded in PC-01 through PC-05 bottleneck diagnostics as of December 2026, not a single vendor specification; verify your own bottleneck before purchasing.",
+  "tasks": [
+    {
+      "id": "upgrade-decision-plan",
+      "title": "Run the $0 gate and rank your next creator upgrade",
+      "checklist": [
+        "Tested all four $0 fixes (network/OBS settings, VFR/proxies, mic placement/filters, and front lighting)",
+        "Recorded your current real bottleneck using Task Manager, OBS Stats dock, and DaVinci Resolve playback",
+        "Scored your current setup across all five ladder tiers: Audio, Lighting, Storage/RAM, Camera, and GPU/CPU",
+        "Picked the single lowest-numbered weak tier as your next planned upgrade",
+        "Confirmed you are not buying a GPU or camera to cover up a free configuration bug"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

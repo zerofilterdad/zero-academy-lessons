@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PC-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why are inter-frame codecs like H.264 and H.265 harder to scrub on an editing timeline than intra-frame codecs like DNxHR?",
+      "options": [
+        "Inter-frame files are always uncompressed and too large for NVMe drives",
+        "Inter-frame codecs only store periodic keyframes and differences between frames, forcing your PC to decode a whole group of pictures when you jump or scrub backward",
+        "Inter-frame codecs disable audio playback in DaVinci Resolve",
+        "Intra-frame codecs only work at 720p resolution"
+      ],
+      "correct_index": 1,
+      "explanation": "Long-GOP inter-frame codecs store differences between keyframes, so jumping or scrubbing forces the CPU or GPU to reconstruct frames from an entire group of pictures."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "A smartphone recording has audio that slowly drifts out of sync in DaVinci Resolve, even after you make proxies. What is the right fix?",
+      "options": [
+        "Lower your monitor refresh rate",
+        "Export the timeline in CBR mode",
+        "Convert the Variable Frame Rate (VFR) clip to Constant Frame Rate (CFR) using HandBrake, FFmpeg, or Shutter Encoder before importing",
+        "Switch from Ethernet to Wi-Fi"
+      ],
+      "correct_index": 2,
+      "explanation": "VFR clips break constant-frame-rate editor math and must be transcoded to CFR before importing into DaVinci Resolve."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In DaVinci Resolve Project Settings, Master Settings, Proxy Generation, choose ____ LB as a cross-platform proxy codec that works in both Free and Studio.",
+      "answers": [
+        "DNxHR",
+        "Avid DNxHR"
+      ],
+      "explanation": "DNxHR LB is safe across Windows, Mac, and Linux and works in both DaVinci Resolve Free and Studio."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What resolution and frame rate ceiling applies to H.264 and H.265 in DaVinci Resolve Free on Windows?",
+      "options": [
+        "UHD (3840x2160) and 60 FPS",
+        "720p and 30 FPS",
+        "1080p and 24 FPS",
+        "8K and 120 FPS"
+      ],
+      "correct_index": 0,
+      "explanation": "DaVinci Resolve Free on Windows caps H.264 and H.265 decoding and encoding at UHD (3840x2160) and 60 FPS."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "After generating proxy media in DaVinci Resolve, which menu setting makes the timeline actually use those proxies?",
+      "options": [
+        "File, Export Project Archive",
+        "Workspace, Reset UI Layout",
+        "Deliver, Render Single Clip",
+        "Playback, Proxy Handling, Prefer Proxies"
+      ],
+      "correct_index": 3,
+      "explanation": "You must select Playback, Proxy Handling, Prefer Proxies so DaVinci Resolve plays the proxy files during editing."
+    }
+  ]
+}

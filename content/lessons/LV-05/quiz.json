@@ -1,0 +1,67 @@
+{
+  "lesson_id": "LV-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What should you do if someone posts a slur or hate message in your live chat?",
+      "options": [
+        "Read it out loud so everyone knows why you are upset",
+        "Argue with the user for five minutes to teach them a lesson",
+        "Do not read it aloud, let a moderator remove and ban the user, and keep going normally",
+        "End your stream immediately every time"
+      ],
+      "correct_index": 2,
+      "explanation": "Reading hate speech aloud amplifies it to your viewers and puts it into your replay. Remove it quietly and move on."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which Twitch command turns on Shield Mode during a chat attack or unwanted raid?",
+      "options": [
+        "/raid",
+        "/shield",
+        "/slowoff",
+        "/unraid"
+      ],
+      "correct_index": 1,
+      "explanation": "Typing /shield activates your pre-set Shield Mode protections, and /shieldoff turns them off afterward."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "To start a Twitch raid from chat, type ____ followed by the target channel name.",
+      "answers": [
+        "/raid",
+        "raid"
+      ],
+      "explanation": "Typing /raid channelname starts a raid to that channel, and /unraid cancels it before it completes."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Do you need to be a Twitch Affiliate or Partner to raid another channel?",
+      "options": [
+        "No, any creator on Twitch can raid",
+        "Yes, only Partners can raid",
+        "Yes, only Affiliates with 500 followers can raid",
+        "Only if you pay for a raid pass"
+      ],
+      "correct_index": 0,
+      "explanation": "Twitch Help confirms that any creator can raid, regardless of Affiliate or Partner status."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "On YouTube Live, does hiding a user in live chat notify that user?",
+      "options": [
+        "Yes, it sends them an email warning",
+        "Yes, it posts a public banner in chat",
+        "Only if they are a channel member",
+        "No, hiding a user is silent and does not tell them"
+      ],
+      "correct_index": 3,
+      "explanation": "YouTube Help explains that hiding a user in live chat is silent and also hides their comments."
+    }
+  ]
+}

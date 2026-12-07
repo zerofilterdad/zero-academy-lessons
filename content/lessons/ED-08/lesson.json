@@ -1,0 +1,100 @@
+{
+  "id": "ED-08",
+  "course_id": "ED",
+  "title": "Add auto captions, keyframes, and speed ramps in CapCut",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Windows, Mac, or mobile device",
+  "software": [
+    "CapCut Desktop, Web, or Mobile"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Keyframes, speed curves, and manual captions work without paying. CapCut's November 2026 page lists auto captions under Pro, so if auto captions are paywalled in your app, type captions manually."
+  },
+  "prerequisites": [
+    "ED-07"
+  ],
+  "objectives": [
+    "Run CapCut's official Auto Captions workflow and troubleshoot common cloud errors.",
+    "Proofread and fix every auto-generated caption's text and timing on the timeline.",
+    "Animate smooth zooms and pans using Position and Scale keyframes.",
+    "Build dynamic pace changes with Speed Curves (speed ramps) or Normal speed adjustments."
+  ],
+  "glossary": [
+    {
+      "term": "Auto Captions",
+      "meaning": "Cloud-generated subtitles created from your video's spoken audio track."
+    },
+    {
+      "term": "Keyframe",
+      "meaning": "A diamond marker on a timeline clip that saves a property value (like Scale or Position) at a specific moment to create motion."
+    },
+    {
+      "term": "Speed ramp",
+      "meaning": "A smooth change in playback speed inside one clip, such as speeding up a walk and slowing down on the punchline."
+    },
+    {
+      "term": "Sidecar caption file",
+      "meaning": "A separate subtitle file (such as SRT) exported alongside a video instead of burned into the picture."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Publishing auto captions without proofreading every word.",
+      "remedy": "Play the entire clip and fix misspelled names, game terms, and mistimed lines on the timeline."
+    },
+    {
+      "problem": "Choosing the wrong spoken language before generating captions.",
+      "remedy": "Match the Auto Captions language setting to the exact language spoken in your audio track."
+    },
+    {
+      "problem": "Placing only one keyframe and wondering why the clip does not zoom.",
+      "remedy": "Always set at least two keyframes: a starting value at point A and a changed value at point B."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Auto Captions fails to generate or produces blank/garbled text.",
+      "check": "Verify your internet connection, confirm the video has an audible audio track, and check that the selected spoken language matches the audio.",
+      "recovery": "Restart or update CapCut (or switch to Chrome or Edge on CapCut Web). If auto captions require Pro in your region, add manual text captions instead."
+    },
+    {
+      "symptom": "A keyframed zoom happens way too fast or feels jerky.",
+      "check": "Look at how close the two keyframe diamonds are on the clip.",
+      "recovery": "Drag the second keyframe farther to the right to slow the zoom down."
+    }
+  ],
+  "refs": [
+    {
+      "title": "CapCut Help Center: Auto captions",
+      "url": "https://www.capcut.com/help/auto-captions"
+    },
+    {
+      "title": "CapCut Help Center: Fixing inaccurate auto captions",
+      "url": "https://www.capcut.com/help/auto-captions-in-capcut"
+    },
+    {
+      "title": "CapCut: Standard vs Pro plans",
+      "url": "https://www.capcut.com/resource/capcut-standard-vs-pro"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Official Auto Captions steps, cloud/internet requirement, troubleshooting, and caption editing advice are verified from CapCut's Help Center. Keyframe diamond and Speed > Curve menu paths reflect standard CapCut UI and may shift between versions; check the Help menu if labels differ.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Create a 20-second vertical clip with zoom, speed ramp, and captions",
+      "checklist": [
+        "Set your project ratio to 9:16 and import a 20-second talking or action clip.",
+        "Generate Auto Captions (or type manual captions if Auto Captions are paywalled in your app).",
+        "Proofread every single caption word and adjust timing on the timeline.",
+        "Add two Scale keyframes to create a smooth zoom-in over 2 seconds.",
+        "Apply one Speed > Curve preset (such as Montage or Hero) to a transition moment."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-09"
+}

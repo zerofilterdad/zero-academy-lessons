@@ -1,0 +1,104 @@
+{
+  "id": "PY-10",
+  "course_id": "PY",
+  "title": "Level 10: Classes, modules, and stream stats",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3.14 runs inside the Academy via Pyodide",
+    "Optional for local PC work: Python install manager on Windows"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "PY-09"
+  ],
+  "objectives": [
+    "Define Python classes with __init__ and explicit self parameters.",
+    "Import and use a built-in standard library module such as statistics.",
+    "Build a small object-oriented stream viewer tracker and chat history manager.",
+    "Install Python on Windows using the Python install manager and isolate projects with venv."
+  ],
+  "glossary": [
+    {
+      "term": "__init__",
+      "meaning": "Python's initializer method that runs automatically when you create a new object from a class."
+    },
+    {
+      "term": "self",
+      "meaning": "The explicit first parameter of every instance method, pointing to the current object (like JavaScript's this)."
+    },
+    {
+      "term": "Module",
+      "meaning": "A Python file or standard-library package you load with import, such as import statistics."
+    },
+    {
+      "term": "Virtual environment (venv)",
+      "meaning": "An isolated per-project Python folder created with python -m venv .venv so packages do not clash."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Forgetting self as the first parameter of a class method.",
+      "remedy": "Write def join(self, n): and access fields as self.viewers on every instance method."
+    },
+    {
+      "problem": "Writing new Stream(\"Speedrun\") out of JavaScript habit.",
+      "remedy": "Drop the new keyword in Python and call Stream(\"Speedrun\") directly."
+    },
+    {
+      "problem": "Installing packages globally instead of activating a virtual environment on Windows.",
+      "remedy": "Create a venv with python -m venv .venv, activate .venv\\Scripts\\Activate, then run python -m pip install."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "TypeError: join() takes 1 positional argument but 2 were given.",
+      "check": "Look at your method signature inside the class.",
+      "recovery": "Add self as the first parameter: def join(self, n):."
+    },
+    {
+      "symptom": "On Windows, running py gives 'can't open file' errors after installing the Python install manager.",
+      "check": "Check whether an older deprecated py.exe launcher is still installed and shadowing the new py command.",
+      "recovery": "Uninstall the legacy py.exe launcher and run py list to verify your installed runtimes."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Python Tutorial: Classes",
+      "url": "https://docs.python.org/3/tutorial/index.html"
+    },
+    {
+      "title": "Using Python on Windows (Python install manager and venv)",
+      "url": "https://docs.python.org/3/using/windows.html"
+    },
+    {
+      "title": "Python Tutorial: Virtual Environments and Packages",
+      "url": "https://docs.python.org/3/tutorial/venv.html"
+    },
+    {
+      "title": "PEP 8: Style Guide for Python Code",
+      "url": "https://peps.python.org/pep-0008/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Original Python exercises checked against reference solutions using apps/web/static/pycheck.py. Windows install commands follow docs.python.org/3/using/windows.html as of December 2026.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Complete the Level 10 boss challenges",
+      "checklist": [
+        "Compare Python class syntax (__init__ and self) with JavaScript classes.",
+        "Pass the Stream class tracker challenge with join() and leave() clamping at 0.",
+        "Pass clip_mean(lengths) using import statistics.",
+        "Pass the Chat history class challenge with post() and history_for()."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "RS-01"
+}

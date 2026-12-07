@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="44" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">In-Memory CSV Analytics Pipeline</text>
+  <text x="400" y="72" text-anchor="middle" fill="#a5b5ca" font-size="16">Stdlib only: io.StringIO + csv.DictReader + safe_div</text>
+
+  <!-- Step 1 -->
+  <rect x="35" y="130" width="160" height="140" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="115" y="164" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">1. CSV Text</text>
+  <text x="115" y="198" text-anchor="middle" fill="#edf3fc" font-size="16">Wrapped in</text>
+  <text x="115" y="224" text-anchor="middle" fill="#8bdfbd" font-size="16">io.StringIO()</text>
+  <text x="115" y="250" text-anchor="middle" fill="#a5b5ca" font-size="16">No disk I/O</text>
+
+  <line x1="195" y1="200" x2="225" y2="200" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="223,193 235,200 223,207" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="235" y="130" width="160" height="140" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="315" y="164" text-anchor="middle" fill="#8bdfbd" font-size="17" font-weight="bold">2. DictReader</text>
+  <text x="315" y="198" text-anchor="middle" fill="#edf3fc" font-size="16">Handles quoted</text>
+  <text x="315" y="224" text-anchor="middle" fill="#edf3fc" font-size="16">commas safely</text>
+  <text x="315" y="250" text-anchor="middle" fill="#e6c78a" font-size="16">Values are str</text>
+
+  <line x1="395" y1="200" x2="425" y2="200" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="423,193 435,200 423,207" fill="#8bdfbd"/>
+
+  <!-- Step 3 -->
+  <rect x="435" y="130" width="160" height="140" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="515" y="164" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="bold">3. Score Row</text>
+  <text x="515" y="198" text-anchor="middle" fill="#edf3fc" font-size="16">Cast to int()</text>
+  <text x="515" y="224" text-anchor="middle" fill="#edf3fc" font-size="16">Use safe_div()</text>
+  <text x="515" y="250" text-anchor="middle" fill="#ff8a8a" font-size="16">Skip bad rows</text>
+
+  <line x1="595" y1="200" x2="625" y2="200" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="623,193 635,200 623,207" fill="#e6c78a"/>
+
+  <!-- Step 4 -->
+  <rect x="635" y="130" width="135" height="140" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="702" y="164" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">4. Totals</text>
+  <text x="702" y="198" text-anchor="middle" fill="#8bdfbd" font-size="16">Weighted CTR</text>
+  <text x="702" y="224" text-anchor="middle" fill="#8bdfbd" font-size="16">Weighted AVD</text>
+  <text x="702" y="250" text-anchor="middle" fill="#edf3fc" font-size="16">top_by_ctr</text>
+
+  <!-- Formula strip -->
+  <rect x="60" y="315" width="680" height="90" rx="12" fill="#162334" stroke="#a5b5ca" stroke-width="1"/>
+  <text x="400" y="350" text-anchor="middle" fill="#edf3fc" font-size="17" font-weight="bold">Core Creator KPI Formulas</text>
+  <text x="400" y="382" text-anchor="middle" fill="#70e6ff" font-size="16">CTR = (clicks / impressions) * 100   |   AVD = watch_time / views   |   Ret = (AVD / dur) * 100</text>
+</svg>

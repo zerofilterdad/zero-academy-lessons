@@ -1,0 +1,66 @@
+{
+  "lesson_id": "WB-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What are the four layers of the CSS box model from inside out?",
+      "options": [
+        "Margin, border, padding, content",
+        "Content, padding, border, margin",
+        "Content, margin, border, padding",
+        "Padding, content, margin, border"
+      ],
+      "correct_index": 1,
+      "explanation": "The box model wraps content first, then padding, then border, then outer margin."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Setting box-sizing to ____ includes padding and border inside an element's declared width and height.",
+      "answers": [
+        "border-box"
+      ],
+      "explanation": "border-box prevents padding and borders from inflating the declared width and height."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Under WCAG 2.2 SC 1.4.3 (Level AA), what is the minimum color contrast ratio for normal body text?",
+      "options": [
+        "2:1",
+        "3:1",
+        "4.5:1",
+        "10:1"
+      ],
+      "correct_index": 2,
+      "explanation": "WCAG 2.2 Level AA requires at least 4.5:1 for normal text and 3:1 for large text and UI components."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why is rem preferred over px for typography and spacing?",
+      "options": [
+        "It scales relative to the root html font size and respects user browser font-size preferences",
+        "Browsers do not support px anymore",
+        "rem automatically sets contrast to 4.5:1",
+        "rem disables the CSS box model"
+      ],
+      "correct_index": 0,
+      "explanation": "Using rem respects visitors who change their default browser font size for readability."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which selector practice keeps CSS maintainable and avoids specificity wars?",
+      "options": [
+        "Putting !important on every declaration",
+        "Styling every element with an ID selector",
+        "Removing :focus-visible outlines",
+        "Using class selectors to keep specificity low and flat"
+      ],
+      "correct_index": 3,
+      "explanation": "Class selectors keep specificity consistent and easy to override without relying on IDs or !important."
+    }
+  ]
+}

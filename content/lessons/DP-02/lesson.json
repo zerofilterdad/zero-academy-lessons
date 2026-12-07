@@ -1,0 +1,109 @@
+{
+  "id": "DP-02",
+  "course_id": "DP",
+  "title": "Compare free storefronts: Payhip, Ko-fi, and Gumroad",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "A web browser",
+    "Free storefront options: Payhip, Ko-fi, or Gumroad"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free plans only ($0/month as of December 2026). Storefronts and payment processors take a fee only when you make a sale."
+  },
+  "prerequisites": [
+    "DP-01"
+  ],
+  "objectives": [
+    "Compare Payhip, Ko-fi, and Gumroad free-tier fees and paid upgrade paths as of December 2026.",
+    "Calculate what you keep on a $10 sale after storefront fees and Stripe or PayPal processing fees.",
+    "Explain Merchant of Record (MoR) status and how each platform handles sales tax, VAT, and GST.",
+    "Spot key platform traps such as Ko-fi Contributor mode and Gumroad Discover fees."
+  ],
+  "glossary": [
+    {
+      "term": "Merchant of Record (MoR)",
+      "meaning": "The legal seller on the receipt who calculates, collects, files, and remits sales tax, VAT, or GST."
+    },
+    {
+      "term": "Marketplace facilitator",
+      "meaning": "A platform required by law in certain regions (such as US states) to collect and remit sales tax on behalf of sellers."
+    },
+    {
+      "term": "Payment processor fee",
+      "meaning": "The fee charged by Stripe or PayPal to process a card or wallet payment, separate from the storefront fee."
+    },
+    {
+      "term": "Ko-fi Contributor mode",
+      "meaning": "A default setting on new Ko-fi accounts that takes a 5% fee on tips in exchange for extra site perks."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Assuming a 0% or 5% storefront fee is the only fee on a sale.",
+      "remedy": "Always add Stripe or PayPal processing fees on top of Payhip, Ko-fi, and Gumroad Direct fees."
+    },
+    {
+      "problem": "Leaving Ko-fi Contributor mode turned on when you expect 0% platform fees on tips.",
+      "remedy": "Open Settings > Payment in Ko-fi and toggle Contributor mode off if you want 0% platform fees on tips."
+    },
+    {
+      "problem": "Picking Ko-fi without realizing you are responsible for sales tax and VAT.",
+      "remedy": "Check each platform's tax role first; choose Payhip or Gumroad if you want automated tax handling."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your Ko-fi tip payout is 5% smaller than expected even on the Free tier.",
+      "check": "Check Settings > Payment in your Ko-fi account to see if Ko-fi Contributor mode is enabled.",
+      "recovery": "Turn off Contributor mode to restore 0% platform fees on tips (note that payment processor fees still apply)."
+    },
+    {
+      "symptom": "Your payout on a Gumroad sale was reduced by 30% instead of 10% + $0.50.",
+      "check": "Check whether the buyer found your product through Gumroad Discover instead of your direct link.",
+      "recovery": "Share your direct product link in your own videos and posts; Discover charges a flat 30% fee (which includes payment processing)."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Payhip Pricing (Official)",
+      "url": "https://payhip.com/pricing"
+    },
+    {
+      "title": "Payhip Help Center: US Sales Tax and EU/UK VAT",
+      "url": "https://help.payhip.com/"
+    },
+    {
+      "title": "Ko-fi Help Center: Fees and Gold",
+      "url": "https://help.ko-fi.com/"
+    },
+    {
+      "title": "Gumroad Help Center: Fees and Merchant of Record",
+      "url": "https://gumroad.com/help/article/66-gumroads-fees"
+    },
+    {
+      "title": "Stripe US Pricing (Official)",
+      "url": "https://stripe.com/pricing"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Fees, Merchant of Record rules, and processor rates were verified from official documentation as of December 2026. Menu paths and fee schedules can change; verify on the linked official pages before launching.",
+  "tasks": [
+    {
+      "id": "pick-storefront",
+      "title": "Compare storefronts and pick one for your first product",
+      "checklist": [
+        "Wrote down your planned price for your first digital product",
+        "Calculated your net payout after storefront and Stripe or PayPal fees as of December 2026",
+        "Checked how your chosen platform handles US sales tax, EU/UK VAT, and global GST",
+        "Noted any platform traps to avoid (such as Ko-fi Contributor mode or Gumroad Discover 30% fee)",
+        "Selected one $0/month storefront to use for your first launch"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "DP-03"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "BZ-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Does registering a DBA create a separate legal entity with liability protection?",
+      "options": [
+        "Yes, it works just like an LLC",
+        "Yes, if you file it with the state",
+        "No, it is only a trade name and gives no liability shield by itself",
+        "Only if you also register a domain name"
+      ],
+      "correct_index": 2,
+      "explanation": "A DBA lets you operate under a brand name, but it does not create a separate legal entity or provide personal liability protection."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "In Texas, where does a sole proprietor file an assumed name certificate?",
+      "options": [
+        "With the county clerk in each county where they have a location or do business",
+        "With the IRS",
+        "With the USPTO",
+        "With the Delaware Division of Corporations"
+      ],
+      "correct_index": 0,
+      "explanation": "In Texas, sole proprietors and general partnerships file assumed name certificates with the county clerk in each county of business."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "In Texas, where does an LLC file an assumed name certificate?",
+      "options": [
+        "With the local post office",
+        "With the Texas Secretary of State (Form 503)",
+        "With the county clerk only",
+        "Nowhere, because LLCs cannot use DBAs"
+      ],
+      "correct_index": 1,
+      "explanation": "Texas LLCs and corporations file assumed name certificates with the Texas Secretary of State using Form 503."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "DBA stands for Doing ____ As.",
+      "answers": [
+        "Business",
+        "business"
+      ],
+      "explanation": "DBA stands for Doing Business As, also called a trade name, fictitious name, or assumed name."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which person does NOT generally need a DBA?",
+      "options": [
+        "A sole proprietor named Alex Rivera selling as Pixel Forge",
+        "Pixel Forge LLC launching a second storefront called Forge Fonts",
+        "A partnership operating under a studio nickname",
+        "A sole proprietor operating strictly under their exact legal name"
+      ],
+      "correct_index": 3,
+      "explanation": "You do not need a DBA when operating strictly under your exact personal legal name or your exact registered LLC name."
+    }
+  ]
+}

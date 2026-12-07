@@ -1,0 +1,68 @@
+{
+  "lesson_id": "DP-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should creators avoid sending newsletter broadcasts from a free @gmail.com or @yahoo.com From address through an ESP?",
+      "options": [
+        "ESPs charge $100/month extra for @gmail.com addresses",
+        "It fails DMARC alignment and triggers spam filtering or outright rejection",
+        "Subscribers cannot click links sent from free webmail",
+        "CAN-SPAM bans custom domains"
+      ],
+      "correct_index": 1,
+      "explanation": "Sending bulk or newsletter mail through an ESP using a free webmail From address fails DMARC alignment and causes spam-folder routing or rejection."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which DNS record adds a cryptographic digital signature to email headers to prove a message came from your domain unaltered?",
+      "options": [
+        "DKIM",
+        "PTR",
+        "CMRA",
+        "CSV"
+      ],
+      "correct_index": 0,
+      "explanation": "DKIM (DomainKeys Identified Mail) adds a cryptographic signature verified via DNS records."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Under Google's Gmail sender guidelines (as of December 2026), what spam complaint rate should you stay below, and what level must you never reach?",
+      "options": [
+        "Stay below 5%; never reach 10%",
+        "Stay below 1%; never reach 3%",
+        "Stay below 0.1%; never reach 0.3% or higher",
+        "Google does not measure spam complaint rates"
+      ],
+      "correct_index": 2,
+      "explanation": "Google requires keeping reported spam rates below 0.1% and never reaching 0.3% or higher, monitored via Google Postmaster Tools."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which of the following is a valid, privacy-safe postal address option for your email footer under the US CAN-SPAM Act?",
+      "options": [
+        "Only your website URL",
+        "A fake city and ZIP code",
+        "Leaving the address blank if you have under 1,000 subscribers",
+        "A USPS PO Box or a private mailbox registered with a CMRA"
+      ],
+      "correct_index": 3,
+      "explanation": "CAN-SPAM allows a current street address, a USPS PO Box, or a private mailbox registered with a Postal Service-registered CMRA."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "While US CAN-SPAM allows 10 business days to honor opt-outs, both Google and Yahoo require honoring one-click unsubscribe requests within ____ days.",
+      "answers": [
+        "2",
+        "two",
+        "2 days"
+      ],
+      "explanation": "Both Google and Yahoo enforce a 2-day unsubscribe honor window for bulk marketing and subscribed mail, which is tighter than CAN-SPAM's 10 business days."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "LANG-01",
+  "course_id": "LANG",
+  "title": "Which language for what?",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: reading and comparison lesson"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Works offline."
+  },
+  "prerequisites": [
+    "CODE-20"
+  ],
+  "objectives": [
+    "Match six major programming languages to the projects they fit best.",
+    "Compare the same viewer-sum task across JavaScript, Python, Rust, and C++.",
+    "Explain why JavaScript fundamentals transfer directly to other languages.",
+    "Choose a sensible language for a creator or game project without chasing hype."
+  ],
+  "glossary": [
+    {
+      "term": "TypeScript",
+      "meaning": "JavaScript with added static types that catch mistakes before the code runs."
+    },
+    {
+      "term": "Systems language",
+      "meaning": "A language like Rust or C++ that compiles directly to machine code for speed and low-level control."
+    },
+    {
+      "term": "CLI tool",
+      "meaning": "A command-line interface program you run by typing commands in a terminal."
+    },
+    {
+      "term": "Runtime",
+      "meaning": "The program or engine that executes your code, such as a browser for JavaScript or Python for .py files."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Picking a language based on online hype instead of the job you want to do.",
+      "remedy": "Start from the target platform or tool first, such as Unity for C# or Unreal Engine for C++."
+    },
+    {
+      "problem": "Thinking you must master one language completely before reading another.",
+      "remedy": "Reuse what you know about variables, loops, and functions to pick up a second language when a project calls for it."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You feel stuck choosing between Python and JavaScript for a new creator tool.",
+      "check": "Ask whether the tool runs inside a web browser or as a local script for data and automation.",
+      "recovery": "Use JavaScript or TypeScript for browser UIs, and Python for local automation, data charts, or AI scripts."
+    },
+    {
+      "symptom": "Code in Rust or C++ looks intimidating compared to JavaScript.",
+      "check": "Look for the familiar pieces first: variables, loops, and functions.",
+      "recovery": "Ignore unfamiliar symbols at first and trace what data goes in and what comes out."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Stack Overflow Blog: The results of the 2026 Developer Survey are here",
+      "url": "https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/"
+    },
+    {
+      "title": "Unreal Engine Docs: Programming with C++",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/programming-with-cplusplus-in-unreal-engine"
+    },
+    {
+      "title": "Unity Manual: Scripting",
+      "url": "https://docs.unity3d.com/Manual/scripting.html"
+    },
+    {
+      "title": "Go official site",
+      "url": "https://go.dev/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Language roles come from official platform docs; 2026 survey percentages come from the Stack Overflow 2026 survey blog post (published October 6, 2026).",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Match five creator projects to a language",
+      "checklist": [
+        "Read the six-language map and note which tool each language powers.",
+        "Compare the four viewer-sum snippets side by side.",
+        "Pick a language for each project in the Try it step before reading the answer key.",
+        "Check your choices against the answer key and note why each language fits."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PY-01"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "GD-03",
+  "course_id": "GD",
+  "title": "Build a five-color brand palette that passes contrast checks",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Web browser (WebAIM Contrast Checker)",
+    "Any free design editor"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. W3C WCAG documentation and the WebAIM Contrast Checker are free online."
+  },
+  "prerequisites": [
+    "GD-02"
+  ],
+  "objectives": [
+    "Explain HEX, HSL, RGB, and when to convert to CMYK for print.",
+    "Build a five-color brand palette organized with the 60-30-10 proportion rule.",
+    "Check every text-and-background pair against official W3C WCAG 2.2 Level AA contrast ratios.",
+    "Verify non-text UI components and icons against the 3:1 contrast threshold."
+  ],
+  "glossary": [
+    {
+      "term": "HEX code",
+      "meaning": "A six-character color code like #1E293B that lets you copy the exact same color between apps."
+    },
+    {
+      "term": "HSL",
+      "meaning": "Hue (base color 0 to 360 degrees), Saturation (intensity 0% to 100%), and Lightness (brightness 0% to 100%)."
+    },
+    {
+      "term": "WCAG 2.2",
+      "meaning": "The W3C Web Content Accessibility Guidelines, which set official minimum contrast ratios for readable text and UI."
+    },
+    {
+      "term": "60-30-10 rule",
+      "meaning": "A color balance guideline using 60% dominant neutral, 30% secondary surface color, and 10% accent color."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Setting every brand color to 100% saturation.",
+      "remedy": "Desaturate backgrounds and neutrals, and save high saturation for your 10% accent color."
+    },
+    {
+      "problem": "Using harsh pure black (#000000) or blinding pure white (#FFFFFF) for large backgrounds.",
+      "remedy": "Use rich charcoal like #111827 or #0F172A for dark canvases and clean off-white like #F8FAFC or #F9FAFB for light canvases."
+    },
+    {
+      "problem": "Guessing whether light text on a brand accent color is readable.",
+      "remedy": "Test every text-on-background pair in the WebAIM Contrast Checker to confirm 4.5:1 for normal text or 3:1 for large text."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your brand accent color fails the 4.5:1 contrast test with white text.",
+      "check": "Open the color in HSL and check its Lightness value.",
+      "recovery": "Lower Lightness for a darker button background with white text, or raise Lightness and switch to dark charcoal text until it passes 4.5:1."
+    },
+    {
+      "symptom": "Printed stickers or shirts look duller than they looked on your monitor.",
+      "check": "Check whether your file was designed only in RGB without proofing for commercial print.",
+      "recovery": "Keep RGB for screens, and convert or proof in CMYK when sending physical merch to a commercial printer."
+    }
+  ],
+  "refs": [
+    {
+      "title": "W3C Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "title": "W3C WCAG 2.2: Understanding SC 1.4.3 Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    },
+    {
+      "title": "W3C WCAG 2.2: Understanding SC 1.4.11 Non-text Contrast",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    },
+    {
+      "title": "WebAIM Contrast Checker",
+      "url": "https://webaim.org/resources/contrastchecker/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Contrast thresholds verified from W3C WCAG 2.2 official documentation; HSL, 60-30-10, and five-color palette rules are general design craft guidance.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and verify your five-color brand palette",
+      "checklist": [
+        "Recorded HEX codes for Primary, Secondary/Accent, Dark Neutral, Light Neutral, and Mid Surface",
+        "Assigned 60% neutral, 30% surface, and 10% accent roles",
+        "Desaturated neutral backgrounds instead of using 100% saturation everywhere",
+        "Tested every normal text pair in WebAIM Contrast Checker and confirmed at least 4.5:1",
+        "Tested large text and UI icon/border pairs and confirmed at least 3:1"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "GD-04"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "DP-05",
+  "course_id": "DP",
+  "title": "Start an owned email list with free tools",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "A web browser",
+    "Free email service provider (MailerLite, Buttondown, or Kit)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tiers only ($0/month as of December 2026) on MailerLite, Buttondown, or Kit within their free subscriber and send limits."
+  },
+  "prerequisites": [
+    "DP-04"
+  ],
+  "objectives": [
+    "Explain why an owned, portable email list reduces social platform risk.",
+    "Compare MailerLite, Buttondown, and Kit free plans and verified December 2026 limits.",
+    "Design a focused lead magnet and low-friction opt-in form with honest expectations.",
+    "Choose double opt-in as your default to protect deliverability and record consent."
+  ],
+  "glossary": [
+    {
+      "term": "Owned audience",
+      "meaning": "A subscriber list you can export as a CSV file and contact directly without a social media algorithm."
+    },
+    {
+      "term": "Email Service Provider (ESP)",
+      "meaning": "A tool like MailerLite, Buttondown, or Kit that stores your subscriber list and sends your emails."
+    },
+    {
+      "term": "Double opt-in",
+      "meaning": "A two-step sign-up where a subscriber enters their email and must click a confirmation link before joining your list."
+    },
+    {
+      "term": "CSV export",
+      "meaning": "A plain spreadsheet file containing your subscriber addresses so you can move your list to another tool anytime."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Relying on outdated tutorials that still quote MailerLite's old 1,000-subscriber limit or Kit's old free automation.",
+      "remedy": "Check verified December 2026 limits: MailerLite Free is 250 active subscribers and 2,500 emails/month, and Kit Free no longer includes multi-step automations."
+    },
+    {
+      "problem": "Using a generic sign-up line like 'Join my newsletter' with no clear value.",
+      "remedy": "Offer a specific lead magnet such as a 1-page checklist, 2 to 3 sample LUTs, or a Notion template."
+    },
+    {
+      "problem": "Using single opt-in and letting bots or mistyped emails pollute your list.",
+      "remedy": "Turn on double opt-in by default to protect sender reputation and keep a timestamped consent record."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "MailerLite paused your campaigns or automations unexpectedly on the Free plan.",
+      "check": "Check your active subscriber count and monthly email count in your MailerLite dashboard.",
+      "recovery": "Stay under 250 active subscribers and 2,500 monthly emails on Free, prune inactive contacts, or upgrade to Comfort ($12/month as of December 2026)."
+    },
+    {
+      "symptom": "You signed up for Kit Free expecting a 3-email automated welcome sequence, but automations are locked.",
+      "check": "Verify your plan tier in Kit; as of 2026, multi-step visual automations and sequences require a paid Creator plan.",
+      "recovery": "Deliver your single lead-magnet file using the form's built-in incentive/confirmation email on Kit Free, or use MailerLite Free if you need up to 3 free automations under 250 subscribers."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MailerLite Pricing (Official)",
+      "url": "https://www.mailerlite.com/pricing"
+    },
+    {
+      "title": "Buttondown Pricing (Official)",
+      "url": "https://buttondown.com/pricing"
+    },
+    {
+      "title": "Kit Pricing (Official)",
+      "url": "https://kit.com/pricing"
+    },
+    {
+      "title": "European Commission: Data Protection and GDPR",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection_en"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Platform limits, free-tier features, and upgrade prices were verified from official pricing pages as of December 2026. Plans and feature gates can change; check the linked pricing pages before committing.",
+  "tasks": [
+    {
+      "id": "start-email-list",
+      "title": "Pick a free email platform and set up your first opt-in form",
+      "checklist": [
+        "Compared MailerLite, Buttondown, and Kit free-tier limits as of December 2026",
+        "Created a $0 free account on your chosen Email Service Provider",
+        "Picked one specific lead magnet (1-page checklist, sample files, or template)",
+        "Built a simple opt-in form asking only for email (and optional first name) with clear expectations",
+        "Enabled double opt-in and tested signing up with your own test email"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "DP-06"
+}

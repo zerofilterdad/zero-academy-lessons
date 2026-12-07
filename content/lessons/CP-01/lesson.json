@@ -1,0 +1,104 @@
+{
+  "id": "CP-01",
+  "course_id": "CP",
+  "title": "C++: Install on Windows and compile your first program",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Visual Studio Community (Desktop development with C++ workload) OR MSYS2 UCRT64 with g++",
+    "Optional: Compiler Explorer (godbolt.org, online only)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free for individuals, academic, and open-source use (MSYS2/GCC is open source; Visual Studio Community is not free for proprietary enterprise use)."
+  },
+  "prerequisites": [
+    "RS-02"
+  ],
+  "objectives": [
+    "Choose between Visual Studio Community (MSVC cl) and MSYS2 UCRT64 (g++) to install C++ on Windows.",
+    "Compile and run a C++20 hello world program using the Developer Command Prompt or UCRT64 terminal.",
+    "Explain why MSVC requires /std:c++20 and /EHsc flags for modern C++ code.",
+    "Read a simple C++ program using #include <iostream>, main(), and std::cout and predict its output."
+  ],
+  "glossary": [
+    {
+      "term": "MSVC (cl)",
+      "meaning": "Microsoft's Visual C++ command-line compiler, run from the Developer Command Prompt for VS."
+    },
+    {
+      "term": "MSYS2 UCRT64",
+      "meaning": "A Windows environment and package manager (pacman) that provides modern GCC (g++)."
+    },
+    {
+      "term": "Header (#include)",
+      "meaning": "A line that brings library declarations such as <iostream> into your C++ source file before compiling."
+    },
+    {
+      "term": "Compiler Explorer (godbolt.org)",
+      "meaning": "An online tool that compiles and runs short C++ snippets with GCC, Clang, or MSVC in the browser."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Running cl in a normal Windows terminal and seeing 'cl' is not recognized, C1034, or LNK1104.",
+      "remedy": "Always open the Developer Command Prompt for VS shortcut so MSVC paths are configured."
+    },
+    {
+      "problem": "Using the plain MSYS shell instead of the UCRT64 shell in MSYS2.",
+      "remedy": "Open the UCRT64 terminal and install mingw-w64-ucrt-x86_64-gcc."
+    },
+    {
+      "problem": "Forgetting /std:c++20 on MSVC or forgetting /EHsc.",
+      "remedy": "Pass /std:c++20 (since MSVC defaults to C++14) and /EHsc to enable standard C++ exception handling."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Terminal prints 'cl' is not recognized, C1034, or LNK1104.",
+      "check": "Check the title bar of your terminal window.",
+      "recovery": "Open Developer Command Prompt for VS from the Start menu instead of a regular Command Prompt or PowerShell."
+    },
+    {
+      "symptom": "MSVC rejects C++20 features when compiling with cl /EHsc hello.cpp.",
+      "check": "Check whether you passed /std:c++20.",
+      "recovery": "Add /std:c++20 because MSVC defaults to /std:c++14."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Microsoft Learn: Compile a native C++ program on the command line",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/walkthrough-compiling-a-native-cpp-program-on-the-command-line?view=msvc-170"
+    },
+    {
+      "title": "Microsoft Learn: /std (Specify Language Standard Version)",
+      "url": "https://learn.microsoft.com/en-us/cpp/build/reference/std-specify-language-standard-version?view=msvc-170"
+    },
+    {
+      "title": "MSYS2 Official Site",
+      "url": "https://www.msys2.org/"
+    },
+    {
+      "title": "Compiler Explorer",
+      "url": "https://godbolt.org/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Install commands and compiler flags follow Microsoft Learn and MSYS2 documentation as of December 2026. The short C++ code snippets were not compiled locally on this machine; their outputs follow standard C++ language rules.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Set up a C++ compiler or trace your first C++ program",
+      "checklist": [
+        "Compare the MSVC and MSYS2 UCRT64 install paths in the diagram.",
+        "Note why /std:c++20 and /EHsc are needed when compiling with cl.",
+        "Trace the hello world and integer division snippets by hand.",
+        "Complete all five quiz questions."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CP-02"
+}

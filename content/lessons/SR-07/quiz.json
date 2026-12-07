@@ -1,0 +1,67 @@
+{
+  "lesson_id": "SR-07",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to the lesson's never-stop rule, what should you do when you stumble over a word while recording?",
+      "options": [
+        "Stop the camera and delete the file immediately",
+        "Keep talking faster to cover the mistake",
+        "Pause 2 seconds, reset your breath, leave a clap or gap, and repeat the sentence cleanly",
+        "Tear down your lights and try again tomorrow"
+      ],
+      "correct_index": 2,
+      "explanation": "Staying in recording mode with a 2-second reset preserves momentum and makes clean edits easy."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the purpose of a 60 to 90 second throwaway warm-up before your real take?",
+      "options": [
+        "To break first-take stiffness before recording lines you plan to keep",
+        "To pad your video length to 10 minutes",
+        "To test your thumbnail colors",
+        "To replace your intro hook"
+      ],
+      "correct_index": 0,
+      "explanation": "Intentionally rambling on a throwaway take you plan to delete removes first-take tension."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Holding calm eye contact for 2 to 3 seconds before speaking and after finishing a take gives editors ____ handles.",
+      "answers": [
+        "clean",
+        "clean handles"
+      ],
+      "explanation": "Clean 2 to 3 second handles at the start and end of takes make edit transitions smooth."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How long should chunked recording sections typically be so you avoid trying to deliver a 10-minute monologue in one breath?",
+      "options": [
+        "5 to 8 minutes",
+        "30 to 60 seconds",
+        "15 minutes",
+        "Under 3 seconds"
+      ],
+      "correct_index": 1,
+      "explanation": "Recording in short 30 to 60 second sections keeps energy high and reduces pressure."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is a hybrid visual format for creators who feel drained by long face-to-camera stretches?",
+      "options": [
+        "Filming 20 minutes of nonstop talking head with no cutaways",
+        "Never recording audio at all",
+        "Deleting all B-roll before editing",
+        "Recording 2 to 3 minutes of on-camera intros and transitions while screen captures, B-roll, or slides carry the middle"
+      ],
+      "correct_index": 3,
+      "explanation": "Hybrid formats keep a human connection while letting screen captures, B-roll, or slides carry the middle."
+    }
+  ]
+}

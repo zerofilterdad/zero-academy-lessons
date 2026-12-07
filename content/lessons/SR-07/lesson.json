@@ -1,0 +1,106 @@
+{
+  "id": "SR-07",
+  "course_id": "SR",
+  "title": "Beat camera shyness and build a repeatable filming routine",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Computer webcam, phone, or camera",
+  "software": [
+    "Any free camera or recording app",
+    "A notebook or index card for your pre-flight checklist"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Tape marks on a desk and a paper checklist cost nothing."
+  },
+  "prerequisites": [
+    "SR-06"
+  ],
+  "objectives": [
+    "Reframe camera anxiety as a solvable production-setup problem instead of a personality flaw.",
+    "Use chunked recording and the never-stop rule so a single flubbed word never derails a shoot.",
+    "Build a low-friction filming routine that gets you recording in under 2 minutes.",
+    "Apply clean 2 to 3 second handles and optional hybrid formats to make filming sustainable."
+  ],
+  "glossary": [
+    {
+      "term": "Chunked recording",
+      "meaning": "Filming a script in short 30 to 60 second sections instead of trying to deliver a long monologue in one continuous breath."
+    },
+    {
+      "term": "Throwaway warm-up",
+      "meaning": "A planned 60 to 90 second recording where you ramble or joke on purpose before the real take, knowing you will delete it."
+    },
+    {
+      "term": "Clean handles",
+      "meaning": "Holding calm eye contact for 2 to 3 seconds before speaking and after finishing a take so editors have clean transitions."
+    },
+    {
+      "term": "Hybrid visual format",
+      "meaning": "Filming shorter on-camera intros and transitions (2 to 3 minutes total) while letting screen captures, B-roll, or slides carry the middle."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Stopping and deleting the entire recording every time you stumble over a single word.",
+      "remedy": "Keep recording, pause 2 seconds, clap or leave a waveform gap, and repeat just that sentence cleanly."
+    },
+    {
+      "problem": "Tearing down and rebuilding your camera, mic, and light from scratch before every video.",
+      "remedy": "Leave your core setup ready or mark positions with tape so you can start recording in under 2 minutes."
+    },
+    {
+      "problem": "Watching raw unedited takes and quitting before seeing how clean a basic rough cut looks.",
+      "remedy": "Separate performing from editing, and judge your delivery only after cutting out pauses and retakes."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You keep putting off filming because setting up feels exhausting.",
+      "check": "Time how many minutes it takes from sitting down to pressing record.",
+      "recovery": "Simplify to a leave-it-ready setup with tape marks and a 6-item pre-flight card so setup stays under 2 minutes."
+    },
+    {
+      "symptom": "Your first take always feels stiff, awkward, and overly careful.",
+      "check": "See if you are jumping straight into your hook without warming up on camera.",
+      "recovery": "Record a 60 to 90 second throwaway warm-up that you plan to delete before starting Take 1."
+    },
+    {
+      "symptom": "Talking straight to the camera for 10 minutes leaves you mentally drained.",
+      "check": "Check whether your entire video really needs your face on screen nonstop.",
+      "recovery": "Switch to a hybrid format with 2 to 3 minutes of on-camera intros and transitions plus screen captures, B-roll, or slides."
+    }
+  ],
+  "refs": [
+    {
+      "title": "TubeBuddy: YouTube for Introverts",
+      "url": "https://www.tubebuddy.com/blog/youtube-for-introverts/"
+    },
+    {
+      "title": "Wistia: Guide to Being on Camera",
+      "url": "https://wistia.com/blog/wistia-guide-on-camera"
+    },
+    {
+      "title": "Wistia: Directing Non-Actors",
+      "url": "https://wistia.com/blog/directing-non-actors"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Grounded in creator workflow and on-camera coaching guides from TubeBuddy and Wistia verified in December 2026. These are craft practices rather than platform rules.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Run the 10-minute repeatable shoot checklist",
+      "checklist": [
+        "Wrote a personal 6-item Pre-Flight Card (light, mic check, notifications off, notes near lens, preview hidden, warm-up)",
+        "Recorded a 60 to 90 second throwaway warm-up planned to be deleted",
+        "Filmed a 2-minute video using chunked 30 to 60 second sections",
+        "Used the never-stop rule on any stumble (paused 2 seconds, reset breath, and repeated the line without stopping)",
+        "Held 2 to 3 second clean handles at the start and end, and logged total setup plus filming time"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": null
+}

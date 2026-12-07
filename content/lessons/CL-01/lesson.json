@@ -1,0 +1,102 @@
+{
+  "id": "CL-01",
+  "course_id": "CL",
+  "title": "Read color with scopes",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "DaVinci Resolve (free) or any editor with video scopes"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Scopes are built into DaVinci Resolve free and other free editors."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Explain how Red, Green, and Blue mix to form neutral grey and color.",
+    "Tell the difference between contrast, saturation, and vibrance.",
+    "Read a waveform, RGB parade, and vectorscope to spot exposure and color problems.",
+    "Spot clipped highlights, crushed blacks, and color casts without trusting your monitor alone."
+  ],
+  "glossary": [
+    {
+      "term": "RGB",
+      "meaning": "Red, Green, and Blue light channels that combine to build every pixel on screen."
+    },
+    {
+      "term": "White balance",
+      "meaning": "Setting the color temperature and tint so neutral white and grey have no color cast."
+    },
+    {
+      "term": "Waveform",
+      "meaning": "A scope that plots image brightness from 0 (black) to 100 (white) across the frame."
+    },
+    {
+      "term": "RGB parade",
+      "meaning": "Three side-by-side waveforms showing the Red, Green, and Blue channels separately."
+    },
+    {
+      "term": "Vectorscope",
+      "meaning": "A circular scope that shows hue direction and color strength, including the skin-tone line."
+    },
+    {
+      "term": "Clipping",
+      "meaning": "When bright or dark pixels hit the 0 or 100 ceiling and lose all detail."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Judging exposure and white balance only by eye on an uncalibrated screen.",
+      "remedy": "Check the waveform and RGB parade so room lighting and screen tint do not fool you."
+    },
+    {
+      "problem": "Cranking saturation until skin turns orange or neon.",
+      "remedy": "Use vibrance or small saturation bumps, and watch skin tones on the vectorscope."
+    },
+    {
+      "problem": "Ignoring a flat line at 0 or 100 on the waveform.",
+      "remedy": "Pull exposure back inside 0 to 100 so highlights and shadows keep real detail."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "White walls look slightly blue or yellow even though they looked fine while filming.",
+      "check": "Open the RGB parade and look at the heights of the Red, Green, and Blue traces on the wall.",
+      "recovery": "Adjust temperature and tint until Red, Green, and Blue sit at the same height on neutral grey or white areas."
+    },
+    {
+      "symptom": "Bright windows or white shirts turn into flat white blobs with no texture.",
+      "check": "Look at the top of the waveform for a flat horizontal shelf pressed against 100.",
+      "recovery": "Lower highlights or gain until the trace drops below 100, or re-shoot with lower exposure if the camera already clipped."
+    }
+  ],
+  "refs": [
+    {
+      "title": "W3C WAI: Relative Luminance",
+      "url": "https://www.w3.org/WAI/GL/wiki/Relative_luminance"
+    },
+    {
+      "title": "Adobe Cube LUT Specification 1.0 (mirror)",
+      "url": "https://kono.phpage.fr/images/a/a1/Adobe-cube-lut-specification-1.0.pdf"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Luminance math is verified against the W3C WAI reference; scope concepts follow standard video grading practice. Exact scope panel menu names vary by editor version and were not tested hands-on.",
+  "tasks": [
+    {
+      "id": "read-scopes",
+      "title": "Inspect one clip with all three scopes",
+      "checklist": [
+        "Open a short clip with a person and a neutral white or grey surface in your editor",
+        "Check the waveform and note whether any part hits a flat line at 0 or 100",
+        "Check the RGB parade to see if Red, Green, or Blue sits higher than the others",
+        "Open the vectorscope and locate where skin tones fall along the skin-tone line",
+        "Test pushing saturation up and down to watch the vectorscope trace expand and shrink"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CL-02"
+}

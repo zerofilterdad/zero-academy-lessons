@@ -1,0 +1,112 @@
+{
+  "id": "GD-04",
+  "course_id": "GD",
+  "title": "Choose a free design tool: Canva, Photopea, GIMP, Inkscape, or Figma",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Canva Free",
+    "Photopea",
+    "GIMP 3.0+ / 3.2",
+    "Inkscape 1.4.x",
+    "Figma Starter (Free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. All five tools have $0 tiers as of December 2026; check each official pricing page for current limits."
+  },
+  "prerequisites": [
+    "GD-03"
+  ],
+  "objectives": [
+    "Explain the difference between raster (pixel) graphics and vector (math) graphics.",
+    "Match each creator task to the right free tool across Canva Free, Photopea, GIMP, Inkscape, and Figma Free.",
+    "Avoid free-tier export walls such as Canva Free blocking transparent PNG and SVG exports.",
+    "Pick a practical $0 tool combo for logos, thumbnails, overlays, and style guides."
+  ],
+  "glossary": [
+    {
+      "term": "Raster graphic",
+      "meaning": "An image made of a fixed grid of pixels (PNG, JPG, WebP, PSD, XCF) that blurs if scaled up too far."
+    },
+    {
+      "term": "Vector graphic",
+      "meaning": "An image made of mathematical paths and anchor points (SVG, PDF, AI, EPS) that scales to any size with sharp edges."
+    },
+    {
+      "term": "Transparent PNG",
+      "meaning": "A PNG image with an empty see-through background, required for stream overlays, emotes, and badges."
+    },
+    {
+      "term": "Non-destructive editing",
+      "meaning": "Applying filters or adjustments that you can change or turn off later without permanently altering the original pixels."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Building a logo or stream overlay inside Canva Free.",
+      "remedy": "Use Inkscape or Figma Free for logos and transparent overlays because Canva Free blocks transparent PNG and SVG export as of December 2026."
+    },
+    {
+      "problem": "Drawing a brand logo as a small raster PNG instead of a vector SVG.",
+      "remedy": "Build your master logo as a vector in Inkscape or Figma Free, then export crisp PNGs at whatever size you need."
+    },
+    {
+      "problem": "Trying to force one app to do both heavy photo manipulation and vector logo work.",
+      "remedy": "Pair one free raster editor (Photopea or GIMP) with one free vector tool (Inkscape or Figma Free)."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your exported overlay or logo has a solid white box behind it.",
+      "check": "Check whether you exported from Canva Free (which blocks transparent PNG export) or saved as JPG instead of PNG.",
+      "recovery": "Rebuild or open the file in Photopea, GIMP, Inkscape, or Figma Free and export as a transparent PNG."
+    },
+    {
+      "symptom": "Your logo looks blurry when you enlarge it for a banner or merch.",
+      "check": "Check the file extension; raster files like PNG or JPG cannot scale up past their original pixel size.",
+      "recovery": "Recreate the master logo as a vector SVG in Inkscape or Figma Free so it scales cleanly to any size."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Canva Pricing and Plan Comparison",
+      "url": "https://www.canva.com/pricing/"
+    },
+    {
+      "title": "Photopea Online Photo Editor",
+      "url": "https://www.photopea.com/"
+    },
+    {
+      "title": "GIMP Official Website",
+      "url": "https://www.gimp.org/"
+    },
+    {
+      "title": "Inkscape Official Website",
+      "url": "https://inkscape.org/"
+    },
+    {
+      "title": "Figma Pricing and Starter Plan",
+      "url": "https://www.figma.com/pricing/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Free-tier limits and capabilities verified from official vendor websites as of December 2026; check linked pricing pages for future plan changes.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Pick and test your $0 design tool combo",
+      "checklist": [
+        "Identified whether your next asset is raster (photo/thumbnail) or vector (logo/icon/overlay)",
+        "Opened at least one free vector tool (Inkscape or Figma Starter) and confirmed SVG and transparent PNG export",
+        "Opened at least one free raster tool (Photopea or GIMP 3.0+) for photo cutouts and thumbnails",
+        "Verified that none of your planned transparent assets depend on Canva Free",
+        "Wrote down your two-tool $0 combo for future projects"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "GD-05"
+}

@@ -1,0 +1,67 @@
+{
+  "lesson_id": "BZ-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Does the State of Maine mail annual report forms to businesses?",
+      "options": [
+        "Yes, every January with a $210 bill",
+        "No, the Maine SOS warns it does not mail annual report forms",
+        "Yes, through private compliance bureaus",
+        "Only to Delaware LLCs"
+      ],
+      "correct_index": 1,
+      "explanation": "The Maine Secretary of State warned of a $210 solicitation and stated that Maine does not mail annual report forms."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What is the safest way to check your status and file an annual report?",
+      "options": [
+        "Call the number printed on any urgent letter you receive",
+        "Pay the first mailer that arrives so you do not miss a deadline",
+        "Check your record and file directly on your state's official .gov Secretary of State website",
+        "Wait until a third-party company sends a second notice"
+      ],
+      "correct_index": 2,
+      "explanation": "State offices like North Carolina SOS recommend checking your record and filing directly on the official Secretary of State website."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "According to the Delaware Division of Corporations alert, do Delaware LLCs file an annual report?",
+      "options": [
+        "No, Delaware LLCs pay an annual tax instead of filing an annual report",
+        "Yes, every month",
+        "Yes, through private mailers only",
+        "Yes, for $210 by mail"
+      ],
+      "correct_index": 0,
+      "explanation": "Delaware warns that Delaware LLCs do not file an annual report; they pay an annual tax."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "When checking a suspicious notice, always type your state's official .____ website directly into your browser.",
+      "answers": [
+        "gov",
+        ".gov"
+      ],
+      "explanation": "Official federal and state business portals use .gov domains (or your state's verified official domain), not private .com lookalike sites."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which detail is a strong red flag that a business compliance letter is a private solicitation?",
+      "options": [
+        "It tells you an EIN is free on irs.gov",
+        "It directs you to your state's official .gov portal with no extra fee",
+        "It matches your own calendar reminder for a $0 information report",
+        "Fine print at the bottom says 'not affiliated with any government agency'"
+      ],
+      "correct_index": 3,
+      "explanation": "Private mailers often look like official bills at the top while hiding a 'not affiliated with any government agency' disclaimer in the fine print."
+    }
+  ]
+}

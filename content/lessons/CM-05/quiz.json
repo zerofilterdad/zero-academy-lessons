@@ -1,0 +1,67 @@
+{
+  "lesson_id": "CM-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which Twitch chat mode exists only inside Shield Mode?",
+      "options": [
+        "Slow mode",
+        "Emote-only mode",
+        "No First-Time Chatters",
+        "Followers-only mode"
+      ],
+      "correct_index": 2,
+      "explanation": "No First-Time Chatters is available only inside Shield Mode, making Shield Mode especially strong against raids."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "The default length of a Twitch timeout is ____ minutes.",
+      "answers": [
+        "10",
+        "ten"
+      ],
+      "explanation": "Twitch timeouts default to 10 minutes unless you specify a custom number of seconds."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What AutoMod level does Twitch default to if your channel has no moderators?",
+      "options": [
+        "Level 0",
+        "Level 2",
+        "Level 4",
+        "Level 1"
+      ],
+      "correct_index": 1,
+      "explanation": "Twitch defaults to Level 1 when a channel has at least one mod, and Level 2 when it has none."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What are YouTube's two types of live chat moderators?",
+      "options": [
+        "Standard and managing",
+        "VIP and admin",
+        "Trial and senior",
+        "Basic and strict"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube offers standard moderators and managing moderators, with managing moderators holding extra permissions."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Does YouTube notify a viewer when you use Hide user on them in live chat?",
+      "options": [
+        "Yes, with a pop-up warning",
+        "Yes, by email",
+        "Only if Slow mode is on",
+        "No, hiding a user is silent and also hides their comments"
+      ],
+      "correct_index": 3,
+      "explanation": "YouTube's Hide user action is silent and hides both their live chat messages and their comments."
+    }
+  ]
+}

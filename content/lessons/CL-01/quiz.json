@@ -1,0 +1,68 @@
+{
+  "lesson_id": "CL-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What does a flat horizontal line pressed against 100 on the waveform tell you?",
+      "options": [
+        "The white balance is perfectly neutral",
+        "Highlight pixels are clipped and detail is lost",
+        "The clip has too little saturation",
+        "Skin tones are aligned with the skin-tone line"
+      ],
+      "correct_index": 1,
+      "explanation": "A flat line at 0 or 100 on the waveform means pixels hit the floor or ceiling and lost detail."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How does vibrance differ from saturation?",
+      "options": [
+        "Vibrance boosts dull colors more and protects skin tones",
+        "Vibrance only changes image brightness",
+        "Vibrance increases every color equally across the whole frame",
+        "Vibrance removes all color casts from white walls"
+      ],
+      "correct_index": 0,
+      "explanation": "Saturation scales every color equally, while vibrance favors muted colors and helps protect skin."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which scope splits brightness into separate Red, Green, and Blue graphs so you can check white balance?",
+      "options": [
+        "Vectorscope",
+        "Luma waveform",
+        "RGB parade",
+        "Audio meter"
+      ],
+      "correct_index": 2,
+      "explanation": "The RGB parade shows Red, Green, and Blue side by side; equal heights on grey mean balanced white balance."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "On a vectorscope, where do neutral white and grey pixels sit?",
+      "options": [
+        "Along the outer ring",
+        "Near the Yellow target",
+        "At the very top edge",
+        "At the center dot"
+      ],
+      "correct_index": 3,
+      "explanation": "The center of the vectorscope represents zero saturation (neutral grey, black, or white)."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "In the relative luminance formula Y = 0.2126R + 0.7152G + 0.0722B, the ____ channel carries the most visual brightness weight.",
+      "answers": [
+        "Green",
+        "green",
+        "G"
+      ],
+      "explanation": "Green has the largest coefficient (0.7152) in the relative luminance formula."
+    }
+  ]
+}

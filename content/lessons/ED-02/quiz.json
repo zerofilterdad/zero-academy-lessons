@@ -1,0 +1,68 @@
+{
+  "lesson_id": "ED-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which OBS Studio version introduced Hybrid MP4?",
+      "options": [
+        "OBS 28.0",
+        "OBS 30.2",
+        "OBS 32.0",
+        "OBS 29.1"
+      ],
+      "correct_index": 1,
+      "explanation": "OBS 30.2 introduced Hybrid MP4, and OBS 32.0 later added Hybrid MOV."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Can remuxing an MKV file to MP4 split a mixed audio track into separate mic and game tracks?",
+      "options": [
+        "Yes, if you tick Multi-Track during remux",
+        "Yes, in DaVinci Resolve",
+        "No, separate tracks must be set before recording",
+        "Only if you record in PCM"
+      ],
+      "correct_index": 2,
+      "explanation": "Separate audio tracks must be configured in OBS before recording. Remuxing only changes the container."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Does remuxing an MKV recording to MP4 re-encode the video?",
+      "options": [
+        "No, it repackages the existing video stream as is",
+        "Yes, it always compresses the video again",
+        "Yes, it converts variable frame rate to constant frame rate",
+        "Only on Windows"
+      ],
+      "correct_index": 0,
+      "explanation": "Remuxing does not re-encode the video stream, so it is fast and keeps the original video data."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you prefer AAC over PCM when recording or remuxing to MP4?",
+      "options": [
+        "AAC adds chapter markers automatically",
+        "PCM is only available in paid editors",
+        "AAC is the only format OBS supports",
+        "PCM-in-MP4 is not supported by every app and can lose tracks after remuxing"
+      ],
+      "correct_index": 3,
+      "explanation": "Not every app supports PCM inside MP4, and remuxing MKV with PCM to MP4 can drop extra audio tracks."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "To match YouTube's recommended audio setting, set your OBS audio sample rate to ____ kHz.",
+      "answers": [
+        "48",
+        "48 kHz",
+        "48khz"
+      ],
+      "explanation": "YouTube recommends 48 kHz stereo AAC audio, so setting OBS to 48 kHz avoids sample-rate conversion."
+    }
+  ]
+}

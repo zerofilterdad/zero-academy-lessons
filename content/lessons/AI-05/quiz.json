@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AI-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Why should you include an 'if not exist' check in the daily-note batch script?",
+      "options": [
+        "To make the script run faster on slow internet",
+        "To prevent a second run on the same day from overwriting notes you already wrote",
+        "Because Windows Task Scheduler refuses to run scripts without it",
+        "To automatically delete yesterday's notes"
+      ],
+      "correct_index": 1,
+      "explanation": "Checking 'if not exist' guarantees the script creates the file only when it is missing and never wipes out existing notes."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "In Windows Task Scheduler, a Last Run Result of ____ means the task completed without an error.",
+      "answers": [
+        "0x0",
+        "0X0"
+      ],
+      "explanation": "Task Scheduler displays 0x0 when a task completes successfully."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What should you do if double-clicking your script opens Notepad instead of running it?",
+      "options": [
+        "Reinstall Windows",
+        "Turn on File name extensions in File Explorer and remove a hidden .txt ending",
+        "Add spaces to the folder name",
+        "Change the file extension to .docx"
+      ],
+      "correct_index": 1,
+      "explanation": "Notepad often appends .txt if Save as type is left on Text Documents; removing .txt fixes the extension."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "When should you first test a batch script?",
+      "options": [
+        "By running it manually before adding it to Task Scheduler",
+        "Only after waiting 24 hours for the first scheduled trigger",
+        "After sharing it online",
+        "Never, because Task Scheduler checks syntax automatically"
+      ],
+      "correct_index": 0,
+      "explanation": "Testing the script by hand first separates script bugs from Task Scheduler setup issues."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Which built-in Windows command can you use in a similar nightly backup script to copy your Notes folder safely?",
+      "options": [
+        "format",
+        "ping",
+        "robocopy",
+        "notepad"
+      ],
+      "correct_index": 2,
+      "explanation": "robocopy is built into Windows for reliable local folder backups."
+    }
+  ]
+}

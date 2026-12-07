@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">W3C WCAG 2.2 Level AA Contrast Minimums</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Official accessibility thresholds to check before locking your palette</text>
+
+  <!-- Card 1: Normal Text -->
+  <rect x="40" y="95" width="225" height="295" rx="10" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="130" fill="#39baff" font-size="18" font-weight="700">Normal Text</text>
+  <text x="60" y="182" fill="#edf3fc" font-size="40" font-weight="800">4.5:1</text>
+  <text x="60" y="212" fill="#a5b5ca" font-size="16">SC 1.4.3 Minimum</text>
+  <rect x="60" y="232" width="185" height="62" rx="6" fill="#0F172A" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="74" y="268" fill="#F8FAFC" font-size="16">Body text passes</text>
+  <text x="60" y="330" fill="#a5b5ca" font-size="16">Smaller than 18pt</text>
+  <text x="60" y="354" fill="#a5b5ca" font-size="16">or 14pt bold.</text>
+
+  <!-- Card 2: Large Text -->
+  <rect x="288" y="95" width="225" height="295" rx="10" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="308" y="130" fill="#70e6ff" font-size="18" font-weight="700">Large Text</text>
+  <text x="308" y="182" fill="#edf3fc" font-size="40" font-weight="800">3:1</text>
+  <text x="308" y="212" fill="#a5b5ca" font-size="16">SC 1.4.3 Minimum</text>
+  <rect x="308" y="232" width="185" height="62" rx="6" fill="#0F172A" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="322" y="272" fill="#70e6ff" font-size="22" font-weight="700">BIG HEAD</text>
+  <text x="308" y="330" fill="#a5b5ca" font-size="16">18pt (~24px) reg</text>
+  <text x="308" y="354" fill="#a5b5ca" font-size="16">or 14pt (~18.66) bold</text>
+
+  <!-- Card 3: UI & Graphics -->
+  <rect x="535" y="95" width="225" height="295" rx="10" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="555" y="130" fill="#8bdfbd" font-size="18" font-weight="700">UI &amp; Icons</text>
+  <text x="555" y="182" fill="#edf3fc" font-size="40" font-weight="800">3:1</text>
+  <text x="555" y="212" fill="#a5b5ca" font-size="16">SC 1.4.11 Minimum</text>
+  <rect x="555" y="232" width="185" height="62" rx="6" fill="#0F172A" stroke="#e6c78a" stroke-width="2"/>
+  <circle cx="590" cy="263" r="14" fill="none" stroke="#e6c78a" stroke-width="3"/>
+  <text x="616" y="269" fill="#edf3fc" font-size="16">Active UI</text>
+  <text x="555" y="330" fill="#a5b5ca" font-size="16">Buttons, borders,</text>
+  <text x="555" y="354" fill="#a5b5ca" font-size="16">icons &amp; charts.</text>
+
+  <text x="40" y="425" fill="#e6c78a" font-size="16">Tip: Level AAA bonus reference is 7:1 normal text and 4.5:1 large text.</text>
+</svg>

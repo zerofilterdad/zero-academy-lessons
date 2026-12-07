@@ -1,0 +1,67 @@
+{
+  "lesson_id": "AU-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In OBS Studio, which source should receive the Compressor filter when setting up sidechain auto-ducking so music lowers while you speak?",
+      "options": [
+        "Your Microphone source",
+        "The Music (or Game) source, with your Microphone selected as the Sidechain/Ducking Source",
+        "Your Webcam source",
+        "Both the Microphone and Music set to 0 dB"
+      ],
+      "correct_index": 1,
+      "explanation": "Attach the Compressor to the Music or Game track you want turned down, and choose your Microphone as the Sidechain/Ducking Source."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "According to the community balance hierarchy, where should Background Music (BGM) typically sit on OBS peak meters under speech?",
+      "options": [
+        "-6 dB to -2 dB",
+        "-12 dB to -8 dB",
+        "-25 dB to -30 dB (or lower)",
+        "0 dBFS"
+      ],
+      "correct_index": 2,
+      "explanation": "Background music works best as deep background texture around -25 dB to -30 dB so it never competes with your voice."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Using your microphone signal to automatically turn down game audio or music only while you talk is called ____ compression (or auto-ducking).",
+      "answers": [
+        "sidechain",
+        "Sidechain"
+      ],
+      "explanation": "Sidechain compression lets one audio source (your mic) trigger gain reduction on another source (music or game audio)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What are the three layers in the three-layer SFX principle?",
+      "options": [
+        "High-Pass, Low-Pass, and Limiter",
+        "Transient/Impact, Body/Weight, and Tail/Texture",
+        "Voice, Discord, and Alerts",
+        "44.1 kHz, 48 kHz, and 96 kHz"
+      ],
+      "correct_index": 1,
+      "explanation": "Layering Transient/Impact, Body/Weight, and Tail/Texture creates fuller, cleaner sound effects than one raw clip alone."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "If a sound effect clashes with your spoken narration, which EQ range should you gently dip on the SFX bus?",
+      "options": [
+        "1 to 4 kHz (vocal clarity range)",
+        "20 to 40 Hz",
+        "16 to 20 kHz",
+        "Boost 1 to 4 kHz by +6 dB"
+      ],
+      "correct_index": 0,
+      "explanation": "A gentle EQ dip in the 1 to 4 kHz vocal clarity range carves space for your voice without having to bury the whole sound effect."
+    }
+  ]
+}

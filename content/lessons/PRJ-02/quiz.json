@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PRJ-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which two characters are forbidden in YouTube video titles and descriptions?",
+      "options": [
+        "[ and ]",
+        "< and >",
+        "{ and }",
+        "| and \\"
+      ],
+      "correct_index": 1,
+      "explanation": "The YouTube Data API v3 specifies that snippet.title and snippet.description accept valid UTF-8 characters except < and >."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "What is the maximum number of characters allowed in a YouTube video title?",
+      "answers": [
+        "100",
+        "100 characters"
+      ],
+      "explanation": "YouTube caps snippet.title at 100 characters."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What does YouTube do if a video description contains more than 60 hashtags?",
+      "options": [
+        "It ignores all hashtags on that video",
+        "It keeps the first 60 hashtags and deletes the rest",
+        "It displays all 60 hashtags above the title",
+        "It converts the extra hashtags into video chapters"
+      ],
+      "correct_index": 0,
+      "explanation": "Per YouTube Help, adding more than 60 hashtags causes YouTube to ignore every hashtag on that content."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How many hashtags from your description may display prominently above the YouTube video title?",
+      "options": [
+        "Up to 1",
+        "Up to 10",
+        "Up to 3",
+        "Up to 15"
+      ],
+      "correct_index": 2,
+      "explanation": "YouTube may show up to the first 3 hashtags from the description above the video title."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you clean whitespace one line at a time instead of calling ' '.join(text.split()) on a description?",
+      "options": [
+        "text.split() raises a ValueError on angle brackets",
+        "splitlines() automatically removes hashtags",
+        "text.split() only works on strings shorter than 100 characters",
+        "text.split() destroys intentional newline breaks between paragraphs"
+      ],
+      "correct_index": 3,
+      "explanation": "text.split() splits on all whitespace including newlines, which would collapse your entire description onto a single line."
+    }
+  ]
+}

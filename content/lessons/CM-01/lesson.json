@@ -1,0 +1,99 @@
+{
+  "id": "CM-01",
+  "course_id": "CM",
+  "title": "Build your Discord server",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "Discord app (Windows or web) (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Discord servers and Community features are free. Server Boosts are optional paid upgrades that a small server does not need."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Create a free Discord server with a clean starter channel layout.",
+    "Enable Discord Community features and meet the safety requirements.",
+    "Set up Community Onboarding so new members pick roles and channels.",
+    "Use an Announcement Channel that partner servers can follow.",
+    "Explain why Rules Screening helps and where to check for it in Server Settings."
+  ],
+  "glossary": [
+    {
+      "term": "Community Server",
+      "meaning": "A free Discord server mode that unlocks Announcement Channels, Onboarding, Server Insights, and Discord safety updates."
+    },
+    {
+      "term": "Community Onboarding",
+      "meaning": "A setup flow where new members answer short questions to pick their own roles and channels."
+    },
+    {
+      "term": "Announcement Channel",
+      "meaning": "A channel type in Community servers that other servers can follow to receive your updates automatically."
+    },
+    {
+      "term": "Rules Screening",
+      "meaning": "A gate that asks new members to agree to your rules before they can message, react, or DM others."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Inviting viewers before channels and safety settings are ready.",
+      "remedy": "Build and test your server privately first, then share an invite link."
+    },
+    {
+      "problem": "Creating dozens of empty channels on day one.",
+      "remedy": "Start with 6 core channels across INFO, COMMUNITY, and STAFF, and add more only when chat outgrows them."
+    },
+    {
+      "problem": "Trying to edit the legacy Welcome Screen.",
+      "remedy": "Use Community Onboarding instead, because the legacy Welcome Screen can no longer be edited."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You cannot finish Enable Community setup.",
+      "check": "Confirm you have a rules channel, a mod-updates channel, email verification turned on, and media scanning set for all members.",
+      "recovery": "Let the Enable Community wizard create the missing channels or update those two safety settings, then click Finish Setup."
+    },
+    {
+      "symptom": "You cannot find Rules Screening where a guide says it should be.",
+      "check": "Discord moves safety and access menus between updates.",
+      "recovery": "Open Server Settings and check Access, Membership Screening, or Safety Setup in your current desktop client."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Discord Help: Enabling Your Community Server",
+      "url": "https://support.discord.com/hc/en-us/articles/360047132851"
+    },
+    {
+      "title": "Discord Help: Rules Screening FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/1500000466882"
+    },
+    {
+      "title": "Discord Help: Setting Up Permissions FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/206029707"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on Discord Help Center articles checked on 2026-12-06. Exact menu labels and the Rules Screening location can change between Discord updates, so verify them in your desktop client.",
+  "tasks": [
+    {
+      "id": "test-server",
+      "title": "Build a free test server",
+      "checklist": [
+        "Created a free private server named Test Lab",
+        "Organized 6 channels into INFO, COMMUNITY, and STAFF categories",
+        "Enabled Community in Server Settings",
+        "Set #announcements as an Announcement Channel",
+        "Previewed at least one Community Onboarding question"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "CM-02"
+}

@@ -1,0 +1,66 @@
+{
+  "lesson_id": "PY-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In Python, does an empty list [] count as true or false in an if statement?",
+      "options": [
+        "False",
+        "True",
+        "None",
+        "It raises a TypeError"
+      ],
+      "correct_index": 0,
+      "explanation": "Empty sequences like [] and \"\" count as false in Python, unlike JavaScript where [] is truthy."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "What keyword replaces JavaScript's else if in Python?",
+      "answers": [
+        "elif"
+      ],
+      "explanation": "Python uses elif for additional conditional branches."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "Which Python expression matches JavaScript's (mic && internet && !muted)?",
+      "options": [
+        "mic && internet && !muted",
+        "mic & internet & not muted",
+        "mic and internet and not muted",
+        "mic or internet or not muted"
+      ],
+      "correct_index": 2,
+      "explanation": "Python uses the words and, or, and not for boolean logic."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why does Python not have a === operator?",
+      "options": [
+        "Python cannot compare numbers",
+        "Python's == already compares values without silently turning \"5\" into 5",
+        "Python uses = for comparisons",
+        "Python only compares booleans"
+      ],
+      "correct_index": 1,
+      "explanation": "Python's == compares values directly without JavaScript's loose type coercion, so === is not needed."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "If followers is 100 and your first check is if followers < 100: return \"Rookie\", which branch runs next?",
+      "options": [
+        "It returns \"Rookie\" anyway",
+        "It stops with an error",
+        "It returns None",
+        "The next elif check (such as followers < 1000)"
+      ],
+      "correct_index": 3,
+      "explanation": "100 < 100 is False, so Python skips the first branch and checks the next elif condition."
+    }
+  ]
+}

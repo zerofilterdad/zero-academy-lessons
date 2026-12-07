@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PC-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which PC component holds active video frames, color node pipelines, and game textures directly on your graphics card?",
+      "options": [
+        "VRAM",
+        "System RAM",
+        "NVMe storage",
+        "CPU cache"
+      ],
+      "correct_index": 0,
+      "explanation": "VRAM (Video RAM) is built into the graphics card and holds game textures, OBS overlays, and DaVinci Resolve video frames and color nodes."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What usually causes OBS Studio to show Frames missed due to rendering lag?",
+      "options": [
+        "Slow internet upload speed",
+        "Not enough hard drive space for archives",
+        "A maxed-out GPU that cannot composite OBS scenes in time",
+        "Too many audio filters on the microphone"
+      ],
+      "correct_index": 2,
+      "explanation": "When a game or heavy scene pushes GPU compute to 100 percent, OBS cannot composite frames on time and reports rendering lag."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Blackmagic Design lists 16 GB as the minimum System RAM for DaVinci Resolve on Windows, and recommends ____ GB especially if you use Fusion.",
+      "answers": [
+        "32",
+        "32 GB"
+      ],
+      "explanation": "32 GB of System RAM is recommended on Windows for DaVinci Resolve, especially for memory-hungry Fusion compositions."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why should you exclude a scratch or render cache folder from cloud sync and backup tools?",
+      "options": [
+        "Cloud providers ban video files",
+        "Cache files are temporary, constantly overwritten, and are never a real backup",
+        "DaVinci Resolve refuses to open synced folders",
+        "Syncing cache folders increases VRAM usage"
+      ],
+      "correct_index": 1,
+      "explanation": "Scratch and cache files are temporary and constantly rewritten, so syncing them wastes bandwidth and never counts as a real backup."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Before buying a new PC part to fix lag, what should you check first?",
+      "options": [
+        "Buy the most expensive GPU available",
+        "Reinstall Windows immediately",
+        "Delete all your past projects",
+        "Watch Windows Task Manager during a real stream or edit to see which part peaks near 100 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "Checking Task Manager during your real workload shows you which specific component is actually bottlenecking your PC."
+    }
+  ]
+}

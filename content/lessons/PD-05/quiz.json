@@ -1,0 +1,69 @@
+{
+  "lesson_id": "PD-05",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, how many total participants can join a Twitch Stream Together session?",
+      "options": [
+        "2 total (1 host plus 1 guest)",
+        "4 total (1 host plus 3 guests)",
+        "6 total (1 host plus up to 5 guests)",
+        "12 total (1 host plus 11 guests)"
+      ],
+      "correct_index": 2,
+      "explanation": "Twitch Stream Together supports up to 6 total participants: 1 host and up to 5 guests."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Sending a remote guest everything they need to hear except their own voice is called ____ audio routing.",
+      "answers": [
+        "mix-minus",
+        "mix minus",
+        "Mix-minus",
+        "Mix minus"
+      ],
+      "explanation": "Mix-minus gives the guest your mic and game/soundboard audio while removing their own voice so they do not hear a delayed echo."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "If you want to host a 16:9 widescreen desktop live show on YouTube with 3 guests on screen at the same time, which free setup should you use?",
+      "options": [
+        "VDO.Ninja plus OBS Studio routed to YouTube Live",
+        "YouTube Go Live Together on a phone",
+        "Apple Podcasts Connect",
+        "Spotify for Creators"
+      ],
+      "correct_index": 0,
+      "explanation": "YouTube Go Live Together is mobile-only vertical video with 1 guest on screen at a time, so desktop multi-guest 16:9 shows use VDO.Ninja plus OBS Studio."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "During a YouTube Go Live Together broadcast, who receives a strike if a guest violates Community Guidelines?",
+      "options": [
+        "Only the guest's channel",
+        "The host channel carries full Community Guidelines liability",
+        "Neither channel if the guest leaves quickly",
+        "Only the channel with fewer subscribers"
+      ],
+      "correct_index": 1,
+      "explanation": "The host channel is fully responsible for Community Guidelines compliance during the stream, which is why Backstage/Waiting Room vetting and a kill-switch matter."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When bridging Discord or a soundboard into a live collab manually, what should the guest's return audio bus contain?",
+      "options": [
+        "Host Mic + Game + Guest's own voice",
+        "Only the Guest's own voice",
+        "Public stream playback audio",
+        "Host Mic + Game/Soundboard only (minus the Guest's own voice)"
+      ],
+      "correct_index": 3,
+      "explanation": "Manual mix-minus sends Host Mic and Game/Soundboard to the guest while excluding the guest's own voice."
+    }
+  ]
+}

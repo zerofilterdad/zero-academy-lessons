@@ -1,0 +1,106 @@
+{
+  "id": "AN-05",
+  "course_id": "AN",
+  "title": "Track what works in a 15-minute weekly review sheet",
+  "difficulty": "Beginner",
+  "minutes": 20,
+  "device": "Computer with a spreadsheet or notes app",
+  "software": [
+    "Any free spreadsheet or document app (LibreOffice Calc, Google Sheets, or plain text)",
+    "YouTube Studio (free)",
+    "Google Search Console (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Use any free local or cloud spreadsheet alongside built-in platform dashboards."
+  },
+  "prerequisites": [
+    "AN-04"
+  ],
+  "objectives": [
+    "Explain why checking 60-minute and 48-hour real-time charts creates noise-driven bad decisions.",
+    "Select 3 to 5 actionable metrics tied to creative decisions across YouTube, website search, and short-form video.",
+    "Run a repeatable 15-minute weekly review cadence that ends with one concrete next-week experiment.",
+    "Apply the 4-upload or 28-day window guardrail before changing channel strategy."
+  ],
+  "glossary": [
+    {
+      "term": "Actionable metric",
+      "meaning": "A number tied directly to a creative decision, such as 30-second intro retention guiding your next hook."
+    },
+    {
+      "term": "Vanity total",
+      "meaning": "A big cumulative number like lifetime views or raw subscriber count that does not tell you what to change this week."
+    },
+    {
+      "term": "Rolling 28-day window",
+      "meaning": "A moving 4-week view that smooths out single-day spikes and dips so real trends stand out."
+    },
+    {
+      "term": "Outlier",
+      "meaning": "The single strongest or weakest piece of content in a recent window, used to spot what changed."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Refreshing the 60-minute or 48-hour real-time view chart all day.",
+      "remedy": "Check analytics once per week at the same day and time so normal daily noise does not trigger panic edits."
+    },
+    {
+      "problem": "Tracking 20 columns including lifetime views and raw subscriber count.",
+      "remedy": "Limit your sheet to 3 to 5 metrics that directly inform topic, packaging, hook, or loyalty decisions."
+    },
+    {
+      "problem": "Pivoting your entire channel strategy after one slow upload.",
+      "remedy": "Evaluate patterns across at least 4 comparable uploads or a rolling 28-day window before making big strategy shifts."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "My weekly review keeps turning into a 90-minute rabbit hole.",
+      "check": "Check whether you are logging too many metrics or browsing comments and real-time graphs during review time.",
+      "recovery": "Set a 15-minute timer split into three 5-minute blocks: log numbers, pick one up and one down outlier, write one experiment, then close Studio."
+    },
+    {
+      "symptom": "Every week I write five things to fix, and I end up doing none of them.",
+      "check": "Look at your experiment column from the past month.",
+      "recovery": "Commit to exactly one concrete adjustment per week, such as cutting intro preamble from 25 seconds to 5 seconds."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Understand your YouTube video reach",
+      "url": "https://support.google.com/youtube/answer/9314355"
+    },
+    {
+      "title": "YouTube Help: Understand your YouTube engagement",
+      "url": "https://support.google.com/youtube/answer/9313698"
+    },
+    {
+      "title": "YouTube Help: Know your YouTube audience",
+      "url": "https://support.google.com/youtube/answer/15481745"
+    },
+    {
+      "title": "Google Search Console Help: About Google Search Console",
+      "url": "https://support.google.com/webmasters/answer/9128668"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Cross-platform metric definitions are documented from YouTube Help and Google Search Console Help as of December 2026; the 15-minute weekly workflow is an operational practice based on those metrics.",
+  "tasks": [
+    {
+      "id": "weekly-review-sheet",
+      "title": "Build and fill out your first 15-minute weekly review row",
+      "checklist": [
+        "Created a single spreadsheet or document with one row per week",
+        "Picked 3 to 5 actionable metrics and left out vanity totals like lifetime views",
+        "Logged this week's numbers alongside the rolling 28-day trend",
+        "Identified one top-performing outlier and one underperforming outlier",
+        "Wrote exactly one concrete experiment for next week and closed Studio"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AN-06"
+}

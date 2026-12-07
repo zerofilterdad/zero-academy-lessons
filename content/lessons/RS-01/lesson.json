@@ -1,0 +1,105 @@
+{
+  "id": "RS-01",
+  "course_id": "RS",
+  "title": "Rust: Install on Windows, Cargo, and the Playground",
+  "difficulty": "Intermediate",
+  "minutes": 30,
+  "device": "Windows computer",
+  "software": [
+    "rustup and Cargo (Rust 1.100.1 stable as of December 2026)",
+    "Visual Studio Community or Build Tools (MSVC linker and Windows SDK)",
+    "Optional: Rust Playground in a web browser (online only)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free for individuals, academic, and open-source use. Visual Studio Community is not free for proprietary enterprise use."
+  },
+  "prerequisites": [
+    "PY-10"
+  ],
+  "objectives": [
+    "Install Rust on Windows using rustup along with the required MSVC linker and Windows SDK.",
+    "Create, build, and run a Rust project with cargo new and cargo run.",
+    "Use the Rust Playground to test short snippets online without installing anything.",
+    "Read basic Rust syntax (let, let mut, shadowing, fn, println!, integer division) and predict program output."
+  ],
+  "glossary": [
+    {
+      "term": "rustup",
+      "meaning": "The official Rust toolchain installer and updater (also provides offline docs via rustup doc)."
+    },
+    {
+      "term": "Cargo",
+      "meaning": "Rust's built-in project manager, build tool, and package manager."
+    },
+    {
+      "term": "Shadowing",
+      "meaning": "Declaring a new let variable with the same name as an earlier one in the same or inner scope."
+    },
+    {
+      "term": "MSVC linker (link.exe)",
+      "meaning": "Microsoft's native Windows linker required by rustc to produce Windows .exe programs."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Getting \"linker link.exe not found\" when running cargo run on Windows.",
+      "remedy": "Install the Visual Studio C++ build tools and Windows SDK when rustup-init prompts you."
+    },
+    {
+      "problem": "Running rustc --version in an old terminal opened before installation.",
+      "remedy": "Close and open a new terminal window so the updated PATH takes effect."
+    },
+    {
+      "problem": "Putting a trailing semicolon on the final return expression of a function.",
+      "remedy": "Omit the semicolon on the last expression if you want it returned, or use the return keyword explicitly."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Terminal says 'rustc' or 'cargo' is not recognized right after running rustup-init.",
+      "check": "Check whether you are still in the same terminal window that was open before installing.",
+      "recovery": "Open a brand-new terminal and run rustc --version and cargo --version."
+    },
+    {
+      "symptom": "cargo run fails with linker 'link.exe' not found.",
+      "check": "Verify whether Visual Studio Community or Build Tools with VC.Tools and the Windows 11 SDK are installed.",
+      "recovery": "Run the Visual Studio Installer and add the C++ build tools (VC.Tools x86/x64) and Windows 11 SDK."
+    }
+  ],
+  "refs": [
+    {
+      "title": "The Rust Programming Language: Installation",
+      "url": "https://doc.rust-lang.org/book/ch01-01-installation.html"
+    },
+    {
+      "title": "rustup Book: Windows MSVC Prerequisites",
+      "url": "https://rust-lang.github.io/rustup/installation/windows-msvc.html"
+    },
+    {
+      "title": "Rust Blog: Rust 1.100.1",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/"
+    },
+    {
+      "title": "Rust Playground",
+      "url": "https://play.rust-lang.org/"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Every Rust code snippet and predict-the-output answer in this lesson was compiled and executed locally with rustc 1.100.0 (0ef1bc386 2026-11-09). Install steps follow the official Rust Book and rustup MSVC guide.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Trace Rust snippets and create your first Cargo project",
+      "checklist": [
+        "Trace the shadowing and division snippets by hand before reading the output.",
+        "Review the Windows rustup and Visual Studio Community license requirements.",
+        "Run cargo new hello_stream and cargo run (or test the code in the Rust Playground).",
+        "Answer all five predict-the-output and setup quiz questions."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "RS-02"
+}

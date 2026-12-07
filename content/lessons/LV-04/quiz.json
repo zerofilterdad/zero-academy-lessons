@@ -1,0 +1,66 @@
+{
+  "lesson_id": "LV-04",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "When does Twitch Creator Camp say viewers are most engaged during a stream?",
+      "options": [
+        "Only during the middle 30 minutes",
+        "In the first 15 minutes and the last 15 minutes",
+        "Right after a bathroom break",
+        "Only after the second hour"
+      ],
+      "correct_index": 1,
+      "explanation": "Twitch Creator Camp notes that engagement is highest in the first 15 and last 15 minutes, making them the best windows for calls to action."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Which two habits does Twitch Creator Camp recommend alongside a run of show to build return visits?",
+      "options": [
+        "Streaming 12 hours a day and hiding your schedule",
+        "Changing games every 5 minutes and skipping breaks",
+        "Keeping a regular schedule and running recurring segments",
+        "Turning off chat during the first hour and ending silently"
+      ],
+      "correct_index": 2,
+      "explanation": "Twitch Creator Camp recommends a regular schedule (even a few hours a week) plus recurring segments."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "A short timeline written before a stream that lists what happens in each block of time is called a ____ of show.",
+      "answers": [
+        "run"
+      ],
+      "explanation": "A run of show maps out your opening, main segments, breaks, and closing so you never wonder what to do next."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the best way to handle a short bathroom or water break during a livestream?",
+      "options": [
+        "Walk away quietly without telling chat",
+        "End the stream completely and restart later",
+        "Refuse to take breaks for the entire broadcast",
+        "Announce a brief break, switch to a Be Right Back scene, and leave a poll or question in chat"
+      ],
+      "correct_index": 3,
+      "explanation": "Announcing a planned two-minute break with a Be Right Back scene and a chat prompt keeps viewers engaged until you return."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What should you do if a fun chat conversation runs longer than your planned segment time?",
+      "options": [
+        "Let the moment breathe and then return to your next segment naturally",
+        "Cut chat off mid-sentence to stay on the exact minute",
+        "Delete your run of show permanently",
+        "End the stream early"
+      ],
+      "correct_index": 0,
+      "explanation": "A run of show is a safety net to prevent dead air, not a rigid script that overrides real conversation."
+    }
+  ]
+}

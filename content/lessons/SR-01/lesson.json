@@ -1,0 +1,109 @@
+{
+  "id": "SR-01",
+  "course_id": "SR",
+  "title": "Package the title and thumbnail before you script",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer or notebook",
+  "software": [
+    "Any text editor or notebook",
+    "Any free image tool or paper for thumbnail sketches",
+    "YouTube Studio (free, optional for Test and Compare)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Paper and a free text editor are enough."
+  },
+  "prerequisites": [],
+  "objectives": [
+    "Draft a working title and thumbnail sketch before writing a script.",
+    "Match your opening 15 seconds to the promise in your packaging.",
+    "Tell the difference between official YouTube guidance and creator craft practice.",
+    "Use YouTube Studio retention and Test and Compare signals to judge packaging honesty."
+  ],
+  "glossary": [
+    {
+      "term": "Packaging",
+      "meaning": "The title and thumbnail pair that gives viewers their first impression of a video."
+    },
+    {
+      "term": "Watch time share",
+      "meaning": "The share of total viewing time an option wins during a YouTube Test and Compare experiment."
+    },
+    {
+      "term": "Intro retention",
+      "meaning": "How well the opening seconds of your video hold viewers compared to your channel's typical videos."
+    },
+    {
+      "term": "Rule of thirds",
+      "meaning": "A framing guide that splits an image into a 3 by 3 grid so the focal subject sits slightly off center."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing the entire script first and bolting a title on after filming.",
+      "remedy": "Draft three working titles and two rough thumbnail sketches before writing line one."
+    },
+    {
+      "problem": "Copying the whole title verbatim onto the thumbnail in tiny text.",
+      "remedy": "Keep thumbnail text to three or four short words that add emotion or contrast instead of repeating the title."
+    },
+    {
+      "problem": "Making a dramatic promise in the title that the intro delays or never delivers.",
+      "remedy": "Confirm the title promise in the first 10 to 15 seconds of your script."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You cannot write a clear title under 60 characters for your idea.",
+      "check": "See if your video tries to cover two or three separate topics at once.",
+      "recovery": "Narrow the video to one clear premise and save the extra topics for future videos."
+    },
+    {
+      "symptom": "Your thumbnail looks messy when zoomed out to phone size.",
+      "check": "Count how many objects and words compete for attention in the frame.",
+      "recovery": "Cut back to one focal subject and at most three or four bold words."
+    },
+    {
+      "symptom": "Viewers drop off sharply in the first 15 seconds in YouTube Studio.",
+      "check": "Compare your title and thumbnail against what actually appears and is said in the opening.",
+      "recovery": "Cut slow channel greetings and pay off or confirm the exact packaging promise right away."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Thumbnail and title tips",
+      "url": "https://support.google.com/youtube/answer/12340300?hl=en"
+    },
+    {
+      "title": "YouTube Help: Test and compare thumbnails and titles",
+      "url": "https://support.google.com/youtube/answer/16391400?hl=en"
+    },
+    {
+      "title": "YouTube Help: Key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+    },
+    {
+      "title": "NPR Training: A Blueprint for Planning Storytelling Projects",
+      "url": "https://www.npr.org/sections/npr-training/2025/05/30/g-s1-65812/a-blueprint-for-planning-storytelling-projects"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from official YouTube Help documentation and NPR Training guidance verified in December 2026. YouTube Studio menu labels and feature eligibility may change over time.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build a packaging card before scripting",
+      "checklist": [
+        "Wrote three distinct working titles under about 60 characters with the hook near the front",
+        "Sketched two simple thumbnail concepts with one focal subject each",
+        "Kept thumbnail text to three or four words that complement rather than repeat the title",
+        "Checked each thumbnail sketch at small phone size for readability",
+        "Wrote one opening sentence that immediately confirms the packaging promise"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SR-02"
+}

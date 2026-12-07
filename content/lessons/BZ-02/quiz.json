@@ -1,0 +1,67 @@
+{
+  "lesson_id": "BZ-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Where must an LLC's registered agent be located?",
+      "options": [
+        "In Washington, DC",
+        "In the state where the LLC registers",
+        "In Delaware or Wyoming only",
+        "Anywhere in the world with an email address"
+      ],
+      "correct_index": 1,
+      "explanation": "Per the SBA, an LLC's registered agent must be located in the state where the business registers."
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "A New York LLC must complete its newspaper publication requirement within ____ days of formation.",
+      "answers": [
+        "120",
+        "120 days"
+      ],
+      "explanation": "New York Department of State requires LLCs to complete publication within 120 days of formation or face suspension of authority to do business."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What is the Texas franchise-tax no-tax-due threshold for 2026 and 2027 reports?",
+      "options": [
+        "$500,000, with no yearly report required",
+        "$1,000,000, with no yearly report required",
+        "$2,650,000, and entities at or below it must still file a yearly PIR or OIR",
+        "$5,000,000, paid every two years"
+      ],
+      "correct_index": 2,
+      "explanation": "The Texas Comptroller sets the 2026-2027 no-tax-due threshold at $2,650,000, and entities at or below it must still file a Public Information Report (PIR) or Ownership Information Report (OIR)."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "If you form an LLC in Wyoming but live and operate your business in your home state, what must you usually do in your home state?",
+      "options": [
+        "File for foreign qualification and pay fees in both states",
+        "Nothing, because Wyoming covers all 50 states",
+        "Dissolve the Wyoming LLC immediately",
+        "Only pay federal tax and skip state filings"
+      ],
+      "correct_index": 0,
+      "explanation": "Operating in your home state generally requires foreign qualification (such as a Certificate of Authority), meaning fees and filings in both states."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When is a new domestic California LLC's first $800 annual tax due?",
+      "options": [
+        "On December 31 of the second year",
+        "Within 120 days of publishing in a newspaper",
+        "Only after earning $100,000 in profit",
+        "By the 15th day of the 4th month after filing Articles of Organization"
+      ],
+      "correct_index": 3,
+      "explanation": "According to the California Franchise Tax Board, a new domestic LLC's first $800 annual tax is due by the 15th day of the 4th month after filing Articles of Organization."
+    }
+  ]
+}

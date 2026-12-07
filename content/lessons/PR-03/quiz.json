@@ -1,0 +1,69 @@
+{
+  "lesson_id": "PR-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "What are the three mandatory pause points in the WHO Surgical Safety Checklist?",
+      "options": [
+        "Plan, Record, and Upload",
+        "Sign In, Time Out, and Sign Out",
+        "Draft, Edit, and Publish",
+        "Start, Middle, and Finish"
+      ],
+      "correct_index": 1,
+      "explanation": "The WHO Surgical Safety Checklist uses three brief pause points: Sign In, Time Out, and Sign Out."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "How many items should a live 1-page creator pre-flight checklist contain?",
+      "options": [
+        "5 to 9 killer items",
+        "25 to 30 detailed paragraphs",
+        "50 or more steps",
+        "Only 1 item"
+      ],
+      "correct_index": 0,
+      "explanation": "A live checklist stays short—5 to 9 critical killer items—while longer step-by-step instructions belong in an SOP."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In ____-CONFIRM mode, an experienced creator performs the setup from habit and then pauses to verify every item on the checklist.",
+      "answers": [
+        "DO",
+        "do",
+        "DO-CONFIRM",
+        "do-confirm"
+      ],
+      "explanation": "DO-CONFIRM mode lets experienced creators move smoothly and then verify critical items at a pause point."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What should you do right after you accidentally record 45 minutes with the wrong microphone?",
+      "options": [
+        "Delete your channel",
+        "Just promise yourself to remember next time",
+        "Add one clear verification line to your 1-page pre-flight checklist",
+        "Write a 10-page manual about microphones"
+      ],
+      "correct_index": 2,
+      "explanation": "Follow the rule that every painful mistake updates your 1-page checklist so you do not rely on memory when tired."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why is the folder naming format YYYY-MM-DD_Project-Slug helpful?",
+      "options": [
+        "It makes video files export faster",
+        "It automatically writes YouTube captions",
+        "It increases audio loudness",
+        "It keeps all project folders sorted cleanly in date order"
+      ],
+      "correct_index": 3,
+      "explanation": "Starting folder names with YYYY-MM-DD keeps every project sorted chronologically and easy to find later."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "AN-03",
+  "course_id": "AN",
+  "title": "Apply basic website SEO and Google Search Console",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Computer with a web browser",
+  "software": [
+    "Google Search Console (free)",
+    "PageSpeed Insights (free)",
+    "Chrome DevTools (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Google Search Console, PageSpeed Insights, and Chrome DevTools are all free."
+  },
+  "prerequisites": [
+    "AN-02"
+  ],
+  "objectives": [
+    "Check the three parts of Google Search Essentials: technical crawlability, spam policies, and people-first content.",
+    "Write clean page titles, meta descriptions, semantic headings, hyphenated URLs, and descriptive image alt text.",
+    "Read Core Web Vitals thresholds for LCP, INP, and CLS using real-user CrUX data or Lighthouse lab tests.",
+    "Inspect indexing status and real search queries inside Google Search Console."
+  ],
+  "glossary": [
+    {
+      "term": "Title Link",
+      "meaning": "The clickable headline Google shows for a web page in search results, built from the title tag, visible headings, and anchor text."
+    },
+    {
+      "term": "Mobile-first indexing",
+      "meaning": "Google's practice of predominantly using the mobile version of a site's content for indexing and ranking."
+    },
+    {
+      "term": "Core Web Vitals (CWV)",
+      "meaning": "Three real-user page experience metrics measured at the 75th percentile over 28 days: LCP, INP, and CLS."
+    },
+    {
+      "term": "CrUX (Chrome User Experience Report)",
+      "meaning": "Field data collected from real Chrome users that powers the Core Web Vitals report in Google Search Console."
+    },
+    {
+      "term": "Google Search Console (GSC)",
+      "meaning": "A free Google dashboard showing how Google crawls, indexes, and displays your site in search."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Adding a meta keywords tag or forcing an exact keyword density percentage.",
+      "remedy": "Write clear, helpful copy for humans. Google ignores meta keywords, does not use keyword density formulas, and has no word-count minimum."
+    },
+    {
+      "problem": "Stuffing comma-separated keywords into image alt text.",
+      "remedy": "Describe what is actually in the image in one concise phrase so screen readers and Google Images both understand it."
+    },
+    {
+      "problem": "Chasing a 100/100 Lighthouse score expecting automatic #1 rankings.",
+      "remedy": "Fix clear speed and layout problems, then prioritize people-first content. Great Core Web Vitals never rescue unhelpful pages."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Google Search Console shows 'No data available' in the Core Web Vitals report.",
+      "check": "Check whether your site is new or has low monthly traffic.",
+      "recovery": "CrUX requires a minimum level of real-user Chrome traffic before GSC displays CWV data. Audit your pages with PageSpeed Insights (Lighthouse lab data) and Chrome DevTools in the meantime."
+    },
+    {
+      "symptom": "Google is showing a different snippet than the meta description I wrote.",
+      "check": "Compare the user's search query against the body text of your page.",
+      "recovery": "Google may replace your meta description with body text when it matches a specific query better. Keep your meta description clear and unique, and make sure key answers appear clearly in your page text."
+    },
+    {
+      "symptom": "A published page is not showing up in Google Search at all.",
+      "check": "Paste the page URL into Google Search Console's URL Inspection tool.",
+      "recovery": "Confirm the page returns HTTP 200 OK and is not blocked by robots.txt or a noindex directive, then request indexing or submit an updated sitemap."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Google Search Central: Google Search Essentials",
+      "url": "https://developers.google.com/search/docs/essentials"
+    },
+    {
+      "title": "Google Search Central: SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google Search Central: Understanding Core Web Vitals",
+      "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+    },
+    {
+      "title": "Google Search Central: Mobile-first indexing best practices",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+    },
+    {
+      "title": "Google Search Console Help: Core Web Vitals report",
+      "url": "https://support.google.com/webmasters/answer/9205520"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "On-page SEO practices, Core Web Vitals thresholds, and Search Console reporting rules are documented from Google Search Central and Search Console Help as of December 2026.",
+  "tasks": [
+    {
+      "id": "seo-page-audit",
+      "title": "Audit one web page and check Google Search Console",
+      "checklist": [
+        "Verified the page has a unique, concise title tag and a 1-2 sentence meta description",
+        "Checked that headings follow a clear H1, H2, H3 outline",
+        "Confirmed the URL uses readable hyphenated words instead of random parameters",
+        "Wrote concise, descriptive alt text for at least one image without keyword stuffing",
+        "Inspected the URL in Google Search Console or ran a PageSpeed Insights check for LCP, INP, and CLS"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "AN-04"
+}

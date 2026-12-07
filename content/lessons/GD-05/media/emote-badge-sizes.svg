@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">Twitch Emote &amp; Sub Badge Specs</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Official upload rules and real-world chat readability checks</text>
+
+  <!-- Static Emotes -->
+  <rect x="40" y="92" width="225" height="230" rx="10" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="58" y="124" fill="#39baff" font-size="18" font-weight="700">Static Emotes</text>
+  <text x="58" y="152" fill="#edf3fc" font-size="16">Transparent .PNG</text>
+  <text x="58" y="178" fill="#a5b5ca" font-size="16">Auto-Resize: 112px to</text>
+  <text x="58" y="200" fill="#a5b5ca" font-size="16">4096px (max 1 MB)</text>
+  <text x="58" y="230" fill="#a5b5ca" font-size="16">Manual: 28, 56, 112px</text>
+  <rect x="58" y="252" width="28" height="28" rx="4" fill="#39baff"/>
+  <text x="98" y="272" fill="#8bdfbd" font-size="16">28x28 chat size</text>
+
+  <!-- Animated Emotes -->
+  <rect x="288" y="92" width="225" height="230" rx="10" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="306" y="124" fill="#70e6ff" font-size="18" font-weight="700">Animated Emotes</text>
+  <text x="306" y="152" fill="#edf3fc" font-size="16">1:1 Square .GIF</text>
+  <text x="306" y="178" fill="#a5b5ca" font-size="16">Auto: 112-4096 (1 MB)</text>
+  <text x="306" y="200" fill="#a5b5ca" font-size="16">Manual: 512 KB max</text>
+  <text x="306" y="232" fill="#e6c78a" font-size="16" font-weight="700">Max 60 frames</text>
+  <text x="306" y="260" fill="#ff8a8a" font-size="16" font-weight="700">Max 3 flashes/sec</text>
+
+  <!-- Sub Badges -->
+  <rect x="535" y="92" width="225" height="230" rx="10" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="553" y="124" fill="#8bdfbd" font-size="18" font-weight="700">Sub Badges</text>
+  <text x="553" y="152" fill="#edf3fc" font-size="16">Transparent .PNG</text>
+  <text x="553" y="178" fill="#ff8a8a" font-size="16" font-weight="700">Manual Only</text>
+  <text x="553" y="204" fill="#a5b5ca" font-size="16">18, 36, and 72px</text>
+  <text x="553" y="230" fill="#e6c78a" font-size="16" font-weight="700">Max 25 KB each</text>
+  <rect x="553" y="256" width="18" height="18" rx="3" fill="#8bdfbd"/>
+  <text x="582" y="272" fill="#8bdfbd" font-size="16">18x18 (no text)</text>
+
+  <!-- Dark/Light test bar -->
+  <rect x="40" y="346" width="350" height="70" rx="8" fill="#18181B" stroke="#a5b5ca" stroke-width="1.5"/>
+  <circle cx="85" cy="381" r="18" fill="#39baff" stroke="#edf3fc" stroke-width="3"/>
+  <text x="120" y="387" fill="#edf3fc" font-size="16">Test on Dark Mode (#18181B)</text>
+
+  <rect x="410" y="346" width="350" height="70" rx="8" fill="#FFFFFF" stroke="#a5b5ca" stroke-width="1.5"/>
+  <circle cx="455" cy="381" r="18" fill="#39baff" stroke="#101925" stroke-width="3"/>
+  <text x="490" y="387" fill="#101925" font-size="16" font-weight="700">Test on Light Mode (#FFFFFF)</text>
+</svg>

@@ -1,0 +1,99 @@
+{
+  "id": "SG-05",
+  "course_id": "SG",
+  "title": "Grow on Facebook",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Phone or Windows computer",
+  "software": [
+    "Facebook app or web browser (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Professional mode, Professional Dashboard, and posting Reels cost $0."
+  },
+  "prerequisites": [
+    "SG-04"
+  ],
+  "objectives": [
+    "Explain Facebook Feed's four-step ranking pipeline from Meta's Transparency Center.",
+    "Distinguish original content from unoriginal watch-along reactions and clip stitches.",
+    "Use Professional Dashboard, Monetization, and Support home to monitor account standing.",
+    "Understand why Facebook Content Monetization is invite-only as of December 2026."
+  ],
+  "glossary": [
+    {
+      "term": "Professional Dashboard",
+      "meaning": "The creator control center in Facebook where you express interest in monetization, check account tools, and protect original Reels."
+    },
+    {
+      "term": "Support home",
+      "meaning": "The screen inside Facebook where Meta shows whether your profile or Page is at risk of recommendation or monetization penalties."
+    },
+    {
+      "term": "Content protection tool",
+      "meaning": "Meta's tool in Professional Dashboard or Rights Manager that safeguards original Reels and finds matching copies across platforms."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Posting watch-along reactions with only facial expressions or silence.",
+      "remedy": "Add real analysis, new information, or original commentary so your Reel qualifies as original."
+    },
+    {
+      "problem": "Stitching viral clips together or changing playback speed on someone else's video.",
+      "remedy": "Film your own material or make substantial storyline and informational improvements."
+    },
+    {
+      "problem": "Assuming a specific follower count automatically unlocks Facebook payouts.",
+      "remedy": "Remember Content Monetization is invite-only. Express interest in Professional Dashboard > Monetization."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your Reels reach dropped or you see a monetization warning.",
+      "check": "Open Support home and review recent posts against Meta's March 2026 unoriginal content list.",
+      "recovery": "Stop posting clip stitches or passive reactions, appeal any mistaken flags, and focus on original footage or analysis."
+    },
+    {
+      "symptom": "You cannot see the Monetization tab on your personal profile.",
+      "check": "Confirm that Professional mode is turned on for your profile (or that you are viewing your Page's Professional Dashboard).",
+      "recovery": "Enable Professional mode following Facebook Help's current menu steps, then reopen Professional Dashboard."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Meta Newsroom: Rewarding Original Creators on Facebook (March 2026)",
+      "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/"
+    },
+    {
+      "title": "Meta Transparency Center: Our approach to Facebook Feed ranking",
+      "url": "https://transparency.meta.com/en-us/features/ranking-and-content/"
+    },
+    {
+      "title": "Meta Transparency: Facebook Feed AI system card",
+      "url": "https://transparency.meta.com/features/explaining-ranking/fb-feed"
+    },
+    {
+      "title": "Meta for Creators: New tips to help you earn on Facebook Content Monetization",
+      "url": "https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts come from Meta Newsroom (March 2026), Meta Transparency Center, and Meta for Creators checked on 2026-12-06. Exact menu steps to enable Professional mode and Facebook Reels pixel specs were not verified hands-on.",
+  "tasks": [
+    {
+      "id": "fb-reaction-rewrite",
+      "title": "Rewrite one reaction idea into an original Facebook post",
+      "checklist": [
+        "Picked one reaction or commentary idea",
+        "Added at least 3 original facts, tips, or opinions of my own",
+        "Checked the plan against Meta's unoriginal content list",
+        "Opened Professional Dashboard > Monetization and checked Support home"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "SG-06"
+}

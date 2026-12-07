@@ -1,0 +1,110 @@
+{
+  "id": "LV-06",
+  "course_id": "LV",
+  "title": "Write hooks for the first seconds",
+  "difficulty": "Intermediate",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "Any plain text editor or script notes app (free)",
+    "Zero Academy Retention Lab (built in)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Writing and testing hooks costs nothing."
+  },
+  "prerequisites": [
+    "LV-05"
+  ],
+  "objectives": [
+    "Explain what YouTube's official Intro retention metric actually measures (still watching at 30 seconds).",
+    "Separate creator folklore like the '3-second rule' from official platform guidance.",
+    "Use YouTube's four hook methods and six practical hook patterns to open a video cleanly.",
+    "Match your opening hook to your title, thumbnail, and actual payoff without clickbait."
+  ],
+  "glossary": [
+    {
+      "term": "Hook",
+      "meaning": "The opening seconds of a video or stream VOD that confirm the viewer clicked the right video and give them a reason to keep watching."
+    },
+    {
+      "term": "Intro metric",
+      "meaning": "YouTube Studio's measure of the percentage of viewers still watching after the first 30 seconds."
+    },
+    {
+      "term": "Cold open",
+      "meaning": "Starting directly inside the action or story with no greeting, channel logo, or setup speech."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Opening with a long animated logo and 'Hey guys, welcome back to the channel!'",
+      "remedy": "Start with the promise of the video right away and skip filler greetings."
+    },
+    {
+      "problem": "Asking viewers to like and subscribe before delivering anything useful.",
+      "remedy": "Prove the video is worth watching first; earn attention before asking for a click."
+    },
+    {
+      "problem": "Writing an exciting hook that the video never actually pays off.",
+      "remedy": "Cut any hook you cannot fulfill honestly, or you risk viewer drop-off and YouTube's misleading-metadata rules."
+    },
+    {
+      "problem": "Burying the topic behind two minutes of backstory.",
+      "remedy": "Confirm the title and thumbnail promise in the first few seconds, then add backstory only where it helps."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your YouTube Studio Intro metric drops sharply before the 30-second mark.",
+      "check": "Watch your first 30 seconds alongside your title and thumbnail as if you were a stranger.",
+      "recovery": "Cut any logo bumper, greeting, or throat-clearing, and confirm the thumbnail promise in your very first sentence."
+    },
+    {
+      "symptom": "Your hooks feel forced or sensational.",
+      "check": "Check whether you are trying to invent fake drama instead of previewing the real payoff.",
+      "recovery": "Switch to a straightforward preview hook or direct question that states honestly what the viewer will see or learn."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Key Moments for Audience Retention",
+      "url": "https://support.google.com/youtube/answer/9314415"
+    },
+    {
+      "title": "YouTube Blog: Four Tips to Hook Your Viewers",
+      "url": "https://blog.youtube/creator-and-artist-stories/four-tips-to-hook-your-viewers-on/"
+    },
+    {
+      "title": "YouTube Help: Spam, Deceptive Practices and Scams",
+      "url": "https://support.google.com/youtube/answer/2801973"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Based on YouTube Help and YouTube's creator blog as of December 2026. The six example hooks and Retention Lab numbers are illustrative teaching tools, not official platform benchmarks.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Write five hooks for one video idea",
+      "checklist": [
+        "Write down your video's title and thumbnail promise in one sentence",
+        "Write down the real payoff moment that fulfills that promise",
+        "Draft 5 hooks of different types, each under 2 sentences",
+        "Test replacing the weak greeting in the Retention Lab below",
+        "Cut any hook that your video cannot honestly pay off"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "LV-07",
+  "lab": {
+    "type": "retention",
+    "title": "Fix a weak opening hook",
+    "intro": "This 60-second example starts with a filler greeting. Replace the hook with a clear promise, preview, or question and see how the illustrative retention curve responds.",
+    "seconds": 60,
+    "hook": "Hey guys, welcome back to the channel!",
+    "rehooks": [],
+    "payoff": 55
+  }
+}

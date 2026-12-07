@@ -1,0 +1,119 @@
+{
+  "language": "python",
+  "challenges": [
+    {
+      "id": "countdown",
+      "title": "Stream countdown",
+      "prompt": "Write `countdown(n)` that returns a list from `n` down to `1`, followed by `\"LIVE\"`. For example, `countdown(3)` returns `[3, 2, 1, \"LIVE\"]` and `countdown(0)` returns `[\"LIVE\"]`.",
+      "starter": "def countdown(n):\n    pass\n",
+      "hint": "Start with result = [], loop for i in range(n, 0, -1): result.append(i), then result.append(\"LIVE\").",
+      "function": "countdown",
+      "tests": [
+        {
+          "args": [
+            3
+          ],
+          "expect": [
+            3,
+            2,
+            1,
+            "LIVE"
+          ]
+        },
+        {
+          "args": [
+            0
+          ],
+          "expect": [
+            "LIVE"
+          ]
+        },
+        {
+          "args": [
+            1
+          ],
+          "expect": [
+            1,
+            "LIVE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum-donations",
+      "title": "Sum donations",
+      "prompt": "Write `sum_donations(amounts)` that adds all numbers in `amounts` using a `for` loop (not `sum()`). Return `0` for an empty list.",
+      "starter": "def sum_donations(amounts):\n    pass\n",
+      "hint": "Set total = 0, then for x in amounts: total += x, then return total.",
+      "function": "sum_donations",
+      "tests": [
+        {
+          "args": [
+            [
+              5,
+              10,
+              2.5
+            ]
+          ],
+          "expect": 17.5
+        },
+        {
+          "args": [
+            []
+          ],
+          "expect": 0
+        },
+        {
+          "args": [
+            [
+              12
+            ]
+          ],
+          "expect": 12
+        }
+      ]
+    },
+    {
+      "id": "first-over",
+      "title": "First over goal",
+      "prompt": "Write `first_over(views, goal)` that returns the index of the first value in `views` that is greater than or equal to `goal`, or `-1` if none reach it.",
+      "starter": "def first_over(views, goal):\n    pass\n",
+      "hint": "Loop with for i, v in enumerate(views): if v >= goal: return i. Return -1 after the loop.",
+      "function": "first_over",
+      "tests": [
+        {
+          "args": [
+            [
+              10,
+              50,
+              120,
+              300
+            ],
+            100
+          ],
+          "expect": 2
+        },
+        {
+          "args": [
+            [
+              1,
+              2
+            ],
+            5
+          ],
+          "expect": -1
+        },
+        {
+          "args": [
+            [
+              100,
+              200
+            ],
+            100
+          ],
+          "expect": 0
+        }
+      ]
+    }
+  ]
+}

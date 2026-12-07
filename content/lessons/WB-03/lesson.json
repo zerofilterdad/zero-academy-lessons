@@ -1,0 +1,114 @@
+{
+  "id": "WB-03",
+  "course_id": "WB",
+  "title": "Style pages with CSS box model, colors, and typography",
+  "difficulty": "Beginner",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Any text or code editor (such as Notepad or VS Code)",
+    "Any modern web browser (Chrome, Edge, or Firefox)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Plain CSS files run locally in any browser."
+  },
+  "prerequisites": [
+    "WB-02"
+  ],
+  "objectives": [
+    "Explain the four layers of the CSS box model and why border-box makes sizing predictable.",
+    "Write maintainable CSS selectors while preserving visible keyboard focus outlines.",
+    "Set readable typography with system font stacks, unitless line-height, and 65ch line length.",
+    "Meet WCAG 2.2 Level AA color contrast targets using CSS custom properties on :root.",
+    "Choose between px, rem, em, viewport units, and clamp() for responsive sizing."
+  ],
+  "glossary": [
+    {
+      "term": "CSS Box Model",
+      "meaning": "The four nested boxes around every HTML element: content, padding, border, and margin."
+    },
+    {
+      "term": "border-box",
+      "meaning": "A box-sizing mode that includes padding and border inside an element's declared width and height."
+    },
+    {
+      "term": "Specificity",
+      "meaning": "The scoring rule browsers use to decide which CSS declaration wins when two rules target the same element."
+    },
+    {
+      "term": "CSS Custom Property",
+      "meaning": "A reusable CSS variable such as --color-bg declared on :root and read with var(--color-bg)."
+    },
+    {
+      "term": "rem",
+      "meaning": "A font-relative unit measured against the root html font size so text respects user browser zoom settings."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Styling with ID selectors or sprinkling !important everywhere.",
+      "remedy": "Use class selectors to keep specificity low and predictable."
+    },
+    {
+      "problem": "Removing focus outlines with outline: none.",
+      "remedy": "Keep or style :focus-visible with a high-contrast outline so keyboard users always see where they are."
+    },
+    {
+      "problem": "Setting body font size in fixed pixels or using low-contrast gray text.",
+      "remedy": "Use rem units for text and verify at least 4.5:1 contrast for normal text under WCAG 2.2 Level AA."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A box with width: 300px looks wider than 300px on screen.",
+      "check": "Check whether box-sizing is still on the browser default content-box.",
+      "recovery": "Add *, *::before, *::after { box-sizing: border-box; } at the top of your stylesheet."
+    },
+    {
+      "symptom": "Your CSS file changes do not appear when you reload the HTML page.",
+      "check": "Check the href path in your <link rel=\"stylesheet\" href=\"styles.css\"> tag inside <head>.",
+      "recovery": "Confirm styles.css sits in the same folder as index.html and hard-reload with Ctrl + Shift + R."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MDN: CSS building blocks",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks"
+    },
+    {
+      "title": "MDN: The box model",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model"
+    },
+    {
+      "title": "MDN: CSS values and units",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units"
+    },
+    {
+      "title": "W3C WCAG 2.2: Understanding Contrast (Minimum) 1.4.3",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    },
+    {
+      "title": "W3C WCAG 2.2: Understanding Non-Text Contrast 1.4.11",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Facts are based on MDN Web Docs and W3C WCAG 2.2 documentation as of December 2026. Exact font rendering varies slightly by operating system and installed fonts.",
+  "tasks": [
+    {
+      "id": "style-profile",
+      "title": "Create a clean, high-contrast stylesheet for your profile page",
+      "checklist": [
+        "Created styles.css and linked it from index.html",
+        "Added *, *::before, *::after { box-sizing: border-box; } at the top",
+        "Defined color custom properties on :root with at least 4.5:1 normal text contrast",
+        "Set readable body typography with unitless line-height (1.5 to 1.6) and max-width: 65ch",
+        "Styled links and buttons with a clear :focus-visible outline"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "WB-04"
+}

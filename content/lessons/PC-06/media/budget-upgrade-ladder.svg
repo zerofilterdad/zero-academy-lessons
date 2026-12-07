@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="38" fill="#edf3fc" font-size="22" font-weight="700" text-anchor="middle">The Budget Creator Upgrade Ladder (ROI Priority Order)</text>
+  <text x="400" y="62" fill="#a5b5ca" font-size="16" text-anchor="middle">Practical ROI order after passing the $0 gate and checking your bottleneck</text>
+
+  <!-- Tier 1 -->
+  <rect x="28" y="84" width="744" height="58" rx="8" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <rect x="28" y="84" width="164" height="58" rx="8" fill="#8bdfbd"/>
+  <text x="110" y="119" fill="#101925" font-size="17" font-weight="700" text-anchor="middle">1. Audio</text>
+  <text x="210" y="109" fill="#edf3fc" font-size="16" font-weight="700">Dynamic USB/XLR mic + boom arm</text>
+  <text x="210" y="131" fill="#a5b5ca" font-size="16">Lowest cost, biggest viewer retention jump (beats 720p video)</text>
+
+  <!-- Tier 2 -->
+  <rect x="28" y="154" width="744" height="58" rx="8" fill="#162334" stroke="#70e6ff" stroke-width="2"/>
+  <rect x="28" y="154" width="164" height="58" rx="8" fill="#70e6ff"/>
+  <text x="110" y="189" fill="#101925" font-size="17" font-weight="700" text-anchor="middle">2. Lighting</text>
+  <text x="210" y="179" fill="#edf3fc" font-size="16" font-weight="700">Diffused key light (~45 deg off-center)</text>
+  <text x="210" y="201" fill="#a5b5ca" font-size="16">Makes phone, webcam, or mirrorless look crisp at low ISO</text>
+
+  <!-- Tier 3 -->
+  <rect x="28" y="224" width="744" height="58" rx="8" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <rect x="28" y="224" width="164" height="58" rx="8" fill="#39baff"/>
+  <text x="110" y="259" fill="#101925" font-size="17" font-weight="700" text-anchor="middle">3. Storage / RAM</text>
+  <text x="210" y="249" fill="#edf3fc" font-size="16" font-weight="700">32 GB RAM + 1-2 TB NVMe + external backup HDD</text>
+  <text x="210" y="271" fill="#a5b5ca" font-size="16">Stops Resolve/Fusion crashes and protects against drive loss</text>
+
+  <!-- Tier 4 -->
+  <rect x="28" y="294" width="744" height="58" rx="8" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <rect x="28" y="294" width="164" height="58" rx="8" fill="#e6c78a"/>
+  <text x="110" y="329" fill="#101925" font-size="17" font-weight="700" text-anchor="middle">4. Camera</text>
+  <text x="210" y="319" fill="#edf3fc" font-size="16" font-weight="700">Try smartphone via USB ($0-$20 app) before mirrorless</text>
+  <text x="210" y="341" fill="#a5b5ca" font-size="16">Adds sharpness and depth only after audio and light are solid</text>
+
+  <!-- Tier 5 -->
+  <rect x="28" y="364" width="744" height="58" rx="8" fill="#162334" stroke="#ff8a8a" stroke-width="2"/>
+  <rect x="28" y="364" width="164" height="58" rx="8" fill="#ff8a8a"/>
+  <text x="110" y="399" fill="#101925" font-size="17" font-weight="700" text-anchor="middle">5. GPU / CPU</text>
+  <text x="210" y="389" fill="#edf3fc" font-size="16" font-weight="700">8-12+ GB VRAM GPU with modern encoder (AV1/HEVC)</text>
+  <text x="210" y="411" fill="#a5b5ca" font-size="16">Highest cost; upgrade only when Stats Dock / Resolve proves limit</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="48" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">Four YouTube Traffic Sources Compared</text>
+  <text x="40" y="76" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Viewer intent, CTR behavior, and reach ceiling differ on every surface</text>
+
+  <rect x="40" y="102" width="348" height="150" rx="12" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="134" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700">YouTube Search</text>
+  <text x="60" y="164" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Intent: Active query</text>
+  <text x="60" y="190" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">CTR: Higher on exact matches</text>
+  <text x="60" y="216" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Pattern: Strong evergreen tail</text>
+
+  <rect x="412" y="102" width="348" height="150" rx="12" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="432" y="134" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700">Browse Features (Home)</text>
+  <text x="432" y="164" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Intent: Passive scrolling &amp; habit</text>
+  <text x="432" y="190" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">CTR: Drops as reach widens</text>
+  <text x="432" y="216" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Pattern: Highest reach ceiling</text>
+
+  <rect x="40" y="274" width="348" height="150" rx="12" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="60" y="306" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700">Suggested Videos (Up Next)</text>
+  <text x="60" y="336" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Intent: Session-driven co-watching</text>
+  <text x="60" y="362" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">CTR: Moderate to low beside player</text>
+  <text x="60" y="388" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Pattern: Strong binge chaining</text>
+
+  <rect x="412" y="274" width="348" height="150" rx="12" fill="#182436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="432" y="306" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700">External</text>
+  <text x="432" y="336" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Intent: Off-platform links &amp; Google</text>
+  <text x="432" y="362" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">CTR: Not in YouTube Impressions</text>
+  <text x="432" y="388" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Pattern: Driven by sites &amp; social</text>
+</svg>

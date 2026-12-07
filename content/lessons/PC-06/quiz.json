@@ -1,0 +1,67 @@
+{
+  "lesson_id": "PC-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In the practical creator budget upgrade ladder, which two categories rank first and second for highest viewer impact per dollar?",
+      "options": [
+        "GPU and CPU",
+        "Audio and Lighting",
+        "Camera and Capture Card",
+        "Motherboard and Power Supply"
+      ],
+      "correct_index": 1,
+      "explanation": "Audio (Priority 1) and Lighting (Priority 2) deliver the biggest improvement viewers notice immediately at the lowest cost."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Before buying new hardware to fix a grainy webcam or laggy editing timeline, what should you complete first?",
+      "options": [
+        "Order a mirrorless camera and HDMI capture card",
+        "Replace your CPU and motherboard",
+        "The $0 pre-upgrade gate (check free fixes like front lighting, mic placement, Ethernet, VFR-to-CFR, and DNxHR LB proxies)",
+        "Switch from NVENC to x264"
+      ],
+      "correct_index": 2,
+      "explanation": "The $0 pre-upgrade gate ensures you are not spending money to cover up a free configuration, lighting, or workflow fix."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "As a free audio fix before buying a new microphone, position your mic ____ to 6 inches from your mouth, lower the gain, and add free OBS filters.",
+      "answers": [
+        "4",
+        "four"
+      ],
+      "explanation": "Moving your microphone 4 to 6 inches from your mouth and lowering gain cuts room echo and background noise for $0."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Why does Storage and RAM (Priority 3) rank ahead of upgrading your GPU or CPU (Priority 5)?",
+      "options": [
+        "Upgrading to 32 GB RAM, a 1-2 TB NVMe SSD, and a backup drive fixes common editing crashes and protects data for far less than a GPU or CPU platform swap",
+        "Graphics cards cannot be upgraded on Windows PCs",
+        "RAM replaces the need for a video encoder",
+        "NVMe drives automatically improve webcam lighting"
+      ],
+      "correct_index": 0,
+      "explanation": "Storage and RAM upgrades solve Resolve memory crashes, cache slowdowns, and backup risks at a fraction of the cost of a GPU or CPU platform overhaul."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "When OBS Stats dock and DaVinci Resolve confirm you genuinely need a GPU upgrade for both gaming/streaming and 4K grading, what baseline VRAM target should you prioritize?",
+      "options": [
+        "2 GB VRAM",
+        "4 GB VRAM",
+        "6 GB VRAM without a hardware encoder",
+        "At least 8 to 12 GB VRAM with a modern hardware encoder"
+      ],
+      "correct_index": 3,
+      "explanation": "Prioritize at least 8 to 12 GB of VRAM and a modern hardware encoder (such as NVIDIA NVENC with HEVC and AV1 support) for combined gaming/streaming and 4K grading."
+    }
+  ]
+}

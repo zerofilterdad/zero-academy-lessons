@@ -1,0 +1,68 @@
+{
+  "lesson_id": "CD-03",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to the inverse square law, if you move a light twice as far away from your face, how bright is it?",
+      "options": [
+        "Half as bright",
+        "The same brightness",
+        "One quarter as bright",
+        "One eighth as bright"
+      ],
+      "correct_index": 2,
+      "explanation": "Light intensity falls with the square of distance, so doubling the distance drops brightness to one quarter."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What makes a light produce softer shadow edges on your face?",
+      "options": [
+        "A larger apparent light source, such as a bigger or closer light",
+        "A smaller bare bulb placed farther away",
+        "Turning on auto white balance",
+        "Mixing warm and cool bulbs together"
+      ],
+      "correct_index": 0,
+      "explanation": "Softness depends on how large the light appears from your subject. A larger or closer source wraps around a wider angle and softens shadows."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "By convention, daylight color temperature is balanced at about ____ K.",
+      "answers": [
+        "5600",
+        "5600K",
+        "5600 K"
+      ],
+      "explanation": "Tungsten is about 3200K, while daylight is conventionally set around 5600K."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the main difference between CRI and TLCI ratings when shopping for video LEDs?",
+      "options": [
+        "CRI measures brightness and TLCI measures battery life",
+        "CRI is for daylight bulbs and TLCI is for warm bulbs",
+        "CRI is only for webcams and TLCI is only for phones",
+        "CRI models how the human eye sees color, while TLCI models how a video camera responds"
+      ],
+      "correct_index": 3,
+      "explanation": "CRI is based on human vision, whereas TLCI uses software modeling a video camera's response. Good buying targets are CRI 95+ or TLCI 90+."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is the primary way to remove bright light reflections from eyeglasses on camera?",
+      "options": [
+        "Place a small bright light directly behind the camera lens",
+        "Raise the light above head height, angle it down, and move it off to the side",
+        "Lower the light below your desk pointing upward",
+        "Increase camera ISO to the maximum value"
+      ],
+      "correct_index": 1,
+      "explanation": "Raising the light, angling it downward, and moving it off to the side (around 45 degrees) redirects the reflection away from the camera lens."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "PR-03",
+  "course_id": "PR",
+  "title": "Turn repeated uploads into one-page checklists and SOPs",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Any computer, phone, or printed sheet",
+  "software": [
+    "Any free notes app or plain text editor",
+    "Optional: OBS Studio and your free video editor for saving templates"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Plain text files, free docs, or printed paper work great."
+  },
+  "prerequisites": [
+    "PR-02"
+  ],
+  "objectives": [
+    "Explain why experts in aviation and medicine rely on short checklists instead of memory.",
+    "Separate a full SOP reference document from a 1-page, 5-to-9-item live checklist.",
+    "Choose between READ-DO and DO-CONFIRM modes based on your experience.",
+    "Build reusable folder, project, and metadata templates plus a pre-flight checklist."
+  ],
+  "glossary": [
+    {
+      "term": "SOP (Standard Operating Procedure)",
+      "meaning": "A full step-by-step reference guide stored in a folder for training, setup, or troubleshooting."
+    },
+    {
+      "term": "Pre-flight checklist",
+      "meaning": "A short 1-page list of 5 to 9 critical checks you run live so you do not rely on memory when tired."
+    },
+    {
+      "term": "READ-DO mode",
+      "meaning": "Reading one checklist item and completing it immediately before moving to the next item."
+    },
+    {
+      "term": "DO-CONFIRM mode",
+      "meaning": "Doing your routine from habit, then pausing to verify every item on the checklist."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Writing a 40-item checklist that takes ten minutes to read before every stream.",
+      "remedy": "Keep your live checklist to 5 to 9 killer items and move detailed instructions into a separate SOP file."
+    },
+    {
+      "problem": "Promising to try harder after recording with the wrong microphone.",
+      "remedy": "Follow the rule that every painful mistake adds or sharpens one line on your 1-page checklist."
+    },
+    {
+      "problem": "Burying your checklist three folders deep where you forget to open it.",
+      "remedy": "Print it and tape it next to your monitor, or pin it to your desktop."
+    },
+    {
+      "problem": "Building project folders and video descriptions from scratch every upload.",
+      "remedy": "Create one template folder and one description text file that you duplicate for every new project."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "You keep skipping your checklist when you feel rushed.",
+      "check": "Check how many items are on the list and how long it takes to run.",
+      "recovery": "Cut it down to 5 to 7 critical items that take under 60 seconds using DO-CONFIRM mode."
+    },
+    {
+      "symptom": "You still forget a step like hiding private browser tabs before streaming.",
+      "check": "Check whether that exact item is written as a short, specific check on your pre-stream list.",
+      "recovery": "Add a clear line such as Private tabs and notifications hidden and run a 30-second pause right before clicking Go Live."
+    }
+  ],
+  "refs": [
+    {
+      "title": "World Health Organization: Safe Surgery Tools and Resources",
+      "url": "https://www.who.int/tools/safe-surgery/tools-and-resources"
+    },
+    {
+      "title": "World Health Organization: Surgical Safety Checklist Implementation Manual (2009)",
+      "url": "https://apps.who.int/iris/handle/10665/44186"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Built from published WHO Surgical Safety Checklist documentation and documented aviation safety history (Atul Gawande). Creator checklist items and folder templates are practical workflow habits you can customize for your setup.",
+  "tasks": [
+    {
+      "id": "preflight-checklist",
+      "title": "Build your 1-page creator checklist and project template",
+      "checklist": [
+        "Wrote a 5-to-7-item Pre-Record or Pre-Stream checklist with only killer items",
+        "Wrote a 5-to-7-item Pre-Publish upload checklist",
+        "Pinned or printed the 1-page checklist where I can see it at my desk",
+        "Created a reusable project folder template with numbered bins",
+        "Created a reusable video description and metadata text template"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PR-04"
+}

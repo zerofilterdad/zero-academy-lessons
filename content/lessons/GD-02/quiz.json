@@ -1,0 +1,67 @@
+{
+  "lesson_id": "GD-02",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which action is NOT allowed under the SIL Open Font License (OFL 1.1)?",
+      "options": [
+        "Using the font on a monetized YouTube thumbnail",
+        "Selling the font files themselves as a standalone font pack",
+        "Printing the font on a T-shirt you sell",
+        "Installing the font on your desktop for OBS Studio"
+      ],
+      "correct_index": 1,
+      "explanation": "SIL OFL 1.1 allows free commercial use in designs and merch, but you cannot sell the font files themselves by themselves."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why should you avoid pairing Roboto with Open Sans?",
+      "options": [
+        "They look too similar and lack structural contrast",
+        "Neither font is allowed on websites",
+        "Both fonts are monospace fonts",
+        "They cannot be installed on Windows"
+      ],
+      "correct_index": 0,
+      "explanation": "Pairing two fonts that look almost identical creates visual tension without clear contrast."
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "For comfortable reading, body copy usually uses a line height of 1.4 to ____.",
+      "answers": [
+        "1.6",
+        "160%"
+      ],
+      "explanation": "Body paragraphs read comfortably at 1.4 to 1.6 (140% to 160%) line height, while large headlines sit tighter at 1.0 to 1.2."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Which font category is best for timers, stats, and code on a stream overlay?",
+      "options": [
+        "Display",
+        "Serif",
+        "Monospace",
+        "Thin script"
+      ],
+      "correct_index": 2,
+      "explanation": "Monospace fonts give every character the same width, so changing numbers do not jitter horizontally."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "What is a fast zero-guesswork shortcut for pairing fonts cleanly?",
+      "options": [
+        "Use four different display fonts at once",
+        "Use Thin (100) weight over a busy photo",
+        "Set all body copy to 1.0 line height",
+        "Use a superfamily like IBM Plex or the Roboto family"
+      ],
+      "correct_index": 3,
+      "explanation": "A superfamily includes matching sans, serif, and monospace cuts designed with compatible proportions."
+    }
+  ]
+}

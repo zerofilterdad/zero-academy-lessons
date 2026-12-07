@@ -1,0 +1,67 @@
+{
+  "lesson_id": "DP-06",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "As of December 2026, which free email plan supports up to 3 active automations (max 5 steps each) at $0/month?",
+      "options": [
+        "Kit Newsletter Free",
+        "MailerLite Free",
+        "Buttondown Free",
+        "Ko-fi Free"
+      ],
+      "correct_index": 1,
+      "explanation": "MailerLite Free includes up to 3 active automations (max 5 steps each) within its 250 active subscriber and 2,500 monthly email caps."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "If you use Kit Free (as of December 2026), how can you still deliver a free lead magnet automatically without a paid Creator plan?",
+      "options": [
+        "Using the form's single built-in incentive/confirmation email",
+        "Building a 10-step visual automation on Free",
+        "Buying a third-party email list",
+        "Turning off unsubscribe links"
+      ],
+      "correct_index": 0,
+      "explanation": "Kit removed multi-step sequences from the Free plan, but delivering a single lead-magnet file via a form's incentive/confirmation email still works on Free."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What should appear right near the top of your first welcome email?",
+      "options": [
+        "Five unrelated sponsor banners",
+        "A request for the subscriber's phone number",
+        "The download or access link for the promised lead magnet",
+        "A hidden unsubscribe button"
+      ],
+      "correct_index": 2,
+      "explanation": "Delivering the promised lead magnet right at the top gives subscribers an immediate win and builds trust."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "How often should you check and prune cold, unengaged subscribers (after a re-engagement check) to protect deliverability?",
+      "options": [
+        "Every 24 hours",
+        "Never prune your list",
+        "Only after you reach 50,000 subscribers",
+        "Periodically after 90 to 180 days of zero opens or clicks"
+      ],
+      "correct_index": 3,
+      "explanation": "Pruning cold subscribers after 90 to 180 days of zero engagement helps keep your spam complaint rate well below Google's 0.1% threshold."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "A one-time manual newsletter email sent to your subscribers on a date you choose is called a ____.",
+      "answers": [
+        "broadcast",
+        "email broadcast"
+      ],
+      "explanation": "A broadcast is a manual one-time newsletter email, separate from an automated welcome sequence."
+    }
+  ]
+}

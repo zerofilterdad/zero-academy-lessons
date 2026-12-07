@@ -1,0 +1,96 @@
+{
+  "id": "ED-06",
+  "course_id": "ED",
+  "title": "Export for YouTube and vertical video in Resolve",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows or Mac computer",
+  "software": [
+    "DaVinci Resolve 21 (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. DaVinci Resolve free exports up to UHD 3840x2160 at 60 fps with no watermark."
+  },
+  "prerequisites": [
+    "ED-05"
+  ],
+  "objectives": [
+    "Match Deliver page export settings to YouTube's official upload encoding recommendations.",
+    "Choose the right SDR video bitrate for 1080p and 4K at 30 fps or 60 fps.",
+    "Configure AAC 48 kHz stereo audio and BT.709 color space for standard SDR uploads.",
+    "Export a true 1080x1920 vertical timeline without black bars."
+  ],
+  "glossary": [
+    {
+      "term": "Bitrate",
+      "meaning": "The amount of data used per second of video (in Mbps or Kb/s); higher bitrates keep more detail in larger files."
+    },
+    {
+      "term": "Fast Start (moov atom)",
+      "meaning": "Placing key file metadata at the front of an MP4 so platforms can start reading and streaming it right away."
+    },
+    {
+      "term": "BT.709",
+      "meaning": "The standard color space YouTube recommends for Standard Dynamic Range (SDR) video."
+    },
+    {
+      "term": "Render Queue",
+      "meaning": "The list of export jobs on Resolve's Deliver page that you build and run with Render All."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Exporting a vertical Short from a 16:9 horizontal timeline, which bakes black bars onto the sides.",
+      "remedy": "Edit and export vertical clips from a dedicated 1080x1920 timeline."
+    },
+    {
+      "problem": "Leaving an accidental In/Out range selected so Resolve exports only a 5-second slice.",
+      "remedy": "Set the Deliver page Render range to Entire Timeline before adding the job to the Render Queue."
+    },
+    {
+      "problem": "Rendering at a different frame rate than the timeline.",
+      "remedy": "Always match your export frame rate to the frame rate you recorded and edited in."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Export feels slower than expected on DaVinci Resolve Free.",
+      "check": "Remember that hardware-accelerated H.264/H.265 encoding is listed as a Studio feature.",
+      "recovery": "Resolve Free still exports H.264 reliably, just slower on some computers. Close heavy apps while rendering and let the Render Queue finish."
+    },
+    {
+      "symptom": "Exported video looks soft or blocky during fast gameplay.",
+      "check": "Check your Restrict to bitrate value on the Deliver page.",
+      "recovery": "Raise the bitrate to at least YouTube's recommended floor (12,000 Kb/s for 1080p60, or 12,000 to 16,000 Kb/s for fast motion)."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Help: Recommended upload encoding settings",
+      "url": "https://support.google.com/youtube/answer/1722171"
+    },
+    {
+      "title": "Blackmagic Design: DaVinci Resolve Studio vs Free",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube container, codec, audio, color space, and SDR bitrate recommendations are verified from YouTube Help. Deliver page control names reflect standard Resolve layout; if a label differs in Resolve 21.x, check the Help menu or official manual.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Compare three export bitrates on a 30-second test clip",
+      "checklist": [
+        "Open a 30-second edited clip on the Deliver page.",
+        "Set Format to MP4, Codec to H.264, Audio to AAC 48 kHz stereo, and Render to Entire Timeline.",
+        "Export three versions using Restrict to 4,000 Kb/s, 12,000 Kb/s, and 30,000 Kb/s.",
+        "Compare the file sizes and watch all three files side by side to see where detail holds up.",
+        "Confirm your vertical test timeline exports at 1080x1920 with no black bars."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-07"
+}

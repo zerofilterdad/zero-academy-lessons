@@ -1,0 +1,134 @@
+{
+  "id": "CD-03",
+  "course_id": "CD",
+  "title": "Light your face on a budget",
+  "difficulty": "Beginner",
+  "minutes": 30,
+  "device": "Smartphone or computer camera, plus a window and a desk lamp",
+  "software": [
+    "Camera app or OBS Studio (free)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free to practice using a window, a desk lamp, and a white wall or sheet of paper. Buying targets are included for when you choose to upgrade."
+  },
+  "prerequisites": [
+    "CD-02"
+  ],
+  "objectives": [
+    "Set up three-point lighting (key, fill, and back/rim) using a window and household lamps.",
+    "Explain why larger, closer lights create softer shadows and how the inverse square law works.",
+    "Keep all face lights at one color temperature (Kelvin) to avoid two-color skin.",
+    "Use CRI and TLCI ratings to pick accurate LED lights and remove glare from glasses."
+  ],
+  "glossary": [
+    {
+      "term": "Key light",
+      "meaning": "Your main light source, placed 30 to 45 degrees off camera and slightly above eye level."
+    },
+    {
+      "term": "Fill light",
+      "meaning": "A softer, weaker light on the opposite side of the key that softens harsh shadows."
+    },
+    {
+      "term": "Rim (back) light",
+      "meaning": "A light behind you, out of frame, aimed at your shoulders or hair to separate you from the background."
+    },
+    {
+      "term": "Inverse square law",
+      "meaning": "The rule that doubling the distance between a light and your face cuts brightness to one quarter, not half."
+    },
+    {
+      "term": "Kelvin (K)",
+      "meaning": "The scale for light color temperature: lower numbers look warmer (orange) and higher numbers look cooler (blue)."
+    },
+    {
+      "term": "CRI and TLCI",
+      "meaning": "Color accuracy scores out of 100: CRI models the human eye, while TLCI models a video camera."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Sitting with a bright window directly behind you.",
+      "remedy": "Turn your desk so the window is 30 to 45 degrees in front of you and to one side, acting as a soft key light."
+    },
+    {
+      "problem": "Pointing a bare bulb close to your face.",
+      "remedy": "Bounce the lamp off a white wall or white sheet of paper so the light source looks larger and softer."
+    },
+    {
+      "problem": "Mixing warm room lamps (~3200K) and cool daylight (~5600K) on your face.",
+      "remedy": "Turn off mismatched overhead lights and keep every light hitting your face at one Kelvin temperature."
+    },
+    {
+      "problem": "Placing a key light directly behind your camera when you wear glasses.",
+      "remedy": "Raise the light above head height, angle it down, and move it off to the side until lens reflections disappear."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "One side of your face looks orange while the other looks blue.",
+      "check": "Check if daylight from a window is mixing with a warm overhead or desk bulb.",
+      "recovery": "Turn off the mismatched lamp or match your LED panel's Kelvin setting to the main light source, then lock camera white balance."
+    },
+    {
+      "symptom": "Bright white rectangles reflect in your glasses.",
+      "check": "Look at where your light sits relative to the camera lens.",
+      "recovery": "Raise the light above head height, tilt it down, move it about 45 degrees to the side, or make the light source larger."
+    },
+    {
+      "symptom": "Your light looks harsh and shiny even though it is dim.",
+      "check": "Check how small the bare bulb or panel is from your chair.",
+      "recovery": "Move the light closer (and dim it) or bounce it off a white wall or sheet of paper to increase its apparent size."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Cambridge in Colour: Portrait Lighting",
+      "url": "https://cdn.cambridgeincolour.com/tutorials/portrait-lighting.htm"
+    },
+    {
+      "title": "Envato Tuts+: The Qualities of Light",
+      "url": "https://photography.tutsplus.com/tutorials/the-qualities-of-light--cms-40324"
+    },
+    {
+      "title": "StudioBinder: What is Tungsten Light in Photography",
+      "url": "https://www.studiobinder.com/blog/what-is-tungsten-light-photography/"
+    },
+    {
+      "title": "Videomaker: Understanding CRI and TLCI",
+      "url": "https://www.videomaker.com/how-to/lighting/understanding-cri-tlci-the-importance-of-color-rendition/"
+    },
+    {
+      "title": "Wistia: How to Light Someone Wearing Glasses on Video",
+      "url": "https://wistia.com/learn/production/glasses-on-video"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Lighting physics, three-point placement, Kelvin values, CRI/TLCI targets, and glasses glare fixes are based on photography and video production guides checked December 2026; exact room placement varies with desk size and window direction.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Compare four free lighting setups with a window and desk lamp",
+      "checklist": [
+        "Took photo 1 with window light only (window 30 to 45 degrees to one side)",
+        "Took photo 2 with window plus a bare desk lamp on the opposite side",
+        "Took photo 3 with the desk lamp bounced off a white wall or paper sheet",
+        "Took photo 4 with a third small lamp or strip behind you as a rim light",
+        "Turned off mismatched overhead bulbs and compared shadow edges under the nose and chin"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/three-point-lighting-plan.svg"
+    },
+    {
+      "type": "image",
+      "src": "media/kelvin-color-temperature.svg"
+    }
+  ],
+  "next_lesson": "CD-04"
+}

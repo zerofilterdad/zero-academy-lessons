@@ -1,0 +1,95 @@
+{
+  "id": "PRJ-02",
+  "course_id": "PRJ",
+  "title": "Build a YouTube title, description, and hashtag checker",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Any computer with the Academy open",
+  "software": [
+    "Nothing to install: Python 3 runs inside the Academy via Pyodide"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free. Uses only the Python standard library offline."
+  },
+  "prerequisites": [
+    "PRJ-01"
+  ],
+  "objectives": [
+    "Strip forbidden angle brackets (< and >) while preserving multi-line description formatting.",
+    "Normalize and deduplicate YouTube hashtags case-insensitively with no spaces.",
+    "Validate YouTube title (100 chars), description (5,000 chars), and hashtag (60-tag ceiling) limits.",
+    "Flag above-the-fold hook length warnings when the opening line exceeds 155 characters."
+  ],
+  "glossary": [
+    {
+      "term": "Metadata",
+      "meaning": "The text attached to an upload, including the title, description, tags, and hashtags."
+    },
+    {
+      "term": "Above the fold",
+      "meaning": "The first roughly 150 to 160 characters of a YouTube description shown before the viewer clicks Show more."
+    },
+    {
+      "term": "Sanitize",
+      "meaning": "Clean user or template text by removing forbidden characters and extra whitespace before publishing."
+    },
+    {
+      "term": "Case-insensitive deduplication",
+      "meaning": "Treating #GamingSetup and #gamingsetup as the same tag so you keep only the first copy."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Using text.split() on a multi-line description to collapse spaces.",
+      "remedy": "Split by lines with splitlines() first so paragraph breaks stay intact while extra spaces on each line are cleaned."
+    },
+    {
+      "problem": "Counting hashtags before removing blank entries and duplicates.",
+      "remedy": "Clean and deduplicate the hashtag list first, then check whether the count exceeds 3 or 60."
+    },
+    {
+      "problem": "Putting spaces inside a hashtag like #obs studio.",
+      "remedy": "Remove spaces and punctuation so the tag becomes #obsstudio and stays clickable."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Your description loses its blank lines between sections.",
+      "check": "Check if you called ' '.join(text.split()) on the full text instead of cleaning one line at a time.",
+      "recovery": "Process each line from text.splitlines() separately and join the cleaned lines back with '\\n'."
+    },
+    {
+      "symptom": "Duplicate hashtags with different capitalization both stay in the list.",
+      "check": "Check whether you lowercase each tag before comparing it against your seen set.",
+      "recovery": "Convert every cleaned tag to lowercase before checking if it is already in seen."
+    }
+  ],
+  "refs": [
+    {
+      "title": "YouTube Data API v3: videos Resource",
+      "url": "https://developers.google.com/youtube/v3/docs/videos"
+    },
+    {
+      "title": "YouTube Help: Use hashtags for YouTube videos and playlists",
+      "url": "https://support.google.com/youtube/answer/6390658"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "YouTube field limits and hashtag rules checked against official YouTube docs; Python challenges verified with apps/web/static/pycheck.py.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Build and verify the YouTube metadata checker",
+      "checklist": [
+        "Review YouTube's character limits, forbidden characters, and 60-hashtag ceiling.",
+        "Pass the sanitize_youtube_text challenge while preserving newlines.",
+        "Pass the format_hashtags challenge with case-insensitive deduplication.",
+        "Pass the build_metadata_package challenge with length and warning checks."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "PRJ-03"
+}

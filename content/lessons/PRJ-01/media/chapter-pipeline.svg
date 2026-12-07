@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="46" text-anchor="middle" fill="#edf3fc" font-size="24" font-weight="bold">Chapter Logger Data Pipeline</text>
+  <text x="400" y="74" text-anchor="middle" fill="#a5b5ca" font-size="16">Convert to integer seconds first so sorting and gap math stay exact</text>
+
+  <!-- Step 1 -->
+  <rect x="40" y="130" width="160" height="140" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="120" y="162" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">1. Raw Notes</text>
+  <text x="120" y="196" text-anchor="middle" fill="#edf3fc" font-size="16">02:30 Boss</text>
+  <text x="120" y="222" text-anchor="middle" fill="#edf3fc" font-size="16">00:00 Intro</text>
+  <text x="120" y="248" text-anchor="middle" fill="#edf3fc" font-size="16">0:45 Gear</text>
+
+  <!-- Arrow 1 -->
+  <line x1="200" y1="200" x2="226" y2="200" stroke="#70e6ff" stroke-width="3"/>
+  <polygon points="224,193 236,200 224,207" fill="#70e6ff"/>
+
+  <!-- Step 2 -->
+  <rect x="236" y="130" width="160" height="140" rx="12" fill="#162334" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="316" y="162" text-anchor="middle" fill="#8bdfbd" font-size="17" font-weight="bold">2. Parse &amp; Sort</text>
+  <text x="316" y="196" text-anchor="middle" fill="#edf3fc" font-size="16">0 -&gt; Intro</text>
+  <text x="316" y="222" text-anchor="middle" fill="#edf3fc" font-size="16">45 -&gt; Gear</text>
+  <text x="316" y="248" text-anchor="middle" fill="#edf3fc" font-size="16">150 -&gt; Boss</text>
+
+  <!-- Arrow 2 -->
+  <line x1="396" y1="200" x2="422" y2="200" stroke="#8bdfbd" stroke-width="3"/>
+  <polygon points="420,193 432,200 420,207" fill="#8bdfbd"/>
+
+  <!-- Step 3 -->
+  <rect x="432" y="130" width="160" height="140" rx="12" fill="#162334" stroke="#e6c78a" stroke-width="2"/>
+  <text x="512" y="162" text-anchor="middle" fill="#e6c78a" font-size="17" font-weight="bold">3. Check Rules</text>
+  <text x="512" y="196" text-anchor="middle" fill="#edf3fc" font-size="16">Starts at 0s?</text>
+  <text x="512" y="222" text-anchor="middle" fill="#edf3fc" font-size="16">Count &gt;= 3?</text>
+  <text x="512" y="248" text-anchor="middle" fill="#edf3fc" font-size="16">Gaps &gt;= 10s?</text>
+
+  <!-- Arrow 3 -->
+  <line x1="592" y1="200" x2="618" y2="200" stroke="#e6c78a" stroke-width="3"/>
+  <polygon points="616,193 628,200 616,207" fill="#e6c78a"/>
+
+  <!-- Step 4 -->
+  <rect x="628" y="130" width="142" height="140" rx="12" fill="#162334" stroke="#39baff" stroke-width="2"/>
+  <text x="699" y="162" text-anchor="middle" fill="#70e6ff" font-size="17" font-weight="bold">4. Format</text>
+  <text x="699" y="196" text-anchor="middle" fill="#8bdfbd" font-size="16">00:00 Intro</text>
+  <text x="699" y="222" text-anchor="middle" fill="#8bdfbd" font-size="16">00:45 Gear</text>
+  <text x="699" y="248" text-anchor="middle" fill="#8bdfbd" font-size="16">02:30 Boss</text>
+
+  <!-- Bottom note -->
+  <rect x="80" y="318" width="640" height="82" rx="12" fill="#162334" stroke="#a5b5ca" stroke-width="1"/>
+  <text x="400" y="352" text-anchor="middle" fill="#edf3fc" font-size="17" font-weight="bold">Return Structure</text>
+  <text x="400" y="382" text-anchor="middle" fill="#70e6ff" font-size="16">{"valid": True, "errors": [], "text": "00:00 Intro\n00:45 Gear\n02:30 Boss"}</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="42" fill="#edf3fc" font-size="22" font-weight="700">VDO.Ninja Solo Links to OBS Multi-Track MKV</text>
+  <text x="40" y="66" fill="#a5b5ca" font-size="16">Each speaker stays isolated for clean editing, plus Track 1 holds a preview mix</text>
+
+  <!-- Left column: Sources -->
+  <rect x="40" y="100" width="185" height="72" rx="10" fill="#172435" stroke="#39baff" stroke-width="2"/>
+  <text x="58" y="130" fill="#edf3fc" font-size="17" font-weight="700">Host Mic</text>
+  <text x="58" y="154" fill="#a5b5ca" font-size="16">Local Audio Input</text>
+
+  <rect x="40" y="198" width="185" height="72" rx="10" fill="#172435" stroke="#70e6ff" stroke-width="2"/>
+  <text x="58" y="228" fill="#edf3fc" font-size="17" font-weight="700">Guest 1 Browser</text>
+  <text x="58" y="252" fill="#70e6ff" font-size="16">&amp;proaudio + headphones</text>
+
+  <rect x="40" y="296" width="185" height="72" rx="10" fill="#172435" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="58" y="326" fill="#edf3fc" font-size="17" font-weight="700">Guest 2 Browser</text>
+  <text x="58" y="350" fill="#8bdfbd" font-size="16">&amp;proaudio + headphones</text>
+
+  <!-- Middle column: OBS Sources -->
+  <rect x="290" y="100" width="205" height="72" rx="10" fill="#172435" stroke="#39baff" stroke-width="2"/>
+  <text x="308" y="130" fill="#edf3fc" font-size="17" font-weight="700">OBS Audio Input</text>
+  <text x="308" y="154" fill="#a5b5ca" font-size="16">Host Mic (Tracks 1, 2)</text>
+
+  <rect x="290" y="198" width="205" height="72" rx="10" fill="#172435" stroke="#70e6ff" stroke-width="2"/>
+  <text x="308" y="228" fill="#edf3fc" font-size="17" font-weight="700">OBS Browser Source 1</text>
+  <text x="308" y="252" fill="#a5b5ca" font-size="16">&amp;solo (Tracks 1, 3)</text>
+
+  <rect x="290" y="296" width="205" height="72" rx="10" fill="#172435" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="308" y="326" fill="#edf3fc" font-size="17" font-weight="700">OBS Browser Source 2</text>
+  <text x="308" y="350" fill="#a5b5ca" font-size="16">&amp;solo (Tracks 1, 4)</text>
+
+  <!-- Arrows left to middle -->
+  <line x1="225" y1="136" x2="285" y2="136" stroke="#39baff" stroke-width="2.5"/>
+  <polygon points="290,136 280,130 280,142" fill="#39baff"/>
+
+  <line x1="225" y1="234" x2="285" y2="234" stroke="#70e6ff" stroke-width="2.5"/>
+  <polygon points="290,234 280,228 280,240" fill="#70e6ff"/>
+
+  <line x1="225" y1="332" x2="285" y2="332" stroke="#8bdfbd" stroke-width="2.5"/>
+  <polygon points="290,332 280,326 280,338" fill="#8bdfbd"/>
+
+  <!-- Right column: Crash-Safe MKV Container -->
+  <rect x="555" y="100" width="205" height="268" rx="12" fill="#142234" stroke="#e6c78a" stroke-width="2.5"/>
+  <text x="573" y="132" fill="#e6c78a" font-size="18" font-weight="700">OBS Recording (.mkv)</text>
+  <text x="573" y="156" fill="#a5b5ca" font-size="16">Crash-safe container</text>
+
+  <rect x="573" y="174" width="169" height="36" rx="6" fill="#1c2f47" stroke="#e6c78a" stroke-width="1.5"/>
+  <text x="585" y="198" fill="#edf3fc" font-size="16">Track 1: Master Mix</text>
+
+  <rect x="573" y="218" width="169" height="36" rx="6" fill="#1c2f47" stroke="#39baff" stroke-width="1.5"/>
+  <text x="585" y="242" fill="#edf3fc" font-size="16">Track 2: Host Only</text>
+
+  <rect x="573" y="262" width="169" height="36" rx="6" fill="#1c2f47" stroke="#70e6ff" stroke-width="1.5"/>
+  <text x="585" y="286" fill="#edf3fc" font-size="16">Track 3: Guest 1</text>
+
+  <rect x="573" y="306" width="169" height="36" rx="6" fill="#1c2f47" stroke="#8bdfbd" stroke-width="1.5"/>
+  <text x="585" y="330" fill="#edf3fc" font-size="16">Track 4: Guest 2</text>
+
+  <!-- Arrows middle to right -->
+  <line x1="495" y1="136" x2="550" y2="234" stroke="#39baff" stroke-width="2"/>
+  <line x1="495" y1="234" x2="550" y2="280" stroke="#70e6ff" stroke-width="2"/>
+  <line x1="495" y1="332" x2="550" y2="324" stroke="#8bdfbd" stroke-width="2"/>
+
+  <!-- Footer -->
+  <rect x="40" y="388" width="720" height="42" rx="8" fill="#172435" stroke="#2c3e55" stroke-width="1.5"/>
+  <text x="58" y="415" fill="#edf3fc" font-size="16">After recording: File &gt; Remux Recordings converts .mkv to .mp4 losslessly with all tracks intact.</text>
+</svg>

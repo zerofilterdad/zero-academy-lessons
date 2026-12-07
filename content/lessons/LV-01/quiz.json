@@ -1,0 +1,67 @@
+{
+  "lesson_id": "LV-01",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "According to Twitch Creator Camp, how much more likely are viewers to return if they chat on their first visit?",
+      "options": [
+        "10% more likely",
+        "25% more likely",
+        "50% more likely",
+        "90% more likely"
+      ],
+      "correct_index": 2,
+      "explanation": "Twitch Creator Camp reports that first-visit chatters are 50% more likely to return to the channel, though this is a correlation rather than proof of cause."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "What are Twitch Creator Camp's three pillars for engaging viewers?",
+      "options": [
+        "Be welcoming, be yourself, and be immersive",
+        "Be loud, be fast, and be daily",
+        "Be scripted, be strict, and be sponsored",
+        "Be brief, be silent, and be mysterious"
+      ],
+      "correct_index": 0,
+      "explanation": "Twitch Creator Camp frames live engagement around being welcoming, being yourself, and being immersive."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "What should you do when a new viewer asks 'what game is this?'",
+      "options": [
+        "Ignore the message until a regular answers",
+        "Tell them to read the stream title",
+        "Pause the stream for five minutes to explain the whole plot",
+        "Answer warmly by name with one sentence of context"
+      ],
+      "correct_index": 3,
+      "explanation": "Answering warmly by name with a quick sentence of context makes the new viewer feel welcome and encourages others to chat."
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "When chat slows down, Twitch Creator Camp recommends asking an ____ question about a universal topic like TV, food, or games.",
+      "answers": [
+        "open",
+        "open-ended"
+      ],
+      "explanation": "An open question invites more than a yes or no answer and gives viewers an easy way to join the conversation."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "Why should you read a viewer's question out loud before answering it?",
+      "options": [
+        "Because Twitch requires every message to be read aloud",
+        "So viewers watching full-screen or on a replay know what you are replying to",
+        "To fill extra time when you have nothing to do",
+        "To show off how fast you can read"
+      ],
+      "correct_index": 1,
+      "explanation": "Viewers watching full-screen, listening in the background, or watching the replay may not see the chat box."
+    }
+  ]
+}

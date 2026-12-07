@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, Segoe UI, sans-serif">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="400" y="42" fill="#edf3fc" font-size="24" font-weight="700" text-anchor="middle">Color Wheel and Text Contrast (4.5:1+)</text>
+  <text x="400" y="68" fill="#a5b5ca" font-size="16" text-anchor="middle">Opposite (complementary) colors separate subjects cleanly; high brightness contrast makes text pop</text>
+
+  <!-- 12-segment Color Wheel centered at (225, 255), r=118 -->
+  <circle cx="225" cy="255" r="126" fill="#182538" stroke="#2c3e55" stroke-width="2"/>
+  <!-- 12 color dots arranged around the wheel -->
+  <!-- 0 deg (top): Yellow #f2df6d -->
+  <circle cx="225" cy="155" r="20" fill="#f2df6d"/>
+  <!-- 30 deg: Yellow-Green #a9de73 -->
+  <circle cx="275" cy="168" r="18" fill="#a9de73"/>
+  <!-- 60 deg: Green #49b879 -->
+  <circle cx="312" cy="205" r="20" fill="#49b879"/>
+  <!-- 90 deg: Teal #3bb3bd -->
+  <circle cx="325" cy="255" r="18" fill="#3bb3bd"/>
+  <!-- 120 deg: Blue #3989ff -->
+  <circle cx="312" cy="305" r="20" fill="#3989ff"/>
+  <!-- 150 deg: Indigo #5c63e6 -->
+  <circle cx="275" cy="342" r="18" fill="#5c63e6"/>
+  <!-- 180 deg (bottom): Purple #9a5ce6 -->
+  <circle cx="225" cy="355" r="20" fill="#9a5ce6"/>
+  <!-- 210 deg: Magenta #d65cb8 -->
+  <circle cx="175" cy="342" r="18" fill="#d65cb8"/>
+  <!-- 240 deg: Red #e65c5c -->
+  <circle cx="138" cy="305" r="20" fill="#e65c5c"/>
+  <!-- 270 deg: Red-Orange #f07b4d -->
+  <circle cx="125" cy="255" r="18" fill="#f07b4d"/>
+  <!-- 300 deg: Orange #f59c3d -->
+  <circle cx="138" cy="205" r="20" fill="#f59c3d"/>
+  <!-- 330 deg: Yellow-Orange #f5bf42 -->
+  <circle cx="175" cy="168" r="18" fill="#f5bf42"/>
+
+  <!-- Complementary pair lines -->
+  <line x1="225" y1="178" x2="225" y2="332" stroke="#edf3fc" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="158" y1="216" x2="292" y2="294" stroke="#70e6ff" stroke-width="2.5"/>
+  <line x1="158" y1="294" x2="292" y2="216" stroke="#8bdfbd" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- Wheel labels -->
+  <text x="225" y="122" fill="#e6c78a" font-size="16" font-weight="700" text-anchor="middle">Yellow</text>
+  <text x="225" y="400" fill="#edf3fc" font-size="16" font-weight="700" text-anchor="middle">Purple</text>
+  <text x="76" y="206" fill="#e6c78a" font-size="16" font-weight="700" text-anchor="middle">Orange</text>
+  <text x="368" y="314" fill="#39baff" font-size="16" font-weight="700" text-anchor="start">Blue</text>
+  <text x="82" y="316" fill="#ff8a8a" font-size="16" font-weight="700" text-anchor="middle">Red</text>
+  <text x="368" y="206" fill="#8bdfbd" font-size="16" font-weight="700" text-anchor="start">Green</text>
+
+  <!-- Right Panel: Contrast Comparison -->
+  <rect x="445" y="102" width="320" height="312" rx="12" fill="#182538" stroke="#39baff" stroke-width="2"/>
+  <text x="605" y="134" fill="#edf3fc" font-size="18" font-weight="700" text-anchor="middle">Readability Check</text>
+
+  <!-- High contrast example -->
+  <rect x="470" y="154" width="270" height="72" rx="8" fill="#101925" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="605" y="198" fill="#f2df6d" font-size="24" font-weight="800" text-anchor="middle">CLEAR 4.5:1+</text>
+  <text x="605" y="246" fill="#8bdfbd" font-size="16" font-weight="600" text-anchor="middle">Bold font + dark backdrop = fast read</text>
+
+  <!-- Low contrast example -->
+  <rect x="470" y="268" width="270" height="72" rx="8" fill="#4f5f73" stroke="#ff8a8a" stroke-width="2"/>
+  <text x="605" y="312" fill="#77889e" font-size="22" font-weight="400" text-anchor="middle">Low Contrast</text>
+  <text x="605" y="360" fill="#ff8a8a" font-size="16" font-weight="600" text-anchor="middle">Blends into background on phones</text>
+
+  <text x="605" y="396" fill="#a5b5ca" font-size="16" text-anchor="middle">Pairs: Blue-Orange, Yellow-Purple, Red-Green</text>
+</svg>

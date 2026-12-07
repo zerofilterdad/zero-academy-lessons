@@ -1,0 +1,113 @@
+{
+  "id": "MN-03",
+  "course_id": "MN",
+  "title": "Sponsorships, media kits, and scam safety",
+  "difficulty": "Intermediate",
+  "minutes": 35,
+  "device": "Windows computer",
+  "software": [
+    "Free document or slide editor (LibreOffice or similar)",
+    "Web browser"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Never pay a brand or agency upfront to get a sponsorship."
+  },
+  "prerequisites": [
+    "MN-02"
+  ],
+  "objectives": [
+    "Outline a one-page media kit using honest 30-to-90-day analytics.",
+    "Calculate a starting sponsorship rate using the CPM formula with clearly labelled example numbers.",
+    "Review essential sponsorship contract terms including usage rights, exclusivity, payment terms, approval rounds, and kill fees.",
+    "Spot and avoid creator sponsorship scams such as password-protected malware archives and fake brand portals."
+  ],
+  "glossary": [
+    {
+      "term": "Media kit",
+      "meaning": "A one-page summary of your channel, audience, average views, content formats, and contact details for brands."
+    },
+    {
+      "term": "CPM",
+      "meaning": "Cost per mille, meaning the price charged per 1,000 average views."
+    },
+    {
+      "term": "Usage rights",
+      "meaning": "Permission for a brand to repost or run paid ads using your sponsored clip, which should be priced separately."
+    },
+    {
+      "term": "Exclusivity",
+      "meaning": "A contract rule stopping you from working with competing brands in a category for a set period."
+    },
+    {
+      "term": "Kill fee",
+      "meaning": "A partial payment you still receive if a brand cancels the sponsorship after you start work."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Listing your single viral video's view count instead of your 30-to-90-day average.",
+      "remedy": "Use honest recent average views per video or stream so brands know what to expect."
+    },
+    {
+      "problem": "Giving away unlimited usage rights or long exclusivity for free.",
+      "remedy": "Price usage rights and exclusivity separately from your base deliverable rate."
+    },
+    {
+      "problem": "Opening a password-protected .rar file or signing in with Google on an unknown brand portal.",
+      "remedy": "Verify the brand through its official website first and never run unknown downloads or third-party Google sign-in prompts."
+    },
+    {
+      "problem": "Agreeing to a deal without written payment terms and revision limits.",
+      "remedy": "Get deliverables, net payment terms, max approval rounds, and a kill fee in writing before filming."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "A sponsorship email asks you to download a password-protected archive or click a collaboration portal link.",
+      "check": "Inspect the sender's exact domain for lookalike spellings or newly registered domains with hidden ownership.",
+      "recovery": "Do not open the file or log in. Contact the real brand through its official website to verify whether the offer is real."
+    },
+    {
+      "symptom": "A brand asks for your rate before sharing any details.",
+      "check": "Check whether they have stated deliverables, usage rights, exclusivity, and timeline.",
+      "recovery": "Ask for their campaign budget and full scope first, then price the base deliverable and add-ons separately."
+    }
+  ],
+  "refs": [
+    {
+      "title": "ESET WeLiveSecurity: Brand deal scam targeting YouTube creators",
+      "url": "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/"
+    },
+    {
+      "title": "Bitdefender: How fake sponsorship emails target YouTube creators",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/how-fake-sponsorship-emails-are-targeting-youtube-creators"
+    },
+    {
+      "title": "Help Net Security: Scams targeting YouTube creators (Oct 2026)",
+      "url": "https://helpnetsecurity.com/2026/10/08/scams-targeting-youtube-creators-sponsorship"
+    },
+    {
+      "title": "YouTube Help: Paid product placements and endorsements",
+      "url": "https://support.google.com/youtube/answer/154235?hl=en"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Scam warnings and disclosure requirements are based on ESET, Bitdefender, Help Net Security, and YouTube Help sources checked 2026-12-06. No authoritative 2026 market CPM source was found, so all CPM numbers in this lesson are illustrative placeholders.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Draft a one-page media kit outline and compute a sample rate",
+      "checklist": [
+        "Write a one-page media kit outline with niche, handles, 30-to-90-day average views, and audience stats",
+        "List 2 to 3 content formats you offer (such as a 60-second integration or stream segment)",
+        "Compute a sample starting rate using (Average views / 1,000) x placeholder CPM",
+        "Write a 6-item contract checklist covering usage rights, exclusivity, payment terms, approval rounds, kill fee, and disclosure",
+        "Turn on strong 2FA or passkeys on your creator accounts"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "MN-04"
+}

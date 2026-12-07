@@ -1,0 +1,104 @@
+{
+  "id": "ED-07",
+  "course_id": "ED",
+  "title": "Edit a short video in CapCut desktop",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows or Mac computer",
+  "software": [
+    "CapCut Desktop (Standard free tier)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free Standard tier only. Avoid Pro-badged effects, templates, and fonts so you do not hit a paywall at export."
+  },
+  "prerequisites": [
+    "ED-01"
+  ],
+  "objectives": [
+    "Import footage, cut clips on CapCut's magnetic main track, add text, and export an MP4.",
+    "Distinguish what CapCut lists as free Standard versus Pro as of December 2026.",
+    "Summarize CapCut's US Terms of Service and privacy boundaries in plain English.",
+    "Recognize which CapCut features rely on cloud processing and internet access."
+  ],
+  "glossary": [
+    {
+      "term": "Magnetic main track",
+      "meaning": "A primary timeline track that automatically closes gaps when you delete a clip segment."
+    },
+    {
+      "term": "Pro badge",
+      "meaning": "A tag on CapCut effects, templates, fonts, or tools that require a paid Pro subscription to export."
+    },
+    {
+      "term": "Sublicensable license",
+      "meaning": "Permission you grant a platform to let partners or service providers use your content as allowed by its terms."
+    },
+    {
+      "term": "9:16 ratio",
+      "meaning": "Vertical video shape (such as 1080x1920) used for YouTube Shorts, TikTok, and Instagram Reels."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Adding Pro-badged templates, effects, or fonts and getting blocked at export.",
+      "remedy": "Skip every item marked Pro, or test a short export early before finishing your edit."
+    },
+    {
+      "problem": "Exporting 60 fps gameplay at 30 fps by mistake.",
+      "remedy": "Match the Export frame rate setting to your source footage frame rate."
+    },
+    {
+      "problem": "Uploading confidential, private, or client footage to a cloud-connected editor.",
+      "remedy": "Read the User Content license first and keep private or client projects in an offline editor like DaVinci Resolve."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "CapCut asks you to upgrade to Pro when you click Export.",
+      "check": "Scan your timeline for any effect, transition, font, sticker, or auto caption marked with a Pro icon.",
+      "recovery": "Delete or replace every Pro-badged item with a standard free option, then try Export again."
+    },
+    {
+      "symptom": "Auto Captions will not run or fails to generate.",
+      "check": "Check your internet connection and check whether auto captions are gated behind Pro in your region or app version.",
+      "recovery": "Reconnect to stable internet, or type captions manually using Text > Add text if auto captions require Pro."
+    }
+  ],
+  "refs": [
+    {
+      "title": "CapCut: Standard vs Pro plans",
+      "url": "https://www.capcut.com/resource/capcut-standard-vs-pro"
+    },
+    {
+      "title": "CapCut Terms of Service (US)",
+      "url": "https://www.capcut.com/clause/terms-of-service"
+    },
+    {
+      "title": "CapCut Help Center: Auto captions",
+      "url": "https://www.capcut.com/help/auto-captions"
+    },
+    {
+      "title": "TikTok Newsroom: TikTok USDS Joint Venture LLC announcement",
+      "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Pricing, Pro feature list, cloud requirement for auto captions, and US Terms of Service (updated 15 April 2026) are verified from official CapCut pages. CapCut desktop UI menu names change frequently and were not tested hands-on; if your version differs, check CapCut's Help menu or official help center.",
+  "tasks": [
+    {
+      "id": "practice",
+      "title": "Edit and export a 15-second vertical clip in CapCut desktop",
+      "checklist": [
+        "Open CapCut's current US Terms of Service, find the User Content section, and summarize the license in two sentences.",
+        "Create a new project in CapCut desktop and import one short video clip.",
+        "Split and delete at least one pause on the magnetic main track.",
+        "Add one plain free text title without a Pro badge.",
+        "Export a 1080p MP4 (H.264) matching your clip's frame rate and confirm it plays cleanly."
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "ED-08"
+}

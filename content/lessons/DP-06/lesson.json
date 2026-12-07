@@ -1,0 +1,105 @@
+{
+  "id": "DP-06",
+  "course_id": "DP",
+  "title": "Write a welcome sequence and simple newsletter",
+  "difficulty": "Beginner",
+  "minutes": 25,
+  "device": "Windows computer",
+  "software": [
+    "A web browser",
+    "Your chosen free Email Service Provider (MailerLite, Buttondown, or Kit)"
+  ],
+  "cost": {
+    "required_recurring_usd": 0,
+    "notes": "Free tools only. Multi-step welcome automations are free on MailerLite (up to 3 automations, max 5 steps, under 250 active subscribers as of December 2026); Kit Free and Buttondown Free use a single form incentive email plus manual broadcasts."
+  },
+  "prerequisites": [
+    "DP-05"
+  ],
+  "objectives": [
+    "Match your welcome workflow to your free email platform's actual December 2026 automation limits.",
+    "Write a clear welcome email (or 3-email mini-course) that delivers your lead magnet and sets honest expectations.",
+    "Write a simple, sustainable creator newsletter using honest subject lines and clear sender info.",
+    "Keep your list healthy by pruning unengaged subscribers after 90 to 180 days."
+  ],
+  "glossary": [
+    {
+      "term": "Welcome sequence",
+      "meaning": "A short series of automated emails sent right after a subscriber confirms their address."
+    },
+    {
+      "term": "Broadcast",
+      "meaning": "A one-time manual newsletter email sent to your subscribers on a date you choose."
+    },
+    {
+      "term": "Incentive email",
+      "meaning": "The automatic confirmation or thank-you email attached to a sign-up form that delivers your free lead magnet."
+    },
+    {
+      "term": "List pruning",
+      "meaning": "Removing cold, unengaged subscribers after a re-engagement check to keep bounce and spam complaint rates low."
+    }
+  ],
+  "mistakes": [
+    {
+      "problem": "Planning a 5-email automated sequence on Kit Free or Buttondown Free without checking December 2026 plan limits.",
+      "remedy": "Use MailerLite Free for up to 3 free automations (max 5 steps each), or use Kit Free's single form incentive email plus manual broadcasts."
+    },
+    {
+      "problem": "Writing clickbait or deceptive subject lines that do not match the email body.",
+      "remedy": "Write plain, accurate subject lines that reflect the exact content inside the email."
+    },
+    {
+      "problem": "Keeping dead or unengaged email addresses on your list forever.",
+      "remedy": "Run a re-engagement check and prune subscribers who have zero opens or clicks for 90 to 180 days."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "New subscribers say they never got the free checklist or sample LUTs.",
+      "check": "Test your sign-up form yourself and check whether double opt-in confirmation and the download link are both working.",
+      "recovery": "Verify the download link inside your incentive or Email 1 message, check that the file is publicly viewable or downloadable, and re-test with a spare inbox."
+    },
+    {
+      "symptom": "You feel burned out trying to write a long newsletter every week.",
+      "check": "Review how long each issue takes and what schedule you promised on your sign-up form.",
+      "recovery": "Switch to a short, repeatable format (one useful tip, one behind-the-scenes note, and one link) on a schedule you can keep."
+    }
+  ],
+  "refs": [
+    {
+      "title": "MailerLite Pricing (Official)",
+      "url": "https://www.mailerlite.com/pricing"
+    },
+    {
+      "title": "Kit Pricing (Official)",
+      "url": "https://kit.com/pricing"
+    },
+    {
+      "title": "Buttondown Pricing (Official)",
+      "url": "https://buttondown.com/pricing"
+    },
+    {
+      "title": "Google Email Sender Guidelines (Official)",
+      "url": "https://support.google.com/mail/answer/81126"
+    }
+  ],
+  "evidence_status": "DOCUMENTED",
+  "last_verified": "2026-12-06",
+  "test_status": "Platform automation limits and deliverability habits were verified from official documentation as of December 2026. Specific open rates and click rates depend on audience and content and were not tested live.",
+  "tasks": [
+    {
+      "id": "write-welcome-newsletter",
+      "title": "Draft your welcome flow and first simple newsletter",
+      "checklist": [
+        "Matched your welcome setup to your free ESP's December 2026 automation limits",
+        "Wrote Email 1 delivering the promised lead magnet immediately with clear expectations",
+        "Drafted a short follow-up tip email (or 3-email welcome outline) with honest subject lines",
+        "Drafted one simple manual newsletter broadcast with a clear sender name and visible unsubscribe link",
+        "Set a calendar reminder to review and prune cold subscribers every 90 to 180 days"
+      ]
+    }
+  ],
+  "media": [],
+  "next_lesson": "DP-07"
+}

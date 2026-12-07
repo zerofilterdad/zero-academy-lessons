@@ -1,0 +1,69 @@
+{
+  "lesson_id": "ED-09",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "In which type of edit does the incoming shot's audio start before its picture appears?",
+      "options": [
+        "L-cut",
+        "J-cut",
+        "Jump cut",
+        "Hard cut"
+      ],
+      "correct_index": 1,
+      "explanation": "In a J-cut, the next clip's audio leads its video, forming a J shape on the timeline and building anticipation."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "Why do editors cut on action (mid-movement)?",
+      "options": [
+        "To lower the exported file size",
+        "To make jump cuts more obvious",
+        "Because the viewer's eye follows the motion and hides the edit",
+        "Because Resolve requires motion to split a clip"
+      ],
+      "correct_index": 2,
+      "explanation": "Cutting mid-movement and matching the action in the next shot hides the cut so the edit feels smooth."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "How loud should a background music bed typically sit underneath your dialogue?",
+      "options": [
+        "Roughly -20 to -30 dB below the voice",
+        "At the exact same volume as the voice",
+        "10 dB louder than the voice",
+        "At 0 dB full scale"
+      ],
+      "correct_index": 0,
+      "explanation": "Keeping background music about -20 to -30 dB below dialogue ensures speech remains clear."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "What is the best way to treat short-form and long-form pacing numbers like 'visual change every 1 to 3 seconds'?",
+      "options": [
+        "As strict YouTube upload rules that block publishing",
+        "As mandatory rules enforced by DaVinci Resolve",
+        "As copyright requirements",
+        "As flexible creator guidelines only, not official standards"
+      ],
+      "correct_index": 3,
+      "explanation": "Pacing timings are common creator guidelines, not authoritative rules; adjust them to fit your story and audience."
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Extra footage placed on track V2 above your main talking shot (A-roll) to show what you describe or hide jump cuts is called ____.",
+      "answers": [
+        "B-roll",
+        "b-roll",
+        "B roll",
+        "b roll"
+      ],
+      "explanation": "B-roll sits on V2 over A-roll to add visual interest and cover jump cuts."
+    }
+  ]
+}

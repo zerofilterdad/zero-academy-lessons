@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#101925"/>
+  <text x="40" y="44" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="24" font-weight="700">4-Stage Video Diagnostic Funnel (Check In Order)</text>
+  <text x="40" y="72" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Diagnose from outermost reach to innermost retention</text>
+
+  <rect x="40" y="96" width="720" height="68" rx="10" fill="#182436" stroke="#39baff" stroke-width="2"/>
+  <text x="60" y="126" fill="#39baff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Stage 1: Low Impressions</text>
+  <text x="340" y="126" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Layer: Topic demand &amp; Search metadata</text>
+  <text x="60" y="150" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Fix: Clarify Search title/desc now; validate topic demand before filming next time</text>
+
+  <rect x="70" y="178" width="660" height="68" rx="10" fill="#182436" stroke="#70e6ff" stroke-width="2"/>
+  <text x="90" y="208" fill="#70e6ff" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Stage 2: Low CTR</text>
+  <text x="320" y="208" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Layer: Packaging (rule out Scale Effect first)</text>
+  <text x="90" y="232" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Fix: Swap packaging or run Test &amp; Compare now; design title + thumb pre-shoot</text>
+
+  <rect x="100" y="260" width="600" height="68" rx="10" fill="#182436" stroke="#e6c78a" stroke-width="2"/>
+  <text x="120" y="290" fill="#e6c78a" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Stage 3: Steep 0:30 Drop</text>
+  <text x="366" y="290" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Layer: Hook &amp; promise match</text>
+  <text x="120" y="314" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Fix: Trim dead start if possible; confirm promise in first 5-10s next video</text>
+
+  <rect x="130" y="342" width="540" height="68" rx="10" fill="#182436" stroke="#8bdfbd" stroke-width="2"/>
+  <text x="150" y="372" fill="#8bdfbd" font-family="system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">Stage 4: Mid-Video Dips</text>
+  <text x="392" y="372" fill="#edf3fc" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Layer: Pacing &amp; structure</text>
+  <text x="150" y="396" fill="#a5b5ca" font-family="system-ui, Segoe UI, sans-serif" font-size="16">Fix: Inspect 30s before each dip; cut tangents &amp; tighten next edit</text>
+</svg>
