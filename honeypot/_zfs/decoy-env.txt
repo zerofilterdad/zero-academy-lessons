@@ -1,0 +1,11 @@
+# DECOY — scanner honeypot only. These values are fake.
+# Format: zfs_decoy_academy_<kind>_<32 hex>. Hosts end in .invalid and do not resolve.
+# Not a password, API key, or cloud credential. Do not copy this into a real environment file.
+# The Academy app does not read this file. It is not a lesson.
+NODE_ENV=production
+DATABASE_URL=postgres://zfs_decoy_academy_user:zfs_decoy_academy_dbpw_4bf1274392d9fa655869850ddd3fa077@db.zfs-decoy.invalid:5432/app
+JWT_SECRET=zfs_decoy_academy_jwt_70c2ebf7984290517091c11a591b7ee2
+STRIPE_SECRET_KEY=zfs_decoy_academy_stripe_5b10b99b7fc191db234b0f7d32121563
+AWS_ACCESS_KEY_ID=zfs_decoy_academy_awsid_aa8065b0239a361e724430d796ea6d58
+AWS_SECRET_ACCESS_KEY=zfs_decoy_academy_awssecret_a8376285581475374362e992218d45ab
+ADMIN_PASSWORD=zfs_decoy_academy_admin_05962d1249d6a480ca01eb0718bef358

@@ -1,0 +1,11 @@
+{
+  "_comment": "DECOY honeypot. Not a real credential. Every secret is zfs_decoy_academy_<kind>_<32 hex>. Hosts end in .invalid. The Academy app does not read this file.",
+  "env": "production",
+  "database_url": "postgres://zfs_decoy_academy_user:zfs_decoy_academy_dbpw_878840c163a36ba9f2265b9614fed3ce@db.zfs-decoy.invalid:5432/app",
+  "api_key": "zfs_decoy_academy_api_e9f958432e4c660094ad862e5381162a",
+  "jwt_secret": "zfs_decoy_academy_jwt_90bd91fed001580540a67e7d57d9cf9e",
+  "admin": {
+    "user": "admin",
+    "password": "zfs_decoy_academy_admin_a193f413a7dd35aa143e324e4701dd6b"
+  }
+}
