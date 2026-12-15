@@ -1,0 +1,24 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    ".gitattributes": "ccb99b850ddf8eda96afe37f498f396cdba413cd098c8e9b53ade1450a7b7ecd",
+    ".github/workflows/lockdown.yml": "8270086eacbadb33057f08910f2f8224df5e6c8e4a2f300d8fe3bc7c7bcd0c1e",
+    ".gitleaks.toml": "2f88d46e396396911f44b224559ac66cc9ba9bfaef469d690a07b4bc62ab6e0d",
+    "docs/ZFS-LOCKDOWN.md": "d8a79d452242e3e803c6fce912b0f52da8e60c3a525aaac46b2aac78b2ec6739",
+    "honeypot/_zfs/decoy-config.json": "3d79538aa367cd4d4fa880cfdc6092e88e782af4687913ca8be3a529c3375a10",
+    "honeypot/_zfs/decoy-env.txt": "2dfd9123eb43e4876423fa5c0ca1bde6ee492905eab496d41f21fbafcf167f05",
+    "honeypot/_zfs/decoy-git-config.txt": "15a093555250beb7a2277cd71939abd3231ab4a65f39be5e5b539475e8c1b2bb",
+    "honeypot/_zfs/decoy-git-head.txt": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+    "honeypot/_zfs/nice-try-still.png": "d9390559a1e317bd614916bd5a19b3ea3fd2d218b19bd43c0953f9c375935b7e",
+    "honeypot/_zfs/nice-try.gif": "b32a21a3d2c433546aeea851b1203a36aa22fec36fa3ad165bc8d21dc06634e0",
+    "honeypot/_zfs/nice-try.html": "0f19e33a6c3ff01cf465aaa296ae32f3c6247c53236fd18b46e0415e2b6565f5",
+    "honeypot/_zfs/nice-try.webm": "9dd8495f8fcfcb052cb9b8a4858fe781a8b32e03398cf3cfc119df517931efdd",
+    "honeypot/vercel.json": "aa07403181478f402a0b29569ad7ab4a8d77ba9f720a914324768126aa12dc29",
+    "scripts/Verify-Shipped.ps1": "cbe42e71851256e9d0bd73d72f23576dd7a15d6535909989f2da8c4b9863ac3c",
+    "scripts/decoy-license.mjs": "4ee5c86a5c27c4491dd4bbfd7a028428d695760ffe5920ccdd6a3ff8540af87a",
+    "scripts/lockdown-files.mjs": "9ee797e4151f81b676bbeda37eb8c6b48ec90216d44801428a9056922d626bf4",
+    "scripts/refresh-shipped-manifest.mjs": "3be3c4b18d1daea57f10795b87c23b55daf669c22ec3d3736932bfbae668c31e",
+    "scripts/verify-shipped.mjs": "55c8ec6318448ae05e4b46165b0445a45cf3e3094c29a420c0ff2b0241e8b9bf",
+    "test/lockdown.test.mjs": "62c5e965add7da094efce1a4f8c03164382732b7f4d69b88caa24773d76a8b5b"
+  }
+}

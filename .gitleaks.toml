@@ -1,0 +1,13 @@
+title = "zero-academy-lessons"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Scanner honeypots and SHA-256 manifests. Fake zfs_decoy_academy values, and hashes of public lesson files. Not credentials."
+paths = [
+  '''honeypot/_zfs/decoy-.*''',
+  '''scripts/decoy-license\.mjs''',
+  '''integrity/shipped-manifest\.json''',
+  '''integrity/lockdown-manifest\.json''',
+]

@@ -1,0 +1,143 @@
+{
+  "rewrites": [
+    {
+      "source": "/.git/config",
+      "destination": "/_zfs/decoy-git-config.txt"
+    },
+    {
+      "source": "/.git/HEAD",
+      "destination": "/_zfs/decoy-git-head.txt"
+    },
+    {
+      "source": "/.env",
+      "destination": "/_zfs/decoy-env.txt"
+    },
+    {
+      "source": "/.env.local",
+      "destination": "/_zfs/decoy-env.txt"
+    },
+    {
+      "source": "/.env.production",
+      "destination": "/_zfs/decoy-env.txt"
+    },
+    {
+      "source": "/.env.development",
+      "destination": "/_zfs/decoy-env.txt"
+    },
+    {
+      "source": "/.env.backup",
+      "destination": "/_zfs/decoy-env.txt"
+    },
+    {
+      "source": "/config.json",
+      "destination": "/_zfs/decoy-config.json"
+    },
+    {
+      "source": "/secrets.json",
+      "destination": "/_zfs/decoy-config.json"
+    },
+    {
+      "source": "/credentials.json",
+      "destination": "/_zfs/decoy-config.json"
+    },
+    {
+      "source": "/api/keys",
+      "destination": "/_zfs/decoy-config.json"
+    },
+    {
+      "source": "/api/config",
+      "destination": "/_zfs/decoy-config.json"
+    },
+    {
+      "source": "/api/secrets",
+      "destination": "/_zfs/decoy-config.json"
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/wp-admin",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/xmlrpc.php",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/administrator",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/administrator/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/phpmyadmin",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/phpmyadmin/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/.git/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/.svn/:path*",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/wp-admin/",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/administrator/",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/admin/",
+      "destination": "/_zfs/nice-try.html"
+    },
+    {
+      "source": "/phpmyadmin/",
+      "destination": "/_zfs/nice-try.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(\\.git/config|\\.git/HEAD|\\.env|\\.env\\.local|\\.env\\.production|\\.env\\.development|\\.env\\.backup|config\\.json|secrets\\.json|credentials\\.json|api/keys|api/config|api/secrets|wp-login\\.php|wp-admin|wp-admin/.*|wp-content|wp-content/.*|wp-includes|wp-includes/.*|xmlrpc\\.php|administrator|administrator/.*|admin|admin/.*|phpmyadmin|phpmyadmin/.*|\\.git|\\.git/.*|\\.svn|\\.svn/.*|wp-admin/|administrator/|admin/|phpmyadmin/|_zfs|_zfs/.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}

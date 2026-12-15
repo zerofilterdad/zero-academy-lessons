@@ -1,0 +1,11 @@
+# DECOY honeypot. Not a real git remote. git.zfs-decoy.invalid does not resolve.
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+[remote "origin"]
+	url = git@git.zfs-decoy.invalid:zfs-decoy/academy-site.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
