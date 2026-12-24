@@ -20,7 +20,7 @@
     "Explain YouTube Partner Program entry thresholds as of December 2026 and the February 1, 2027 changes.",
     "Calculate long-form (55%) and Shorts pool (45% of allocation) YouTube payouts from worked examples.",
     "Calculate Twitch Plus Points to see when Level 1 (60/40) or Level 2 (70/30) applies.",
-    "Identify which Twitch and TikTok payout rules were not verified on official help pages and where to check them."
+    "State the current Twitch Affiliate and TikTok Creator Rewards entry rules and where to confirm them."
   ],
   "glossary": [
     {
@@ -94,11 +94,23 @@
     {
       "title": "Twitch Blog: Update to streamer payout programs (Jan 24, 2024)",
       "url": "https://blog.twitch.tv/2024/01/24/an-update-to-several-streamer-payout-programs"
+    },
+    {
+      "title": "Twitch: Joining the Affiliate Program",
+      "url": "https://affiliate.twitch.tv/en"
+    },
+    {
+      "title": "Twitch Blog: Monetization for All (May 13, 2026)",
+      "url": "https://blog.twitch.tv/en/2026/05/13/monetization-for-all"
+    },
+    {
+      "title": "TikTok Support: Creator Rewards Program",
+      "url": "https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program"
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "YouTube numbers come from official YouTube Help and Blog pages checked 2026-12-06; Twitch Plus tiers come from Twitch's official blog because help.twitch.tv returned 404. Twitch base split, Bits payout, Affiliate bar, and TikTok Creator Rewards rules were not verified on official help pages.",
+  "last_verified": "2026-12-24",
+  "test_status": "YouTube numbers come from official YouTube Help and Blog pages checked 2026-12-06. Twitch base split, Bits value, Affiliate bar, Plus tiers, and TikTok Creator Rewards rules come from official Twitch and TikTok pages checked 2026-12-24. TikTok pay per 1,000 views was not verified.",
   "tasks": [
     {
       "id": "practice",

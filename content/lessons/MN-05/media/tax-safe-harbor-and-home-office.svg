@@ -13,7 +13,7 @@
   <text x="60" y="274" fill="#a5b5ca" font-size="16">100% of last year = $2,000</text>
   <text x="60" y="314" fill="#8bdfbd" font-size="17" font-weight="700">Smaller = $2,000 ($500 / quarter)</text>
   <text x="60" y="346" fill="#edf3fc" font-size="16">Pay remaining $1,000 at filing.</text>
-  <text x="60" y="382" fill="#a5b5ca" font-size="16">Higher earners: check IRS Pub 505.</text>
+  <text x="60" y="382" fill="#a5b5ca" font-size="16">Prior AGI over $150,000: use 110%.</text>
 
   <!-- Right Card: Home Office -->
   <rect x="410" y="100" width="350" height="310" rx="12" fill="#182638" stroke="#e6c78a" stroke-width="2"/>

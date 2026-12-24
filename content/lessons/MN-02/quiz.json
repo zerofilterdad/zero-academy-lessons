@@ -53,15 +53,15 @@
     {
       "id": "q5",
       "type": "choice",
-      "question": "Why should you verify TikTok Creator Rewards qualified-view rules and Twitch Affiliate thresholds directly in your official dashboard?",
+      "question": "As of December 2026, which set of requirements matches Twitch Affiliate (all within the same 30 days)?",
       "options": [
-        "Dashboards pay a bonus for checking",
-        "Third-party guides disagree and official help pages were not verified for those details",
-        "Official rules never change once you join",
-        "All platforms use the exact same thresholds"
+        "50 followers, 8 hours, 7 different days, and 3 average viewers",
+        "25 followers, 4 hours, 4 different days, and 3 average viewers on 4 days",
+        "1,000 followers and 4,000 watch hours",
+        "10,000 followers and 100,000 views"
       ],
       "correct_index": 1,
-      "explanation": "Third-party sources disagree on TikTok qualified views and current Twitch Affiliate bars, so the official dashboard is the only reliable check."
+      "explanation": "Twitch's current bar is 25 followers, 4 hours, 4 different days, and an average of 3 viewers on 4 days. Older guides still show 50 followers and 7 days."
     }
   ]
 }

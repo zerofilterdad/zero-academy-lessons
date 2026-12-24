@@ -91,11 +91,19 @@
     {
       "title": "LLC University: LLC annual fees by state (aggregator)",
       "url": "https://www.llcuniversity.com/llc-annual-fees-by-state/"
+    },
+    {
+      "title": "Delaware Division of Corporations: LLC/LP/GP tax instructions",
+      "url": "https://corp.delaware.gov/alt-entitytaxinstructions"
+    },
+    {
+      "title": "Texas SOS: Business filings fee schedule",
+      "url": "https://www.sos.texas.gov/business/fee-schedule"
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "Official rules verified on SBA, Texas Comptroller, CA FTB, and NY DOS as of December 2026; the multi-state fee list comes from an aggregator (updated 2026-06-10) and was not individually checked on all 14 state portals.",
+  "last_verified": "2026-12-24",
+  "test_status": "Official rules verified on SBA, Texas Comptroller, CA FTB, and NY DOS as of December 2026. The 14-state fee list was checked against state agency pages, forms, or statutes on 2026-12-24; Washington's roughly $200 online total and Ohio's lack of an annual LLC report also rely on secondary sources.",
   "tasks": [
     {
       "id": "name-search",

@@ -86,11 +86,15 @@
     {
       "title": "USPTO: Trademark fee information",
       "url": "https://www.uspto.gov/trademarks/trademark-fee-information"
+    },
+    {
+      "title": "Texas Comptroller: Taxable Services (Publication 96-259)",
+      "url": "https://comptroller.texas.gov/taxes/publications/96-259.php"
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "Verified against SBA, USPTO, Texas Comptroller, and Minnesota Revenue pages as of December 2026; Texas data-processing tax rule changes proposed in fall 2026 were not yet confirmed from an official source and are flagged as in flux.",
+  "last_verified": "2026-12-24",
+  "test_status": "Verified against SBA, USPTO, Texas Comptroller, and Minnesota Revenue pages as of December 2026. Rechecked 2026-12-24: USPTO fees, the 20% Texas data-processing exemption, and the Rule 3.330 change (effective 2026-12-07) at official sources. The Rule 3.308 change (effective 2027-01-11) comes from the Comptroller's December 23, 2026 press release; the adopted text was not yet published.",
   "tasks": [
     {
       "id": "brand-clearance",

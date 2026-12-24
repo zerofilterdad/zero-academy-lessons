@@ -66,7 +66,8 @@ Keep these Twitch rules in mind:
 - Breaking Twitch's music guidelines can lead to DMCA takedown notices from rights holders and penalties under Twitch's reporting process for participating music rights holders.
 - Twitch's DMCA process includes **counter-notifications** and **retractions** if a takedown is filed in error.
 - **Soundtrack by Twitch is gone:** It launched in September 2020 and closed in **July 2023**. Do not follow old guides that tell you to install it.
-- **Check live Twitch strike details:** Because Twitch's repeat-infringer strike count and VOD muting details change and could not be directly confirmed in this lesson's source check, always check [Twitch's DMCA Notification Guidelines](https://legal.twitch.com/legal/dmca-guidelines) directly before streaming or disputing a notice.
+- **Three strikes on Twitch:** under [Twitch's DMCA Notification Guidelines](https://legal.twitch.com/legal/dmca-guidelines), an account with **three copyright strikes** is treated as a repeat infringer and terminated. Strikes are not permanent, but Twitch does not publish an exact expiry time. If Twitch invites you to its Copyright School, finishing it removes one strike, and you can do that once every 12 months.
+- **Muted VODs are not strikes:** Twitch scans VODs and mutes parts with copyrighted audio. A mute alone does not mean you received a DMCA notice, but the rights holder can still send one ([Twitch Help](https://help.twitch.tv/s/article/how-to-appeal-flagged-content?language=en_US)).
 
 ![Decision diagram showing which music is cleared for streaming versus personal subscriptions](media/twitch-music-check.svg)
 

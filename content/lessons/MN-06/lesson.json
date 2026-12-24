@@ -86,11 +86,15 @@
     {
       "title": "TechRepublic: Wave Accounting review (secondary source for Starter vs Pro)",
       "url": "https://www.techrepublic.com/article/wave-accounting-review/"
+    },
+    {
+      "title": "IRS: How long should I keep records?",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "IRS recordkeeping facts come from IRS pages checked 2026-12-06. Wave Starter and Pro plan details come from 2026 third-party reviews rather than Wave's own pricing page and may change; IRS Publication 583 record-retention periods were not fetched, so check irs.gov for how long to keep records.",
+  "last_verified": "2026-12-24",
+  "test_status": "IRS recordkeeping facts come from IRS pages checked 2026-12-06, and record-retention periods from the IRS page checked 2026-12-24. Wave Starter and Pro plan details come from 2026 third-party reviews rather than Wave's own pricing page and may change.",
   "tasks": [
     {
       "id": "practice",

@@ -45,7 +45,7 @@ Do not wait until a raid or harassment wave hits to look for safety buttons. Set
 
 Some cities run opt-in non-emergency programs so at-risk residents can flag their address with local 911 centers. Keep the exact facts straight:
 
-- **Seattle example (2018-2019 reports):** In October 2018, Seattle Police launched a free, confidential opt-in anti-swatting registry built on **Smart911** and **Rave Facility** ([Engadget](https://www.engadget.com/2018-10-02-swatting-seattle-police.html)). Those reports are from 2018-2019; whether Seattle's program is still active in 2026 was not confirmed in this lesson's source check, and there is **no confirmed national registry**.
+- **Seattle example (2018-2019 reports):** In October 2018, Seattle Police launched a free, confidential opt-in anti-swatting registry built on **Smart911** and **Rave Facility** ([Engadget](https://www.engadget.com/2018-10-02-swatting-seattle-police.html)). Those reports are from 2018-2019; whether Seattle's program is still active in 2026 was not confirmed in this lesson's source check, and this lesson found **no national registry that the public can join**. The FBI has run a national swatting database since May 2023, but it is for police agencies to share reports, not for signing up your address.
 - **Police still respond to every call:** Registering does **not** mean police skip 911 calls to your home. Officers still respond, though dispatchers can call the registered number ahead to check whether the report is real.
 - **Check locally:** Look up your own city or county police **non-emergency** phone number (never call 911 for general questions) to ask whether they use Smart911 or a local opt-in registry.
 

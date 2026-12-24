@@ -80,7 +80,7 @@ Receipts back up every deduction in your ledger. Keep them simple so you never f
 4. **Separate checking account (practice tip)**: using a dedicated checking account for creator payouts and expenses makes your ledger match bank statements cleanly. This is a practical habit, not a legal requirement.
 5. **Set money aside for taxes**: there is no single official set-aside percentage that fits every creator. Estimate your own percentage using the **MN-05** method (15.3% SE tax plus your expected federal and state income tax brackets, or IRS Form 1040-ES / a tax professional). As an **illustrative placeholder** at 25%, on **$221.77** net profit you would move `$221.77 x 0.25 = $55.44` into a separate savings **tax bucket**.
 
-Check IRS Publication 583 on `irs.gov` for current rules on how many years to keep tax records and receipts.
+**How long to keep records** ([IRS: How long should I keep records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records)): generally **3 years** after you file. Keep them **6 years** if you left out income worth more than 25% of the gross income on your return, **7 years** if you claim a bad debt or worthless securities loss, and **indefinitely** if you did not file or filed a fraudulent return. Employment tax records need at least **4 years**.
 
 ![Four-step monthly bookkeeping routine: log transactions, save receipts, check net profit, move tax bucket](media/monthly-bookkeeping-routine.svg)
 

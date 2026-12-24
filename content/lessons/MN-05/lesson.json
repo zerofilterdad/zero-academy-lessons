@@ -33,7 +33,7 @@
     },
     {
       "term": "Safe harbor",
-      "meaning": "Paying at least the smaller of 90% of this year's tax or 100% of last year's tax to generally avoid an underpayment penalty."
+      "meaning": "Paying at least the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's adjusted gross income was over $150,000) to generally avoid an underpayment penalty."
     },
     {
       "term": "Form 1099-K",
@@ -94,11 +94,19 @@
     {
       "title": "IRS: Simplified option for home office deduction",
       "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"
+    },
+    {
+      "title": "IRS: Instructions for Forms 1099-MISC and 1099-NEC (12/2026)",
+      "url": "https://www.irs.gov/instructions/i1099mec"
+    },
+    {
+      "title": "IRS: Publication 505, Tax Withholding and Estimated Tax",
+      "url": "https://www.irs.gov/publications/p505"
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "Federal tax rates, due dates, 1099-K rules, hobby factors, and simplified home office rules come from IRS pages checked 2026-12-06. The $2,000 1099-NEC/MISC threshold starting in 2026 comes from secondary legal/university sources and should be confirmed in the 2026 IRS instructions; state income and sales taxes are not covered.",
+  "last_verified": "2026-12-24",
+  "test_status": "Federal tax rates, due dates, hobby factors, and simplified home office rules come from IRS pages checked 2026-12-06. Rechecked at IRS sources on 2026-12-24: the 1099-K threshold, the $2,000 1099-NEC/MISC threshold for 2026, the 92.35% self-employment step, the $184,500 wage base, and the 110% safe harbor rule. State income and sales taxes are not covered.",
   "tasks": [
     {
       "id": "practice",

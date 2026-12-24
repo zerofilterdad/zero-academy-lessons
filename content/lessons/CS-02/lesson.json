@@ -94,8 +94,8 @@
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "Facts are based on YouTube Help pages and Twitch policy summaries as of December 2026. Specific Twitch repeat-infringer strike counts and VOD muting details were not directly confirmed and must be checked on Twitch's live DMCA page.",
+  "last_verified": "2026-12-24",
+  "test_status": "Facts are based on YouTube Help pages and Twitch policy pages as of December 2026. YouTube strike rules, Twitch's three-strike repeat infringer policy, Twitch Copyright School, and VOD muting were checked on official pages on 2026-12-24.",
   "tasks": [
     {
       "id": "claim-or-strike",

@@ -30,7 +30,7 @@ Where you file a DBA depends on your location. Depending on the state, you may f
 Texas is a clear example of how filing splits by structure:
 
 - **Sole proprietors and general partnerships:** File an **assumed name certificate** with the **county clerk** in every county where the business has a location or conducts business. County fees vary by county (as of December 2026, examples include Fayette County at $23, Llano County at $23 plus $0.50 per extra name, and Blanco County at $18). Always check your own county clerk's site for the current fee and whether the form must be notarized.
-- **LLCs, corporations, LPs, LLPs, and foreign filing entities:** File with the **Texas Secretary of State** using **Form 503**. Search snippets cite a **$25** filing fee per certificate, but because the direct Texas SOS Form 503 instructions page could not be confirmed on December 6, 2026, check the current fee and renewal period directly on the Texas Secretary of State website before filing.
+- **LLCs, corporations, LPs, LLPs, and foreign filing entities:** File with the **Texas Secretary of State** using **Form 503**. The fee is **$25** per certificate, and it lasts up to **10 years** before you must file a new one ([Texas SOS Form 503 instructions](https://www.sos.texas.gov/business/form-503-instructions), checked December 24, 2026). Since September 2019, these entities no longer file a second copy with the county clerk. As always, check the current fee and renewal period directly on the Texas Secretary of State website before filing.
 
 ![Two-lane diagram showing Texas sole proprietors filing with the county clerk and LLCs filing with the Secretary of State](media/dba-state-vs-county.svg)
 

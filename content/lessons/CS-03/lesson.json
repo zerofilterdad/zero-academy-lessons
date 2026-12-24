@@ -90,8 +90,8 @@
     }
   ],
   "evidence_status": "DOCUMENTED",
-  "last_verified": "2026-12-06",
-  "test_status": "Facts are based on Creative Commons, YouTube Help, Nintendo guidelines (2024 revision), and Microsoft rules (2015 revision) as of December 2026. Publisher rules can change without notice, and Nintendo monetization wording has conflicting summaries; always check the live official page.",
+  "last_verified": "2026-12-24",
+  "test_status": "Facts are based on Creative Commons, YouTube Help, Nintendo guidelines (2024 revision), and Microsoft rules (2015 revision) as of December 2026. Nintendo's allowed monetization methods were confirmed on its official guidelines page on 2026-12-24. Publisher rules can change without notice, so always check the live official page.",
   "tasks": [
     {
       "id": "classify-assets",

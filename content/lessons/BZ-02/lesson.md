@@ -36,22 +36,22 @@ Once formed, most states require periodic reports or taxes to keep your LLC in *
 
 ## State fee snapshot as of December 2026
 
-The multi-state fee list below comes from an aggregator ([LLC University](https://www.llcuniversity.com/llc-annual-fees-by-state/), page updated June 10, 2026), with Texas franchise-tax, California FTB, and New York publication details verified on official state sites. Aggregator tables sometimes disagree with each other, so **always confirm every fee and due date on your state's official Secretary of State site** before you file.
+The fees below were checked against state agency pages, forms, or state law on December 24, 2026. Fees change (Delaware's annual tax rose from $300 to $400 in 2026), so **always confirm the fee and due date on your state's official site** before you file.
 
 - **Texas:** $300 formation; $0 annual for most (yearly PIR/OIR still required by May 15; franchise tax above $2,650,000 revenue for 2026-2027 reports).
-- **California:** $70 formation; $800 annual LLC tax plus $20 Statement of Information (various due dates).
+- **California:** $70 formation; $800 annual LLC tax plus $20 Statement of Information (due within 90 days of registering, then every 2 years).
 - **Florida:** $125 formation; $138.75 annual report due May 1.
 - **New York:** $200 formation; $9 biennial statement every 2 years in anniversary month, plus one-time publication within 120 days.
-- **Illinois:** $150 formation; $75 annual report in anniversary month.
+- **Illinois:** $150 formation; $75 annual report due before the first day of your anniversary month.
 - **Ohio:** $99 formation; $0 (no annual report).
 - **Georgia:** $110 formation; $60 annual report due April 1.
 - **Pennsylvania:** $125 formation; $7 annual report due September 30.
-- **Washington:** $200 formation; $70 annual report in anniversary month.
+- **Washington:** $180 formation plus an online processing fee (about $200 in total online); $70 annual report by the end of your anniversary month.
 - **North Carolina:** $125 formation; $200 annual report due April 15.
 - **Michigan:** $50 formation; $25 annual report due February 15.
-- **Wyoming:** $100 formation; $60 minimum annual report in anniversary month.
+- **Wyoming:** $100 formation; $60 minimum annual report due the first day of your anniversary month.
 - **Delaware:** $110 formation; $400 annual tax due June 1.
-- **Nevada:** $425 formation; $350 annual fee in anniversary month.
+- **Nevada:** $425 to start ($75 articles, $150 initial list, $200 state business license); $350 a year after that, in your anniversary month.
 
 ![Bar chart comparing LLC formation and annual fees across sample US states as of December 2026](media/state-fees-overview.svg)
 

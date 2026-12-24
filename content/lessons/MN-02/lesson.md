@@ -1,6 +1,6 @@
 # How platform payouts work
 
-This is general education, not financial or legal advice. Rules change and differ by state; check the official pages linked below. Platform payout math is full of myths, outdated screenshots, and half-remembered rules. In this lesson, you will learn how YouTube and Twitch payouts work as of December 2026, what changes on February 1, 2027, and which rules you must verify directly in your own dashboard.
+This is general education, not financial or legal advice. Rules change and differ by state; check the official pages linked below. Platform payout math is full of myths, outdated screenshots, and half-remembered rules. In this lesson, you will learn how YouTube and Twitch payouts work as of December 2026, what changes on February 1, 2027, and how the current Twitch and TikTok entry rules work.
 
 ## YouTube Partner Program thresholds and 2027 changes
 
@@ -61,13 +61,16 @@ Note: In May 2025, Twitch lowered thresholds for listed Latin American countries
 
 ![Diagram of Twitch Plus Program point values and Level 1 vs Level 2 thresholds](media/twitch-plus-tiers.svg)
 
-## Check unverified rules on the official dashboard
+## Twitch and TikTok rules from official pages
 
-Some payout details could not be verified on official help pages as of December 2026 because pages were unavailable or third-party sources disagreed. Do not rely on old blog posts for these items; check your live creator dashboard instead:
+These rules were checked on official Twitch and TikTok pages on December 24, 2026. Old guides still list outdated numbers, and rules can change again, so confirm them in your own dashboard before you plan around them.
 
-- **Twitch base split and Bits payout**: Twitch's help page was unavailable during verification, so the standard 50/50 base split, Bits payout value, and whether the old $100,000/year cap on 70/30 is permanently gone were not confirmed directly on `help.twitch.tv`.
-- **Twitch Affiliate requirements**: third-party guides disagree on the current bar (older guides list 50 followers, 500 minutes, 7 days, and 3 average viewers; one 2026 guide lists 25 followers, 4 hours, 4 days, and 3 average viewers; another claims subs and Bits no longer require Affiliate). Check your **Twitch Creator Dashboard**.
-- **TikTok Creator Rewards Program**: no official US help page was verified. Third-party guides commonly list age 18+, 10,000 followers, 100,000 views in 30 days, a personal account in good standing, an eligible country, and videos longer than 1 minute (excluding sponsored posts and ads). Sources disagree on what counts as a "qualified view" (5 seconds versus 30 seconds), and RPM ranges were not verified. Check **TikTok Studio** directly.
+- **Twitch base split**: the standard subscription split for Affiliates is **50/50** after taxes and fees ([Twitch Affiliate FAQ](https://help.twitch.tv/s/article/twitch-affiliate-program-faq)). The old $100,000 yearly cap on the 70/30 split was removed on January 24, 2024.
+- **Twitch Bits**: Twitch's Creator Camp says you receive **$0.01** for each Bit used in your chat.
+- **Subs and Bits without Affiliate**: since May 2026, eligible streamers worldwide can turn on subs, Bits, emotes, badges, and Channel Points through the Creator Dashboard before reaching Affiliate ([Twitch Blog](https://blog.twitch.tv/en/2026/05/13/monetization-for-all)). You must meet further requirements to be paid out. The Plus Program still requires Affiliate or Partner.
+- **Twitch Affiliate**: reach **25 followers**, stream for **4 hours**, stream on **4 different days**, and average **3 viewers on 4 different days**, all within the same 30 days. You also need two-factor authentication ([Twitch: Joining the Affiliate Program](https://affiliate.twitch.tv/en)). The older 50 followers and 7 days bar is out of date.
+- **TikTok Creator Rewards Program**: you need to be 18 or older (19 in South Korea), with a personal account in good standing in an eligible country such as the US, 10,000 followers, and 100,000 video views in the last 30 days. Videos must be original and at least 1 minute long, and each needs 1,000 qualified For You views before it earns ([TikTok Support](https://support.tiktok.com/en/business-and-creator/creator-rewards-program/creator-rewards-program)). Ads and sponsored posts do not qualify.
+- **TikTok qualified views**: a view must last at least **5 seconds**, and each account counts once per video. Views that come from **search** need at least **30 seconds**, which is why guides seem to disagree. TikTok pay per 1,000 views was not verified.
 
 ## Common mistakes
 

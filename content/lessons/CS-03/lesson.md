@@ -48,7 +48,7 @@ Under [Nintendo's Game Content Guidelines](https://www.nintendo.co.jp/networkser
 - The guidelines apply to **individuals**, not companies. Tournaments have separate guidelines.
 - You must add your own **creative input or commentary**. Reviews and let's plays are fine; posting raw, uncommented gameplay footage is not allowed.
 - Under the September 2, 2024 revision, Nintendo may object to content that breaks the rules and may restrict the creator from sharing Nintendo content in the future.
-- **Monetization note (sources conflict):** Official FAQ summaries say you may not sell content made with Nintendo game content, while legal commentary notes that monetizing through platform partner programs may be allowed if you follow the guidelines. Check Nintendo's live FAQ before monetizing Nintendo videos.
+- **Monetization is allowed only through methods Nintendo lists.** As of December 2026 its FAQ names the **YouTube Partner Program**, **Twitch Affiliate and Partner Programs**, Facebook partner monetization, X Premium and subscriptions, and Instagram subscriptions and bonuses, among others. Other ways of making money from Nintendo content are not permitted. The list can change, so check it before you monetize.
 
 ### Microsoft Game Content Usage Rules
 

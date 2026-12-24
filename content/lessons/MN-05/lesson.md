@@ -19,9 +19,9 @@ If your channel is a **business**, you report income and deductible business exp
 
 **Rule number one: creator income is taxable whether or not you receive a 1099 form.** Reporting thresholds only control when a platform or brand must mail a form to you and the IRS.
 
-- **Form 1099-K (as of December 2026)**: per [IRS IR-2025-107](https://irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000), payment platforms (third-party settlement organizations) must file a 1099-K only when gross payments are **more than $20,000 AND more than 200 transactions** (restored retroactively under OBBBA).
+- **Form 1099-K (as of December 2026)**: per [IRS IR-2025-107](https://irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000), payment platforms (third-party settlement organizations) must file a 1099-K only when gross payments are **more than $20,000 AND more than 200 transactions** (restored retroactively under OBBBA). The IRS notes that **your state may set a lower threshold**, so you can get a 1099-K even when you are under the federal numbers.
 - **1099-K worked check**: (1) $18,000 across 250 payments -> no 1099-K ($18,000 is not over $20,000). (2) $25,000 across 150 payments -> no 1099-K (150 is not over 200). (3) $25,000 across 250 payments -> 1099-K issued. In all three cases, the income is still taxable.
-- **Form 1099-NEC and 1099-MISC (starting 2026)**: secondary sources (university, legal, and payroll summaries — confirm in the 2026 IRS Form 1099-NEC instructions) report that the reporting threshold rises from $600 to **$2,000** for payments made on or after January 1, 2026 (first forms filed in early 2027), with inflation adjustments from 2027. Payments made in 2025 still used $600, and some 1099-MISC items keep separate thresholds (such as $10 for royalties).
+- **Form 1099-NEC and 1099-MISC (starting 2026)**: per the [IRS instructions for Forms 1099-MISC and 1099-NEC](https://www.irs.gov/instructions/i1099mec) (December 2026 revision), the reporting threshold rises from $600 to **$2,000** for tax years beginning after 2025 (first forms filed in early 2027), and it may be adjusted for inflation starting in 2027. Payments made in 2025 still used $600, and some 1099-MISC items keep separate thresholds (such as $10 for royalties).
 - **Form W-9 safety**: brands and platforms ask for a W-9 to collect your name and Taxpayer Identification Number (often your SSN) so they can issue 1099s. Only send a W-9 through an official platform or after verifying a brand deal is real, because scammers target SSNs.
 
 ## Calculate self-employment tax
@@ -33,7 +33,9 @@ When you work for yourself, you pay **self-employment (SE) tax** to cover Social
 - **2026 Social Security wage base**: the 12.4% Social Security part applies to the first **$184,500** of combined earnings in 2026. An extra 0.9% Medicare tax applies above $200,000 for single filers.
 - **Deduction**: you can deduct the employer-equivalent half of SE tax when figuring your adjusted gross income (AGI) on Form 1040.
 
-**Worked example:** Schedule SE applies an adjustment to your Schedule C net profit first (check the official IRS Schedule SE instructions for the exact line). Suppose your net SE earnings after that adjustment are **$10,000**:
+**Do this step first:** SE tax is not charged on your whole profit. Multiply your Schedule C net profit by **92.35%** (0.9235) to get your **net SE earnings**. For example, a $10,000 net profit becomes $10,000 x 0.9235 = **$9,235**, and the SE tax is $9,235 x 15.3% = about **$1,413** (half, about **$706**, is deductible).
+
+**Worked example:** Suppose your net SE earnings, after the 92.35% step, are **$10,000**:
 
 1. Social Security (12.4%): $10,000 x 0.124 = **$1,240**.
 2. Medicare (2.9%): $10,000 x 0.029 = **$290**.
@@ -55,7 +57,7 @@ Because platforms and sponsors rarely withhold taxes for you, sole proprietors g
 
 If a due date falls on a weekend or legal holiday, it moves to the next business day. You can owe an underpayment penalty even if you end up getting a refund at filing time. If your income comes in unevenly, **Form 2210** checks for a penalty and can lower it.
 
-**Safe harbor rule:** you generally avoid the underpayment penalty if you owe less than $1,000 after withholding and credits, OR if you paid at least the **smaller of 90% of this year's tax or 100% of last year's tax**. Higher-income taxpayers have special rules in IRS Publication 505.
+**Safe harbor rule:** you generally avoid the underpayment penalty if you owe less than $1,000 after withholding and credits, OR if you paid at least the **smaller of 90% of this year's tax or 100% of last year's tax**. If last year's adjusted gross income was more than **$150,000** ($75,000 if married filing separately), use **110%** of last year's tax instead of 100% ([IRS Publication 505](https://www.irs.gov/publications/p505)).
 
 **Worked safe harbor example:**
 
@@ -68,7 +70,7 @@ If a due date falls on a weekend or legal holiday, it moves to the next business
 
 ## Track business expenses and the simplified home office
 
-If you run a business (Schedule C), ordinary and necessary business expenses lower your net profit. Examples to check against IRS Publications 334 and 535 include the business-use share of your camera, mic, and lights; editing software subscriptions; props used only for content; business mileage; and the business-use share of internet and phone bills. Personal-use shares are not deductible.
+If you run a business (Schedule C), ordinary and necessary business expenses lower your net profit. The IRS stopped updating Publication 535 after 2022, so use Publication 334 and the IRS [guide to business expense resources](https://www.irs.gov/forms-pubs/guide-to-business-expense-resources) instead. Examples to check there include the business-use share of your camera, mic, and lights; editing software subscriptions; props used only for content; business mileage; and the business-use share of internet and phone bills. Personal-use shares are not deductible.
 
 **Simplified home office deduction ([IRS Simplified Option](https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction)):**
 
